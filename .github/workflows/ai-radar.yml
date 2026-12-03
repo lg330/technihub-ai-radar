@@ -1,10 +1,11 @@
-# Runs once this folder is its own GitHub repo (Actions only reads .github at repo root).
+# AI Radar (radar.technihub.net): data runs and the Pages deploy.
 # One 15-minute schedule; the security/infrastructure feeds run in the first run of each hour,
 # the MCP-registry agent-tools count (about 600 page requests) once a day at 03:00 UTC, the change log
 # every run, and the daily outlook at 04:00 UTC.
 name: ai-radar-probe
 on:
-  schedule: [{cron: "*/15 * * * *"}]
+  schedule:
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch: {}
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: radar, cancel-in-progress: false}
