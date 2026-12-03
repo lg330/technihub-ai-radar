@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T09:20:19+00:00",
- "vantage": "unspecified",
+ "generated_at": "2026-12-03T17:43:17+00:00",
+ "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
   {
@@ -10,9 +10,13 @@
    "country": "US",
    "lat": 37.77,
    "lng": -122.42,
-   "status": "unknown",
-   "basis": "no data",
-   "status_page": null,
+   "status": "up",
+   "basis": "provider statement",
+   "status_page": {
+    "indicator": "none",
+    "description": "All Systems Operational",
+    "incidents": []
+   },
    "api": null
   },
   {
@@ -22,9 +26,13 @@
    "country": "US",
    "lat": 37.79,
    "lng": -122.4,
-   "status": "unknown",
-   "basis": "no data",
-   "status_page": null,
+   "status": "up",
+   "basis": "provider statement",
+   "status_page": {
+    "indicator": "none",
+    "description": "All Systems Operational",
+    "incidents": []
+   },
    "api": null
   },
   {
@@ -34,9 +42,13 @@
    "country": "US",
    "lat": 37.42,
    "lng": -122.08,
-   "status": "unknown",
-   "basis": "no data",
-   "status_page": null,
+   "status": "up",
+   "basis": "provider statement",
+   "status_page": {
+    "indicator": "none",
+    "description": "0 ongoing Google Cloud incident(s) mentioning Gemini, Vertex AI",
+    "incidents": []
+   },
    "api": null
   },
   {

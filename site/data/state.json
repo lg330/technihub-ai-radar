@@ -1,0 +1,352 @@
+{
+ "providers": {
+  "openai": [
+   "OpenAI",
+   "up",
+   "provider statement"
+  ],
+  "anthropic": [
+   "Anthropic",
+   "up",
+   "provider statement"
+  ],
+  "google": [
+   "Google Gemini",
+   "up",
+   "provider statement"
+  ],
+  "mistral": [
+   "Mistral AI",
+   "unknown",
+   "no data"
+  ],
+  "deepseek": [
+   "DeepSeek",
+   "unknown",
+   "no data"
+  ]
+ },
+ "p_incidents": [],
+ "cloud": {
+  "cloudflare": [
+   "Cloudflare",
+   "minor"
+  ],
+  "github": [
+   "GitHub",
+   "none"
+  ],
+  "gcp": [
+   "Google Cloud",
+   "none"
+  ]
+ },
+ "cves": {
+  "CVE-2026-142652": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-142652"
+  ],
+  "CVE-2026-112253": [
+   "transformers",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-112253"
+  ],
+  "CVE-2026-128876": [
+   "model context protocol",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-128876"
+  ],
+  "CVE-2026-128867": [
+   "model context protocol",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-128867"
+  ],
+  "CVE-2026-142491": [
+   "hugging face",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-142491"
+  ],
+  "CVE-2026-142216": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-142216"
+  ],
+  "CVE-2026-142196": [
+   "pytorch",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-142196"
+  ],
+  "CVE-2026-75519": [
+   "model context protocol",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-75519"
+  ],
+  "CVE-2026-141343": [
+   "pytorch",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-141343"
+  ]
+ },
+ "harm": {
+  "1858": [
+   "AI-Generated Videos Circulate in an Attempt to Discredit Tornike Razmadze",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1858"
+  ],
+  "1857": [
+   "Here's Looking at You, and You, and You ...",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1857"
+  ],
+  "1856": [
+   "U.S. Spy Agencies Suffer Breach of Some Unclassified Information",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1856"
+  ],
+  "1855": [
+   "Port St. Lucie Man Sentenced to 47 Months in Prison for Using AI to Impersonate Popular Streamer in $260,000 in Cryptocurrency Fraud Scheme",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1855"
+  ],
+  "1854": [
+   "Romanian Lawyer Barred for Two Years from Representing Applicants before the European Court of Human Rights over Unverified AI-Generated Citations",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1854"
+  ],
+  "1853": [
+   "Waymo drives on San Diego trolley tracks, reverses through crossing guard rail",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1853"
+  ],
+  "1852": [
+   "Security event: Prompt leakage for requests in June and July of 2026",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1852"
+  ],
+  "1851": [
+   "Amazon delivery drone crashes into Huntington Woods garage after completing a shampoo delivery",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1851"
+  ],
+  "1850": [
+   "As Meta bets big on Muse AI agent, early safety mishaps surface",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1850"
+  ],
+  "1849": [
+   "Alleged cookie thief sues Ford, Aramark for defamation",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1849"
+  ],
+  "1848": [
+   "Dayton Children’s now uses AI; Here’s how it works",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1848"
+  ],
+  "1847": [
+   "EU Commission confirms personal data leak after cyberattack, warns of further disruption",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1847"
+  ],
+  "1846": [
+   "Claude Code settings.local.json Secrets: 17 months of exposure on GitHub, & Docker Hub",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1846"
+  ],
+  "1836": [
+   "Tech outage wave reaches US government; Trump says all is 'fine'",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1836"
+  ],
+  "1835": [
+   "Waymo pauses robotaxi service amid San Francisco storms: ‘We were kind of just stuck there’",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1835"
+  ],
+  "1860": [
+   "FDA warns firm for inappropriate use of AI in drug manufacturing",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1860"
+  ],
+  "1859": [
+   "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1859"
+  ],
+  "1834": [
+   "123 Reg discloses 'AI cyberattack' on customer data, suspects China nexus",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1834"
+  ],
+  "1833": [
+   "H.R. v. Allegheny Health Network and Highmark Health (Class Action Complaint)",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1833"
+  ],
+  "1632": [
+   "Rignol v. Yale University et al. — Memorandum & Order (Docket 89)",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1632"
+  ],
+  "1831": [
+   "Passengers injured after collision between bus and delivery robot in Tallinn",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1831"
+  ],
+  "1830": [
+   "Ioan Gruffudd Says ‘Explicit and Disturbing’ AI Scam Convinced Fan They Had an Illicit Romance",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1830"
+  ],
+  "1829": [
+   "Maricopa County court releases DUI suspect after AI-generated police report",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1829"
+  ]
+ },
+ "curated": {
+  "OpenAI and Cisco release Shirudo, open-source Linux software that applies temporary “shields” while patches roll out; operators approve shields before deployment, the companies say": [
+   "Security",
+   "company announcement",
+   "https://openai.com/index/introducing-shirudo/"
+  ],
+  "Mathematician Levent Alpöge, working with Anthropic's Claude, releases a computer-checked proof of the Riemann hypothesis, a 167-year-old problem about prime numbers; Lean and Mathlib maintainers certified it as correct on 21 Nov": [
+   "Science",
+   "third-party evaluation",
+   "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
+  ],
+  "Google DeepMind adds AI drug-discovery tools to its Antigravity platform: agents that search literature, analyse chemical data and propose drug candidates": [
+   "Medicine",
+   "company announcement",
+   "https://hlth.com/insights/news/google-deepmind-expands-antigravity-with-ai-drug-discovery-tools"
+  ],
+  "Anthropic releases Claude Fable 5.2: up to 30% faster answers, the company says": [
+   "Models",
+   "company announcement",
+   "https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/"
+  ],
+  "Anthropic starts its own drug-discovery programmes, including treatments for two rare forms of muscular dystrophy": [
+   "Medicine",
+   "company announcement",
+   "https://anthropic.com/research/early-progress-drug-development"
+  ]
+ },
+ "trending": [
+  "Amazon-FMR/Ergo",
+  "baidu/Unlimited-SVG",
+  "thinkingmachines/Inkling-2-Mini",
+  "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "kandinskylab/Kandinsky-ImageSR-2.0"
+ ],
+ "agents": [
+  "2026-12-03",
+  81370
+ ],
+ "retired": [
+  "Anthropic claude-opus-4-1-20250805",
+  "Anthropic claude-sonnet-4-5-20250929",
+  "OpenAI gpt-5.4-cyber"
+ ],
+ "graveyard": [
+  "Anthropic claude-mythos-preview",
+  "Anthropic claude-opus-4-1-20250805",
+  "Anthropic claude-opus-4-5-20251101",
+  "Anthropic claude-sonnet-4-5-20250929",
+  "OpenAI GPT-4.1 and GPT-4.1 mini (2025-04-14)",
+  "OpenAI GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20)",
+  "OpenAI GPT-4o mini (gpt-4o-mini-2024-07-18)",
+  "OpenAI gpt-5.1",
+  "OpenAI gpt-5.3-codex",
+  "OpenAI gpt-5.4-cyber",
+  "OpenAI gpt-image-2",
+  "OpenAI gpt-realtime-2 and gpt-live-1",
+  "OpenAI tts-1",
+  "OpenAI whisper-1"
+ ],
+ "rules": [
+  "Bahrain: Artificial Intelligence Regulation Law (draft put forward April 2024)",
+  "Brazil: AI bill PL 2338/2023: passed the Senate Dec 2024, awaiting a committee opinion in the Chamber of Deputies",
+  "China: Amended Cybersecurity Law adds the first national-law article on AI",
+  "China: Comprehensive AI law placed on the 2026 legislative agenda",
+  "China: Interim Measures for Generative AI Services",
+  "China: Interim Measures for human-like (anthropomorphic) AI companion services",
+  "China: Labelling rules for AI-generated and synthetic content",
+  "European Union: AI Act: general-purpose AI model obligations apply",
+  "European Union: AI Act: high-risk obligations, Annex I (regulated products)",
+  "European Union: AI Act: high-risk obligations, Annex III systems",
+  "European Union: AI Act: prohibited practices and AI literacy apply",
+  "European Union: AI Act: transparency obligations (Art. 50) apply",
+  "European Union: AI Act: watermarking grace period for existing systems ends",
+  "European Union: Digital Omnibus on AI, Regulation (EU) 2026/1744, amends the AI Act (published 2026)",
+  "European Union: EU AI Act, Regulation (EU) 2024/1689",
+  "India: IT Rules amendment: platforms must label AI-generated (synthetic) content and remove unlawful deepfakes faster",
+  "Japan: AI Basic Plan adopted by the Cabinet",
+  "Japan: AI Promotion Act: principle-based framework law, no penalties",
+  "Oman: National Artificial Intelligence Policy (consulted; final version awaited)",
+  "Qatar: National Artificial Intelligence Strategy (MCIT)",
+  "Qatar: Qatar Central Bank AI Guidelines (binding for QCB-licensed firms)",
+  "Saudi Arabia: Personal Data Protection Law (PDPL), in full force; covers automated processing",
+  "Saudi Arabia: SDAIA AI Adoption Framework and Generative AI Guidelines (government / public)",
+  "South Korea: AI Basic Act and Enforcement Decree (at least one-year grace period before fines)",
+  "United Arab Emirates: DIFC Data Protection Regulation 10 (autonomous and semi-autonomous systems)",
+  "United Arab Emirates: National AI Strategy 2031",
+  "United Arab Emirates: Personal Data Protection Law (AI generally regulated through it)",
+  "United Kingdom: No AI-specific law. Regulating for Growth Bill (AI sandboxes) announced May 2026, not yet introduced",
+  "United Kingdom: Parliamentary committee recommends an AI Safety and Security Bill for frontier AI (Nov 2026)",
+  "United States (federal and states): California SB 53: frontier AI developers must publish safety frameworks and transparency reports",
+  "United States (federal and states): Colorado: original AI Act replaced by a new law taking effect in 2027",
+  "United States (federal and states): NSA tells operators of national security systems to immediately accelerate the move to post-quantum encryption, citing AI companies' cryptography discoveries",
+  "United States (federal and states): New York RAISE Act (frontier AI models)",
+  "United States (federal and states): No comprehensive federal AI law. Executive Order 14365 (Dec 2025) directs federal agencies to challenge state AI laws but does not override them",
+  "United States (federal and states): Texas Responsible AI Governance Act (TRAIGA)"
+ ],
+ "dc_top": [
+  "Colossus 2",
+  "Anthropic-Amazon New Carlisle",
+  "OpenAI Stargate Abilene",
+  "Meta Prometheus",
+  "Microsoft Fairwater Atlanta",
+  "DayOne Nusajaya",
+  "DayOne Kempas",
+  "Microsoft Fairwater Wisconsin",
+  "Google Pryor (North)",
+  "Colossus 1"
+ ],
+ "dc_projects": [
+  "Humain / DataVolt Oxagon",
+  "Humain Riyadh and Dammam",
+  "Meta Hyperion",
+  "Microsoft Fairwater Wisconsin (full build)",
+  "Stargate Doña Ana County",
+  "Stargate Milam County",
+  "Stargate Norway",
+  "Stargate Port Washington",
+  "Stargate Shackelford County",
+  "Stargate UAE (UAE-US AI Campus)"
+ ],
+ "incident_mode": false
+}

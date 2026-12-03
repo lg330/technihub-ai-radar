@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-03T17:43:18+00:00",
+ "cloud": [
+  {
+   "id": "cloudflare",
+   "name": "Cloudflare",
+   "status": "minor",
+   "incidents": [
+    {
+     "name": "Network Performance Issues in Dallas\u2013Fort Worth",
+     "impact": "minor",
+     "status": "monitoring",
+     "updated": "2026-12-02T19:48:04.087Z"
+    },
+    {
+     "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
+     "impact": "minor",
+     "status": "identified",
+     "updated": "2026-11-11T05:05:06.331Z"
+    }
+   ]
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "status": "none",
+   "incidents": []
+  },
+  {
+   "id": "gcp",
+   "name": "Google Cloud",
+   "status": "none",
+   "incidents": []
+  }
+ ],
+ "manual": []
+}

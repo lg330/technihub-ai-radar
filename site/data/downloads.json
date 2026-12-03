@@ -1,0 +1,59 @@
+{
+ "generated_at": "2026-12-03T17:51:38+00:00",
+ "files": [
+  {
+   "file": "csv/harm.csv",
+   "rows": 23,
+   "what": "Reported AI harm incidents, last 30 days (suicide and self-harm reports left out)",
+   "source": "AI Incident Database",
+   "licence": "see incidentdatabase.ai"
+  },
+  {
+   "file": "csv/breakthroughs.csv",
+   "rows": 5,
+   "what": "AI breakthroughs chosen by our editors, with evidence level",
+   "source": "TechniHub AI Radar (links to each original)",
+   "licence": "TechniHub compilation"
+  },
+  {
+   "file": "csv/datacenters_running.csv",
+   "rows": 40,
+   "what": "Largest running AI data centres, estimated power",
+   "source": "Epoch AI",
+   "licence": "CC BY 4.0 (Epoch AI)"
+  },
+  {
+   "file": "csv/datacenters_planned.csv",
+   "rows": 10,
+   "what": "Biggest AI data centres being built or announced",
+   "source": "Company statements and Epoch AI (links per row)",
+   "licence": "TechniHub compilation"
+  },
+  {
+   "file": "csv/ai_rules.csv",
+   "rows": 35,
+   "what": "AI laws, executive actions, guidance and bills worldwide (summary, not legal advice)",
+   "source": "TechniHub AI Radar (links per row)",
+   "licence": "TechniHub compilation"
+  },
+  {
+   "file": "csv/trends.csv",
+   "rows": 1,
+   "what": "Daily trend points",
+   "source": "TechniHub AI Radar",
+   "licence": "TechniHub compilation"
+  }
+ ],
+ "json": [
+  "latest.json",
+  "harm.json",
+  "breakthroughs.json",
+  "datacenters.json",
+  "regulation.json",
+  "trends.json",
+  "changes.json",
+  "graveyard.json",
+  "agents.json"
+ ],
+ "licence_note": "Licence for TechniHub compilations: proposed CC BY 4.0, pending approval. Third-party data keeps its own licence."
+}

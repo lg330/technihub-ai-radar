@@ -1,0 +1,128 @@
+{
+ "generated_at": "2026-12-03T17:44:52+00:00",
+ "checked": "2026-12-03",
+ "curated": [
+  {
+   "date": "2026-11-23",
+   "area": "Security",
+   "title": "OpenAI and Cisco release Shirudo, open-source Linux software that applies temporary \u201cshields\u201d while patches roll out; operators approve shields before deployment, the companies say",
+   "basis": "company announcement",
+   "src": "https://openai.com/index/introducing-shirudo/",
+   "place": "San Francisco, US (OpenAI HQ)",
+   "ll": [
+    37.76,
+    -122.4
+   ],
+   "where_basis": "company headquarters",
+   "why": "Fewer gaps for attackers between a flaw being found and a fix being installed.",
+   "also": "AI-written security fixes still need human review; the companies say operators approve shields before they go live."
+  },
+  {
+   "date": "2026-11-20",
+   "area": "Science",
+   "title": "Mathematician Levent Alp\u00f6ge, working with Anthropic's Claude, releases a computer-checked proof of the Riemann hypothesis, a 167-year-old problem about prime numbers; Lean and Mathlib maintainers certified it as correct on 21 Nov",
+   "basis": "third-party evaluation",
+   "src": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+   "src2": "https://www.nature.com/articles/d41586-026-03835-0",
+   "place": "San Francisco, US (Anthropic HQ)",
+   "ll": [
+    37.79,
+    -122.38
+   ],
+   "where_basis": "company headquarters",
+   "why": "One of the most famous open problems in mathematics, solved with AI help and checked independently: AI is now doing frontier research.",
+   "also": "The proof runs to millions of lines of machine-checked code that no person can read in full; the same AI maths ability lies behind new questions about encryption (see Trending topics).",
+   "editor": "AI editor (Claude). Disclosure: Claude is made by Anthropic, whose model is involved; evidence rules applied as for any company."
+  },
+  {
+   "date": "2026-11-09",
+   "area": "Medicine",
+   "title": "Google DeepMind adds AI drug-discovery tools to its Antigravity platform: agents that search literature, analyse chemical data and propose drug candidates",
+   "basis": "company announcement",
+   "src": "https://hlth.com/insights/news/google-deepmind-expands-antigravity-with-ai-drug-discovery-tools",
+   "place": "London, UK (Google DeepMind HQ)",
+   "ll": [
+    51.53,
+    -0.13
+   ],
+   "where_basis": "company headquarters",
+   "why": "Could shorten the years it takes to find new medicine candidates.",
+   "also": "Drug-discovery AI is dual-use; safeguards against misuse matter.",
+   "via": "via trade press"
+  },
+  {
+   "date": "2026-11-09",
+   "area": "Models",
+   "title": "Anthropic releases Claude Fable 5.2: up to 30% faster answers, the company says",
+   "basis": "company announcement",
+   "src": "https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/",
+   "place": "San Francisco, US (Anthropic HQ)",
+   "ll": [
+    37.79,
+    -122.38
+   ],
+   "where_basis": "company headquarters",
+   "via": "via trade press",
+   "why": "More capable assistants for everyday office and research work.",
+   "also": "More capable models can also be misused, so how they are released and safeguarded matters."
+  },
+  {
+   "date": "2026-10-28",
+   "area": "Medicine",
+   "title": "Anthropic starts its own drug-discovery programmes, including treatments for two rare forms of muscular dystrophy",
+   "basis": "company announcement",
+   "src": "https://anthropic.com/research/early-progress-drug-development",
+   "place": "San Francisco, US (Anthropic HQ)",
+   "ll": [
+    37.8,
+    -122.43
+   ],
+   "where_basis": "company headquarters",
+   "why": "Attention for rare childhood diseases that attract little investment.",
+   "also": ""
+  }
+ ],
+ "open_models": [
+  {
+   "id": "Amazon-FMR/Ergo",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "task": "text-generation",
+   "created": "2026-11-23",
+   "likes": 1899,
+   "downloads": 10312
+  },
+  {
+   "id": "baidu/Unlimited-SVG",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "task": "image-text-to-text",
+   "created": "2026-11-25",
+   "likes": 1518,
+   "downloads": 20060
+  },
+  {
+   "id": "thinkingmachines/Inkling-2-Mini",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "task": "image-text-to-text",
+   "created": "2026-11-17",
+   "likes": 3975,
+   "downloads": 300528
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "task": "text-generation",
+   "created": "2026-11-24",
+   "likes": 1121,
+   "downloads": 962541
+  },
+  {
+   "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+   "task": "image-to-image",
+   "created": "2026-11-24",
+   "likes": 597,
+   "downloads": 7870
+  }
+ ],
+ "open_models_source": "Hugging Face trending models (public API; filtered: no uncensored/NSFW models, no duplicate re-uploads)"
+}

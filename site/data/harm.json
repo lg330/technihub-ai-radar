@@ -1,0 +1,419 @@
+{
+ "generated_at": "2026-12-03T17:44:52+00:00",
+ "window_days": 30,
+ "feed_from": "2026-11-16",
+ "source": "AI Incident Database (third-party, public reports)",
+ "source_url": "https://incidentdatabase.ai/",
+ "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. A reported death means a report mentions a death; it does not establish that AI caused it. Reported incidents only: most harms are never reported, so real numbers are higher.",
+ "counts": {
+  "located": 10,
+  "incidents": 23,
+  "death_reported": 0,
+  "confirmed": 0,
+  "by_category": {
+   "Deepfakes, scams and fraud": 3,
+   "Privacy and surveillance": 6,
+   "Security and outages": 5,
+   "Misinformation and errors": 3,
+   "Autonomous vehicles and robots": 4,
+   "Bias and discrimination": 1,
+   "Courts and legal": 1
+  }
+ },
+ "items": [
+  {
+   "id": 1858,
+   "headline": "AI-Generated Videos Circulate in an Attempt to Discredit Tornike Razmadze",
+   "url": "https://incidentdatabase.ai/cite/1858",
+   "report_url": "https://mythdetector.com/en/discredit-tornike-razmadze/",
+   "reports": 4,
+   "date": "2026-12-02",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1857,
+   "headline": "Here's Looking at You, and You, and You ...",
+   "url": "https://incidentdatabase.ai/cite/1857",
+   "report_url": "https://spectrum.ieee.org/heres-looking-at-you-and-you-and-you-",
+   "reports": 8,
+   "date": "2026-11-28",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1856,
+   "headline": "U.S. Spy Agencies Suffer Breach of Some Unclassified Information",
+   "url": "https://incidentdatabase.ai/cite/1856",
+   "report_url": "https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html",
+   "reports": 3,
+   "date": "2026-11-28",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1855,
+   "headline": "Port St. Lucie Man Sentenced to 47 Months in Prison for Using AI to Impersonate Popular Streamer in $260,000 in Cryptocurrency Fraud Scheme",
+   "url": "https://incidentdatabase.ai/cite/1855",
+   "report_url": "https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer",
+   "reports": 3,
+   "date": "2026-11-28",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Florida, US",
+    "ll": [
+     27.8,
+     -81.7
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1854,
+   "headline": "Romanian Lawyer Barred for Two Years from Representing Applicants before the European Court of Human Rights over Unverified AI-Generated Citations",
+   "url": "https://incidentdatabase.ai/cite/1854",
+   "report_url": "https://hudoc.echr.coe.int/app/conversion/pdf/?id=003-8699897-12417749&library=ECHR",
+   "reports": 3,
+   "date": "2026-11-28",
+   "category": "Misinformation and errors",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1853,
+   "headline": "Waymo drives on San Diego trolley tracks, reverses through crossing guard rail",
+   "url": "https://incidentdatabase.ai/cite/1853",
+   "report_url": "https://fox5sandiego.com/news/local-news/san-diego/waymo-san-diego-trolley-incident/",
+   "reports": 6,
+   "date": "2026-11-28",
+   "category": "Autonomous vehicles and robots",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "California, US",
+    "ll": [
+     36.78,
+     -119.42
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1852,
+   "headline": "Security event: Prompt leakage for requests in June and July of 2026",
+   "url": "https://incidentdatabase.ai/cite/1852",
+   "report_url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+   "reports": 4,
+   "date": "2026-11-28",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1851,
+   "headline": "Amazon delivery drone crashes into Huntington Woods garage after completing a shampoo delivery",
+   "url": "https://incidentdatabase.ai/cite/1851",
+   "report_url": "https://www.wxyz.com/news/amazon-delivery-drone-crashes-into-huntington-woods-garage-after-completing-a-shampoo-delivery",
+   "reports": 4,
+   "date": "2026-11-28",
+   "category": "Autonomous vehicles and robots",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1850,
+   "headline": "As Meta bets big on Muse AI agent, early safety mishaps surface",
+   "url": "https://incidentdatabase.ai/cite/1850",
+   "report_url": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
+   "reports": 4,
+   "date": "2026-11-28",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1849,
+   "headline": "Alleged cookie thief sues Ford, Aramark for defamation",
+   "url": "https://incidentdatabase.ai/cite/1849",
+   "report_url": "https://phoebewallhoward.substack.com/p/alleged-cookie-thief-sues-ford-aramark",
+   "reports": 3,
+   "date": "2026-11-28",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1848,
+   "headline": "Dayton Children\u2019s now uses AI; Here\u2019s how it works",
+   "url": "https://incidentdatabase.ai/cite/1848",
+   "report_url": "https://www.whio.com/news/local/dayton-childrens-now-uses-ai-how-it-works/7PKVQUPPPBFLHDQBHMYRZNPG4U/",
+   "reports": 3,
+   "date": "2026-11-28",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Ohio, US",
+    "ll": [
+     40.3,
+     -82.8
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1847,
+   "headline": "EU Commission confirms personal data leak after cyberattack, warns of further disruption",
+   "url": "https://incidentdatabase.ai/cite/1847",
+   "report_url": "https://www.politico.eu/article/european-commission-personal-data-leak-cyberattack-disruption/",
+   "reports": 3,
+   "date": "2026-11-25",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1846,
+   "headline": "Claude Code settings.local.json Secrets: 17 months of exposure on GitHub, & Docker Hub",
+   "url": "https://incidentdatabase.ai/cite/1846",
+   "report_url": "https://blog.gitguardian.com/claude-code-settings-local-json-secrets-docker-hub/",
+   "reports": 3,
+   "date": "2026-11-23",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1836,
+   "headline": "Tech outage wave reaches US government; Trump says all is 'fine'",
+   "url": "https://incidentdatabase.ai/cite/1836",
+   "report_url": "https://www.reuters.com/business/aerospace-defense/trump-shrugs-off-spate-us-outages-says-things-like-that-happen-2026-11-17/",
+   "reports": 14,
+   "date": "2026-11-21",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1835,
+   "headline": "Waymo pauses robotaxi service amid San Francisco storms: \u2018We were kind of just stuck there\u2019",
+   "url": "https://incidentdatabase.ai/cite/1835",
+   "report_url": "https://www.sfchronicle.com/sf/article/waymo-service-paused-storm-rain-22537988.php",
+   "reports": 3,
+   "date": "2026-11-21",
+   "category": "Autonomous vehicles and robots",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "California, US",
+    "ll": [
+     36.78,
+     -119.42
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1860,
+   "headline": "FDA warns firm for inappropriate use of AI in drug manufacturing",
+   "url": "https://incidentdatabase.ai/cite/1860",
+   "report_url": "https://www.raps.org/resource/fda-warns-firm-for-inappropriate-use-of-ai-in-drug-manufacturing.html",
+   "reports": 7,
+   "date": "2026-11-18",
+   "category": "Misinformation and errors",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1859,
+   "headline": "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student",
+   "url": "https://incidentdatabase.ai/cite/1859",
+   "report_url": "https://www.cbsnews.com/newyork/news/adelphi-university-artificial-intelligence-plagiarism-lawsuit/",
+   "reports": 7,
+   "date": "2026-11-18",
+   "category": "Bias and discrimination",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1834,
+   "headline": "123 Reg discloses 'AI cyberattack' on customer data, suspects China nexus",
+   "url": "https://incidentdatabase.ai/cite/1834",
+   "report_url": "https://www.theregister.com/cyber-crime/2026/10/28/123-reg-discloses-ai-cyberattack-on-customer-data-suspects-china-nexus/5305936",
+   "reports": 3,
+   "date": "2026-11-18",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "China",
+    "ll": [
+     35.9,
+     104.2
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1833,
+   "headline": "H.R. v. Allegheny Health Network and Highmark Health (Class Action Complaint)",
+   "url": "https://incidentdatabase.ai/cite/1833",
+   "report_url": "https://www.classaction.org/media/2546000-2546214-hr-v-allegheny-health-network-et-al-complaint.pdf",
+   "reports": 2,
+   "date": "2026-11-18",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1632,
+   "headline": "Rignol v. Yale University et al. \u2014 Memorandum & Order (Docket 89)",
+   "url": "https://incidentdatabase.ai/cite/1632",
+   "report_url": "https://www.govinfo.gov/content/pkg/USCOURTS-ctd-3_25-cv-00159/pdf/USCOURTS-ctd-3_25-cv-00159-0.pdf",
+   "reports": 1,
+   "date": "2026-11-18",
+   "category": "Courts and legal",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1831,
+   "headline": "Passengers injured after collision between bus and delivery robot in Tallinn",
+   "url": "https://incidentdatabase.ai/cite/1831",
+   "report_url": "https://news.err.ee/1610179027/passengers-injured-after-collision-between-bus-and-delivery-robot-in-tallinn",
+   "reports": 1,
+   "date": "2026-11-16",
+   "category": "Autonomous vehicles and robots",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1830,
+   "headline": "Ioan Gruffudd Says \u2018Explicit and Disturbing\u2019 AI Scam Convinced Fan They Had an Illicit Romance",
+   "url": "https://incidentdatabase.ai/cite/1830",
+   "report_url": "https://www.thewrap.com/creative-content/movies/ioan-gruffudd-ai-scam-explicit-disturbing-images-fan-romance/",
+   "reports": 3,
+   "date": "2026-11-16",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1829,
+   "headline": "Maricopa County court releases DUI suspect after AI-generated police report",
+   "url": "https://incidentdatabase.ai/cite/1829",
+   "report_url": "https://www.abc15.com/news/crime/court-releases-dui-suspect-after-ai-generated-police-report",
+   "reports": 3,
+   "date": "2026-11-16",
+   "category": "Misinformation and errors",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Arizona, US",
+    "ll": [
+     34.2,
+     -111.7
+    ],
+    "basis": "approximate, from report text"
+   }
+  }
+ ],
+ "coverage_from": "2026-11-16",
+ "full_window": false
+}
