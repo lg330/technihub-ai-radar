@@ -23,7 +23,7 @@ AI Incident Database, Epoch AI, Artificial Analysis, Cloudflare Radar, DB-IP, th
 
 ## Corrections
 
-Write to lg@technihub.net with a link to the item. Corrections are logged with their date on the page.
+Use the contact form at https://technihub.net/contact and include a link to the item. Corrections are logged with their date on the page.
 
 ## Running it
 

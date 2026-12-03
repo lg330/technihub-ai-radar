@@ -285,8 +285,18 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
 .todayrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
 .hero .today{font-size:16px;line-height:1.4;margin:0;max-width:none;text-wrap:pretty}.hero .asof{font-size:12px;margin:0}
 .bento{margin:12px 0 22px}
-@media(max-width:800px){.hdr-r{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}.hdr-r::-webkit-scrollbar{display:none}.hdr-r>*{flex:none}.hdr-r .btn,.langsel{min-height:34px}.subt{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand>div{flex-wrap:nowrap;flex-direction:column;gap:0}.hero .today{font-size:15px}.hero .asof{font-size:11.5px}.tile{min-height:300px}}
+@media(max-width:800px){.hdr-r{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}.hdr-r::-webkit-scrollbar{display:none}.hdr-r>*{flex:none}.hdr-r .btn,.langsel{min-height:34px}.subt{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand{width:100%;min-width:0}.brand>div{flex-wrap:nowrap;flex-direction:column;gap:0;min-width:0;flex:1}.subt{max-width:100%}.hero .today{font-size:15px}.hero .asof{font-size:11.5px}.tile{min-height:300px}}
 .byth{border:1px solid #1f3a46;background:#0b1822;border-radius:12px;padding:12px 16px;color:var(--txt)}
+/* ---------- phone fixes ---------- */
+.topic .tshow,.gshow{display:none}
+@media(max-width:640px){
+.agw>*{grid-column:auto!important}
+.mini,.tile .tmore,.rtabs button{min-height:36px;display:inline-flex;align-items:center}
+.rtabs button{padding:4px 12px}
+.topic .tmore-body{display:none}.topic.open .tmore-body{display:block}
+.topic .tshow{display:inline-flex}.gshow{display:inline-flex}.gloss:not(.fold)+.gshow{display:none}
+.gloss.fold>div:nth-child(n+7){display:none}
+}
 </style>
 </head>
 <body>
@@ -384,7 +394,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
   <section id="s-data"><h2><span data-i18n="h-data">Use our data</span> <span class="small">free downloads · embed box · monthly report</span></h2>
     <div class="sub">For journalists, researchers and other sites. Please credit "AI Radar by TechniHub" and keep the original sources.</div><div class="grid3" id="datause"></div></section>
 
-  <section id="s-glossary"><h2><span>Words explained</span> <span class="small">plain-language meanings of terms used on this page</span></h2><dl class="gloss" id="gloss"></dl></section>
+  <section id="s-glossary"><h2><span>Words explained</span> <span class="small">plain-language meanings of terms used on this page</span></h2><dl class="gloss fold" id="gloss"></dl><button type="button" class="mini gshow" id="gshow">Show all words</button></section>
 
   <section id="s-method"><h2 data-i18n="h-method">Method and corrections</h2><div class="sub">How we measure, how we label, and how to correct us.</div><div class="body"></div><div class="more"></div></section>
 </main>
@@ -392,7 +402,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
   <div class="byth"><b>Made by <a href="https://technihub.net">TechniHub</a></b>: we design control rooms for mission-critical operations and, as this radar shows, for the AI they depend on. <a href="https://technihub.net">Talk to us about AI monitoring for your operation →</a></div>
   <div><b>Cite as:</b> AI Radar by TechniHub, <span id="citedate"></span>, radar.technihub.net · Data credits: Epoch AI, AI Incident Database, Cloudflare Radar, DB-IP, IEA, METR and the sources linked on each item.</div>
   <div><b>Languages:</b> the page is written in English. Other languages in the menu at the top are machine-translated by Google and may contain errors; the English page is the reference.</div>
-  <div><b>Corrections and right of reply:</b> <a href="mailto:lg@technihub.net">lg@technihub.net</a>. We fix mistakes and log every correction with its date.</div>
+  <div><b>Corrections and right of reply:</b> <a href="https://technihub.net/contact">use our contact form</a> and include a link to the item. We fix mistakes and log every correction with its date.</div>
   <div><a href="about.html">About AI Radar, who runs it and how to correct us</a></div>
   <div>Built by TechniHub, which designs control rooms and live data displays. <a href="https://technihub.net">See our work →</a></div>
 </footer>
@@ -453,7 +463,7 @@ const harmSince = HJ && HJ.coverage_from && !HJ.full_window && daysTo(HJ.coverag
 const dShort = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
 const harmWin = harmSince ? 'since ' + dShort(harmSince) : 'in the last 30 days';
 const deaths = harm30.filter(h => h.death).length, med30 = good30.filter(g => g.area === 'Medicine').length;
-const resp = providers.filter(p => p.st === 'up' || p.st === 'degraded').length, watch = providers.filter(p => p.st === 'degraded');
+const resp = providers.filter(p => p.st === 'up' || p.st === 'degraded').length, watch = providers.filter(p => p.st === 'degraded'), checked = providers.filter(p => p.st !== 'unknown').length;
 function asofText(l) {
   if (!LT || !LT.generated_at) return l === 'ar' ? 'لا توجد بيانات بعد' : 'No live data yet';
   const t = new Date(LT.generated_at), hm = d => d.toISOString().slice(11, 16);
@@ -462,7 +472,7 @@ function asofText(l) {
 }
 const dLabel = new Date(todayStr + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
 const EN = {
-  today: `Today, ${dLabel}: ${harm30.length} AI harm incidents reported ${harmSince ? 'since ' + dShort(harmSince) : 'in 30 days'} · ${good30.length} breakthroughs · ${resp} of ${providers.length} major AI services responding.`,
+  today: `Today, ${dLabel}: ${harm30.length} AI harm incidents reported ${harmSince ? 'since ' + dShort(harmSince) : 'in 30 days'} · ${good30.length} breakthroughs · ${resp} of ${checked} checked AI services responding.`,
   asof: asofText('en')};
 const dLabelAr = new Date(todayStr + 'T12:00:00Z').toLocaleDateString('ar-AE', {day: 'numeric', month: 'long', timeZone: 'UTC'});
 const AR = {
@@ -508,7 +518,8 @@ if (tick.length) {
   const one = t => `<span class="${t.hot ? 'hot' : ''}"><i>${t.hot ? '⚠ ' : ''}${esc(t.k)}</i>${t.link ? `<a href="${esc(t.link)}" tabindex="-1">${esc(t.text)}</a>` : esc(t.text)}</span>`;
   const run = tick.map(one).join('');
   document.getElementById('tkt').innerHTML = run + run.replace(/<span class="/g, '<span aria-hidden="true" class="');
-  document.getElementById('tkt').style.animationDuration = Math.max(40, tick.length * 9) + 's';
+  const tkt = document.getElementById('tkt'), setSpeed = () => { tkt.style.animationDuration = Math.max(18, (tkt.scrollWidth / 2) / 120) + 's'; };
+  setSpeed(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(setSpeed);
 } else document.getElementById('tkt').textContent = 'Latest news appears here once the first data run is complete.';
 
 document.getElementById('tkp').onclick = e => { const t = document.getElementById('tkt'), paused = t.style.animationPlayState === 'paused';
@@ -659,7 +670,7 @@ const projTotal = DC.proj.reduce((a, p) => a + p[2], 0);
 const KEYS = [
   HJ && [fmt(harm30.length), '', 'AI harm incidents reported, ' + (harmSince ? 'since ' + dShort(harmSince) : 'last 30 days'), deaths ? `${deaths} mention a death; AI's role not established` : 'none mentions a death', 'AI Incident Database', 's-harm'],
   BJ && [fmt(good30.length), '', 'AI breakthroughs, last 30 days', `${med30} in medicine; labelled by evidence`, 'AI Radar editors, linked sources', 's-good'],
-  providers.length && [`${resp} / ${providers.length}`, '', 'major AI services responding now', watch.length ? `${watch.length} under watch, not confirmed` : 'checked every 15 minutes', 'our test requests', 's-health'],
+  checked && [`${resp} / ${checked}`, '', 'checked AI services responding now', (watch.length ? `${watch.length} under watch, not confirmed` : 'checked every 15 minutes') + (providers.length > checked ? ` · ${providers.length - checked} not checked yet` : ''), 'our test requests', 's-health'],
   LEAD && [LEAD.top[0][0], '', 'top score in an independent test', `${LEAD.top[0][1]} · ${LEAD.top[0][2]} points, checked ${hd(LEAD.checked)}${leadStale ? ' · may be out of date' : ''}`, 'Artificial Analysis', 's-models'],
   nextCd && [fmt(daysTo(nextCd.date)), ' days', nextCd.title, hd(nextCd.date), host(nextCd.src), 's-cd'],
   metr && [metr.big, '', 'AI agents: length of tasks they can finish doubles', 'a trend, not a forecast', 'METR', 's-risk'],
@@ -709,10 +720,11 @@ document.body.addEventListener('click', async e => {
   const box = document.getElementById('topics'); if (!box) return;
   const T = ED.topics || [];
   const li = (arr, cls) => arr.map(x => `<li class="${cls}">${esc(x[0])}${srcA(x[1], 'source', x[0].slice(0, 50))}</li>`).join('');
-  box.innerHTML = T.length ? T.map(t => `<article class="topic" id="${esc(t.id)}"><div class="stag">${esc(t.status)} · updated ${esc(hd(t.updated))}</div><h3>${esc(t.title)}</h3><p class="swhy">${esc(t.summary)}</p>
+  box.innerHTML = T.length ? T.map(t => `<article class="topic" id="${esc(t.id)}"><div class="stag">${esc(t.status)} · updated ${esc(hd(t.updated))}</div><h3>${esc(t.title)}</h3><p class="swhy">${esc(t.summary)}</p><button type="button" class="mini tshow" aria-expanded="false">Read what is known and not shown</button><div class="tmore-body">
       ${t.known.length ? `<div class="tk-h">What is known</div><ul>${li(t.known, 'k')}</ul>` : ''}${t.not_shown.length ? `<div class="tk-h">Not shown</div><ul>${li(t.not_shown, 'n')}</ul>` : ''}
       ${t.claims.length ? `<div class="tk-h">Claims and opinions</div><ul>${li(t.claims, 'c')}</ul>` : ''}${t.act ? `<p class="act">${esc(t.act)}</p>` : ''}
-      ${t.disclosure ? `<p class="t">${esc(t.disclosure)}</p>` : ''}<div class="acts">${link(t.id)}</div></article>`).join('') : notYet;
+      ${t.disclosure ? `<p class="t">${esc(t.disclosure)}</p>` : ''}</div><div class="acts">${link(t.id)}</div></article>`).join('') : notYet;
+  box.addEventListener('click', e => { const b = e.target.closest('.tshow'); if (!b) return; const a = b.closest('.topic'), on = a.classList.toggle('open'); b.setAttribute('aria-expanded', on); b.textContent = on ? 'Show less' : 'Read what is known and not shown'; });
   const R = TND && TND.rising || [];
   document.getElementById('rising').innerHTML = `<div class="tk-h" style="margin-top:16px">Rising in AI news today <span class="small">(automatic, from news headlines; may be noisy)</span></div>` + (R.length
     ? `<div class="rise">${R.slice(0, 10).map(r => `<a class="mini" href="${esc(r.examples && r.examples[0] && r.examples[0].url || '#s-topics')}" title="${esc((r.examples || []).map(x => x.title).join(' | '))}">${esc(r.term)} <span class="small">${r.count}${r.prev != null ? ' · was ' + r.prev : ''}</span></a>`).join('')}</div><p class="small">Words that appear much more often in today's AI headlines than in the previous week. Source: ${esc(TND.source || 'GDELT')} · ${esc(hd(String(TND.generated_at || '').slice(0, 10)))}. Not checked by our editor.</p>`
@@ -754,7 +766,7 @@ document.body.addEventListener('click', async e => {
 (() => {
   const faq = document.getElementById('faq'); if (!faq) return;
   const svcLine = !providers.length ? 'Our live checks start at launch.' : providers.filter(p => p.st === 'down').length
-    ? 'Not responding in our checks: ' + providers.filter(p => p.st === 'down').map(p => p.name).join(', ') + '.' : `${resp} of ${providers.length} major AI services answered our latest test (${providers.map(p => p.name).join(', ')}).` + (watch.length ? ` Under watch: ${watch.map(p => p.name).join(', ')} (one failed check, not confirmed).` : '');
+    ? 'Not responding in our checks: ' + providers.filter(p => p.st === 'down').map(p => p.name).join(', ') + '.' : `${resp} of ${checked} checked AI services answered our latest test (${providers.filter(p => p.st !== 'unknown').map(p => p.name).join(', ')}).` + (providers.length > checked ? ` Not checked yet: ${providers.filter(p => p.st === 'unknown').map(p => p.name).join(', ')}.` : '') + (watch.length ? ` Under watch: ${watch.map(p => p.name).join(', ')} (one failed check, not confirmed).` : '');
   const scam = (ED.harm_advice['Deepfakes, scams and fraud'] || ['', ''])[1];
   const rows = [
     ['Is ChatGPT, Claude or Gemini down right now?', `${esc(svcLine)} We test the companies' developer services every 15 minutes, not the phone apps, so an app can have problems we do not see.`, 's-health', 'See AI services'],
@@ -792,6 +804,7 @@ document.body.addEventListener('click', async e => {
     ['Phase 3 trial', 'The large, final stage of testing a medicine in people before regulators decide on approval.'], ['Executive action', 'An order or measure by a government leader or agency, not a law passed by parliament.'],
     ['Bill', 'A proposed law that has not yet been passed.'], ['UTC', 'World time used as a common reference; your local time is shown next to it.'], ['CSV, JSON', 'File formats for data: CSV opens in a spreadsheet; JSON is for programs.'], ['CC BY 4.0', 'A licence that lets anyone reuse material if they credit the source.']];
   document.getElementById('gloss').innerHTML = G.map(g => `<div><dt>${esc(g[0])}</dt><dd>${esc(g[1])}</dd></div>`).join('');
+  document.getElementById('gshow').onclick = () => document.getElementById('gloss').classList.remove('fold');
   // larger text for easier reading (remembered on this device when allowed)
   const bt = document.getElementById('bigtext'), setBig = on => { document.documentElement.classList.toggle('big', on); bt.setAttribute('aria-pressed', on); bt.textContent = on ? 'A−' : 'A+'; bt.title = on ? 'Normal text' : 'Larger text'; window.dispatchEvent(new Event('resize')); };
   try { if (localStorage.getItem('radar-big') === '1') setBig(true); } catch (e) {}
