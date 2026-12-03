@@ -21,14 +21,14 @@
    TYPE: Inter 15px/1.6 body, Space Grotesk for numbers and headings; one scale: 12.5 / 13.5 / 15 / 17 / 22 / 28 / 44
    COLOUR: navy-black base, two surface levels; green/amber/red only for service status; rose harm, white breakthroughs, violet rules, teal infrastructure, slate agent layers
    LAYOUT: sticky alerts, header, section nav, hero (scope + sentence + 4 tiles), map + services, countdowns, harm | breakthroughs, since yesterday | models | rules, risk, long-term risk, data centres, method */
-:root{color-scheme:dark;--bg:#060b12;--panel:#0c1622;--panel2:#0a131e;--raise:#111d2c;--line:#1b2938;--line2:#253649;--txt:#dbe3ec;--hi:#f5f8fb;--mute:#9aa9ba;--faint:#8494a8;--acc:#38d3f2;
+:root{color-scheme:dark;--bg:#141414;--panel:#1c1c1c;--panel2:#181818;--raise:#232323;--line:#2c2c2b;--line2:#3a3a38;--txt:#dddcd7;--hi:#f5f5f2;--mute:#a8a79f;--faint:#94938b;--acc:#38d3f2;
 --up:#2ecc71;--deg:#f5b041;--down:#ff4d4f;--unk:#6b7785;--law:#a78bfa;--harm:#fb7185;--good:#e5e7eb;--dc:#5eead4;--ag:#64748b;--r:14px;--tkh:42px;--w:1280px}
 *{box-sizing:border-box;min-width:0}
 .num,.kpi .v,.cd .n,.big,.stat .v,.d{unicode-bidi:isolate;direction:ltr}html[dir=rtl] .kpi .v,html[dir=rtl] .cd .n{text-align:right}
 #scope{direction:ltr}
 html{scroll-padding-top:calc(var(--tkh) + 64px);scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:radial-gradient(1200px 600px at 75% -10%,#0d2233 0,transparent 60%),var(--bg);color:var(--txt);font:15px/1.6 Inter,system-ui,"Segoe UI",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:radial-gradient(1200px 600px at 75% -10%,#1f2426 0,transparent 60%),var(--bg);color:var(--txt);font:15px/1.6 Inter,system-ui,"Segoe UI",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 body[dir=rtl],html[dir=rtl] body{font-family:"Noto Kufi Arabic",Inter,system-ui,sans-serif}
 a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{color:#7fe4f8}
@@ -36,14 +36,14 @@ a:hover{color:#7fe4f8}
 .pv{background:#231804;color:#fde68a;font-size:11.5px;line-height:1.4;padding:4px 16px;border-bottom:1px solid #4a3410;text-align:center}
 .tag{font-size:11px;border:1px solid #5a3f12;color:#fbbf24;border-radius:6px;padding:0 5px;margin-inline-start:4px;vertical-align:middle;font-weight:500;letter-spacing:.2px}
 /* ---------- live alert strip, pinned to the top ---------- */
-.tk{position:sticky;top:0;z-index:60;display:flex;align-items:stretch;height:var(--tkh);background:#08121c;border-bottom:1px solid var(--line2);overflow:hidden;font-size:14px;box-shadow:0 6px 20px #0008}
-.tk b{flex:none;display:flex;align-items:center;gap:8px;color:#bdf3ff;padding:0 16px;font:600 12px/1 Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;border-inline-end:1px solid var(--line2);background:#0b1d2b}
+.tk{position:sticky;top:0;z-index:60;display:flex;align-items:stretch;height:var(--tkh);background:#111111;border-bottom:1px solid var(--line2);overflow:hidden;font-size:14px;box-shadow:0 6px 20px #0008}
+.tk b{flex:none;display:flex;align-items:center;gap:8px;color:#bdf3ff;padding:0 16px;font:600 12px/1 Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;border-inline-end:1px solid var(--line2);background:#1a1a1a}
 .tk b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 #38d3f288;animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 8px #38d3f200}100%{box-shadow:0 0 0 0 #38d3f200}}
 .tk.alert{background:linear-gradient(90deg,#2a0d14,#160a10 30%,#0d0a10);border-bottom-color:#4c1d2a}
 .tk.alert b{background:#3a0f1a;color:#fecdd3;border-color:#4c1d2a}.tk.alert b::before{background:#fb7185;box-shadow:0 0 0 0 #fb718588}
 .tkv{flex:1;overflow:hidden;white-space:nowrap;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 40px),transparent)}
-.tkt{display:inline-block;animation:tk 60s linear infinite;color:#dbe3ec}
+.tkt{display:inline-block;animation:tk 60s linear infinite;color:#dddcd7}
 .tkv:hover .tkt,.tkv:focus-within .tkt{animation-play-state:paused}
 .tkt span{margin:0 28px 0 12px}.tkt span::after{content:"◆";color:#2a4258;font-size:9px;margin-inline-start:28px;vertical-align:middle}
 .tkt a{color:inherit;text-decoration:none}.tkt a:hover{text-decoration:underline}
@@ -60,7 +60,7 @@ h1{margin:0;font:600 26px/1.1 "Space Grotesk",Inter,sans-serif;color:var(--hi);l
 .hdr-r{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .btn{background:transparent;border:1px solid var(--line2);color:var(--txt);border-radius:10px;padding:8px 14px;min-height:40px;font:500 13.5px Inter,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:border-color .15s,background .15s}
 .btn:hover{border-color:var(--acc);background:#0f2230;color:var(--hi)}
-.btn.pri{background:var(--acc);border-color:var(--acc);color:#04131a;font-weight:600}.btn.pri:hover{background:#7fe4f8;color:#04131a}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#131617;font-weight:600}.btn.pri:hover{background:#7fe4f8;color:#131617}
 .snav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .snav::-webkit-scrollbar{display:none}
 .snav a{flex:none;color:var(--mute);text-decoration:none;font-size:13.5px;font-weight:500;padding:8px 12px;border-radius:8px;white-space:nowrap}
@@ -79,7 +79,7 @@ h1{margin:0;font:600 26px/1.1 "Space Grotesk",Inter,sans-serif;color:var(--hi);l
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .kpi{position:relative;background:linear-gradient(180deg,var(--raise),var(--panel2));border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;overflow:hidden}
 .kpi::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--line2)}
-.kpi.harmk::before{background:var(--harm)}.kpi.goodk::before{background:#cbd5e1}.kpi:nth-child(3)::before{background:var(--up)}.kpi:nth-child(4)::before{background:var(--acc)}
+.kpi.harmk::before{background:var(--harm)}.kpi.goodk::before{background:#cfcec8}.kpi:nth-child(3)::before{background:var(--up)}.kpi:nth-child(4)::before{background:var(--acc)}
 .kpi .l{font-size:13px;color:var(--mute);font-weight:500}
 .kpi .v{font:600 44px/1.05 "Space Grotesk",sans-serif;color:var(--hi);font-variant-numeric:tabular-nums;margin:6px 0 4px;letter-spacing:-1px}
 .kpi .v small{font-size:17px;color:var(--mute);font-weight:500;letter-spacing:0}
@@ -91,12 +91,12 @@ main{padding-top:8px;padding-bottom:48px;display:grid;gap:28px}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .mapw{display:flex;flex-direction:column;gap:12px}
-#map{position:relative;background:#03070c;height:520px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+#map{position:relative;background:#0d0d0d;height:520px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .zm{position:absolute;right:12px;top:12px;z-index:5;display:flex;flex-direction:column;gap:6px}
-.zm button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line2);background:#060b12e8;color:#fff;font:600 18px Inter,sans-serif;cursor:pointer}
+.zm button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line2);background:#141414e8;color:#fff;font:600 18px Inter,sans-serif;cursor:pointer}
 .zm button:hover{border-color:var(--acc)}
-.mnote{position:absolute;left:12px;bottom:10px;z-index:4;font-size:12px;color:var(--mute);background:#060b12d9;padding:4px 10px;border-radius:8px}
-.nb{position:absolute;z-index:6;right:62px;top:12px;width:min(380px,calc(100% - 84px));max-height:calc(100% - 24px);overflow:auto;background:#0c1622f7;border:1px solid var(--acc);border-radius:12px;padding:12px 14px;font-size:14px;display:none;box-shadow:0 12px 32px #000a}
+.mnote{position:absolute;left:12px;bottom:10px;z-index:4;font-size:12px;color:var(--mute);background:#141414d9;padding:4px 10px;border-radius:8px}
+.nb{position:absolute;z-index:6;right:62px;top:12px;width:min(380px,calc(100% - 84px));max-height:calc(100% - 24px);overflow:auto;background:#1c1c1cf7;border:1px solid var(--acc);border-radius:12px;padding:12px 14px;font-size:14px;display:none;box-shadow:0 12px 32px #000a}
 .nb h5{margin:0 0 8px;font-size:14px;color:var(--acc);display:flex;justify-content:space-between}.nb h5 button{background:none;border:0;color:var(--mute);font-size:20px;cursor:pointer;line-height:1;min-width:32px}
 .nb .it{padding:8px 0;border-bottom:1px solid var(--line)}.nb .it:last-child{border:0}.nb .ly{font-size:12px;color:var(--mute)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -112,13 +112,13 @@ section h2{font:600 22px/1.25 "Space Grotesk",sans-serif;margin:0 0 6px;color:va
 section h2 .small{font:500 12.5px Inter,sans-serif;color:var(--faint);letter-spacing:.2px}
 .sub{color:var(--mute);font-size:14px;line-height:1.55;margin-bottom:16px;max-width:68ch}
 .small{color:var(--mute);font-size:13px}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
-#s-harm{border-top:3px solid var(--harm)}#s-good{border-top:3px solid #cbd5e1}#s-health{border-top:3px solid var(--up)}#s-rules{border-top:3px solid var(--law)}#s-dc{border-top:3px solid var(--dc)}#s-risk,#s-long{border-top:3px solid var(--deg)}
+#s-harm{border-top:3px solid var(--harm)}#s-good{border-top:3px solid #cfcec8}#s-health{border-top:3px solid var(--up)}#s-rules{border-top:3px solid var(--law)}#s-dc{border-top:3px solid var(--dc)}#s-risk,#s-long{border-top:3px solid var(--deg)}
 .card{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
 .row{display:flex;justify-content:space-between;gap:10px;align-items:center}
 .pill{display:inline-block;font-size:12.5px;border-radius:999px;padding:1px 9px;font-weight:600;white-space:nowrap}
-.p-up{background:#0f2e1c;color:#86efac}.p-deg{background:#3a2a05;color:#fde68a}.p-down{background:#3b0a0c;color:#fecaca}.p-unk{background:#1c2a3d;color:#cbd5e1}
-.lat{position:relative;height:6px;background:#132235;border-radius:3px;margin-top:8px}.lat i{position:absolute;left:0;top:0;bottom:0;background:#4a6382;border-radius:3px}
-.lat .tk1,.lat .tk2{position:absolute;top:-3px;bottom:-3px;width:1px;background:#6f7f92}.lat .tk1{left:33.3%}.lat .tk2{left:66.6%}
+.p-up{background:#0f2e1c;color:#86efac}.p-deg{background:#3a2a05;color:#fde68a}.p-down{background:#3b0a0c;color:#fecaca}.p-unk{background:#2e2e2e;color:#cfcec8}
+.lat{position:relative;height:6px;background:#262626;border-radius:3px;margin-top:8px}.lat i{position:absolute;left:0;top:0;bottom:0;background:#5b5a55;border-radius:3px}
+.lat .tk1,.lat .tk2{position:absolute;top:-3px;bottom:-3px;width:1px;background:#85847d}.lat .tk1{left:33.3%}.lat .tk2{left:66.6%}
 .latl{display:flex;justify-content:space-between;font-size:12px;color:var(--faint);margin-bottom:6px}
 /* item lists */
 .ev{padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.55}
@@ -128,7 +128,7 @@ section h2 .small{font:500 12.5px Inter,sans-serif;color:var(--faint);letter-spa
 .ev > a:first-child::after{content:" ↗";color:var(--acc);font-weight:400;font-size:13px}
 .ev > a:first-child:hover{text-decoration:underline;color:#fff}
 .ev.alert{color:#fecaca}.ev.watch{color:#fde68a}.ev.good{color:#f1f5f9}
-.why{font-size:14.5px;color:#d3dde8;margin-top:6px}.why::before{content:"→ ";color:var(--acc)}
+.why{font-size:14.5px;color:#d6d5cf;margin-top:6px}.why::before{content:"→ ";color:var(--acc)}
 .also{font-size:13.5px;color:#fda4af;margin-top:4px}.also::before{content:"Also raises: ";color:var(--mute)}
 .act{font-size:13.5px;color:#bae6fd;margin-top:4px}.act::before{content:"What you can do: ";color:var(--mute)}
 .lbl{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);margin:6px 4px 0 0;background:var(--panel2)}
@@ -147,19 +147,20 @@ section h2 .small{font:500 12.5px Inter,sans-serif;color:var(--faint);letter-spa
 .cd .n{font:600 42px/1.05 "Space Grotesk",sans-serif;color:var(--hi);font-variant-numeric:tabular-nums;letter-spacing:-1px}.cd .n small{font-size:16px;color:var(--mute);font-weight:500;letter-spacing:0}
 .cd h3{margin:0;font:600 15.5px/1.4 Inter,sans-serif;color:var(--hi)}
 .cd .f{font-size:13px;color:var(--mute);line-height:1.5;padding-top:8px;border-top:1px solid var(--line);margin-top:4px}
-.lad{display:flex;gap:4px;margin:8px 0 2px}.lad span{flex:1;height:6px;border-radius:3px;background:#1c2a3d}.lad span.on{background:var(--acc)}
+.lad{display:flex;gap:4px;margin:8px 0 2px}.lad span{flex:1;height:6px;border-radius:3px;background:#2e2e2e}.lad span.on{background:var(--acc)}
 .lads{display:flex;font-size:12px;line-height:1.35;color:var(--faint);gap:4px}.lads span{flex:1;text-align:center}.lads span:first-child{text-align:start}.lads span:last-child{text-align:end}
-.rng{position:relative;height:22px;margin:8px 0 2px}.rng .ax{position:absolute;top:10px;left:0;right:0;height:2px;background:#1c2a3d}
+.rng{position:relative;height:22px;margin:8px 0 2px}.rng .ax{position:absolute;top:10px;left:0;right:0;height:2px;background:#2e2e2e}
 .rng .iv{position:absolute;top:7px;height:8px;background:#38d3f255;border-radius:4px}.rng .md{position:absolute;top:3px;width:3px;height:16px;background:#fff;border-radius:2px}
 .rngl{display:flex;justify-content:space-between;font-size:12px;color:var(--faint)}
 .two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}.two>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;color:var(--mute);line-height:1.45}.two>div div{background:none;border:0;padding:0;border-radius:0}.two .n{font-size:26px;display:block;margin-bottom:4px;color:var(--hi)}
 .calm{font-size:15.5px;line-height:1.65;color:#e2e8f0;max-width:70ch;margin:0 0 18px}
 .dcg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}.dch{font:600 12px Inter,sans-serif;letter-spacing:1px;text-transform:uppercase;margin:6px 0 8px;color:var(--dc)}
 .mw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
-.mw .bar{grid-column:1/-1;height:5px;background:#132235;border-radius:3px;overflow:hidden;margin-top:2px}.mw .bar i{display:block;height:100%}
+.mw .bar{grid-column:1/-1;height:5px;background:#262626;border-radius:3px;overflow:hidden;margin-top:2px}.mw .bar i{display:block;height:100%}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:18px}
 .stat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.stat .v{font:600 28px/1.2 "Space Grotesk",sans-serif;color:var(--hi);margin:4px 0}
 #s-method .body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}#s-method .body .ev:first-child{padding-top:14px}
+.thmark{display:inline-flex;align-items:center;padding-inline-end:12px;margin-inline-end:12px;border-inline-end:1px solid var(--line2)}.thmark img{height:18px;width:auto;display:block}
 footer{display:grid;gap:10px;padding-top:28px;padding-bottom:40px;border-top:1px solid var(--line);font-size:14px;color:var(--mute);line-height:1.6}
 footer b{color:var(--hi)}
 @media(prefers-reduced-motion:reduce){#scope .sweep{animation:none}.tkt{animation:none}.tkv{overflow-x:auto}.tk b::before{animation:none}}
@@ -174,7 +175,7 @@ footer b{color:var(--hi)}
 .trc .v{font:600 30px/1.1 "Space Grotesk",sans-serif;color:var(--hi);font-variant-numeric:tabular-nums}.trc .v small{font-size:15px;color:var(--mute);font-weight:500}
 .spark{width:100%;height:52px;display:block}.trw{border:1px dashed var(--line2);border-radius:8px;padding:10px;min-height:52px}
 #s-trends{border-top:3px solid var(--acc)}#s-data{border-top:3px solid var(--line2)}
-pre.code{white-space:pre-wrap;word-break:break-all;background:#060b12;border:1px solid var(--line2);border-radius:8px;padding:10px;font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#cfe8f3;margin:8px 0}
+pre.code{white-space:pre-wrap;word-break:break-all;background:#141414;border:1px solid var(--line2);border-radius:8px;padding:10px;font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#cfe8f3;margin:8px 0}
 #datause .card{margin:0}
 /* Today in AI, key numbers, share card, map + glance */
 .hero{display:block;padding-top:26px;padding-bottom:22px}
@@ -189,9 +190,9 @@ h2.eyebrow{margin:0 0 10px}
 .story.lead{grid-column:1/-1;padding:22px 24px 18px}.story.lead h3{font-size:25px;line-height:1.3;letter-spacing:-.2px}.story.lead .swhy{font-size:16px}
 .stag{font:700 11.5px Inter,sans-serif;letter-spacing:1.3px;color:var(--faint)}
 .story h3{margin:0;font:600 16px/1.4 Inter,sans-serif;color:var(--hi)}.story h3 a{color:inherit;text-decoration:none}.story h3 a:hover{text-decoration:underline}
-.swhy{margin:0;font-size:14px;color:#d3dde8}.story .also{margin:0}
+.swhy{margin:0;font-size:14px;color:#d6d5cf}.story .also{margin:0}
 .story .meta{font-size:12.5px;color:var(--faint);margin-top:auto;padding-top:4px}
-.s-harm::before{background:var(--harm)}.s-harm .stag{color:#fb7185}.s-good::before{background:#cbd5e1}.s-good .stag{color:#e5e7eb}
+.s-harm::before{background:var(--harm)}.s-harm .stag{color:#fb7185}.s-good::before{background:#cfcec8}.s-good .stag{color:#e5e7eb}
 .s-model::before{background:var(--acc)}.s-model .stag{color:var(--acc)}.s-cd::before{background:var(--deg)}.s-cd .stag{color:#fbbf24}
 .s-alert{border-color:#7f1d1d}.s-alert::before{background:#ff4d4f}.s-alert .stag{color:#fca5a5}
 .acts{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
@@ -224,8 +225,8 @@ h2.eyebrow{margin:0 0 10px}
 .rr:first-child .v{color:var(--acc)}.rk.open .rr{--rc:#5eead426}.rk.open .rr:first-child .v{color:var(--dc)}
 .rfoot{font-size:11px;color:var(--faint);margin-top:6px;line-height:1.35}
 #mmini{position:absolute;inset:0;display:block}#mmini .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:12px}
-.t-map .th{position:absolute;inset:0 0 auto;z-index:2;padding:14px 16px;background:linear-gradient(180deg,#03070ccc,transparent)}
-.t-map .mcount{position:absolute;inset:auto 0 0;z-index:2;padding:22px 16px 12px;background:linear-gradient(0deg,#03070c,transparent);color:var(--txt)}
+.t-map .th{position:absolute;inset:0 0 auto;z-index:2;padding:14px 16px;background:linear-gradient(180deg,#0d0d0dcc,transparent)}
+.t-map .mcount{position:absolute;inset:auto 0 0;z-index:2;padding:22px 16px 12px;background:linear-gradient(0deg,#0d0d0d,transparent);color:var(--txt)}
 .t-map:hover,.t-map:focus-visible{border-color:var(--dc);outline:none}.t-map:hover .tmore{color:var(--hi)}
 .t-risk .rv{display:grid;grid-template-columns:106px minmax(0,1fr);gap:10px;align-items:baseline;padding:5px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}.t-risk .rv:first-child{border-top:0;padding-top:0}
 .t-risk .rv b{font:700 17px/1.15 Inter,sans-serif;color:var(--hi);letter-spacing:-.3px}.t-risk .rv span{font-size:12px;color:var(--mute);line-height:1.35}.t-risk .rv:hover span{color:var(--txt)}
@@ -241,24 +242,24 @@ h2.eyebrow{margin:0 0 10px}
 .mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
 .glance{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;justify-content:center;gap:8px}
 .glance #scope{max-width:268px;margin:0 auto}
-.dlg{background:#0c1622;color:var(--txt);border:1px solid var(--line2);border-radius:16px;padding:18px;width:min(760px,94vw);box-shadow:0 30px 80px #000c}
+.dlg{background:#1c1c1c;color:var(--txt);border:1px solid var(--line2);border-radius:16px;padding:18px;width:min(760px,94vw);box-shadow:0 30px 80px #000c}
 .dlg::backdrop{background:#000a}.dlg-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:16px;color:var(--hi)}
 .dlg img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;margin-bottom:12px}
-.dlg textarea{width:100%;background:#060b12;color:var(--txt);border:1px solid var(--line2);border-radius:10px;padding:10px;font:14px/1.5 Inter,sans-serif;margin:6px 0 12px;resize:vertical}
+.dlg textarea{width:100%;background:#141414;color:var(--txt);border:1px solid var(--line2);border-radius:10px;padding:10px;font:14px/1.5 Inter,sans-serif;margin:6px 0 12px;resize:vertical}
 @media(max-width:1100px){.hero-grid{grid-template-columns:1fr}.keys{position:static}#keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}.stories{grid-template-columns:repeat(2,minmax(0,1fr))}.mapgrid{grid-template-columns:1fr}}
 @media(max-width:640px){.stories{grid-template-columns:1fr}#keys{grid-template-columns:1fr}.story.lead h3{font-size:20px}.hero .today{font-size:18px}}
 /* usability: skip link, quick answers, field filter, glossary, larger text */
-.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--acc);color:#04131a;padding:10px 14px;border-radius:0 0 10px 0;font-weight:600}.skip:focus{left:0}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--acc);color:#131617;padding:10px 14px;border-radius:0 0 10px 0;font-weight:600}.skip:focus{left:0}
 .subt a{color:var(--mute)}.subt a:hover{color:var(--acc)}
 .faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;align-items:start}
 .faq details{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:0}
 .faq summary{cursor:pointer;padding:14px 16px;font-weight:600;color:var(--hi);font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:10px}
 .faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--acc);font-size:20px;line-height:1}.faq details[open] summary::after{content:"−"}
-.faq .ans{padding:0 16px 14px;font-size:14.5px;color:#d3dde8}.faq .ans p{margin:0 0 10px}.faq ul{margin:8px 0;padding-inline-start:18px}.faq li{margin:4px 0}
-.faq select{background:#060b12;color:var(--txt);border:1px solid var(--line2);border-radius:8px;padding:6px 8px;font:14px Inter,sans-serif;margin:4px 0}
+.faq .ans{padding:0 16px 14px;font-size:14.5px;color:#d6d5cf}.faq .ans p{margin:0 0 10px}.faq ul{margin:8px 0;padding-inline-start:18px}.faq li{margin:4px 0}
+.faq select{background:#141414;color:var(--txt);border:1px solid var(--line2);border-radius:8px;padding:6px 8px;font:14px Inter,sans-serif;margin:4px 0}
 #s-faq{border-top:3px solid var(--acc)}
 .fieldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:-12px}#fields{display:flex;flex-wrap:wrap;gap:6px}.fieldbar .small{margin-inline-end:4px}
-.fchip[aria-pressed=true]{background:var(--acc);color:#04131a;border-color:var(--acc)}
+.fchip[aria-pressed=true]{background:var(--acc);color:#131617;border-color:var(--acc)}
 .gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px 24px;margin:0}.gloss dt{font-weight:600;color:var(--hi)}.gloss dd{margin:2px 0 0;font-size:14px;color:var(--mute)}
 html.big .hero,html.big main>section,html.big main>.grid2,html.big main>.grid3,html.big .fieldbar,html.big footer,html.big .mapw>.eyebrow,html.big .chips{zoom:1.15}html.big .keys{position:static}
 @media(max-width:800px){.faq{grid-template-columns:1fr}}
@@ -272,7 +273,7 @@ html.big .hero,html.big main>section,html.big main>.grid2,html.big main>.grid3,h
 #s-topics{border-top:3px solid var(--deg)}.s-topic::before{background:var(--deg)}.s-topic .stag{color:#fbbf24}
 @media(max-width:900px){.topics{grid-template-columns:1fr}}
 /* language menu */
-.langsel{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);border-radius:10px;padding:0 4px 0 12px;min-height:40px;color:var(--mute);transition:border-color .15s}.langsel:hover,.langsel:focus-within{border-color:var(--acc);color:var(--acc)}.langsel select{background:transparent;color:var(--txt);border:0;font:500 13.5px Inter,sans-serif;cursor:pointer;padding:8px 6px;width:100px;outline:none;text-overflow:ellipsis}.langsel select option,.langsel select optgroup{background:#0c1622;color:#dbe3ec}
+.langsel{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);border-radius:10px;padding:0 4px 0 12px;min-height:40px;color:var(--mute);transition:border-color .15s}.langsel:hover,.langsel:focus-within{border-color:var(--acc);color:var(--acc)}.langsel select{background:transparent;color:var(--txt);border:0;font:500 13.5px Inter,sans-serif;cursor:pointer;padding:8px 6px;width:100px;outline:none;text-overflow:ellipsis}.langsel select option,.langsel select optgroup{background:#1c1c1c;color:#dddcd7}
 /* ---------- compact top: brand, actions, section links and today's line in three slim rows ---------- */
 header{padding-top:8px;padding-bottom:6px;gap:8px 14px;flex-wrap:wrap}@media(min-width:1150px){header{flex-wrap:nowrap}.brand{min-width:0}.subt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .brand{gap:8px}.brand>div{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
@@ -305,7 +306,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
 <div class="tk" role="region" aria-label="Latest AI news" id="tkbar"><b><span data-i18n="alerts">Latest</span></b><div class="tkv" tabindex="0"><div class="tkt" id="tkt"></div></div><button type="button" id="tkp" class="lnk" aria-label="Pause alerts">❚❚</button></div>
 <div class="pv" id="stale" hidden></div><div class="pv" id="incident" hidden style="background:#3b0a0c;color:#fecaca"></div>
 <header>
-  <div class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#2fd0f0" stroke-width="2"/><circle cx="16" cy="16" r="7" fill="none" stroke="#2fd0f0" stroke-width="1.5"/><path d="M16 16 L27 9" stroke="#2fd0f0" stroke-width="2"/></svg>
+  <div class="brand"><a class="thmark" href="https://technihub.net" title="TechniHub"><img src="th-wordmark.png" alt="TechniHub" width="77" height="18"></a><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#2fd0f0" stroke-width="2"/><circle cx="16" cy="16" r="7" fill="none" stroke="#2fd0f0" stroke-width="1.5"/><path d="M16 16 L27 9" stroke="#2fd0f0" stroke-width="2"/></svg>
     <div><h1><b translate="no">AI Radar</b> · <span data-i18n="title">The state of AI, live</span></h1><div class="subt" data-i18n="subtitle">A daily view of AI worldwide, every item sourced · By <a href="about.html">TechniHub</a></div></div></div>
   <div class="hdr-r">
     <button class="btn pri" type="button" id="sharecard">Share card</button>
@@ -404,12 +405,13 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
   <div><b>Languages:</b> the page is written in English. Other languages in the menu at the top are machine-translated by Google and may contain errors; the English page is the reference.</div>
   <div><b>Corrections and right of reply:</b> <a href="https://technihub.net/contact">use our contact form</a> and include a link to the item. We fix mistakes and log every correction with its date.</div>
   <div><a href="about.html">About AI Radar, who runs it and how to correct us</a></div>
-  <div>Built by TechniHub, which designs control rooms and live data displays. <a href="https://technihub.net">See our work →</a></div>
+  <div>Built by TechniHub FZE, which designs control rooms and live data displays. <a href="https://technihub.net">technihub.net</a> · <a href="https://technihub.net/operations-radar/">Operations Radar for your control room</a> · <a href="https://technihub.net/contact/">Contact</a></div>
 </footer>
 <!-- Map library: served from our own site (copied in at deploy), public CDN only as a fallback -->
 <!-- map library: loaded on demand when the map scrolls into view (our own copy first, public CDN as fallback) -->
 <script>
 (async () => {
+const safeUrl = u => { const v = String(u ?? '').trim(); return /^(https?:\/\/|#|[a-z0-9_.\-]+\.html(#.*)?$)/i.test(v) ? v : '#'; };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const now = new Date(), todayStr = now.toISOString().slice(0, 10);   // UTC date, matching the data stamps
 const daysTo = iso => Math.round((Date.parse(iso + 'T00:00:00Z') - Date.parse(todayStr + 'T00:00:00Z')) / 864e5);
@@ -501,7 +503,7 @@ renderTop('en');
 if (LT && LT.generated_at) { const age = Math.round((Date.now() - Date.parse(LT.generated_at)) / 6e4);
   if (age > (LT.stale_after_min || 45)) { const st = document.getElementById('stale'); st.hidden = false; st.textContent = `Data is ${age} minutes old. Our probe has not reported recently, so service statuses may be out of date.`; } }
 if (INC && INC.active && INC.confirmed_by) { const el = document.getElementById('incident'); el.hidden = false;
-  el.innerHTML = `<b>INCIDENT MODE: ${esc(INC.title)}</b> · confirmed by ${esc(INC.confirmed_by)}` + (INC.updates || []).map(u => ` · ${esc(u.time)} ${esc(u.text)}${u.src ? ` <a href="${esc(u.src)}">source</a>` : ''}`).join(''); }
+  el.innerHTML = `<b>INCIDENT MODE: ${esc(INC.title)}</b> · confirmed by ${esc(INC.confirmed_by)}` + (INC.updates || []).map(u => ` · ${esc(u.time)} ${esc(u.text)}${u.src ? ` <a href="${esc(safeUrl(u.src))}">source</a>` : ''}`).join(''); }
 document.getElementById('citedate').textContent = todayStr;
 
 // latest strip: always the most important recent news; items scoring 70+ are alerts (red); never suicide-related reports
@@ -515,7 +517,7 @@ const tkbar = document.getElementById('tkbar'), anyHot = tick.some(t => t.hot);
 tkbar.classList.toggle('alert', anyHot);
 tkbar.querySelector('[data-i18n=alerts]').textContent = anyHot ? (lang === 'ar' ? 'تنبيه' : 'Alert') : (lang === 'ar' ? 'آخر الأخبار' : 'Latest');
 if (tick.length) {
-  const one = t => `<span class="${t.hot ? 'hot' : ''}"><i>${t.hot ? '⚠ ' : ''}${esc(t.k)}</i>${t.link ? `<a href="${esc(t.link)}" tabindex="-1">${esc(t.text)}</a>` : esc(t.text)}</span>`;
+  const one = t => `<span class="${t.hot ? 'hot' : ''}"><i>${t.hot ? '⚠ ' : ''}${esc(t.k)}</i>${t.link ? `<a href="${esc(safeUrl(t.link))}" tabindex="-1">${esc(t.text)}</a>` : esc(t.text)}</span>`;
   const run = tick.map(one).join('');
   document.getElementById('tkt').innerHTML = run + run.replace(/<span class="/g, '<span aria-hidden="true" class="');
   const tkt = document.getElementById('tkt'), setSpeed = () => { tkt.style.animationDuration = Math.max(15, (tkt.scrollWidth / 2) / (innerWidth < 640 ? 170 : 280)) + 's'; };
@@ -559,16 +561,16 @@ fill(...sec('s-health'), providers.map(p => `<div class="card"><div class="row">
   <div class="small">${esc(p.note)}</div><div class="lat"><i style="width:${Math.min(100, (p.ms || 0) / 30)}%"></i><span class="tk1"></span><span class="tk2"></span></div></div>`), 5,
   '<div class="latl"><span>Answer time of our test request:</span><span>0 · 1 s · 2 s · 3 s</span></div>',
   `<p class="small">${providers.length ? '' : 'Not yet available: the first live run fills this in. '}"Not responding" only after two failed test requests in a row, or the provider's own statement. Answer time depends on the request, so it is not a health score.</p>`);
-fill(...sec('s-harm'), harm.map(h => `<div class="ev" id="${h.id}" data-f="${fieldOf(h.cat, h.t)}"><a href="${esc(h.src)}">${esc(h.t)}</a> ${link(h.id)}<br><span class="lbl${h.death ? ' death' : ''}">${esc(String(h.label || '').replace(' - ', ' · '))}</span>
+fill(...sec('s-harm'), harm.map(h => `<div class="ev" id="${h.id}" data-f="${fieldOf(h.cat, h.t)}"><a href="${esc(safeUrl(h.src))}">${esc(h.t)}</a> ${link(h.id)}<br><span class="lbl${h.death ? ' death' : ''}">${esc(String(h.label || '').replace(' - ', ' · '))}</span>
   <div class="why">${esc(h.why)}</div><div class="act">${esc(h.act)}</div><div class="t">${esc(h.cat)} · ${esc(hd(h.d))} · ${h.place ? 'Place: ' + esc(h.place[0]) + ' (approximate)' : 'Place not stated, not on map'}</div></div>`), 3,
   (HJ ? `<div class="row"><div class="big">${harm30.length}</div><span class="lbl${deaths ? ' death' : ''}">${deaths ? deaths + ' mention a death' : 'none mentions a death'}</span></div>` : notYet) + '<p class="note">Incidents with reports added to the AI Incident Database ' + harmWin + (harmSince ? ' (its public feed holds only the latest reports; our own 30-day history is building)' : '') + '. Reported incidents only: most harms are never reported, so real numbers are higher.</p>',
-  (sensitiveHarm.length ? `<details class="card"><summary>${sensitiveHarm.length} report(s) involving suicide or self-harm (listed without details)</summary>${sensitiveHarm.map(h => `<div class="ev"><a href="${esc(h.src)}">AI Incident Database entry ${esc(h.id.slice(1))}</a> · ${esc(hd(h.d))} · ${esc(String(h.label).replace(' - ', ' · '))}</div>`).join('')}</details>` : '') +
+  (sensitiveHarm.length ? `<details class="card"><summary>${sensitiveHarm.length} report(s) involving suicide or self-harm (listed without details)</summary>${sensitiveHarm.map(h => `<div class="ev"><a href="${esc(safeUrl(h.src))}">AI Incident Database entry ${esc(h.id.slice(1))}</a> · ${esc(hd(h.d))} · ${esc(String(h.label).replace(' - ', ' · '))}</div>`).join('')}</details>` : '') +
   `<div class="help">Reports involving suicide or self-harm are listed separately, never in alerts or on the map, and without method details. If you are struggling, you are not alone: talk to someone you trust, or find a free, confidential helpline in your country at <a href="https://findahelpline.com">findahelpline.com</a>. If you are in danger now, call your local emergency number. AI chatbots are not a substitute for a counsellor.</div>
-  <p class="small">Source: <a href="https://incidentdatabase.ai/">AI Incident Database</a> (public reports). Labels and "what you can do" lines are ours. "Confirmed" appears only with an official finding (court, regulator, investigator).</p>` + (ED.oecd ? `<p class="small">${esc(ED.oecd.text)} <a href="${esc(ED.oecd.src)}">OECD monitor</a></p>` : ''));
-fill(...sec('s-good'), good.map(g => `<div class="ev" id="${g.id}" data-f="${fieldOf(g.area, g.t)}"><a href="${esc(g.src)}">${esc(g.t)}</a> ${link(g.id)}<br><span class="lbl">${esc(g.basis)}</span>${g.via ? ' <span class="lbl">' + esc(g.via) + '</span>' : ''}${g.editor ? ' <span class="lbl">added by AI editor</span>' : ''}${g.src2 ? ' <a class="small" href="' + esc(g.src2) + '">second source</a>' : ''}
+  <p class="small">Source: <a href="https://incidentdatabase.ai/">AI Incident Database</a> (public reports). Labels and "what you can do" lines are ours. "Confirmed" appears only with an official finding (court, regulator, investigator).</p>` + (ED.oecd ? `<p class="small">${esc(ED.oecd.text)} <a href="${esc(safeUrl(ED.oecd.src))}">OECD monitor</a></p>` : ''));
+fill(...sec('s-good'), good.map(g => `<div class="ev" id="${g.id}" data-f="${fieldOf(g.area, g.t)}"><a href="${esc(safeUrl(g.src))}">${esc(g.t)}</a> ${link(g.id)}<br><span class="lbl">${esc(g.basis)}</span>${g.via ? ' <span class="lbl">' + esc(g.via) + '</span>' : ''}${g.editor ? ' <span class="lbl">added by AI editor</span>' : ''}${g.src2 ? ' <a class="small" href="' + esc(g.src2) + '">second source</a>' : ''}
   <div class="why">${esc(g.why)}</div>${g.also ? '<div class="also">' + esc(g.also) + '</div>' : ''}<div class="t">${esc(g.area)} · ${esc(hd(g.d))}${within30(g.d) ? '' : ' · older than 30 days, not counted'}</div>${/Disclosure/.test(g.editor) ? '<div class="t">' + esc(g.editor.replace(/^AI editor \(Claude\)\. /, '')) + '</div>' : ''}</div>`), 3,
   BJ ? `<div class="big">${good30.length}</div>` : notYet, '<p class="small">"Via trade press" marks items sourced from reporting about the announcement, until we can link the original.</p>');
-fill(...sec('s-changes'), changes.map(c => `<div class="ev ${esc(c[1])}"><span class="t">${esc(c[0])} UTC</span><br>${esc(c[2])}${c[4] ? ` <a href="${esc(c[4])}">source</a>` : ''}</div>`), 5, changes.length ? '' : notYet);
+fill(...sec('s-changes'), changes.map(c => `<div class="ev ${esc(c[1])}"><span class="t">${esc(c[0])} UTC</span><br>${esc(c[2])}${c[4] ? ` <a href="${esc(safeUrl(c[4]))}">source</a>` : ''}</div>`), 5, changes.length ? '' : notYet);
 
 // ---------- countdowns and milestones (near-term, concrete)
 const cdHtml = c => {
@@ -579,7 +581,7 @@ const cdHtml = c => {
   else if (c.two) mid = `<div class="two">${c.two.map(x => `<div><div class="n">${esc(x[0])}</div><div class="small">${esc(x[1])}</div></div>`).join('')}</div>`;
   return `<div class="cd" id="${c.id}"><div class="k">${esc(c.k)} ${link(c.id)}</div><div class="n">${c.n != null ? esc(c.n) + ' <small>' + esc(c.u) + '</small>' : ''}</div><h3>${esc(c.h)}</h3><div>${mid}</div><div class="f">${c.f}</div></div>`;
 };
-const srcA = (src, label = 'source', about = '') => src ? ` <a href="${esc(src)}"${about ? ` aria-label="${esc(label + ' for ' + about)}"` : ''}>${label}</a>` : '';
+const srcA = (src, label = 'source', about = '') => src ? ` <a href="${esc(safeUrl(src))}"${about ? ` aria-label="${esc(label + ' for ' + about)}"` : ''}>${label}</a>` : '';
 document.getElementById('cds').innerHTML = ED.countdowns.map(c => c.kind === 'ladder'
   ? {id: c.id, k: '▣ WHERE IT STANDS', h: c.title, lad: c.steps, at: c.at, f: esc(c.foot) + srcA(c.src, 'source', c.title)}
   : {id: c.id, k: c.kind === 'window' ? '⏱ COUNTDOWN · WINDOW' : '⏱ COUNTDOWN', h: c.title, n: (c.kind === 'window' ? '≤ ' : '') + daysTo(c.date), u: 'days', f: esc(c.foot) + ' (' + esc(hd(c.date)) + ')' + srcA(c.src, 'source', c.title) + srcA(c.src2, 'second source', c.title)}).map(cdHtml).join('') || notYet;
@@ -600,15 +602,15 @@ document.getElementById('dcstats').innerHTML = (DC.ops.length ? `<div class="sta
   <div class="stat"><div class="small">Being built or announced, tracked projects</div><div class="v">${fmt(projMW)} MW</div><div class="small">${topC.slice(0, 4).map(c => esc(c[0]) + ' ' + fmt(c[1])).join(' · ')}${topC.length > 4 ? ' · ' + (topC.length - 4) + ' more' : ''} (MW, by country)</div></div>
   <div class="stat"><div class="small">All data centres, world electricity (IEA)</div><div class="v">~3% by 2030</div><div class="small">485 TWh in 2025 → 950 TWh in 2030 (projection)</div></div>`;
 fill(document.getElementById('dc-ops'), document.getElementById('dc-ops-more'), DC.ops.map((d, i) => `<div class="mw"><div><b>${i + 1}. ${esc(d[0])}</b> <span class="small">${esc(d[1])} · ${esc(d[2])}</span></div><span class="num">${fmt(d[3])} MW</span><div class="bar"><i style="width:${(d[3] / M * 100).toFixed(1)}%;background:var(--dc)"></i></div></div>`), 6);
-fill(document.getElementById('dc-proj'), document.getElementById('dc-proj-more'), DC.proj.map(p => `<div class="mw"><div><b>${esc(p[0])}</b> <span class="small">${esc(p[1])}</span><div class="small">${esc(p[3])} · <span class="lbl">${esc(p[4])}</span> <a href="${esc(p[5])}" aria-label="Source for ${esc(p[0])}">source</a></div></div><span class="num">${fmt(p[2])} MW planned</span><div class="bar"><i style="width:${(p[2] / M * 100).toFixed(1)}%;background:repeating-linear-gradient(90deg,#5eead4 0 6px,transparent 6px 9px)"></i></div></div>`), 6);
+fill(document.getElementById('dc-proj'), document.getElementById('dc-proj-more'), DC.proj.map(p => `<div class="mw"><div><b>${esc(p[0])}</b> <span class="small">${esc(p[1])}</span><div class="small">${esc(p[3])} · <span class="lbl">${esc(p[4])}</span> <a href="${esc(safeUrl(p[5]))}" aria-label="Source for ${esc(p[0])}">source</a></div></div><span class="num">${fmt(p[2])} MW planned</span><div class="bar"><i style="width:${(p[2] / M * 100).toFixed(1)}%;background:repeating-linear-gradient(90deg,#5eead4 0 6px,transparent 6px 9px)"></i></div></div>`), 6);
 
 // ---------- models, rules, method
 const soon = retire.filter(r => daysTo(r[2]) > 0), gone = retire.filter(r => daysTo(r[2]) <= 0).reverse();
-const leadCard = LEAD ? `<div class="card"><div class="rh"><b>Top ${Math.min(10, LEAD.top.length)} AI models</b><span class="small">checked ${esc(hd(LEAD.checked))}</span></div><div class="small desc" style="margin-bottom:4px">${esc(LEAD.index)}: ${esc(LEAD.what)}</div>${LEAD.top.slice(0, 10).map((t, i) => `<div class="mw"><div><b>${i + 1}. ${esc(t[0])}</b> <span class="small">${esc(t[1])}${t[3] ? ' · ' + esc(t[3]) + '<span class="sw-w"> setting</span>' : ''}</span></div><span class="num">${t[2]}</span><div class="bar"><i style="width:${t[2]}%;background:var(--acc)"></i></div></div>`).join('')}<div class="small foot" style="margin-top:6px">${esc(LEAD.index)}. ${leadStale ? '<b>' + esc(leadStale.trim()) + '</b> ' : ''}${esc(LEAD.note)} <a href="${esc(LEAD.src)}">source</a>${LEAD.src2 ? ' · <a href="' + esc(LEAD.src2) + '">human-preference ranking</a>' : ''}</div></div>` : '';
+const leadCard = LEAD ? `<div class="card"><div class="rh"><b>Top ${Math.min(10, LEAD.top.length)} AI models</b><span class="small">checked ${esc(hd(LEAD.checked))}</span></div><div class="small desc" style="margin-bottom:4px">${esc(LEAD.index)}: ${esc(LEAD.what)}</div>${LEAD.top.slice(0, 10).map((t, i) => `<div class="mw"><div><b>${i + 1}. ${esc(t[0])}</b> <span class="small">${esc(t[1])}${t[3] ? ' · ' + esc(t[3]) + '<span class="sw-w"> setting</span>' : ''}</span></div><span class="num">${t[2]}</span><div class="bar"><i style="width:${t[2]}%;background:var(--acc)"></i></div></div>`).join('')}<div class="small foot" style="margin-top:6px">${esc(LEAD.index)}. ${leadStale ? '<b>' + esc(leadStale.trim()) + '</b> ' : ''}${esc(LEAD.note)} <a href="${esc(safeUrl(LEAD.src))}">source</a>${LEAD.src2 ? ' · <a href="' + esc(LEAD.src2) + '">human-preference ranking</a>' : ''}</div></div>` : '';
 const OPEN = ED.leader_open && ED.leader_open.top && ED.leader_open.top.length ? ED.leader_open : null;
-const openCard = OPEN ? `<div class="card"><div class="rh"><b>Top ${Math.min(10, OPEN.top.length)} open models</b><span class="small">checked ${esc(hd(OPEN.checked))}</span></div><div class="small" style="margin-bottom:4px">Anyone can download and run these. Same test as all models.</div>${OPEN.top.slice(0, 10).map((t, i) => `<div class="mw"><div><b>${i + 1}. ${esc(t[0])}</b> <span class="small">${esc(t[1])}${t[3] ? ' · ' + esc(t[3]) + '<span class="sw-w"> setting</span>' : ''}</span></div><span class="num">${t[2]}</span><div class="bar"><i style="width:${t[2]}%;background:var(--dc)"></i></div></div>`).join('')}<div class="small foot" style="margin-top:6px">${LEAD ? `The best open model (${OPEN.top[0][2]}) is ${LEAD.top[0][2] - OPEN.top[0][2]} points behind the overall leader (${LEAD.top[0][2]}). ` : ''}${esc(OPEN.note)} <a href="${esc(OPEN.src)}" aria-label="Source for open models ranking">source</a></div></div>` : '';
+const openCard = OPEN ? `<div class="card"><div class="rh"><b>Top ${Math.min(10, OPEN.top.length)} open models</b><span class="small">checked ${esc(hd(OPEN.checked))}</span></div><div class="small" style="margin-bottom:4px">Anyone can download and run these. Same test as all models.</div>${OPEN.top.slice(0, 10).map((t, i) => `<div class="mw"><div><b>${i + 1}. ${esc(t[0])}</b> <span class="small">${esc(t[1])}${t[3] ? ' · ' + esc(t[3]) + '<span class="sw-w"> setting</span>' : ''}</span></div><span class="num">${t[2]}</span><div class="bar"><i style="width:${t[2]}%;background:var(--dc)"></i></div></div>`).join('')}<div class="small foot" style="margin-top:6px">${LEAD ? `The best open model (${OPEN.top[0][2]}) is ${LEAD.top[0][2] - OPEN.top[0][2]} points behind the overall leader (${LEAD.top[0][2]}). ` : ''}${esc(OPEN.note)} <a href="${esc(safeUrl(OPEN.src))}" aria-label="Source for open models ranking">source</a></div></div>` : '';
 const trend = (BJ && BJ.open_models || []).slice(0, 5);
-const trendCard = `<div class="card"><div class="small">Trending open models on Hugging Face (filtered: no uncensored models, no duplicate re-uploads)</div>${trend.length ? trend.map(m => `<div class="ev" style="padding:6px 0"><a href="${esc(m.url)}">${esc(m.id)}</a><div class="t">${esc(m.task || 'model')}${m.likes != null ? ' · ' + fmt(m.likes) + ' likes' : ''}${m.created ? ' · created ' + esc(hd(m.created)) : ''}</div></div>`).join('') : '<p class="small">Appears after the first live run.</p>'}<div class="small">Popularity, not quality or safety.</div></div>`;
+const trendCard = `<div class="card"><div class="small">Trending open models on Hugging Face (filtered: no uncensored models, no duplicate re-uploads)</div>${trend.length ? trend.map(m => `<div class="ev" style="padding:6px 0"><a href="${esc(safeUrl(m.url))}">${esc(m.id)}</a><div class="t">${esc(m.task || 'model')}${m.likes != null ? ' · ' + fmt(m.likes) + ' likes' : ''}${m.created ? ' · created ' + esc(hd(m.created)) : ''}</div></div>`).join('') : '<p class="small">Appears after the first live run.</p>'}<div class="small">Popularity, not quality or safety.</div></div>`;
 const rkList = (L, id, cls, hid) => `<div class="rk ${cls}" role="tabpanel" id="${id}" aria-labelledby="rt-${id.slice(3)}"${hid ? ' hidden' : ''}>${L.top.slice(0, 10).map((t, i) =>
   `<div class="rr" style="--p:${t[2]}%" title="${esc(t[0] + ' · ' + t[1] + (t[3] ? ' · ' + t[3] + ' setting' : '') + ': ' + t[2])}"><span class="n">${i + 1}</span><span class="m">${esc(t[0])} <span>${esc(t[1])}</span></span><span class="v num">${t[2]}</span></div>`).join('')}</div>`;
 document.getElementById('rank').innerHTML = LEAD ? rkList(LEAD, 'rp-all', '', false) + (OPEN ? rkList(OPEN, 'rp-open', 'open', true) : '') +
@@ -620,10 +622,10 @@ fill(...sec('s-models'), [leadCard, openCard, trendCard,
   `<div class="card"><div class="small">Automated web traffic by country (all bots, AI included)</div><div class="small">${AG.hot.length ? AG.hot.slice(0, 5).map(h => esc(h[0]) + ' ' + h[2] + '%').join(' · ') : 'Not yet available (needs the Cloudflare Radar feed).'}</div><div class="small">Cloudflare Radar, third-party data. Shares of traffic, not counts of agents.</div></div>`,
   `<div class="card"><div class="small">Where agent tools are hosted</div><div class="small">${AG.host.length ? AG.host.slice(0, 5).map(h => esc(h[0]) + ' ' + h[2] + '%').join(' · ') + ` · ${AG.edge}% on worldwide cloud networks that cannot be pinned to one country` : 'Not yet available: the first daily run fills this in.'}</div><div class="small">Servers placed by their internet address (IP geolocation by DB-IP). Where agent tools run, not where agents or users are.</div></div>`,
   `<div class="card"><div class="small">Tool servers listed for AI agents (official MCP registry)</div><div class="big">${mcpCount != null ? fmt(mcpCount) : '—'}</div><div class="small">Each server can offer many tools; not a count of running agents.</div></div>`]
-  .concat(soon.map(r => `<div class="ev"><b class="num">${daysTo(r[2])} days</b> · ${esc(r[0])} <b>${esc(r[1])}</b> retires<div class="t">${esc(hd(r[2]))} → replaced by ${esc(r[3])} · <a href="${esc(SRC[r[0]] || '')}">source</a></div></div>`))
-  .concat(gone.map(r => `<div class="ev"><span class="small">Retired ${esc(hd(r[2]))}:</span> ${esc(r[0])} ${esc(r[1])}<div class="t"><a href="${esc(SRC[r[0]] || '')}">source</a></div></div>`)), 5);
+  .concat(soon.map(r => `<div class="ev"><b class="num">${daysTo(r[2])} days</b> · ${esc(r[0])} <b>${esc(r[1])}</b> retires<div class="t">${esc(hd(r[2]))} → replaced by ${esc(r[3])} · <a href="${esc(safeUrl(SRC[r[0]] || ''))}">source</a></div></div>`))
+  .concat(gone.map(r => `<div class="ev"><span class="small">Retired ${esc(hd(r[2]))}:</span> ${esc(r[0])} ${esc(r[1])}<div class="t"><a href="${esc(safeUrl(SRC[r[0]] || ''))}">source</a></div></div>`)), 5);
 fill(...sec('s-rules'), rules.map(r => `<div class="ev"><div class="row"><b>${esc(r[0])}</b><span class="small num">${r[2] ? (daysTo(r[2]) > 0 ? 'starts in ' + daysTo(r[2]) + ' days' : (r[3] === 'law' ? 'in force since ' + esc(hd(r[2])) : esc(hd(r[2])))) : ''}</span></div>${esc(r[1])}<br>
-  <span class="lbl" style="color:${RL[r[3]][1]}">${RL[r[3]][0]}</span> <a class="small" href="${esc(r[4])}" aria-label="Source for ${esc(r[0])}: ${esc(r[1])}">source</a></div>`), jur.length, '', '<p class="small">' + esc(RG && RG.not_reviewed || 'Other countries: not yet reviewed.') + ' Summary only, not legal advice.</p>');
+  <span class="lbl" style="color:${RL[r[3]][1]}">${RL[r[3]][0]}</span> <a class="small" href="${esc(safeUrl(r[4]))}" aria-label="Source for ${esc(r[0])}: ${esc(r[1])}">source</a></div>`), jur.length, '', '<p class="small">' + esc(RG && RG.not_reviewed || 'Other countries: not yet reviewed.') + ' Summary only, not legal advice.</p>');
 fill(...sec('s-method'), [
   '<div class="ev"><b>Where we check from:</b> cloud data centres, labelled by region (US live; Europe and Asia planned). Never from our office.</div>',
   '<div class="ev"><b>Every item says what it rests on:</b> our measurement, the provider\'s own statement, or third-party data, with a link.</div>',
@@ -661,7 +663,7 @@ const STORIES = (() => {
 })();
 document.getElementById('stories').innerHTML = STORIES.map((st, i) => {
   const post = postText(st.lead, st.title, st.src);
-  return `<article class="story s-${st.kind}${i === 0 ? ' lead' : ''}"><div class="stag">${esc(st.tag)}</div><h3>${st.link ? `<a href="${esc(st.link)}">${esc(st.title)}</a>` : esc(st.title)}</h3>
+  return `<article class="story s-${st.kind}${i === 0 ? ' lead' : ''}"><div class="stag">${esc(st.tag)}</div><h3>${st.link ? `<a href="${esc(safeUrl(st.link))}">${esc(st.title)}</a>` : esc(st.title)}</h3>
     ${st.why ? `<p class="swhy">${esc(st.why)}</p>` : ''}${st.also ? `<p class="also">${esc(st.also)}</p>` : ''}<div class="meta">${esc(st.meta)}</div>
     <div class="acts"><button type="button" class="mini" data-copy="${esc(post)}" aria-label="Copy post: ${esc(clip(st.title, 60))}">Copy post</button><a class="mini" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(post)}" target="_blank" rel="noopener" aria-label="Post on X: ${esc(clip(st.title, 60))}">Post on X</a><a class="mini" href="#${esc(st.anchor)}" aria-label="More about: ${esc(clip(st.title, 60))}">More</a></div></article>`; }).join('') || notYet;
 const nextCd = ED.countdowns.filter(c => c.date && c.kind === 'countdown' && daysTo(c.date) > 0).sort((a, b) => daysTo(a.date) - daysTo(b.date))[0];
@@ -691,19 +693,19 @@ document.body.addEventListener('click', async e => {
   const draw = () => {
     const c = document.createElement('canvas'); c.width = 1200; c.height = 675; const x = c.getContext('2d');
     const F = (w, px) => `${w} ${px}px Inter, "Segoe UI", Arial, sans-serif`;
-    x.fillStyle = '#060b12'; x.fillRect(0, 0, 1200, 675);
-    const gr = x.createRadialGradient(950, -50, 10, 950, -50, 700); gr.addColorStop(0, '#0d2233'); gr.addColorStop(1, '#060b1200'); x.fillStyle = gr; x.fillRect(0, 0, 1200, 675);
+    x.fillStyle = '#141414'; x.fillRect(0, 0, 1200, 675);
+    const gr = x.createRadialGradient(950, -50, 10, 950, -50, 700); gr.addColorStop(0, '#1f2426'); gr.addColorStop(1, '#14141400'); x.fillStyle = gr; x.fillRect(0, 0, 1200, 675);
     x.strokeStyle = '#38d3f2'; x.lineWidth = 3; x.beginPath(); x.arc(78, 70, 22, 0, 7); x.stroke(); x.beginPath(); x.arc(78, 70, 10, 0, 7); x.stroke(); x.beginPath(); x.moveTo(78, 70); x.lineTo(96, 58); x.stroke();
     x.fillStyle = '#38d3f2'; x.font = F(700, 34); x.fillText('AI Radar', 118, 82);
-    x.fillStyle = '#9aa9ba'; x.font = F(500, 24); x.fillText(fmtD(todayStr) + ' · the state of AI, every item sourced', 290, 81);
+    x.fillStyle = '#a8a79f'; x.font = F(500, 24); x.fillText(fmtD(todayStr) + ' · the state of AI, every item sourced', 290, 81);
     const wrap = (t, X, Y, W, lh, max) => { const w = t.split(' '); let line = '', n = 0; for (const word of w) { const test = line ? line + ' ' + word : word; if (x.measureText(test).width > W && line) { x.fillText(line, X, Y + n * lh); line = word; if (++n >= max - 1) { const rest = w.slice(w.indexOf(word)).join(' '); x.fillText(clip(rest, 60), X, Y + n * lh); return Y + (n + 1) * lh; } } else line = test; } x.fillText(line, X, Y + n * lh); return Y + (n + 1) * lh; };
     const top = STORIES[0];
     if (top) { x.fillStyle = {harm: '#fb7185', good: '#e5e7eb', model: '#38d3f2', cd: '#f5b041', alert: '#fb7185'}[top.kind] || '#38d3f2'; x.font = F(700, 20); x.fillText(top.tag, 60, 158);
-      x.fillStyle = '#f5f8fb'; x.font = F(600, 40); const y2 = wrap(top.title, 60, 208, 1080, 50, 2); if (top.why) { x.fillStyle = '#c5d0dc'; x.font = F(500, 26); wrap(top.why, 60, y2 + 14, 1080, 34, 2); } }
+      x.fillStyle = '#f5f5f2'; x.font = F(600, 40); const y2 = wrap(top.title, 60, 208, 1080, 50, 2); if (top.why) { x.fillStyle = '#c5d0dc'; x.font = F(500, 26); wrap(top.why, 60, y2 + 14, 1080, 34, 2); } }
     const tiles = KEYS.slice(0, 4);
-    tiles.forEach((k, i) => { const X = 60 + i * 275, Y = 400; x.fillStyle = '#0c1622'; x.strokeStyle = '#1b2938'; x.lineWidth = 2; x.beginPath(); x.roundRect ? x.roundRect(X, Y, 255, 170, 14) : x.rect(X, Y, 255, 170); x.fill(); x.stroke();
-      x.fillStyle = '#f5f8fb'; let fs = 46; do { x.font = F(700, fs); fs -= 2; } while (fs > 18 && x.measureText(String(k[0]) + k[1]).width > 220); x.fillText(String(k[0]) + k[1], X + 18, Y + 66); x.fillStyle = '#c5d0dc'; x.font = F(500, 19); wrap(k[2], X + 18, Y + 104, 220, 24, 3); });
-    x.fillStyle = '#9aa9ba'; x.font = F(500, 20); x.fillText('Reported incidents only · rankings from independent tests · sources at radar.technihub.net', 60, 630);
+    tiles.forEach((k, i) => { const X = 60 + i * 275, Y = 400; x.fillStyle = '#1c1c1c'; x.strokeStyle = '#2c2c2b'; x.lineWidth = 2; x.beginPath(); x.roundRect ? x.roundRect(X, Y, 255, 170, 14) : x.rect(X, Y, 255, 170); x.fill(); x.stroke();
+      x.fillStyle = '#f5f5f2'; let fs = 46; do { x.font = F(700, fs); fs -= 2; } while (fs > 18 && x.measureText(String(k[0]) + k[1]).width > 220); x.fillText(String(k[0]) + k[1], X + 18, Y + 66); x.fillStyle = '#c5d0dc'; x.font = F(500, 19); wrap(k[2], X + 18, Y + 104, 220, 24, 3); });
+    x.fillStyle = '#a8a79f'; x.font = F(500, 20); x.fillText('Reported incidents only · rankings from independent tests · sources at radar.technihub.net', 60, 630);
     return c.toDataURL('image/png'); };
   btn.onclick = () => {
     const url = draw(), post = `AI today, ${fmtD(todayStr)}: ` + KEYS.slice(0, 3).map(k => `${k[0]}${k[1]} ${k[2]}`).join('; ') + `. ${STORIES[0] ? STORIES[0].lead + ' ' + clip(STORIES[0].title, 90) + '.' : ''} Every item sourced: ${pageUrl}`;
@@ -727,14 +729,14 @@ document.body.addEventListener('click', async e => {
   box.addEventListener('click', e => { const b = e.target.closest('.tshow'); if (!b) return; const a = b.closest('.topic'), on = a.classList.toggle('open'); b.setAttribute('aria-expanded', on); b.textContent = on ? 'Show less' : 'Read what is known and not shown'; });
   const R = TND && TND.rising || [];
   document.getElementById('rising').innerHTML = `<div class="tk-h" style="margin-top:16px">Rising in AI news today <span class="small">(automatic, from news headlines; may be noisy)</span></div>` + (R.length
-    ? `<div class="rise">${R.slice(0, 10).map(r => `<a class="mini" href="${esc(r.examples && r.examples[0] && r.examples[0].url || '#s-topics')}" title="${esc((r.examples || []).map(x => x.title).join(' | '))}">${esc(r.term)} <span class="small">${r.count}${r.prev != null ? ' · was ' + r.prev : ''}</span></a>`).join('')}</div><p class="small">Words that appear much more often in today's AI headlines than in the previous week. Source: ${esc(TND.source || 'GDELT')} · ${esc(hd(String(TND.generated_at || '').slice(0, 10)))}. Not checked by our editor.</p>`
+    ? `<div class="rise">${R.slice(0, 10).map(r => `<a class="mini" href="${esc(safeUrl(r.examples && r.examples[0] && r.examples[0].url || '#s-topics'))}" title="${esc((r.examples || []).map(x => x.title).join(' | '))}">${esc(r.term)} <span class="small">${r.count}${r.prev != null ? ' · was ' + r.prev : ''}</span></a>`).join('')}</div><p class="small">Words that appear much more often in today's AI headlines than in the previous week. Source: ${esc(TND.source || 'GDELT')} · ${esc(hd(String(TND.generated_at || '').slice(0, 10)))}. Not checked by our editor.</p>`
     : '<p class="small">Appears after the first live run.</p>');
 })();
 
 // ---------- AI agents on the web
 (() => {
   const A = ED.agents_web, box = document.getElementById('agw'); if (!A || !box) return;
-  const src = (u, t) => u ? ` <a href="${esc(u)}">${t || 'source'}</a>` : '';
+  const src = (u, t) => u ? ` <a href="${esc(safeUrl(u))}">${t || 'source'}</a>` : '';
   const max = Math.max(...A.who.rows.map(r => r[2]));
   const who = `<div class="card"><h3>${esc(A.who.title)}</h3><div class="small">Share of AI-agent requests, ${esc(A.who.period)}</div><div class="rk">${A.who.rows.map((r, i) =>
     `<div class="rr" style="--p:${Math.round(r[2] / max * 100)}%"><span class="n">${i + 1}</span><span class="m">${esc(r[0])} <span>${esc(r[1])}</span></span><span class="v num">${r[2]}%</span></div>`).join('')}</div>
@@ -842,7 +844,7 @@ document.body.addEventListener('click', async e => {
       <p class="small">${esc(DLJ && DLJ.licence_note || 'Licence for our own compilations: proposed CC BY 4.0, pending approval. Third-party data keeps its own licence.')}</p></div>
     <div class="card"><div class="dch">Embed box for your site</div><p class="small">A small live card with today's headline numbers and a link back. Paste this code into your page:</p>
       <pre class="code" id="embcode">${esc(embed)}</pre><button class="btn" type="button" id="embcopy">Copy code</button> <a class="small" href="embed.html">Preview the box</a></div>
-    <div class="card"><div class="dch">Monthly report</div>${reps.length ? reps.map(r => `<div class="ev"><a href="${esc(r.url)}">${esc(r.title)}</a><div class="t">${esc(r.date || '')}</div></div>`).join('') : '<p class="small">A one-page summary of each month: harms, breakthroughs, service reliability, new rules and what changed. The first report covers December 2026 and is published after editorial review.</p>'}
+    <div class="card"><div class="dch">Monthly report</div>${reps.length ? reps.map(r => `<div class="ev"><a href="${esc(safeUrl(r.url))}">${esc(r.title)}</a><div class="t">${esc(r.date || '')}</div></div>`).join('') : '<p class="small">A one-page summary of each month: harms, breakthroughs, service reliability, new rules and what changed. The first report covers December 2026 and is published after editorial review.</p>'}
       <p class="small">Email sign-up: coming later.</p></div>`;
   const b = document.getElementById('embcopy'); if (b) b.onclick = () => { try { navigator.clipboard.writeText(embed); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Select the code and copy it'; } };
 })();
@@ -905,12 +907,12 @@ const OFF0 = new Set([6, 7].filter(i => !LAYERS[i][3]));
 chips.innerHTML = LAYERS.map((l, i) => `<label class="chip${OFF0.has(i) ? ' off' : ''}"><input type="checkbox" ${OFF0.has(i) ? '' : 'checked'} data-l="${i}">${sw(l[1], l[2])}${esc(l[0])}<span class="c">${l[3]}</span></label>`).join('') +
   '<button type="button" class="ctl" id="lp-all">All</button><button type="button" class="ctl" id="lp-none">None</button>';
 const mapEl = document.getElementById('map');
-const loadScript = src => new Promise((ok, no) => { const t = document.createElement('script'); t.src = src; t.onload = ok; t.onerror = no; document.head.appendChild(t); });
+const loadScript = (src, sri) => new Promise((ok, no) => { const t = document.createElement('script'); t.src = src; if (sri) { t.integrity = sri; t.crossOrigin = 'anonymous'; } t.onload = ok; t.onerror = no; document.head.appendChild(t); });
 const loadMap = async () => {
-  if (!window.echarts) { try { await loadScript('vendor/echarts.min.js'); } catch (e) { await loadScript('https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js'); } }
+  if (!window.echarts) { await loadScript('https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js', 'sha384-n/CMm3HGYr7NkbawGC/HIG+SXilAI9+Ld5lh8xKWxBZi/76LFUhrlK+ODa5Ea3k9'); }
   const hasWorld = () => window.echarts && echarts.getMap && echarts.getMap('world');
   if (!hasWorld()) { try { await loadScript('vendor/world.js'); } catch (e) {} }
-  if (!hasWorld()) { try { await loadScript('https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js'); } catch (e) {} } };
+  if (!hasWorld()) { try { await loadScript('https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js', 'sha384-Jrlf45MaPztb6IIPdhM8IBz9mpGKZIEaia3gSoonwudLUQOO9YF2DsbsdM2pJKPw'); } catch (e) {} } };
 const startMap = () => {
 if (window.echarts) {
   const chart = echarts.init(mapEl); window.__chart = chart;
@@ -918,8 +920,8 @@ if (window.echarts) {
   const sz = mw => 9 + Math.sqrt(mw) / 2.2;
   const HOME = {zoom: 1.15, center: [20, 28]};
   chart.setOption({
-    backgroundColor: '#03070c',
-    tooltip: {trigger: 'item', backgroundColor: '#0b1420', borderColor: '#1c2a3d', textStyle: {color: '#d6dee8'}, extraCssText: 'max-width:300px;white-space:normal', formatter: p => p.data && p.data.tip ? p.data.tip : ''},
+    backgroundColor: '#0d0d0d',
+    tooltip: {trigger: 'item', backgroundColor: '#0b1420', borderColor: '#2e2e2e', textStyle: {color: '#d6dee8'}, extraCssText: 'max-width:300px;white-space:normal', formatter: p => p.data && p.data.tip ? p.data.tip : ''},
     legend: {show: false, data: LAYERS.map(l => l[0]), selected: Object.fromEntries(LAYERS.map((l, i) => [l[0], !OFF0.has(i)]))},
     geo: {map: 'world', roam: matchMedia('(pointer: coarse)').matches ? false : true, zoom: HOME.zoom, center: HOME.center, silent: true, itemStyle: {areaColor: '#142436', borderColor: '#2a4563', borderWidth: .5},
       regions: [{name: 'Antarctica', itemStyle: {opacity: 0}}]},
@@ -954,7 +956,7 @@ if (window.echarts) {
         itemStyle: {color: '#e5e7eb', borderColor: '#0b1420', borderWidth: .8},
         data: good.filter(g => g.place).map(g => ({value: [g.place[1][1], g.place[1][0]], tip: `<b>${esc(g.t)}</b><br>${esc(g.basis)} · ${esc(g.area)} · ${esc(hd(g.d))}<br>Place: ${esc(g.place[0])}`}))},
       {name: 'AI services', type: 'scatter', coordinateSystem: 'geo', zlevel: 4, symbolSize: 16,
-        data: providers.filter(p => p.st === 'up' || p.st === 'unknown').map(p => ({value: p.ll, itemStyle: {color: C[p.st], borderColor: '#03070c', borderWidth: 1.5}, tip: `<b>${esc(p.name)}</b> (company HQ)<br>${PILL[p.st][1]}<br>Test request answered in ${p.ms != null ? fmt(p.ms) : '—'} ms from our US-East cloud probe`}))},
+        data: providers.filter(p => p.st === 'up' || p.st === 'unknown').map(p => ({value: p.ll, itemStyle: {color: C[p.st], borderColor: '#0d0d0d', borderWidth: 1.5}, tip: `<b>${esc(p.name)}</b> (company HQ)<br>${PILL[p.st][1]}<br>Test request answered in ${p.ms != null ? fmt(p.ms) : '—'} ms from our US-East cloud probe`}))},
       {name: 'AI services', type: 'effectScatter', coordinateSystem: 'geo', zlevel: 4, rippleEffect: {scale: reduce ? 1 : 3.5, brushType: 'stroke'}, symbolSize: 16,
         data: providers.filter(p => p.st === 'degraded' || p.st === 'down').map(p => ({value: p.ll, itemStyle: {color: C[p.st]}, tip: `<b>${esc(p.name)}</b> (company HQ)<br>${PILL[p.st][1]}<br>${esc(p.note)}`}))}
     ]});
@@ -1001,7 +1003,7 @@ const startMini = () => { if (miniStarted) return; miniStarted = true; libReady(
   if (!(window.echarts && echarts.getMap && echarts.getMap('world'))) { el.querySelector('.ph').textContent = 'Open the map'; return; }
   el.innerHTML = '';
   const mini = echarts.init(el), dot = (name, color, data, size, extra) => Object.assign({name, type: 'scatter', coordinateSystem: 'geo', silent: true, symbolSize: size, itemStyle: {color}, data}, extra || {});
-  mini.setOption({backgroundColor: '#03070c', animation: false,
+  mini.setOption({backgroundColor: '#0d0d0d', animation: false,
     geo: {map: 'world', silent: true, roam: false, zoom: 1.2, center: [15, 22], itemStyle: {areaColor: '#142436', borderColor: '#2a4563', borderWidth: .4}, regions: [{name: 'Antarctica', itemStyle: {opacity: 0}}]},
     series: [dot('dc', 'rgba(94,234,212,.7)', DC.ops.map(d => [d[4][1], d[4][0]]).concat(DC.proj.map(p => [p[6][1], p[6][0]])), 4, {symbol: 'rect'}),
       dot('rules', 'rgba(167,139,250,.8)', regions.map(r => r[1]), 6, {symbol: 'diamond'}),
