@@ -110,3 +110,10 @@ jobs:
         with: {path: site}
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait, then retry the deploy once (GitHub sometimes needs a moment to register the upload)
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy_retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
