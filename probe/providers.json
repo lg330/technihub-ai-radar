@@ -1,0 +1,20 @@
+{
+  "_note": "Locations are company HQ cities (not data-centre regions). Status feeds checked 3 Dec 2026: OpenAI OK; Anthropic not verifiable from the build session (check on first live run); Mistral (Checkly) and DeepSeek (Flashduty) publish no machine-readable feed, so they are API-only; Google uses Google Cloud incidents.json filtered for Gemini/Vertex AI (indirect, capped at amber).",
+  "providers": [
+    {"id": "openai", "name": "OpenAI", "city": "San Francisco", "country": "US", "lat": 37.77, "lng": -122.42,
+     "status_url": "https://status.openai.com/api/v2/summary.json",
+     "api": {"env": "OPENAI_API_KEY", "url": "https://api.openai.com/v1/models", "auth": "bearer"}},
+    {"id": "anthropic", "name": "Anthropic", "city": "San Francisco", "country": "US", "lat": 37.79, "lng": -122.40,
+     "status_url": "https://status.anthropic.com/api/v2/summary.json",
+     "api": {"env": "ANTHROPIC_API_KEY", "url": "https://api.anthropic.com/v1/models", "auth": "anthropic"}},
+    {"id": "google", "name": "Google Gemini", "city": "Mountain View", "country": "US", "lat": 37.42, "lng": -122.08,
+     "status_url": "https://status.cloud.google.com/incidents.json", "status_kind": "gcp", "status_match": ["Gemini", "Vertex AI"],
+     "api": {"env": "GOOGLE_API_KEY", "url": "https://generativelanguage.googleapis.com/v1beta/models", "auth": "goog_header"}},
+    {"id": "mistral", "name": "Mistral AI", "city": "Paris", "country": "FR", "lat": 48.86, "lng": 2.35,
+     "status_url": null,
+     "api": {"env": "MISTRAL_API_KEY", "url": "https://api.mistral.ai/v1/models", "auth": "bearer"}},
+    {"id": "deepseek", "name": "DeepSeek", "city": "Hangzhou", "country": "CN", "lat": 30.27, "lng": 120.15,
+     "status_url": null,
+     "api": {"env": "DEEPSEEK_API_KEY", "url": "https://api.deepseek.com/models", "auth": "bearer"}}
+  ]
+}

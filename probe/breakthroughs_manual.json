@@ -1,0 +1,85 @@
+{
+ "_note": "Hand-curated AI benefits and breakthroughs, each with a dated source. 'basis' says how strong the evidence is: 'company announcement' (a claim, not independently verified), 'third-party evaluation', 'peer-reviewed', 'regulator approval'. Re-checked in each weekly improvement session. Each item also has place/ll/where_basis (company headquarters or where the event happened) for the map. 'why' = why it matters to the reader; 'also' = risks the same advance raises (may be empty). From 3 Dec 2026 items are selected by the AI editor (Claude) against primary or independent sources; 'editor' records who added an item.",
+ "checked": "2026-12-03",
+ "items": [
+  {
+   "date": "2026-11-20",
+   "area": "Science",
+   "title": "Mathematician Levent Alpöge, working with Anthropic's Claude, releases a computer-checked proof of the Riemann hypothesis, a 167-year-old problem about prime numbers; Lean and Mathlib maintainers certified it as correct on 21 Nov",
+   "basis": "third-party evaluation",
+   "src": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+   "src2": "https://www.nature.com/articles/d41586-026-03835-0",
+   "place": "San Francisco, US (Anthropic HQ)",
+   "ll": [
+    37.79,
+    -122.38
+   ],
+   "where_basis": "company headquarters",
+   "why": "One of the most famous open problems in mathematics, solved with AI help and checked independently: AI is now doing frontier research.",
+   "also": "The proof runs to millions of lines of machine-checked code that no person can read in full; the same AI maths ability lies behind new questions about encryption (see Trending topics).",
+   "editor": "AI editor (Claude). Disclosure: Claude is made by Anthropic, whose model is involved; evidence rules applied as for any company."
+  },
+  {
+   "date": "2026-11-23",
+   "area": "Security",
+   "title": "OpenAI and Cisco release Shirudo, open-source Linux software that applies temporary “shields” while patches roll out; operators approve shields before deployment, the companies say",
+   "basis": "company announcement",
+   "src": "https://openai.com/index/introducing-shirudo/",
+   "place": "San Francisco, US (OpenAI HQ)",
+   "ll": [
+    37.76,
+    -122.4
+   ],
+   "where_basis": "company headquarters",
+   "why": "Fewer gaps for attackers between a flaw being found and a fix being installed.",
+   "also": "AI-written security fixes still need human review; the companies say operators approve shields before they go live."
+  },
+  {
+   "date": "2026-11-09",
+   "area": "Medicine",
+   "title": "Google DeepMind adds AI drug-discovery tools to its Antigravity platform: agents that search literature, analyse chemical data and propose drug candidates",
+   "basis": "company announcement",
+   "src": "https://hlth.com/insights/news/google-deepmind-expands-antigravity-with-ai-drug-discovery-tools",
+   "place": "London, UK (Google DeepMind HQ)",
+   "ll": [
+    51.53,
+    -0.13
+   ],
+   "where_basis": "company headquarters",
+   "why": "Could shorten the years it takes to find new medicine candidates.",
+   "also": "Drug-discovery AI is dual-use; safeguards against misuse matter.",
+   "via": "via trade press"
+  },
+  {
+   "date": "2026-11-09",
+   "area": "Models",
+   "title": "Anthropic releases Claude Fable 5.2: up to 30% faster answers, the company says",
+   "basis": "company announcement",
+   "src": "https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/",
+   "place": "San Francisco, US (Anthropic HQ)",
+   "ll": [
+    37.79,
+    -122.38
+   ],
+   "where_basis": "company headquarters",
+   "via": "via trade press",
+   "why": "More capable assistants for everyday office and research work.",
+   "also": "More capable models can also be misused, so how they are released and safeguarded matters."
+  },
+  {
+   "date": "2026-10-28",
+   "area": "Medicine",
+   "title": "Anthropic starts its own drug-discovery programmes, including treatments for two rare forms of muscular dystrophy",
+   "basis": "company announcement",
+   "src": "https://anthropic.com/research/early-progress-drug-development",
+   "place": "San Francisco, US (Anthropic HQ)",
+   "ll": [
+    37.8,
+    -122.43
+   ],
+   "where_basis": "company headquarters",
+   "why": "Attention for rare childhood diseases that attract little investment.",
+   "also": ""
+  }
+ ]
+}

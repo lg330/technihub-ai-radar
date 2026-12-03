@@ -1,0 +1,111 @@
+# Runs once this folder is its own GitHub repo (Actions only reads .github at repo root).
+# One 15-minute schedule; the security/infrastructure feeds run in the first run of each hour,
+# the MCP-registry agent-tools count (about 600 page requests) once a day at 03:00 UTC, the change log
+# every run, and the daily outlook at 04:00 UTC.
+name: ai-radar-probe
+on:
+  schedule: [{cron: "*/15 * * * *"}]
+  workflow_dispatch: {}
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: radar, cancel-in-progress: false}
+jobs:
+  probe:
+    # Off until launch: set the repository variable RADAR_LIVE to true (Settings > Secrets and variables > Actions > Variables).
+    # A manual run (Run workflow) always works, for testing.
+    if: vars.RADAR_LIVE == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: {name: github-pages, url: "${{ steps.deploy.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Self-test (offline)
+        run: python3 -m unittest discover -s tests -v
+      - name: Probe providers
+        env:
+          RADAR_VANTAGE: "Cloud probe, US (GitHub Actions)"
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python3 probe/probe.py
+      - name: Security, infrastructure, harm, breakthrough and agent-traffic feeds (first run of each hour)
+        env:
+          CLOUDFLARE_RADAR_TOKEN: ${{ secrets.CLOUDFLARE_RADAR_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%M)" -lt 15 ]; then
+            python3 probe/feeds.py
+            python3 probe/balance.py
+            python3 probe/trending.py || echo "trending failed; previous file kept"
+            python3 probe/agent_traffic.py || echo "agent traffic failed; previous file kept"
+          else
+            echo "feeds skipped this run"
+          fi
+      - name: Agent-tools count, MCP registry (daily, 03:00 UTC run)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$(date -u +%H)" = "03" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
+            python3 probe/agents.py || echo "agents count failed; previous agents.json kept"
+            python3 probe/datacenters.py || echo "data-centre update failed; previous file kept"
+            python3 probe/agent_hosting.py || echo "agent hosting failed; previous file kept"
+          else
+            echo "agents count skipped this run"
+          fi
+      - name: Change log (every run)
+        run: python3 probe/changes.py
+      - name: Daily outlook (04:00 UTC run; drafts only, never posted)
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$(date -u +%H)" = "04" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
+            python3 probe/outlook.py
+            python3 probe/trends.py || echo "trends failed; previous file kept"
+            python3 probe/exports.py || echo "exports failed; previous files kept"
+          else
+            echo "outlook skipped this run"
+          fi
+      - name: Monthly report DRAFT (1st of the month, 04:00 UTC run; saved to reports_drafts/, never published automatically)
+        run: |
+          if { [ "$(date -u +%d)" = "01" ] && [ "$(date -u +%H)" = "04" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
+            python3 probe/monthly.py || echo "monthly draft failed"
+          fi
+      - name: Commit data
+        run: |
+          git config user.name "ai-radar-bot"; git config user.email "radar@technihub.net"
+          git add site/data reports_drafts 2>/dev/null || git add site/data
+          git commit -m "radar data $(date -u +%FT%TZ)" || echo "no change"
+          git push
+      - name: Self-host the map library (pinned version; visitors do not call a third-party CDN)
+        run: |
+          mkdir -p site/vendor
+          curl -fsSL https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js -o site/vendor/echarts.min.js
+          curl -fsSL https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js -o site/vendor/world.js
+      - name: Self-host fonts (Inter, Space Grotesk via Fontsource; SIL Open Font Licence). If a download fails the page uses system fonts.
+        run: |
+          mkdir -p site/vendor/fonts; : > site/vendor/fonts.css
+          for spec in inter:Inter:400 inter:Inter:500 inter:Inter:600 inter:Inter:700 space-grotesk:"Space Grotesk":500 space-grotesk:"Space Grotesk":600 space-grotesk:"Space Grotesk":700; do
+            pkg="${spec%%:*}"; rest="${spec#*:}"; fam="${rest%:*}"; wt="${rest##*:}"; f="$pkg-latin-$wt-normal.woff2"
+            if curl -fsSL "https://cdn.jsdelivr.net/npm/@fontsource/$pkg@5/files/$f" -o "site/vendor/fonts/$f"; then
+              printf '@font-face{font-family:"%s";font-style:normal;font-weight:%s;font-display:swap;src:url(fonts/%s) format("woff2")}\n' "$fam" "$wt" "$f" >> site/vendor/fonts.css
+            else echo "font $f not downloaded; system font used"; fi
+          done
+      - name: Visitor analytics (Cloudflare Web Analytics; no cookies; switched on only if the owner has added the token)
+        env:
+          CF_WA_TOKEN: ${{ secrets.CF_WEB_ANALYTICS_TOKEN }}
+        run: |
+          if [ -n "$CF_WA_TOKEN" ]; then
+            python3 - <<'PY'
+          import json, os, pathlib
+          tag = ('<script>window.RADAR_ANALYTICS=true</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
+                 "data-cf-beacon='" + json.dumps({"token": os.environ["CF_WA_TOKEN"]}) + "'></script>")
+          for f in ("site/index.html", "site/about.html", "site/embed.html"):
+              p = pathlib.Path(f); p.write_text(p.read_text().replace("<!-- ANALYTICS -->", tag, 1))
+          print("analytics on")
+          PY
+          else
+            echo "analytics off (no token)"
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: deploy
+        uses: actions/deploy-pages@v4

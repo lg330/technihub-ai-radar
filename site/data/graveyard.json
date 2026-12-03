@@ -1,0 +1,24 @@
+{
+ "_note": "Model graveyard: retired and retiring AI models, copied from each provider's official deprecation page (provider statements). Dates are the provider's own; partner clouds (Bedrock, Vertex, Azure) can differ. Re-check every week in the improvement session; add Google, Mistral and DeepSeek next. 'retires' null = date not yet announced.",
+ "checked": "2026-12-03",
+ "sources": {
+  "Anthropic": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+  "OpenAI": "https://developers.openai.com/api/docs/deprecations"
+ },
+ "models": [
+  {"provider": "Anthropic", "model": "claude-opus-4-1-20250805", "announced": "2026-06-05", "retires": "2026-08-05", "replacement": "claude-opus-4-8"},
+  {"provider": "OpenAI", "model": "gpt-5.4-cyber", "announced": "2026-09-11", "retires": "2026-10-01", "replacement": "most capable cyber model available"},
+  {"provider": "Anthropic", "model": "claude-sonnet-4-5-20250929", "announced": "2026-09-30", "retires": "2026-11-30", "replacement": "claude-sonnet-5-5"},
+  {"provider": "OpenAI", "model": "tts-1", "announced": "2026-10-01", "retires": "2027-01-06", "replacement": "gpt-realtime-2.1-mini"},
+  {"provider": "OpenAI", "model": "GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20)", "announced": "2026-10-14", "retires": "2027-01-14", "replacement": "gpt-6-luna"},
+  {"provider": "OpenAI", "model": "GPT-4o mini (gpt-4o-mini-2024-07-18)", "announced": "2026-10-14", "retires": "2027-01-14", "replacement": "gpt-6-luna"},
+  {"provider": "OpenAI", "model": "GPT-4.1 and GPT-4.1 mini (2025-04-14)", "announced": "2026-10-14", "retires": "2027-01-14", "replacement": "gpt-6-luna"},
+  {"provider": "Anthropic", "model": "claude-opus-4-5-20251101", "announced": "2026-11-23", "retires": "2027-01-22", "replacement": "claude-opus-5-5"},
+  {"provider": "OpenAI", "model": "gpt-image-2", "announced": "2026-11-10", "retires": "2027-02-10", "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare"},
+  {"provider": "OpenAI", "model": "whisper-1", "announced": "2026-08-26", "retires": "2027-02-26", "replacement": "gpt-live-transcribe or gpt-transcribe"},
+  {"provider": "OpenAI", "model": "gpt-5.1", "announced": "2026-10-01", "retires": "2027-04-01", "replacement": "gpt-6.2-sol"},
+  {"provider": "OpenAI", "model": "gpt-5.3-codex", "announced": "2026-10-01", "retires": "2027-04-01", "replacement": "gpt-6.2-sol"},
+  {"provider": "OpenAI", "model": "gpt-realtime-2 and gpt-live-1", "announced": "2026-12-01", "retires": "2027-06-01", "replacement": "gpt-realtime-2.1 / gpt-live-1.1"},
+  {"provider": "Anthropic", "model": "claude-mythos-preview", "announced": "2026-06-09", "retires": null, "replacement": "not stated"}
+ ]
+}

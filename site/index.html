@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar: the state of AI, live | TechniHub</title>
+<meta name="description" content="Live, sourced daily view of AI: which services respond, reported harms, verified breakthroughs, data-centre build-out, risk signals and AI rules worldwide. Free, by TechniHub.">
+<meta property="og:title" content="AI Radar: the state of AI, live">
+<meta property="og:description" content="Reported harms, breakthroughs, AI services, data centres and rules. Every item sourced.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://radar.technihub.net/"><link rel="canonical" href="https://radar.technihub.net/">
+<meta property="og:image" content="https://radar.technihub.net/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI Radar: the state of AI, live">
+<meta name="theme-color" content="#05090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2305090f' stroke='%232fd0f0' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%232fd0f0' stroke-width='1.5'/%3E%3Cpath d='M16 16 L27 9' stroke='%232fd0f0' stroke-width='2'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Radar: the state of AI, today","description":"Daily, sourced indicators on AI services, reported harms, breakthroughs, data centres, risk signals and AI rules.","creator":{"@type":"Organization","name":"TechniHub FZE","url":"https://technihub.net"},"isAccessibleForFree":true,"dateModified":"2026-12-03"}</script>
+<link href="vendor/fonts.css" rel="stylesheet"><!-- fonts copied in at deploy (Fontsource, SIL Open Font Licence); system fonts if missing -->
+<!-- ANALYTICS -->
+<style>
+/* VOICE: calm, honest daily AI news desk for the public; harms and breakthroughs side by side; every item sourced
+   IDEA: a news desk for AI: live strip on top, Today in AI stories with ready-made posts, key numbers to quote with source, then the detail; radar scope of the month beside the map
+   TYPE: Inter 15px/1.6 body, Space Grotesk for numbers and headings; one scale: 12.5 / 13.5 / 15 / 17 / 22 / 28 / 44
+   COLOUR: navy-black base, two surface levels; green/amber/red only for service status; rose harm, white breakthroughs, violet rules, teal infrastructure, slate agent layers
+   LAYOUT: sticky alerts, header, section nav, hero (scope + sentence + 4 tiles), map + services, countdowns, harm | breakthroughs, since yesterday | models | rules, risk, long-term risk, data centres, method */
+:root{color-scheme:dark;--bg:#060b12;--panel:#0c1622;--panel2:#0a131e;--raise:#111d2c;--line:#1b2938;--line2:#253649;--txt:#dbe3ec;--hi:#f5f8fb;--mute:#9aa9ba;--faint:#8494a8;--acc:#38d3f2;
+--up:#2ecc71;--deg:#f5b041;--down:#ff4d4f;--unk:#6b7785;--law:#a78bfa;--harm:#fb7185;--good:#e5e7eb;--dc:#5eead4;--ag:#64748b;--r:14px;--tkh:42px;--w:1280px}
+*{box-sizing:border-box;min-width:0}
+.num,.kpi .v,.cd .n,.big,.stat .v,.d{unicode-bidi:isolate;direction:ltr}html[dir=rtl] .kpi .v,html[dir=rtl] .cd .n{text-align:right}
+#scope{direction:ltr}
+html{scroll-padding-top:calc(var(--tkh) + 64px);scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:radial-gradient(1200px 600px at 75% -10%,#0d2233 0,transparent 60%),var(--bg);color:var(--txt);font:15px/1.6 Inter,system-ui,"Segoe UI",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body[dir=rtl],html[dir=rtl] body{font-family:"Noto Kufi Arabic",Inter,system-ui,sans-serif}
+a{color:var(--acc);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:#7fe4f8}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px}
+.pv{background:#231804;color:#fde68a;font-size:11.5px;line-height:1.4;padding:4px 16px;border-bottom:1px solid #4a3410;text-align:center}
+.tag{font-size:11px;border:1px solid #5a3f12;color:#fbbf24;border-radius:6px;padding:0 5px;margin-inline-start:4px;vertical-align:middle;font-weight:500;letter-spacing:.2px}
+/* ---------- live alert strip, pinned to the top ---------- */
+.tk{position:sticky;top:0;z-index:60;display:flex;align-items:stretch;height:var(--tkh);background:#08121c;border-bottom:1px solid var(--line2);overflow:hidden;font-size:14px;box-shadow:0 6px 20px #0008}
+.tk b{flex:none;display:flex;align-items:center;gap:8px;color:#bdf3ff;padding:0 16px;font:600 12px/1 Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;border-inline-end:1px solid var(--line2);background:#0b1d2b}
+.tk b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 #38d3f288;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px #38d3f200}100%{box-shadow:0 0 0 0 #38d3f200}}
+.tk.alert{background:linear-gradient(90deg,#2a0d14,#160a10 30%,#0d0a10);border-bottom-color:#4c1d2a}
+.tk.alert b{background:#3a0f1a;color:#fecdd3;border-color:#4c1d2a}.tk.alert b::before{background:#fb7185;box-shadow:0 0 0 0 #fb718588}
+.tkv{flex:1;overflow:hidden;white-space:nowrap;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 40px),transparent)}
+.tkt{display:inline-block;animation:tk 60s linear infinite;color:#dbe3ec}
+.tkv:hover .tkt,.tkv:focus-within .tkt{animation-play-state:paused}
+.tkt span{margin:0 28px 0 12px}.tkt span::after{content:"◆";color:#2a4258;font-size:9px;margin-inline-start:28px;vertical-align:middle}
+.tkt a{color:inherit;text-decoration:none}.tkt a:hover{text-decoration:underline}
+.tkt i{font-style:normal;color:var(--acc);font-size:11.5px;font-weight:600;letter-spacing:.8px;margin-inline-end:8px}
+.tkt span.hot{color:#fecdd3}.tkt span.hot i{color:#fb7185}
+.tk #tkp{flex:none;opacity:1;color:var(--mute);padding:0 16px;border-inline-start:1px solid var(--line2);min-width:44px;font-size:12px}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* ---------- header and section nav ---------- */
+.wrap,header,.hero,main,footer,.snav{max-width:var(--w);margin-inline:auto;padding-inline:24px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:20px;padding-bottom:8px;flex-wrap:wrap}
+.brand{display:flex;gap:12px;align-items:center}
+h1{margin:0;font:600 26px/1.1 "Space Grotesk",Inter,sans-serif;color:var(--hi);letter-spacing:-.2px}h1 b{color:var(--acc);font-weight:600}
+.subt{color:var(--mute);font-size:13.5px;margin-top:4px}
+.hdr-r{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.btn{background:transparent;border:1px solid var(--line2);color:var(--txt);border-radius:10px;padding:8px 14px;min-height:40px;font:500 13.5px Inter,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:border-color .15s,background .15s}
+.btn:hover{border-color:var(--acc);background:#0f2230;color:var(--hi)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#04131a;font-weight:600}.btn.pri:hover{background:#7fe4f8;color:#04131a}
+.snav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.snav::-webkit-scrollbar{display:none}
+.snav a{flex:none;color:var(--mute);text-decoration:none;font-size:13.5px;font-weight:500;padding:8px 12px;border-radius:8px;white-space:nowrap}
+.snav a:hover{color:var(--hi);background:var(--panel)}
+/* ---------- hero ---------- */
+.hero{padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;align-items:center}
+#scope{width:100%;max-width:300px;aspect-ratio:1;display:block;filter:drop-shadow(0 0 24px #38d3f214)}
+#scope .sweep{transform-origin:160px 160px;animation:sw 12s linear infinite}
+@keyframes sw{to{transform:rotate(360deg)}}
+#scope .blip{cursor:pointer}#scope .blip:hover circle{stroke-width:3}
+.hero figcaption{margin-top:8px;line-height:1.5}
+.today{font:500 24px/1.4 Inter,sans-serif;color:var(--hi);margin:0 0 10px;text-wrap:balance;letter-spacing:-.2px;max-width:34em}
+.asof{font-size:13px;color:var(--mute);margin-bottom:14px}
+.svc{display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;margin-bottom:18px}
+.svc b{color:#86efac;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{position:relative;background:linear-gradient(180deg,var(--raise),var(--panel2));border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;overflow:hidden}
+.kpi::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--line2)}
+.kpi.harmk::before{background:var(--harm)}.kpi.goodk::before{background:#cbd5e1}.kpi:nth-child(3)::before{background:var(--up)}.kpi:nth-child(4)::before{background:var(--acc)}
+.kpi .l{font-size:13px;color:var(--mute);font-weight:500}
+.kpi .v{font:600 44px/1.05 "Space Grotesk",sans-serif;color:var(--hi);font-variant-numeric:tabular-nums;margin:6px 0 4px;letter-spacing:-1px}
+.kpi .v small{font-size:17px;color:var(--mute);font-weight:500;letter-spacing:0}
+.kpi .d{font-size:12.5px}.dup{color:#fda4af}.ddn{color:#86efac}
+.kpi .s{font-size:13px;color:var(--mute);line-height:1.45}
+/* ---------- layout ---------- */
+main{padding-top:8px;padding-bottom:48px;display:grid;gap:28px}
+.top{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.mapw{display:flex;flex-direction:column;gap:12px}
+#map{position:relative;background:#03070c;height:520px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.zm{position:absolute;right:12px;top:12px;z-index:5;display:flex;flex-direction:column;gap:6px}
+.zm button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line2);background:#060b12e8;color:#fff;font:600 18px Inter,sans-serif;cursor:pointer}
+.zm button:hover{border-color:var(--acc)}
+.mnote{position:absolute;left:12px;bottom:10px;z-index:4;font-size:12px;color:var(--mute);background:#060b12d9;padding:4px 10px;border-radius:8px}
+.nb{position:absolute;z-index:6;right:62px;top:12px;width:min(380px,calc(100% - 84px));max-height:calc(100% - 24px);overflow:auto;background:#0c1622f7;border:1px solid var(--acc);border-radius:12px;padding:12px 14px;font-size:14px;display:none;box-shadow:0 12px 32px #000a}
+.nb h5{margin:0 0 8px;font-size:14px;color:var(--acc);display:flex;justify-content:space-between}.nb h5 button{background:none;border:0;color:var(--mute);font-size:20px;cursor:pointer;line-height:1;min-width:32px}
+.nb .it{padding:8px 0;border-bottom:1px solid var(--line)}.nb .it:last-child{border:0}.nb .ly{font-size:12px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line2);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;background:var(--panel);min-height:36px;user-select:none;transition:opacity .15s,border-color .15s}
+.chip:hover{border-color:var(--acc)}
+.chip input{position:absolute;opacity:0;width:0;height:0}.chip:has(input:focus-visible){outline:2px solid var(--acc)}
+.chip.off{opacity:.42}.chip .c{color:var(--mute);font-variant-numeric:tabular-nums}
+.chip .sw{width:11px;height:11px;flex:none}
+.chips .ctl{background:none;border:1px solid var(--line2);color:var(--mute);border-radius:999px;font-size:13px;padding:6px 12px;cursor:pointer;min-height:36px}
+/* ---------- sections ---------- */
+section{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;display:flex;flex-direction:column}
+section h2{font:600 22px/1.25 "Space Grotesk",sans-serif;margin:0 0 6px;color:var(--hi);display:flex;justify-content:space-between;gap:6px 12px;align-items:baseline;flex-wrap:wrap;letter-spacing:-.2px}
+section h2 .small{font:500 12.5px Inter,sans-serif;color:var(--faint);letter-spacing:.2px}
+.sub{color:var(--mute);font-size:14px;line-height:1.55;margin-bottom:16px;max-width:68ch}
+.small{color:var(--mute);font-size:13px}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+#s-harm{border-top:3px solid var(--harm)}#s-good{border-top:3px solid #cbd5e1}#s-health{border-top:3px solid var(--up)}#s-rules{border-top:3px solid var(--law)}#s-dc{border-top:3px solid var(--dc)}#s-risk,#s-long{border-top:3px solid var(--deg)}
+.card{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.pill{display:inline-block;font-size:12.5px;border-radius:999px;padding:1px 9px;font-weight:600;white-space:nowrap}
+.p-up{background:#0f2e1c;color:#86efac}.p-deg{background:#3a2a05;color:#fde68a}.p-down{background:#3b0a0c;color:#fecaca}.p-unk{background:#1c2a3d;color:#cbd5e1}
+.lat{position:relative;height:6px;background:#132235;border-radius:3px;margin-top:8px}.lat i{position:absolute;left:0;top:0;bottom:0;background:#4a6382;border-radius:3px}
+.lat .tk1,.lat .tk2{position:absolute;top:-3px;bottom:-3px;width:1px;background:#6f7f92}.lat .tk1{left:33.3%}.lat .tk2{left:66.6%}
+.latl{display:flex;justify-content:space-between;font-size:12px;color:var(--faint);margin-bottom:6px}
+/* item lists */
+.ev{padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.55}
+.ev:first-child{padding-top:4px}.ev:last-child{border-bottom:0}
+.ev .t{color:var(--faint);font-size:12.5px;font-weight:500;letter-spacing:.2px}
+.ev > a:first-child{color:var(--hi);font-weight:600;font-size:15.5px;line-height:1.45;text-decoration:none}
+.ev > a:first-child::after{content:" ↗";color:var(--acc);font-weight:400;font-size:13px}
+.ev > a:first-child:hover{text-decoration:underline;color:#fff}
+.ev.alert{color:#fecaca}.ev.watch{color:#fde68a}.ev.good{color:#f1f5f9}
+.why{font-size:14.5px;color:#d3dde8;margin-top:6px}.why::before{content:"→ ";color:var(--acc)}
+.also{font-size:13.5px;color:#fda4af;margin-top:4px}.also::before{content:"Also raises: ";color:var(--mute)}
+.act{font-size:13.5px;color:#bae6fd;margin-top:4px}.act::before{content:"What you can do: ";color:var(--mute)}
+.lbl{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);margin:6px 4px 0 0;background:var(--panel2)}
+.lbl.death{border-color:#7f1d1d;color:#fca5a5;background:#1e0a0d}
+.lnk{background:none;border:0;color:var(--mute);font-size:13px;cursor:pointer;padding:0 6px;min-width:24px;min-height:24px;opacity:.3}
+.ev:hover .lnk,.cd:hover .lnk,.card:hover .lnk,.lnk:focus-visible{opacity:1}
+.big{font:600 34px/1.1 "Space Grotesk",sans-serif;color:var(--hi)}
+.note{font-size:13.5px;color:var(--mute);border-inline-start:2px solid var(--line2);padding-inline-start:12px;margin:8px 0 12px}
+.help{font-size:13.5px;color:#e2e8f0;background:#0f1d2e;border:1px solid #1d3349;border-radius:12px;padding:12px 14px;margin-top:12px;line-height:1.55}
+.more{margin-top:auto;padding-top:14px}.more button{width:100%;color:var(--acc);justify-content:center}
+.hidden{display:none!important}
+/* tiles */
+.cds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cd{border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-rows:auto auto auto 1fr auto;gap:6px;background:var(--panel2)}
+.cd .k{font-size:11.5px;letter-spacing:1px;color:var(--faint);font-weight:600;text-transform:uppercase}
+.cd .n{font:600 42px/1.05 "Space Grotesk",sans-serif;color:var(--hi);font-variant-numeric:tabular-nums;letter-spacing:-1px}.cd .n small{font-size:16px;color:var(--mute);font-weight:500;letter-spacing:0}
+.cd h3{margin:0;font:600 15.5px/1.4 Inter,sans-serif;color:var(--hi)}
+.cd .f{font-size:13px;color:var(--mute);line-height:1.5;padding-top:8px;border-top:1px solid var(--line);margin-top:4px}
+.lad{display:flex;gap:4px;margin:8px 0 2px}.lad span{flex:1;height:6px;border-radius:3px;background:#1c2a3d}.lad span.on{background:var(--acc)}
+.lads{display:flex;font-size:12px;line-height:1.35;color:var(--faint);gap:4px}.lads span{flex:1;text-align:center}.lads span:first-child{text-align:start}.lads span:last-child{text-align:end}
+.rng{position:relative;height:22px;margin:8px 0 2px}.rng .ax{position:absolute;top:10px;left:0;right:0;height:2px;background:#1c2a3d}
+.rng .iv{position:absolute;top:7px;height:8px;background:#38d3f255;border-radius:4px}.rng .md{position:absolute;top:3px;width:3px;height:16px;background:#fff;border-radius:2px}
+.rngl{display:flex;justify-content:space-between;font-size:12px;color:var(--faint)}
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}.two>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:13px;color:var(--mute);line-height:1.45}.two>div div{background:none;border:0;padding:0;border-radius:0}.two .n{font-size:26px;display:block;margin-bottom:4px;color:var(--hi)}
+.calm{font-size:15.5px;line-height:1.65;color:#e2e8f0;max-width:70ch;margin:0 0 18px}
+.dcg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}.dch{font:600 12px Inter,sans-serif;letter-spacing:1px;text-transform:uppercase;margin:6px 0 8px;color:var(--dc)}
+.mw{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.mw .bar{grid-column:1/-1;height:5px;background:#132235;border-radius:3px;overflow:hidden;margin-top:2px}.mw .bar i{display:block;height:100%}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:18px}
+.stat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.stat .v{font:600 28px/1.2 "Space Grotesk",sans-serif;color:var(--hi);margin:4px 0}
+#s-method .body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}#s-method .body .ev:first-child{padding-top:14px}
+footer{display:grid;gap:10px;padding-top:28px;padding-bottom:40px;border-top:1px solid var(--line);font-size:14px;color:var(--mute);line-height:1.6}
+footer b{color:var(--hi)}
+@media(prefers-reduced-motion:reduce){#scope .sweep{animation:none}.tkt{animation:none}.tkv{overflow-x:auto}.tk b::before{animation:none}}
+@media(max-width:1100px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.cds{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:240px minmax(0,1fr);gap:28px}}
+@media(max-width:800px){:root{--tkh:40px}.wrap,header,.hero,main,footer,.snav{padding-inline:16px}.hero{grid-template-columns:1fr;padding-top:16px}#scope{margin:0 auto;max-width:240px}.hero figure{order:2}.top,.grid3,.grid2,.dcg{grid-template-columns:1fr}#map{height:56vh}.today{font-size:19px}.stats{grid-template-columns:1fr 1fr}section{padding:18px 16px}#s-method .body{grid-template-columns:1fr}main{gap:20px}.tk b{padding:0 10px;font-size:11px}.tk b span.full{display:none}}
+@media(max-width:520px){.cds{grid-template-columns:1fr}.kpi .v{font-size:34px}h1{font-size:22px}.kpi{padding:12px}.hdr-r .btn{padding:6px 10px;min-height:36px;font-size:13px}.stats{grid-template-columns:1fr}}
+
+/* leader tile, trends, data */
+.kpi.leadk .v{font-size:27px;line-height:1.15;letter-spacing:-.3px;margin:10px 0 8px}
+.trg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.trc{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.trc .v{font:600 30px/1.1 "Space Grotesk",sans-serif;color:var(--hi);font-variant-numeric:tabular-nums}.trc .v small{font-size:15px;color:var(--mute);font-weight:500}
+.spark{width:100%;height:52px;display:block}.trw{border:1px dashed var(--line2);border-radius:8px;padding:10px;min-height:52px}
+#s-trends{border-top:3px solid var(--acc)}#s-data{border-top:3px solid var(--line2)}
+pre.code{white-space:pre-wrap;word-break:break-all;background:#060b12;border:1px solid var(--line2);border-radius:8px;padding:10px;font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#cfe8f3;margin:8px 0}
+#datause .card{margin:0}
+/* Today in AI, key numbers, share card, map + glance */
+.hero{display:block;padding-top:26px;padding-bottom:22px}
+.hero .today{font-size:22px;max-width:46em;margin-bottom:6px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px;margin-top:16px;align-items:start}
+h2.eyebrow{margin:0 0 10px}
+.eyebrow{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;font:700 12px Inter,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.eyebrow .small{text-transform:none;letter-spacing:0;font-weight:500;color:var(--faint)}
+.stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.story{position:relative;background:linear-gradient(180deg,var(--raise),var(--panel2));border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.story::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--line2)}
+.story.lead{grid-column:1/-1;padding:22px 24px 18px}.story.lead h3{font-size:25px;line-height:1.3;letter-spacing:-.2px}.story.lead .swhy{font-size:16px}
+.stag{font:700 11.5px Inter,sans-serif;letter-spacing:1.3px;color:var(--faint)}
+.story h3{margin:0;font:600 16px/1.4 Inter,sans-serif;color:var(--hi)}.story h3 a{color:inherit;text-decoration:none}.story h3 a:hover{text-decoration:underline}
+.swhy{margin:0;font-size:14px;color:#d3dde8}.story .also{margin:0}
+.story .meta{font-size:12.5px;color:var(--faint);margin-top:auto;padding-top:4px}
+.s-harm::before{background:var(--harm)}.s-harm .stag{color:#fb7185}.s-good::before{background:#cbd5e1}.s-good .stag{color:#e5e7eb}
+.s-model::before{background:var(--acc)}.s-model .stag{color:var(--acc)}.s-cd::before{background:var(--deg)}.s-cd .stag{color:#fbbf24}
+.s-alert{border-color:#7f1d1d}.s-alert::before{background:#ff4d4f}.s-alert .stag{color:#fca5a5}
+.acts{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.mini{font:500 12.5px Inter,sans-serif;border:1px solid var(--line2);background:transparent;color:var(--txt);border-radius:8px;padding:5px 10px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.mini:hover{border-color:var(--acc);color:var(--acc)}
+.keys{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 16px 12px}
+.key{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 10px;padding:10px 6px;margin:0 -6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:8px}
+.key:hover,.key:focus-visible{background:var(--raise)}.key:last-of-type{border-bottom:0}
+.key .kv{font:600 22px/1.15 "Space Grotesk",sans-serif;color:var(--hi);font-variant-numeric:tabular-nums}.key .kv small{font-size:14px;color:var(--mute);font-weight:500}
+.key .mini{grid-row:1;grid-column:2;align-self:start;opacity:.55}.key:hover .mini{opacity:1}
+.key .kl{grid-column:1/-1;font-size:13.5px;color:var(--txt);line-height:1.35}.key .ks{grid-column:1/-1;font-size:12px;color:var(--faint)}
+.keys .svc{margin:10px 0 0;font-size:12.5px;border-radius:10px}
+/* ---------- first look: four square tiles ---------- */
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0 26px}
+.tile{position:relative;aspect-ratio:1/1;min-height:300px;display:flex;flex-direction:column;background:linear-gradient(160deg,var(--raise) 0%,var(--panel2) 70%);border:1px solid var(--line);border-radius:18px;padding:14px 16px;overflow:hidden;color:var(--txt);text-align:left;font:inherit;box-shadow:0 1px 0 #ffffff08 inset,0 14px 34px #0006}
+.tile::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--tc,var(--acc))}
+.tile .th{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.tile h2,.tile .h2{margin:0;font:700 12px Inter,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:var(--tc,var(--acc))}
+.tile .tmore{font-size:12px;color:var(--mute);text-decoration:none;white-space:nowrap}.tile .tmore:hover{color:var(--hi)}
+.tile .tb{flex:1;min-height:0;display:flex;flex-direction:column}
+.t-trend{--tc:#fbbf24}.t-rank{--tc:var(--acc)}.t-map{--tc:var(--dc);padding:0;cursor:zoom-in}.t-risk{--tc:var(--harm)}
+.t-trend .ti{display:block;padding:8px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}.t-trend .ti:first-child{border-top:0;padding-top:0}
+.t-trend .ti .st{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:#fbbf24}.t-trend .ti b{display:block;color:var(--hi);font-size:15px;line-height:1.28;margin:2px 0 3px}
+.t-trend .ti p{margin:0;font-size:13px;color:var(--mute);line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.t-trend .ti:hover b{color:#fde68a}
+.t-trend .rise{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:5px}.t-trend .rise .mini{font-size:11.5px;padding:3px 8px}
+.rtabs{display:flex;gap:3px;background:#07101a;border:1px solid var(--line2);border-radius:999px;padding:2px}.rtabs button{font:600 11.5px Inter,sans-serif;padding:3px 10px;border-radius:999px;border:0;background:transparent;color:var(--mute);cursor:pointer}.rtabs button[aria-selected=true]{background:var(--acc);color:#04202a}
+.rk{display:flex;flex-direction:column;gap:3px;flex:1}.rk[hidden]{display:none}
+.rr{display:grid;grid-template-columns:18px minmax(0,1fr) auto;align-items:center;gap:6px;font-size:12.5px;line-height:1;padding:3px 7px;border-radius:7px;background:linear-gradient(90deg,var(--rc,#38d3f226) var(--p),transparent var(--p))}
+.rr .n{color:var(--faint);font-size:11px}.rr .m{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rr .m span{color:var(--faint);font-size:11px}.rr .v{font-weight:700;color:var(--hi);font-variant-numeric:tabular-nums}
+.rr:first-child .v{color:var(--acc)}.rk.open .rr{--rc:#5eead426}.rk.open .rr:first-child .v{color:var(--dc)}
+.rfoot{font-size:11px;color:var(--faint);margin-top:6px;line-height:1.35}
+#mmini{position:absolute;inset:0;display:block}#mmini .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:12px}
+.t-map .th{position:absolute;inset:0 0 auto;z-index:2;padding:14px 16px;background:linear-gradient(180deg,#03070ccc,transparent)}
+.t-map .mcount{position:absolute;inset:auto 0 0;z-index:2;padding:22px 16px 12px;background:linear-gradient(0deg,#03070c,transparent);color:var(--txt)}
+.t-map:hover,.t-map:focus-visible{border-color:var(--dc);outline:none}.t-map:hover .tmore{color:var(--hi)}
+.t-risk .rv{display:grid;grid-template-columns:106px minmax(0,1fr);gap:10px;align-items:baseline;padding:5px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}.t-risk .rv:first-child{border-top:0;padding-top:0}
+.t-risk .rv b{font:700 17px/1.15 Inter,sans-serif;color:var(--hi);letter-spacing:-.3px}.t-risk .rv span{font-size:12px;color:var(--mute);line-height:1.35}.t-risk .rv:hover span{color:var(--txt)}
+.t-risk .rnote{margin-top:auto;font-size:11px;color:var(--faint)}
+@media(max-width:1180px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{aspect-ratio:auto;min-height:320px}}
+@media(max-width:640px){.bento{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding:0 16px 6px;scrollbar-width:none}.bento::-webkit-scrollbar{display:none}.tile{flex:0 0 86%;scroll-snap-align:center;min-height:330px}}
+.agw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.agw .card{margin:0;display:flex;flex-direction:column;gap:6px}.agw h3{margin:0;font-size:15px;color:var(--hi)}
+.agw .rr{--rc:#94a3b833}.agw .ev2{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.45}.agw .ev2:first-of-type{border-top:0}
+.agw .ev2 b{font:700 17px/1.2 Inter,sans-serif;color:#fda4af}.agw .kv{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;padding:4px 0;border-bottom:1px solid var(--line)}.agw .kv b{color:var(--hi)}
+#s-agents{border-top:3px solid var(--ag)}
+@media(max-width:1180px){.agw{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.agw{grid-template-columns:1fr}}
+.mdlg{width:min(1240px,96vw);max-height:94vh;overflow:auto}.mdlg #map{height:min(70vh,720px)}.mdlg .chips{margin-top:10px}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
+.glance{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.glance #scope{max-width:268px;margin:0 auto}
+.dlg{background:#0c1622;color:var(--txt);border:1px solid var(--line2);border-radius:16px;padding:18px;width:min(760px,94vw);box-shadow:0 30px 80px #000c}
+.dlg::backdrop{background:#000a}.dlg-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:16px;color:var(--hi)}
+.dlg img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;margin-bottom:12px}
+.dlg textarea{width:100%;background:#060b12;color:var(--txt);border:1px solid var(--line2);border-radius:10px;padding:10px;font:14px/1.5 Inter,sans-serif;margin:6px 0 12px;resize:vertical}
+@media(max-width:1100px){.hero-grid{grid-template-columns:1fr}.keys{position:static}#keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}.stories{grid-template-columns:repeat(2,minmax(0,1fr))}.mapgrid{grid-template-columns:1fr}}
+@media(max-width:640px){.stories{grid-template-columns:1fr}#keys{grid-template-columns:1fr}.story.lead h3{font-size:20px}.hero .today{font-size:18px}}
+/* usability: skip link, quick answers, field filter, glossary, larger text */
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--acc);color:#04131a;padding:10px 14px;border-radius:0 0 10px 0;font-weight:600}.skip:focus{left:0}
+.subt a{color:var(--mute)}.subt a:hover{color:var(--acc)}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;align-items:start}
+.faq details{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:0}
+.faq summary{cursor:pointer;padding:14px 16px;font-weight:600;color:var(--hi);font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";color:var(--acc);font-size:20px;line-height:1}.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 16px 14px;font-size:14.5px;color:#d3dde8}.faq .ans p{margin:0 0 10px}.faq ul{margin:8px 0;padding-inline-start:18px}.faq li{margin:4px 0}
+.faq select{background:#060b12;color:var(--txt);border:1px solid var(--line2);border-radius:8px;padding:6px 8px;font:14px Inter,sans-serif;margin:4px 0}
+#s-faq{border-top:3px solid var(--acc)}
+.fieldbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:-12px}#fields{display:flex;flex-wrap:wrap;gap:6px}.fieldbar .small{margin-inline-end:4px}
+.fchip[aria-pressed=true]{background:var(--acc);color:#04131a;border-color:var(--acc)}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px 24px;margin:0}.gloss dt{font-weight:600;color:var(--hi)}.gloss dd{margin:2px 0 0;font-size:14px;color:var(--mute)}
+html.big .hero,html.big main>section,html.big main>.grid2,html.big main>.grid3,html.big .fieldbar,html.big footer,html.big .mapw>.eyebrow,html.big .chips{zoom:1.15}html.big .keys{position:static}
+@media(max-width:800px){.faq{grid-template-columns:1fr}}
+/* trending topics */
+.topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.topic{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;border-left:3px solid var(--deg)}
+.topic h3{margin:0;font:600 19px/1.35 Inter,sans-serif;color:var(--hi)}.topic ul{margin:0;padding-inline-start:18px}.topic li{margin:4px 0;font-size:14px;line-height:1.5}
+.topic li.k::marker{color:var(--up)}.topic li.n::marker{color:var(--deg)}.topic li.c::marker{color:var(--mute)}
+.topic .stag{color:#fbbf24}.tk-h{font:700 11.5px Inter,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--faint);margin-top:4px}
+.rise{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.topic p.t{font-size:12.5px;color:var(--faint);margin:0}.topic p.act{margin:4px 0 0}.tk-h .small{text-transform:none;letter-spacing:0;font-weight:500}
+#s-topics{border-top:3px solid var(--deg)}.s-topic::before{background:var(--deg)}.s-topic .stag{color:#fbbf24}
+@media(max-width:900px){.topics{grid-template-columns:1fr}}
+/* language menu */
+.langsel{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);border-radius:10px;padding:0 4px 0 12px;min-height:40px;color:var(--mute);transition:border-color .15s}.langsel:hover,.langsel:focus-within{border-color:var(--acc);color:var(--acc)}.langsel select{background:transparent;color:var(--txt);border:0;font:500 13.5px Inter,sans-serif;cursor:pointer;padding:8px 6px;width:100px;outline:none;text-overflow:ellipsis}.langsel select option,.langsel select optgroup{background:#0c1622;color:#dbe3ec}
+/* ---------- compact top: brand, actions, section links and today's line in three slim rows ---------- */
+header{padding-top:8px;padding-bottom:6px;gap:8px 14px;flex-wrap:wrap}@media(min-width:1150px){header{flex-wrap:nowrap}.brand{min-width:0}.subt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+.brand{gap:8px}.brand>div{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
+h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
+.hdr-r{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.hdr-r .btn{min-height:30px;padding:3px 10px;font-size:12.5px;border-radius:8px}
+.langsel{min-height:30px;padding-inline-start:8px;border-radius:8px;font-size:12.5px}.langsel select{font-size:12.5px}
+.snav{padding-top:1px;padding-bottom:1px}.snav a{font-size:12.5px;padding:5px 9px}
+.hero{padding-top:12px;padding-bottom:14px}
+.todayrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
+.hero .today{font-size:16px;line-height:1.4;margin:0;max-width:none;text-wrap:pretty}.hero .asof{font-size:12px;margin:0}
+.bento{margin:12px 0 22px}
+@media(max-width:800px){.hdr-r{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}.hdr-r::-webkit-scrollbar{display:none}.hdr-r>*{flex:none}.hdr-r .btn,.langsel{min-height:34px}.subt{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand>div{flex-wrap:nowrap;flex-direction:column;gap:0}.hero .today{font-size:15px}.hero .asof{font-size:11.5px}.tile{min-height:300px}}
+.byth{border:1px solid #1f3a46;background:#0b1822;border-radius:12px;padding:12px 16px;color:var(--txt)}
+</style>
+</head>
+<body>
+<a class="skip" href="#overview">Skip to Today in AI</a>
+<noscript><div class="pv">This page needs JavaScript to show live data. The raw data is at <a href="data/latest.json">data/latest.json</a> and the other files in <a href="data/downloads.json">data/</a>.</div></noscript>
+<div class="tk" role="region" aria-label="Latest AI news" id="tkbar"><b><span data-i18n="alerts">Latest</span></b><div class="tkv" tabindex="0"><div class="tkt" id="tkt"></div></div><button type="button" id="tkp" class="lnk" aria-label="Pause alerts">❚❚</button></div>
+<div class="pv" id="stale" hidden></div><div class="pv" id="incident" hidden style="background:#3b0a0c;color:#fecaca"></div>
+<header>
+  <div class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#2fd0f0" stroke-width="2"/><circle cx="16" cy="16" r="7" fill="none" stroke="#2fd0f0" stroke-width="1.5"/><path d="M16 16 L27 9" stroke="#2fd0f0" stroke-width="2"/></svg>
+    <div><h1><b translate="no">AI Radar</b> · <span data-i18n="title">The state of AI, live</span></h1><div class="subt" data-i18n="subtitle">A daily view of AI worldwide, every item sourced · By <a href="about.html">TechniHub</a></div></div></div>
+  <div class="hdr-r">
+    <button class="btn pri" type="button" id="sharecard">Share card</button>
+    <button class="btn" type="button" id="copy" data-i18n="copy">Copy summary</button>
+    <button class="btn" type="button" id="bigtext" aria-pressed="false" title="Larger text">A+</button>
+    <a class="btn" id="shli" href="#" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" id="shx" href="#" target="_blank" rel="noopener">X</a>
+    <label class="langsel" title="Other languages are machine-translated by Google; the English page is the reference"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 3 2.8 16 0 19M12 2.5c-2.8 3-2.8 16 0 19"/></svg><select id="langsel" aria-label="Language"><option value="en" selected>English</option><optgroup label="Machine translation by Google (whole page)"><option value="ar" lang="ar">العربية · Arabic</option><option value="zh-CN" lang="zh-CN">中文 · Chinese</option><option value="hi" lang="hi">हिन्दी · Hindi</option><option value="es" lang="es">Español · Spanish</option><option value="fr" lang="fr">Français · French</option><option value="pt" lang="pt">Português · Portuguese</option><option value="ru" lang="ru">Русский · Russian</option><option value="ur" lang="ur">اردو · Urdu</option><option value="bn" lang="bn">বাংলা · Bengali</option><option value="id" lang="id">Bahasa Indonesia</option><option value="de" lang="de">Deutsch · German</option><option value="ja" lang="ja">日本語 · Japanese</option><option value="ko" lang="ko">한국어 · Korean</option><option value="tr" lang="tr">Türkçe · Turkish</option><option value="fa" lang="fa">فارسی · Persian</option><option value="it" lang="it">Italiano · Italian</option><option value="tl" lang="tl">Filipino</option><option value="ml" lang="ml">മലയാളം · Malayalam</option><option value="ta" lang="ta">தமிழ் · Tamil</option><option value="sw" lang="sw">Kiswahili · Swahili</option><option value="vi" lang="vi">Tiếng Việt · Vietnamese</option><option value="th" lang="th">ไทย · Thai</option><option value="pl" lang="pl">Polski · Polish</option><option value="nl" lang="nl">Nederlands · Dutch</option><option value="uk" lang="uk">Українська · Ukrainian</option></optgroup><option value="more">All other languages…</option></select></label>
+  </div>
+</header>
+<nav class="snav" aria-label="Sections"><a href="#overview">Today</a><a href="#s-rank">Top models</a><a href="#s-topics">Trending topics</a><a href="#s-faq">Quick answers</a><a href="#s-harm">Harms and breakthroughs</a><a href="#s-cd">Countdowns</a><a href="#s-map">Map</a><a href="#s-agents">AI agents</a><a href="#s-long">Long-term risk</a><a href="#s-changes">What changed</a><a href="#s-models">Models and agents</a><a href="#s-rules">AI rules</a><a href="#s-dc">Data centres</a><a href="#s-health">AI services and trends</a><a href="#s-data">Use our data</a><a href="#s-glossary">Words explained</a><a href="#s-method">Method</a><a href="about.html">About</a></nav>
+
+<div class="hero" id="overview">
+  <div class="todayrow"><p class="today" id="today"></p><div class="asof" id="asof"></div></div>
+  <div class="bento" id="bento" aria-label="First look">
+    <article class="tile t-trend" aria-labelledby="bt-trend"><div class="th"><h2 id="bt-trend">Trending now</h2><a class="tmore" href="#s-topics">All topics →</a></div><div class="tb" id="b-trend"></div></article>
+    <article class="tile t-rank" id="s-rank" aria-labelledby="bt-rank"><div class="th"><h2 id="bt-rank">Top AI models</h2><div class="rtabs" role="tablist" aria-label="Model ranking"><button type="button" role="tab" id="rt-all" aria-selected="true" aria-controls="rp-all">All</button><button type="button" role="tab" id="rt-open" aria-selected="false" aria-controls="rp-open">Open</button></div></div><div class="tb" id="rank"></div></article>
+    <button type="button" class="tile t-map" id="mthumb" aria-label="Open the live world map in a larger view"><span class="th"><span class="h2">Live world map</span><span class="tmore">Open ⤢</span></span><span id="mmini" aria-hidden="true"><span class="ph">Loading map…</span></span><span class="mcount small" id="mtc"></span></button>
+    <article class="tile t-risk" aria-labelledby="bt-risk"><div class="th"><h2 id="bt-risk">Future risks</h2><a class="tmore" href="#s-long">Details →</a></div><div class="tb" id="b-risk"></div></article>
+  </div>
+  <div class="hero-grid">
+    <div><h2 class="eyebrow"><span>Today in AI</span><span class="small">most important first · every item sourced · ready to post</span></h2><div class="stories" id="stories"></div></div>
+    <aside class="keys" aria-label="Key numbers"><h2 class="eyebrow"><span>Key numbers</span><span class="small">click to copy with source</span></h2><div id="keys"></div><div class="svc" id="svc"></div></aside>
+  </div>
+</div>
+
+<dialog id="cardDlg" class="dlg" aria-label="Today's share card"><div class="dlg-h"><b>Today's share card</b><button type="button" id="dlgx" class="mini" aria-label="Close">Close</button></div>
+  <img id="cardImg" alt="Today's AI Radar share card"><label class="small" for="cardPost">Post text (edit before posting)</label><textarea id="cardPost" rows="4"></textarea>
+  <div class="acts"><button class="btn pri" type="button" id="cardCopy">Copy post text</button><a class="btn" id="cardDl" download="ai-radar-today.png">Download image</a><a class="btn" id="cardX" target="_blank" rel="noopener">Post on X</a><a class="btn" id="cardLi" target="_blank" rel="noopener">LinkedIn</a></div>
+  <p class="small">If the download button is blocked, long-press or right-click the image to save it.</p></dialog>
+<dialog id="mapDlg" class="dlg mdlg" aria-label="Live world map"><div class="dlg-h"><b>On the map</b> <span class="small">AI services, harms, breakthroughs, data centres and rules · choose layers under the map</span><button type="button" id="mapx" class="mini" aria-label="Close map">Close</button></div><div id="mapDlgBody"></div></dialog>
+<main>
+  <section id="s-topics"><h2><span>Trending topics</span> <span class="small">what people are talking about, with what is known and what is not</span></h2><div class="topics" id="topics"></div><div id="rising"></div></section>
+
+  <section id="s-faq"><h2><span>Quick answers</span> <span class="small">the questions people ask most</span></h2><div class="faq" id="faq"></div></section>
+
+  <div class="fieldbar" role="group" aria-label="Show harms and breakthroughs for one field"><span class="small">Show for:</span><span id="fields"></span></div>
+  <div class="grid2">
+    <section id="s-harm"><h2><span data-i18n="h-harm">Harm reported</span> <span class="small">newest incidents</span></h2><div class="sub">From public incident reports. A report does not establish that AI caused the harm.</div><div class="body"></div><div class="more"></div></section>
+    <section id="s-good"><h2><span data-i18n="h-good">Breakthroughs</span> <span class="small">last 30 days</span></h2><div class="sub">Labelled by evidence: a company announcement is a claim until others confirm it. Chosen by our AI editor (Claude) against primary or independent sources; see method.</div><div class="body"></div><div class="more"></div></section>
+  </div>
+
+  <section id="s-cd"><h2><span data-i18n="h-cd">Countdowns and milestones</span> <span class="small">countdowns only for dates already set</span></h2>
+    <div class="sub">Fixed dates count down. Things nobody can date show where they stand.</div>
+    <div class="cds" id="cds"></div></section>
+
+  <div class="mapw" id="s-map"><h2 class="eyebrow"><span>On the map</span><span class="small">AI services, harms, breakthroughs, data centres and rules · choose layers under the map</span></h2><div class="mapgrid">
+      <div id="map"><div class="zm"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zreset" aria-label="Reset view" style="font-size:12px">↺</button></div>
+        <div class="nb" id="nb" role="dialog" aria-label="Items near this spot"></div>
+        <div class="mnote" data-i18n="mapnote">Tap or click anywhere to list what is near; use + and − to zoom. Positions approximate; boundaries not authoritative.</div></div>
+      <figure class="glance"><div class="eyebrow"><span>This month at a glance</span></div><svg id="scope" viewBox="0 0 320 320" role="img" aria-label="Radar scope: this month's sourced items by topic and age"></svg>
+    <figcaption class="small" style="text-align:center" data-i18n="scopecap">Each dot is one sourced item · centre = today, edge = 30 days ago · tap a dot</figcaption></figure></div>
+      <div class="chips" id="chips" role="group" aria-label="Map layers"></div>
+    </div>
+
+  <section id="s-agents"><h2><span>AI agents on the web</span> <span class="small">who browses, where, and who ignores the rules</span></h2>
+    <div class="sub">AI agents are programs that visit websites and act for a person: searching, comparing, filling forms. Figures come from security companies that watch their own customers' websites, so they are samples, not the whole internet.</div>
+    <div class="agw" id="agw"></div></section>
+
+  <section id="s-long"><h2><span data-i18n="h-long">How experts see long-term risk</span> <span class="small">opinions and forecasts, not measurements</span></h2>
+    <p class="calm">Some leading researchers think advanced AI could become hard to control; others think this is unlikely or far off. Forecasts differ widely and none is a measurement. What is being done: independent safety testing of new models, company safety frameworks, and new laws such as the EU AI Act.</p>
+    <div class="cds" id="long"></div></section>
+
+  <section id="s-risk"><h2><span data-i18n="h-risk">Risk signals</span> <span class="small">slow-moving trends, measured by independent bodies</span></h2>
+    <div class="sub">Trends that matter for safety, even on days when every service is working.</div><div class="grid2" id="risk"></div></section>
+
+  <div class="grid3">
+    <section id="s-changes"><h2><span data-i18n="h-changes">Since yesterday</span> <span class="small">UTC</span></h2><div class="sub">One line per real change, newest first. Corrections are logged here too.</div><div class="body"></div><div class="more"></div></section>
+    <section id="s-models"><h2 data-i18n="h-models">Models: who leads, who retires, agent tools</h2><div class="sub">The full top 10 lists with notes, which models are being switched off, what is trending on Hugging Face, and rough tracking of where AI agents act and where their tools run.</div><div class="body"></div><div class="more"></div></section>
+    <section id="s-rules"><h2><span data-i18n="h-rules">AI rules worldwide</span></h2><div class="sub">Laws, executive actions, official guidance and bills in the EU, US, China, Korea, Japan, India, the UK, Brazil and the Gulf, each linked to its source. Summary only, not legal advice.</div><div class="body"></div><div class="more"></div></section>
+  </div>
+
+  <section id="s-dc"><h2><span data-i18n="h-dc">AI data centres</span> <span class="small">power in megawatts (MW)</span></h2>
+    <div class="sub">Running: Epoch AI's independent estimate of current power (CC BY 4.0). Being built: planned capacity as stated by each source. One scale for both lists. Plans can change or be cancelled.</div>
+    <div class="stats" id="dcstats"></div>
+    <div class="dcg"><div><h3 class="dch">Largest running</h3><div id="dc-ops"></div><div class="more" id="dc-ops-more"></div></div>
+    <div><h3 class="dch">Biggest being built or announced</h3><div id="dc-proj"></div><div class="more" id="dc-proj-more"></div></div></div></section>
+
+  <div class="grid2">
+    <section id="s-health"><h2><span data-i18n="h-health">AI services right now</span> <span class="small" data-i18n="h-health-s">checked every 15 min</span></h2>
+      <div class="sub">A test request to each company's API from our US-East cloud probe (not the consumer chat apps). Pins on the map show company headquarters, not where the service runs.</div><div class="body"></div><div class="more"></div></section>
+    <section id="s-trends"><h2><span data-i18n="h-trends">Trends</span> <span class="small">one point per day, from our own data</span></h2>
+    <div class="sub">How the headline numbers move over time. Each line starts on the day the radar went live and grows by one point a day.</div><div class="trg" id="trends"></div></section>
+  </div>
+
+  <section id="s-data"><h2><span data-i18n="h-data">Use our data</span> <span class="small">free downloads · embed box · monthly report</span></h2>
+    <div class="sub">For journalists, researchers and other sites. Please credit "AI Radar by TechniHub" and keep the original sources.</div><div class="grid3" id="datause"></div></section>
+
+  <section id="s-glossary"><h2><span>Words explained</span> <span class="small">plain-language meanings of terms used on this page</span></h2><dl class="gloss" id="gloss"></dl></section>
+
+  <section id="s-method"><h2 data-i18n="h-method">Method and corrections</h2><div class="sub">How we measure, how we label, and how to correct us.</div><div class="body"></div><div class="more"></div></section>
+</main>
+<footer>
+  <div class="byth"><b>Made by <a href="https://technihub.net">TechniHub</a></b>: we design control rooms for mission-critical operations and, as this radar shows, for the AI they depend on. <a href="https://technihub.net">Talk to us about AI monitoring for your operation →</a></div>
+  <div><b>Cite as:</b> AI Radar by TechniHub, <span id="citedate"></span>, radar.technihub.net · Data credits: Epoch AI, AI Incident Database, Cloudflare Radar, DB-IP, IEA, METR and the sources linked on each item.</div>
+  <div><b>Languages:</b> the page is written in English. Other languages in the menu at the top are machine-translated by Google and may contain errors; the English page is the reference.</div>
+  <div><b>Corrections and right of reply:</b> <a href="mailto:lg@technihub.net">lg@technihub.net</a>. We fix mistakes and log every correction with its date.</div>
+  <div><a href="about.html">About AI Radar, who runs it and how to correct us</a></div>
+  <div>Built by TechniHub, which designs control rooms and live data displays. <a href="https://technihub.net">See our work →</a></div>
+</footer>
+<!-- Map library: served from our own site (copied in at deploy), public CDN only as a fallback -->
+<!-- map library: loaded on demand when the map scrolls into view (our own copy first, public CDN as fallback) -->
+<script>
+(async () => {
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const now = new Date(), todayStr = now.toISOString().slice(0, 10);   // UTC date, matching the data stamps
+const daysTo = iso => Math.round((Date.parse(iso + 'T00:00:00Z') - Date.parse(todayStr + 'T00:00:00Z')) / 864e5);
+const within30 = iso => daysTo(iso) <= 0 && daysTo(iso) >= -30;
+const fmt = n => n.toLocaleString('en-US');
+const hd = iso => { if (!iso || !/^\d{4}-\d\d-\d\d/.test(iso)) return iso || ''; try { return new Date(String(iso).slice(0, 10) + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); } catch (e) { return iso; } };
+const S = '';
+const C = {up:'#2ecc71', degraded:'#f5b041', down:'#ff4d4f', unknown:'#6b7785'};
+const PILL = {up:['p-up','✓ Responding'], degraded:['p-deg','! Under watch'], down:['p-down','✕ Not responding'], unknown:['p-unk','? No data']};
+
+// ---------- data: every file is optional; a missing file leaves its section saying "not yet available"
+const getJSON = async f => { try { const r = await fetch('data/' + f, {cache: 'no-store'}); return r.ok ? await r.json() : null; } catch { return null; } };
+const [LT, HJ, BJ, GY, RG, DCJ, AGJ, ATJ, AHJ, CHJ, TKJ, EDJ, INC, OLJ, TRJ, DLJ, RPJ, TND] = await Promise.all(['latest.json', 'harm.json', 'breakthroughs.json', 'graveyard.json', 'regulation.json',
+  'datacenters.json', 'agents.json', 'agent_traffic.json', 'agent_hosting.json', 'changes.json', 'ticker.json', 'editorial.json', 'incident.json', 'outlook.json',
+  'trends.json', 'downloads.json', 'reports.json', 'trending.json'].map(getJSON));
+const ED = EDJ || {countdowns: [], risk: [], long_term: [], harm_advice: {}, helpline: ''};
+const KNOWN = {openai: 'OpenAI (ChatGPT)', anthropic: 'Anthropic (Claude)', google: 'Google Gemini', mistral: 'Mistral AI (Le Chat)', deepseek: 'DeepSeek'};
+const providers = (LT && LT.providers || []).map(p => ({name: KNOWN[p.id] || p.name, city: p.city, ll: [p.lng, p.lat], st: p.status, ms: p.api && p.api.latency_ms,
+  note: (p.basis ? 'Based on: ' + p.basis : 'No data yet') + (p.status_page && p.status_page.description ? ' · provider status page: ' + p.status_page.description : '')}));
+const probes = [['Cloud probe, US East (live)', [-77.5, 39.0], true], ['Cloud probe, Europe (planned)', [8.68, 50.11], false], ['Cloud probe, Asia (planned)', [103.82, 1.35], false]];
+const AIID = id => 'https://incidentdatabase.ai/cite/' + id;
+const allHarm = (HJ && HJ.items || []).map(h => { const adv = ED.harm_advice[h.category] || ED.harm_advice.Other || ['', ''];
+  return {id: 'h' + h.id, d: h.date, t: h.headline, cat: h.category, death: h.death_reported, sensitive: !!h.sensitive, label: h.label,
+    place: h.where ? [h.where.name, h.where.ll] : null, src: h.url || AIID(h.id), why: adv[0], act: adv[1]}; });
+const harm = allHarm.filter(h => !h.sensitive), sensitiveHarm = allHarm.filter(h => h.sensitive);
+const good = (BJ && BJ.curated || []).map((g, i) => ({id: 'b' + (i + 1), d: g.date, area: g.area, t: g.title, basis: g.basis, via: g.via || '', src: g.src,
+  place: g.ll ? [g.place, g.ll] : null, why: g.why || '', also: g.also || '', src2: g.src2 || '', editor: g.editor || ''}));
+const changes = (CHJ && CHJ.events || []).slice(-15).reverse().map(e => [String(e.t).slice(11, 16), e.level, e.text, false, e.link]);
+const SRC = (GY && GY.sources) || {};
+const retire = (GY && GY.models || []).filter(m => m.retires).map(m => [m.provider, m.model, m.retires, m.replacement]).sort((a, b) => a[2].localeCompare(b[2]));
+const CTRY = place => (String(place || '').split(',').pop() || '').trim();
+const RMAP = {binding: 'law', guidance: 'guide', draft: 'draft', executive: 'exec'};
+const jur = (RG && RG.jurisdictions || []).slice();
+const rulesBy = jur.map(j => j.items.map(i => [j.name, i.title, i.date && i.date.length === 10 ? i.date : '', RMAP[i.status] || 'guide', i.src]));
+const rules = rulesBy.map(r => r[0]).filter(Boolean).concat(...rulesBy.map(r => r.slice(1)));   // front: one headline rule per country, then the rest
+const regions = jur.map(j => [j.name, [j.lng, j.lat]]);
+const RL = {law:['law','#a78bfa'], sector:['sector rule','#c4b5fd'], guide:['official guidance','#7dd3fc'], exec:['executive action','#c4b5fd'], draft:['bill or proposal, not law','#94a3b8']};
+const DC = {ops: (DCJ && DCJ.operating || []).filter(d => d.ll).map(d => [d.name, d.owner, d.country, d.power_mw, d.ll]),
+  proj: (DCJ && DCJ.projects || []).map(p => [p.name, p.place, p.planned_mw, p.detail, p.basis, p.src, p.ll, CTRY(p.place)])};
+const AG = {hot: (ATJ && ATJ.hotspots || []).filter(h => h.ll).map(h => [h.name || h.cc, h.ll, h.share, false]),
+  traces: (ATJ && ATJ.traces || []).map(t => [t.from_cc, t.from, t.operator, t.to, t.weight]),
+  host: (AHJ && AHJ.by_country || []).filter(h => h.ll).map(h => [h.cc, h.ll, h.share]),
+  edge: AHJ && AHJ.resolved ? Math.round(AHJ.edge_networks / AHJ.resolved * 100) : 0};
+const mcpCount = AGJ && AGJ.totals ? AGJ.totals.servers : null;
+const notYet = '<p class="small">Not yet available: the first live run fills this in.</p>';
+
+// ---------- headline and tiles
+const nextRet = retire.filter(r => daysTo(r[2]) > 0)[0] || ['', 'none scheduled', todayStr, ''];
+const good30 = good.filter(g => within30(g.d)), harm30 = harm.filter(h => within30(h.d));
+const harmSince = HJ && HJ.coverage_from && !HJ.full_window && daysTo(HJ.coverage_from) > -30 ? HJ.coverage_from : null;
+const dShort = iso => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
+const harmWin = harmSince ? 'since ' + dShort(harmSince) : 'in the last 30 days';
+const deaths = harm30.filter(h => h.death).length, med30 = good30.filter(g => g.area === 'Medicine').length;
+const resp = providers.filter(p => p.st === 'up' || p.st === 'degraded').length, watch = providers.filter(p => p.st === 'degraded');
+function asofText(l) {
+  if (!LT || !LT.generated_at) return l === 'ar' ? 'لا توجد بيانات بعد' : 'No live data yet';
+  const t = new Date(LT.generated_at), hm = d => d.toISOString().slice(11, 16);
+  let loc = ''; try { loc = t.toLocaleTimeString([], {hour: '2-digit', minute: '2-digit', timeZoneName: 'short'}); } catch (e) {}
+  return l === 'ar' ? `البيانات حتى ${t.toISOString().slice(0, 10)}، ${hm(t)} بالتوقيت العالمي` : `Data as of ${hd(t.toISOString().slice(0, 10))}, ${hm(t)} UTC` + (loc ? ` (${loc} your time)` : '');
+}
+const dLabel = new Date(todayStr + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
+const EN = {
+  today: `Today, ${dLabel}: ${harm30.length} AI harm incidents reported ${harmSince ? 'since ' + dShort(harmSince) : 'in 30 days'} · ${good30.length} breakthroughs · ${resp} of ${providers.length} major AI services responding.`,
+  asof: asofText('en')};
+const dLabelAr = new Date(todayStr + 'T12:00:00Z').toLocaleDateString('ar-AE', {day: 'numeric', month: 'long', timeZone: 'UTC'});
+const AR = {
+  today: `اليوم، ${dLabelAr}: ${harm30.length} حوادث أضرار مرتبطة بالذكاء الاصطناعي في 30 يومًا · ${good30.length} إنجازات · ${resp} من ${providers.length} خدمات ذكاء اصطناعي رئيسية تستجيب.`,
+  asof: asofText('ar')};
+const LEAD = ED.leader && ED.leader.top && ED.leader.top.length ? ED.leader : null;
+const leadAge = LEAD ? -daysTo(LEAD.checked) : 0, leadStale = leadAge > 10 ? ` (checked ${leadAge} days ago; may be out of date)` : '';
+const KPAR = [['حوادث أضرار · 30 يومًا','بلاغات عامة؛ البلاغ لا يثبت أن الذكاء الاصطناعي هو السبب'],['إنجازات · 30 يومًا','منها في الطب؛ مصنفة حسب قوة الدليل'],['خدمات رئيسية تستجيب', watch.length ? `${watch.length} تحت المراقبة، غير مؤكد` : 'تُفحص كل 15 دقيقة'], LEAD ? ['أعلى نموذج في اختبار مستقل', `${LEAD.top[0][1]} · ${LEAD.top[0][2]} نقطة في مؤشر Artificial Analysis`] : ['أقرب إيقاف لنموذج','من واجهة المطورين']];
+const kp = () => [
+  ['harmk', 'AI harm incidents · 30 days', harm30.length, '', ['', ''], deaths ? `${deaths} mention a death; AI's role not established` : 'none mentions a death · AI Incident Database', false],
+  ['goodk', 'AI breakthroughs · 30 days', good30.length, '', ['', ''], `${med30} in medicine; labelled by evidence`, false],
+  ['', 'Major AI services responding', resp, ` / ${providers.length}`, ['', ''], watch.length ? `${watch.length} under watch, not confirmed` : 'checked every 15 minutes', false],
+  LEAD ? ['leadk', 'Top-scoring AI model, independent test', LEAD.top[0][0], '', ['', ''], `${LEAD.top[0][1]} · ${LEAD.top[0][2]} on the ${LEAD.index}; next: ${LEAD.top.slice(1, 3).map(t => t[0] + ' ' + t[2]).join(', ')} (checked ${hd(LEAD.checked)})`, false]
+    : ['', 'Next model retirement', daysTo(nextRet[2]), ' days', ['', ''], `${nextRet[0]} retires ${nextRet[1]} from its developer API (${nextRet[2]})`, false]];
+function renderTop(lng) { lang = lng;
+  const L = lang === 'ar' ? AR : EN;
+  document.getElementById('today').textContent = L.today;
+  document.getElementById('asof').textContent = L.asof;
+  const down = providers.filter(p => p.st === 'down').length, word = !providers.length || providers.every(p => p.st === 'unknown') ? ['No reading yet', 'لا قراءة بعد'] : down ? ['Disrupted', 'اضطراب'] : watch.length ? ['Mostly clear', 'تعمل في الغالب'] : ['Clear', 'تعمل بشكل طبيعي'];
+  document.getElementById('svc').innerHTML = lang === 'ar' ? `<span>حالة الخدمات:</span> <b>${word[1]}</b> · <bdi>${watch.length}</bdi> تحت المراقبة <span class="small">تغطي توفر الخدمات فقط، لا المخاطر</span>`
+    : `<span>Services status:</span> <b>${word[0]}</b> · ${watch.length} under watch <span class="small">covers service availability only, not risk</span>`;
+  // key numbers and stories are drawn below (Today in AI)
+}
+let lang = 'en';
+renderTop('en');
+if (LT && LT.generated_at) { const age = Math.round((Date.now() - Date.parse(LT.generated_at)) / 6e4);
+  if (age > (LT.stale_after_min || 45)) { const st = document.getElementById('stale'); st.hidden = false; st.textContent = `Data is ${age} minutes old. Our probe has not reported recently, so service statuses may be out of date.`; } }
+if (INC && INC.active && INC.confirmed_by) { const el = document.getElementById('incident'); el.hidden = false;
+  el.innerHTML = `<b>INCIDENT MODE: ${esc(INC.title)}</b> · confirmed by ${esc(INC.confirmed_by)}` + (INC.updates || []).map(u => ` · ${esc(u.time)} ${esc(u.text)}${u.src ? ` <a href="${esc(u.src)}">source</a>` : ''}`).join(''); }
+document.getElementById('citedate').textContent = todayStr;
+
+// latest strip: always the most important recent news; items scoring 70+ are alerts (red); never suicide-related reports
+const KIND = {incident: 'INCIDENT', health: 'SERVICES', infra: 'CLOUD', security: 'SECURITY', harm: 'HARM REPORTED', breakthrough: 'BREAKTHROUGH', graveyard: 'MODELS', rules: 'AI RULES', countdown: 'COUNTDOWN', models: 'TOP MODEL', topic: 'TRENDING'};
+let tick = (TKJ && TKJ.items || []).map(t => ({hot: t.score >= 70, k: KIND[t.kind] || String(t.kind).toUpperCase(), text: t.text, link: t.link}));
+if (!tick.length) tick = []   // fallback when the strip file is missing: build it from the page's own data
+  .concat(harm.filter(h => daysTo(h.d) >= -7).map(h => ({hot: h.death, k: 'HARM', text: h.t + ' (' + String(h.label || '').replace('Reported - ', '') + ')', link: h.src})))
+  .concat(good.filter(g => daysTo(g.d) >= -14).map(g => ({hot: false, k: 'BREAKTHROUGH', text: g.t + ' (' + g.basis + ')', link: g.src})))
+  .concat(rules.filter(r => r[2] && daysTo(r[2]) > 0 && daysTo(r[2]) <= 30).map(r => ({hot: false, k: 'AI RULES', text: r[0] + ': ' + r[1] + ' on ' + r[2], link: r[4]})));
+const tkbar = document.getElementById('tkbar'), anyHot = tick.some(t => t.hot);
+tkbar.classList.toggle('alert', anyHot);
+tkbar.querySelector('[data-i18n=alerts]').textContent = anyHot ? (lang === 'ar' ? 'تنبيه' : 'Alert') : (lang === 'ar' ? 'آخر الأخبار' : 'Latest');
+if (tick.length) {
+  const one = t => `<span class="${t.hot ? 'hot' : ''}"><i>${t.hot ? '⚠ ' : ''}${esc(t.k)}</i>${t.link ? `<a href="${esc(t.link)}" tabindex="-1">${esc(t.text)}</a>` : esc(t.text)}</span>`;
+  const run = tick.map(one).join('');
+  document.getElementById('tkt').innerHTML = run + run.replace(/<span class="/g, '<span aria-hidden="true" class="');
+  document.getElementById('tkt').style.animationDuration = Math.max(40, tick.length * 9) + 's';
+} else document.getElementById('tkt').textContent = 'Latest news appears here once the first data run is complete.';
+
+document.getElementById('tkp').onclick = e => { const t = document.getElementById('tkt'), paused = t.style.animationPlayState === 'paused';
+  t.style.animationPlayState = paused ? 'running' : 'paused'; e.currentTarget.textContent = paused ? '❚❚' : '▶'; e.currentTarget.setAttribute('aria-label', paused ? 'Pause alerts' : 'Play alerts'); };
+// share
+const summary = () => `AI Radar by TechniHub, ${todayStr}\n${EN.today}${nextRet[0] ? `\nNext model retirement: ${nextRet[0]} ${nextRet[1]} in ${daysTo(nextRet[2])} days.` : ''}\nradar.technihub.net`;
+const pageUrl = 'https://radar.technihub.net/';
+document.getElementById('shli').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(pageUrl);
+document.getElementById('shx').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(EN.today + ' ' + pageUrl);
+const flash = (b, txt) => { const o = b.textContent; b.textContent = txt; setTimeout(() => { b.textContent = o; }, 1800); };
+document.getElementById('copy').onclick = async e => { const b = e.currentTarget; try { await navigator.clipboard.writeText(summary()); flash(b, 'Copied'); } catch { flash(b, 'Copy not allowed here'); } };
+document.body.addEventListener('click', async e => {
+  const b = e.target.closest('.lnk'); if (!b) return;
+  const url = location.href.split('#')[0] + '#' + b.dataset.id;
+  try { await navigator.clipboard.writeText(url); flash(b, '✓'); } catch { flash(b, '#' + b.dataset.id); }
+});
+
+// ---------- cards
+const FIELDS = [['all', 'All fields'], ['health', 'Health'], ['security', 'Security and privacy'], ['law', 'Law, courts and rights'], ['scams', 'Deepfakes, scams and false information'], ['jobs', 'Jobs and economy'], ['vehicles', 'Vehicles and robots'], ['research', 'AI models and research']];
+const CAT2F = {'Deepfakes, scams and fraud': 'scams', 'Misinformation and errors': 'scams', 'Autonomous vehicles and robots': 'vehicles', 'Mental health and chatbots': 'health', 'Privacy and surveillance': 'security',
+  'Security and outages': 'security', 'Bias and discrimination': 'law', 'Courts and legal': 'law', 'Jobs, copyright and economy': 'jobs', Medicine: 'health', Security: 'security', Models: 'research', Science: 'research', Energy: 'research'};
+const fieldOf = (cat, text) => { const f = new Set([CAT2F[cat] || '']); if (/hospital|health|patient|medic|drug|FDA|clinic|doctor/i.test(text || '')) f.add('health'); if (/court|lawsuit|sues|lawyer|police|judge/i.test(text || '')) f.add('law'); return [...f].filter(Boolean).join(' '); };
+function fill(box, moreBox, rows, limit, head = '', foot = '') {
+  box.innerHTML = head + rows.map((r, i) => i < limit ? r : r.replace(/^<div class="/, '<div class="hidden x ')).join('') + foot;
+  moreBox.innerHTML = '';
+  if (rows.length > limit) {
+    moreBox.innerHTML = `<button class="btn" type="button" aria-expanded="false">Show all (${rows.length})</button>`;
+    const b = moreBox.firstChild;
+    b.onclick = () => { const open = b.getAttribute('aria-expanded') === 'true';
+      box.querySelectorAll('.x').forEach(el => el.classList.toggle('hidden', open));
+      b.setAttribute('aria-expanded', !open); b.textContent = open ? `Show all (${rows.length})` : 'Show fewer'; };
+  }
+}
+const sec = id => [document.querySelector(`#${id} .body`), document.querySelector(`#${id} .more`)];
+const link = id => `<button class="lnk" type="button" data-id="${id}" aria-label="Copy link to this item" title="Copy link">#</button>`;
+fill(...sec('s-health'), providers.map(p => `<div class="card"><div class="row"><div><b>${esc(p.name)}</b> <span class="pill ${PILL[p.st][0]}">${PILL[p.st][1]}</span></div><span class="small num">${p.ms != null ? fmt(p.ms) + ' ms' : '—'}</span></div>
+  <div class="small">${esc(p.note)}</div><div class="lat"><i style="width:${Math.min(100, (p.ms || 0) / 30)}%"></i><span class="tk1"></span><span class="tk2"></span></div></div>`), 5,
+  '<div class="latl"><span>Answer time of our test request:</span><span>0 · 1 s · 2 s · 3 s</span></div>',
+  `<p class="small">${providers.length ? '' : 'Not yet available: the first live run fills this in. '}"Not responding" only after two failed test requests in a row, or the provider's own statement. Answer time depends on the request, so it is not a health score.</p>`);
+fill(...sec('s-harm'), harm.map(h => `<div class="ev" id="${h.id}" data-f="${fieldOf(h.cat, h.t)}"><a href="${esc(h.src)}">${esc(h.t)}</a> ${link(h.id)}<br><span class="lbl${h.death ? ' death' : ''}">${esc(String(h.label || '').replace(' - ', ' · '))}</span>
+  <div class="why">${esc(h.why)}</div><div class="act">${esc(h.act)}</div><div class="t">${esc(h.cat)} · ${esc(hd(h.d))} · ${h.place ? 'Place: ' + esc(h.place[0]) + ' (approximate)' : 'Place not stated, not on map'}</div></div>`), 3,
+  (HJ ? `<div class="row"><div class="big">${harm30.length}</div><span class="lbl${deaths ? ' death' : ''}">${deaths ? deaths + ' mention a death' : 'none mentions a death'}</span></div>` : notYet) + '<p class="note">Incidents with reports added to the AI Incident Database ' + harmWin + (harmSince ? ' (its public feed holds only the latest reports; our own 30-day history is building)' : '') + '. Reported incidents only: most harms are never reported, so real numbers are higher.</p>',
+  (sensitiveHarm.length ? `<details class="card"><summary>${sensitiveHarm.length} report(s) involving suicide or self-harm (listed without details)</summary>${sensitiveHarm.map(h => `<div class="ev"><a href="${esc(h.src)}">AI Incident Database entry ${esc(h.id.slice(1))}</a> · ${esc(hd(h.d))} · ${esc(String(h.label).replace(' - ', ' · '))}</div>`).join('')}</details>` : '') +
+  `<div class="help">Reports involving suicide or self-harm are listed separately, never in alerts or on the map, and without method details. If you are struggling, you are not alone: talk to someone you trust, or find a free, confidential helpline in your country at <a href="https://findahelpline.com">findahelpline.com</a>. If you are in danger now, call your local emergency number. AI chatbots are not a substitute for a counsellor.</div>
+  <p class="small">Source: <a href="https://incidentdatabase.ai/">AI Incident Database</a> (public reports). Labels and "what you can do" lines are ours. "Confirmed" appears only with an official finding (court, regulator, investigator).</p>` + (ED.oecd ? `<p class="small">${esc(ED.oecd.text)} <a href="${esc(ED.oecd.src)}">OECD monitor</a></p>` : ''));
+fill(...sec('s-good'), good.map(g => `<div class="ev" id="${g.id}" data-f="${fieldOf(g.area, g.t)}"><a href="${esc(g.src)}">${esc(g.t)}</a> ${link(g.id)}<br><span class="lbl">${esc(g.basis)}</span>${g.via ? ' <span class="lbl">' + esc(g.via) + '</span>' : ''}${g.editor ? ' <span class="lbl">added by AI editor</span>' : ''}${g.src2 ? ' <a class="small" href="' + esc(g.src2) + '">second source</a>' : ''}
+  <div class="why">${esc(g.why)}</div>${g.also ? '<div class="also">' + esc(g.also) + '</div>' : ''}<div class="t">${esc(g.area)} · ${esc(hd(g.d))}${within30(g.d) ? '' : ' · older than 30 days, not counted'}</div>${/Disclosure/.test(g.editor) ? '<div class="t">' + esc(g.editor.replace(/^AI editor \(Claude\)\. /, '')) + '</div>' : ''}</div>`), 3,
+  BJ ? `<div class="big">${good30.length}</div>` : notYet, '<p class="small">"Via trade press" marks items sourced from reporting about the announcement, until we can link the original.</p>');
+fill(...sec('s-changes'), changes.map(c => `<div class="ev ${esc(c[1])}"><span class="t">${esc(c[0])} UTC</span><br>${esc(c[2])}${c[4] ? ` <a href="${esc(c[4])}">source</a>` : ''}</div>`), 5, changes.length ? '' : notYet);
+
+// ---------- countdowns and milestones (near-term, concrete)
+const cdHtml = c => {
+  let mid = '';
+  if (c.lad) mid = `<div class="lad">${c.lad.map((_, i) => `<span class="${i < c.at ? 'on' : ''}"></span>`).join('')}</div><div class="lads">${c.lad.map(x => `<span>${esc(x)}</span>`).join('')}</div>`;
+  else if (c.rng) { const [a, b, lo, hi, md] = c.rng, p = x => (x - a) / (b - a) * 100;
+    mid = `<div class="rng"><div class="ax"></div><div class="iv" style="left:${p(lo).toFixed(1)}%;width:${(p(hi) - p(lo)).toFixed(1)}%"></div><div class="md" style="left:${p(md).toFixed(1)}%"></div></div><div class="rngl"><span>${a}</span><span>${(a + b) / 2}</span><span>${b}</span></div>`; }
+  else if (c.two) mid = `<div class="two">${c.two.map(x => `<div><div class="n">${esc(x[0])}</div><div class="small">${esc(x[1])}</div></div>`).join('')}</div>`;
+  return `<div class="cd" id="${c.id}"><div class="k">${esc(c.k)} ${link(c.id)}</div><div class="n">${c.n != null ? esc(c.n) + ' <small>' + esc(c.u) + '</small>' : ''}</div><h3>${esc(c.h)}</h3><div>${mid}</div><div class="f">${c.f}</div></div>`;
+};
+const srcA = (src, label = 'source', about = '') => src ? ` <a href="${esc(src)}"${about ? ` aria-label="${esc(label + ' for ' + about)}"` : ''}>${label}</a>` : '';
+document.getElementById('cds').innerHTML = ED.countdowns.map(c => c.kind === 'ladder'
+  ? {id: c.id, k: '▣ WHERE IT STANDS', h: c.title, lad: c.steps, at: c.at, f: esc(c.foot) + srcA(c.src, 'source', c.title)}
+  : {id: c.id, k: c.kind === 'window' ? '⏱ COUNTDOWN · WINDOW' : '⏱ COUNTDOWN', h: c.title, n: (c.kind === 'window' ? '≤ ' : '') + daysTo(c.date), u: 'days', f: esc(c.foot) + ' (' + esc(hd(c.date)) + ')' + srcA(c.src, 'source', c.title) + srcA(c.src2, 'second source', c.title)}).map(cdHtml).join('') || notYet;
+
+// ---------- risk signals
+document.getElementById('risk').innerHTML = ED.risk.map(r => `<div class="card" id="${esc(r.id)}"><div class="small">${esc(r.label)} ${link(r.id)}</div><div class="big">${esc(r.big)}</div><div>${esc(r.text)}</div>
+  ${r.also ? '<div class="also">' + esc(r.also) + '</div>' : ''}<div class="t small">${esc(r.foot)}${srcA(r.src, 'source', r.label)}</div></div>`).join('') || notYet;
+
+// ---------- long-term risk (calm, no animation)
+document.getElementById('long').innerHTML = ED.long_term.map(l => ({id: l.id, k: l.kind === 'range' ? '◇ FORECAST' : l.kind === 'three' ? '◇ EXPERT OPINION' : '◇ EXPERT JUDGEMENT', h: l.title,
+  n: l.big || null, u: l.unit || '', rng: l.range, two: l.values, f: esc(l.foot) + srcA(l.src, 'source', l.title) + srcA(l.src2, 'second source', l.title)})).map(cdHtml).join('') || notYet;
+
+// ---------- data centres (one scale)
+const M = Math.max(1, ...DC.ops.map(d => d[3]), ...DC.proj.map(p => p[2]));
+const projMW = DC.proj.reduce((a, p) => a + p[2], 0), byC = {}; DC.proj.forEach(p => { byC[p[7]] = (byC[p[7]] || 0) + p[2]; });
+const topC = Object.entries(byC).sort((a, b) => b[1] - a[1]);
+document.getElementById('dcstats').innerHTML = (DC.ops.length ? `<div class="stat"><div class="small">Largest running (Epoch AI estimate)</div><div class="v">${fmt(DC.ops[0][3])} MW</div><div class="small">${esc(DC.ops[0][0])}</div></div>` : `<div class="stat">${notYet}</div>`) + `
+  <div class="stat"><div class="small">Being built or announced, tracked projects</div><div class="v">${fmt(projMW)} MW</div><div class="small">${topC.slice(0, 4).map(c => esc(c[0]) + ' ' + fmt(c[1])).join(' · ')}${topC.length > 4 ? ' · ' + (topC.length - 4) + ' more' : ''} (MW, by country)</div></div>
+  <div class="stat"><div class="small">All data centres, world electricity (IEA)</div><div class="v">~3% by 2030</div><div class="small">485 TWh in 2025 → 950 TWh in 2030 (projection)</div></div>`;
+fill(document.getElementById('dc-ops'), document.getElementById('dc-ops-more'), DC.ops.map((d, i) => `<div class="mw"><div><b>${i + 1}. ${esc(d[0])}</b> <span class="small">${esc(d[1])} · ${esc(d[2])}</span></div><span class="num">${fmt(d[3])} MW</span><div class="bar"><i style="width:${(d[3] / M * 100).toFixed(1)}%;background:var(--dc)"></i></div></div>`), 6);
+fill(document.getElementById('dc-proj'), document.getElementById('dc-proj-more'), DC.proj.map(p => `<div class="mw"><div><b>${esc(p[0])}</b> <span class="small">${esc(p[1])}</span><div class="small">${esc(p[3])} · <span class="lbl">${esc(p[4])}</span> <a href="${esc(p[5])}" aria-label="Source for ${esc(p[0])}">source</a></div></div><span class="num">${fmt(p[2])} MW planned</span><div class="bar"><i style="width:${(p[2] / M * 100).toFixed(1)}%;background:repeating-linear-gradient(90deg,#5eead4 0 6px,transparent 6px 9px)"></i></div></div>`), 6);
+
+// ---------- models, rules, method
+const soon = retire.filter(r => daysTo(r[2]) > 0), gone = retire.filter(r => daysTo(r[2]) <= 0).reverse();
+const leadCard = LEAD ? `<div class="card"><div class="rh"><b>Top ${Math.min(10, LEAD.top.length)} AI models</b><span class="small">checked ${esc(hd(LEAD.checked))}</span></div><div class="small desc" style="margin-bottom:4px">${esc(LEAD.index)}: ${esc(LEAD.what)}</div>${LEAD.top.slice(0, 10).map((t, i) => `<div class="mw"><div><b>${i + 1}. ${esc(t[0])}</b> <span class="small">${esc(t[1])}${t[3] ? ' · ' + esc(t[3]) + '<span class="sw-w"> setting</span>' : ''}</span></div><span class="num">${t[2]}</span><div class="bar"><i style="width:${t[2]}%;background:var(--acc)"></i></div></div>`).join('')}<div class="small foot" style="margin-top:6px">${esc(LEAD.index)}. ${leadStale ? '<b>' + esc(leadStale.trim()) + '</b> ' : ''}${esc(LEAD.note)} <a href="${esc(LEAD.src)}">source</a>${LEAD.src2 ? ' · <a href="' + esc(LEAD.src2) + '">human-preference ranking</a>' : ''}</div></div>` : '';
+const OPEN = ED.leader_open && ED.leader_open.top && ED.leader_open.top.length ? ED.leader_open : null;
+const openCard = OPEN ? `<div class="card"><div class="rh"><b>Top ${Math.min(10, OPEN.top.length)} open models</b><span class="small">checked ${esc(hd(OPEN.checked))}</span></div><div class="small" style="margin-bottom:4px">Anyone can download and run these. Same test as all models.</div>${OPEN.top.slice(0, 10).map((t, i) => `<div class="mw"><div><b>${i + 1}. ${esc(t[0])}</b> <span class="small">${esc(t[1])}${t[3] ? ' · ' + esc(t[3]) + '<span class="sw-w"> setting</span>' : ''}</span></div><span class="num">${t[2]}</span><div class="bar"><i style="width:${t[2]}%;background:var(--dc)"></i></div></div>`).join('')}<div class="small foot" style="margin-top:6px">${LEAD ? `The best open model (${OPEN.top[0][2]}) is ${LEAD.top[0][2] - OPEN.top[0][2]} points behind the overall leader (${LEAD.top[0][2]}). ` : ''}${esc(OPEN.note)} <a href="${esc(OPEN.src)}" aria-label="Source for open models ranking">source</a></div></div>` : '';
+const trend = (BJ && BJ.open_models || []).slice(0, 5);
+const trendCard = `<div class="card"><div class="small">Trending open models on Hugging Face (filtered: no uncensored models, no duplicate re-uploads)</div>${trend.length ? trend.map(m => `<div class="ev" style="padding:6px 0"><a href="${esc(m.url)}">${esc(m.id)}</a><div class="t">${esc(m.task || 'model')}${m.likes != null ? ' · ' + fmt(m.likes) + ' likes' : ''}${m.created ? ' · created ' + esc(hd(m.created)) : ''}</div></div>`).join('') : '<p class="small">Appears after the first live run.</p>'}<div class="small">Popularity, not quality or safety.</div></div>`;
+const rkList = (L, id, cls, hid) => `<div class="rk ${cls}" role="tabpanel" id="${id}" aria-labelledby="rt-${id.slice(3)}"${hid ? ' hidden' : ''}>${L.top.slice(0, 10).map((t, i) =>
+  `<div class="rr" style="--p:${t[2]}%" title="${esc(t[0] + ' · ' + t[1] + (t[3] ? ' · ' + t[3] + ' setting' : '') + ': ' + t[2])}"><span class="n">${i + 1}</span><span class="m">${esc(t[0])} <span>${esc(t[1])}</span></span><span class="v num">${t[2]}</span></div>`).join('')}</div>`;
+document.getElementById('rank').innerHTML = LEAD ? rkList(LEAD, 'rp-all', '', false) + (OPEN ? rkList(OPEN, 'rp-open', 'open', true) : '') +
+  `<div class="rfoot">${esc(LEAD.index)} · checked ${esc(hd(LEAD.checked))} · <a href="#s-models">full lists and notes</a></div>` : '<p class="small">Rankings not yet available.</p>';
+if (!OPEN) document.getElementById('rt-open').hidden = true;
+const rtab = which => ['all', 'open'].forEach(k => { const t = document.getElementById('rt-' + k), pn = document.getElementById('rp-' + k); t.setAttribute('aria-selected', k === which); if (pn) pn.hidden = k !== which; });
+document.getElementById('rt-all').onclick = () => rtab('all'); document.getElementById('rt-open').onclick = () => rtab('open');
+fill(...sec('s-models'), [leadCard, openCard, trendCard,
+  `<div class="card"><div class="small">Automated web traffic by country (all bots, AI included)</div><div class="small">${AG.hot.length ? AG.hot.slice(0, 5).map(h => esc(h[0]) + ' ' + h[2] + '%').join(' · ') : 'Not yet available (needs the Cloudflare Radar feed).'}</div><div class="small">Cloudflare Radar, third-party data. Shares of traffic, not counts of agents.</div></div>`,
+  `<div class="card"><div class="small">Where agent tools are hosted</div><div class="small">${AG.host.length ? AG.host.slice(0, 5).map(h => esc(h[0]) + ' ' + h[2] + '%').join(' · ') + ` · ${AG.edge}% on worldwide cloud networks that cannot be pinned to one country` : 'Not yet available: the first daily run fills this in.'}</div><div class="small">Servers placed by their internet address (IP geolocation by DB-IP). Where agent tools run, not where agents or users are.</div></div>`,
+  `<div class="card"><div class="small">Tool servers listed for AI agents (official MCP registry)</div><div class="big">${mcpCount != null ? fmt(mcpCount) : '—'}</div><div class="small">Each server can offer many tools; not a count of running agents.</div></div>`]
+  .concat(soon.map(r => `<div class="ev"><b class="num">${daysTo(r[2])} days</b> · ${esc(r[0])} <b>${esc(r[1])}</b> retires<div class="t">${esc(hd(r[2]))} → replaced by ${esc(r[3])} · <a href="${esc(SRC[r[0]] || '')}">source</a></div></div>`))
+  .concat(gone.map(r => `<div class="ev"><span class="small">Retired ${esc(hd(r[2]))}:</span> ${esc(r[0])} ${esc(r[1])}<div class="t"><a href="${esc(SRC[r[0]] || '')}">source</a></div></div>`)), 5);
+fill(...sec('s-rules'), rules.map(r => `<div class="ev"><div class="row"><b>${esc(r[0])}</b><span class="small num">${r[2] ? (daysTo(r[2]) > 0 ? 'starts in ' + daysTo(r[2]) + ' days' : (r[3] === 'law' ? 'in force since ' + esc(hd(r[2])) : esc(hd(r[2])))) : ''}</span></div>${esc(r[1])}<br>
+  <span class="lbl" style="color:${RL[r[3]][1]}">${RL[r[3]][0]}</span> <a class="small" href="${esc(r[4])}" aria-label="Source for ${esc(r[0])}: ${esc(r[1])}">source</a></div>`), jur.length, '', '<p class="small">' + esc(RG && RG.not_reviewed || 'Other countries: not yet reviewed.') + ' Summary only, not legal advice.</p>');
+fill(...sec('s-method'), [
+  '<div class="ev"><b>Where we check from:</b> cloud data centres, labelled by region (US live; Europe and Asia planned). Never from our office.</div>',
+  '<div class="ev"><b>Every item says what it rests on:</b> our measurement, the provider\'s own statement, or third-party data, with a link.</div>',
+  '<div class="ev"><b>Harm labels:</b> reported → death reported, AI’s role not established → AI link confirmed (official finding only). Suicide-related reports follow safe-messaging practice.</div>',
+  '<div class="ev"><b>Breakthrough labels:</b> company announcement → third-party evaluation → peer-reviewed → regulator approval. Breakthroughs are chosen by our editors; each also notes risks it raises.</div>',
+  '<div class="ev"><b>Alerts</b> appear only for high-severity or confirmed items. Services status covers availability only, not risk.</div>',
+  '<div class="ev"><b>Countdowns</b> only for dates already set. Forecasts show who made them, when, and the range.</div>',
+  '<div class="ev"><b>Map:</b> service pins show company headquarters; squares show data-centre sites; agent layers show traffic shares and server locations, not agents. Positions approximate; boundaries not authoritative.</div>',
+  '<div class="ev"><b>Spotted an error?</b> Every correction is logged in "Since yesterday" with the date.</div>',
+  '<div class="ev"><b>Coming next:</b> frontier-lab safety levels (labelled "company self-assessment") next to government AI security institute tests; how exposed jobs are to AI (exposure, not job losses).</div>',
+  '<div class="ev"><b>Privacy:</b> no accounts and no cookies. ' + (window.RADAR_ANALYTICS ? 'We count visits with Cloudflare Web Analytics, which uses no cookies and does not follow individuals. ' : '') + 'Fonts and the map library are served from our own site, so loading the page contacts no one else.</div>'], 5);
+
+// ---------- Today in AI: stories ranked for visitors, each with a ready-made post; key numbers with copy-with-source
+const fmtD = iso => { try { return new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); } catch (e) { return iso; } };
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
+const clip = (t, n) => t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t;
+const postText = (lead, title, src) => { const tail = ` Source: ${src}. Via AI Radar ${pageUrl}`; return clip(lead + ' ' + title, 280 - 23 - tail.length + pageUrl.length) + tail; };
+const STORIES = (() => {
+  const out = [], hot = (TKJ && TKJ.items || []).filter(t => t.score >= 70);
+  if (hot.length) out.push({kind: 'alert', tag: '⚠ ALERT', title: hot[0].text, link: hot[0].link, why: 'High-severity item. Details and source in the sections below.', meta: (KIND[hot[0].kind] || hot[0].kind) + ' · today', anchor: 'overview', lead: 'AI alert:', src: hot[0].link ? host(hot[0].link) : 'AI Radar'});
+  const h = harm.slice().sort((a, b) => String(b.d).localeCompare(String(a.d)))[0];
+  if (h) out.push({kind: 'harm', tag: /confirmed/i.test(h.label || '') ? 'AI LINK CONFIRMED BY OFFICIAL FINDING' : (h.death ? 'DEATH REPORTED' : 'HARM REPORTED') + ' · AI\'S ROLE NOT ESTABLISHED', title: h.t, link: h.src, why: h.why, meta: `AI Incident Database · ${fmtD(h.d)} · ${String(h.label || '').replace(' - ', ' · ')}`, anchor: h.id, lead: h.death ? 'AI-linked death reported (AI\'s role not established):' : 'AI harm reported:', src: 'AI Incident Database', d: h.d});
+  const g = good.slice().sort((a, b) => String(b.d).localeCompare(String(a.d)))[0];
+  if (g) out.push({kind: 'good', tag: 'BREAKTHROUGH', title: g.t, link: g.src, why: g.why, also: g.also, meta: `${g.basis} · ${g.area} · ${fmtD(g.d)}`, anchor: g.id, lead: 'AI breakthrough:', src: host(g.src), d: g.d});
+  if (!document.getElementById('bento')) (ED.topics || []).filter(t => daysTo(t.updated) >= -3).slice(0, 1).forEach(t => out.push({kind: 'topic', tag: 'TRENDING TOPIC · ' + t.status.toUpperCase(), title: t.title, link: '', why: t.summary,
+    meta: `Updated ${fmtD(t.updated)} · ${t.known.length + t.not_shown.length + t.claims.length} sourced points`, anchor: t.id, lead: 'Trending in AI:', src: 'AI Radar', d: t.updated}));
+  if (LEAD && !document.getElementById('bento')) out.push({kind: 'model', tag: 'TOP MODEL', title: `${LEAD.top[0][0]} (${LEAD.top[0][1]}) leads the ${LEAD.index} with ${LEAD.top[0][2]}`, link: LEAD.src,
+    why: 'Next: ' + LEAD.top.slice(1, 3).map(t => `${t[0]} (${t[1]}) ${t[2]}`).join(', ') + '. One independent test, not the final word.', meta: `Artificial Analysis · checked ${fmtD(LEAD.checked)}`, anchor: 's-models', lead: 'Top AI model today:', src: 'Artificial Analysis'});
+  const dated = ED.countdowns.filter(c => c.date && c.kind !== 'ladder' && daysTo(c.date) > 0).map(c => ({n: daysTo(c.date), title: c.title, src: c.src, a: c.id}))
+    .concat(rules.filter(r => r[2] && daysTo(r[2]) > 0).map(r => ({n: daysTo(r[2]), title: r[1] + ' takes effect (' + r[0].replace(/ \(.*\)$/, '') + ')', src: r[4], a: 's-rules'}))).sort((a, b) => a.n - b.n);
+  if (dated[0]) out.push({kind: 'cd', tag: 'COUNTDOWN', title: `${dated[0].n} days: ${dated[0].title}`, link: dated[0].src, why: dated.slice(1, 3).map(d => `${d.n} days: ${d.title}`).join(' · '), meta: 'Dates set by companies or in law · can move', anchor: dated[0].a, lead: 'Countdown:', src: host(dated[0].src)});
+  // lead story: an alert if there is one, otherwise the newest dated news (harm or breakthrough)
+  if (!hot.length) { const news = out.filter(o => o.d).sort((a, b) => String(b.d).localeCompare(String(a.d))); if (news[0]) { out.splice(out.indexOf(news[0]), 1); out.unshift(news[0]); } }
+  return out.slice(0, 5);
+})();
+document.getElementById('stories').innerHTML = STORIES.map((st, i) => {
+  const post = postText(st.lead, st.title, st.src);
+  return `<article class="story s-${st.kind}${i === 0 ? ' lead' : ''}"><div class="stag">${esc(st.tag)}</div><h3>${st.link ? `<a href="${esc(st.link)}">${esc(st.title)}</a>` : esc(st.title)}</h3>
+    ${st.why ? `<p class="swhy">${esc(st.why)}</p>` : ''}${st.also ? `<p class="also">${esc(st.also)}</p>` : ''}<div class="meta">${esc(st.meta)}</div>
+    <div class="acts"><button type="button" class="mini" data-copy="${esc(post)}" aria-label="Copy post: ${esc(clip(st.title, 60))}">Copy post</button><a class="mini" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(post)}" target="_blank" rel="noopener" aria-label="Post on X: ${esc(clip(st.title, 60))}">Post on X</a><a class="mini" href="#${esc(st.anchor)}" aria-label="More about: ${esc(clip(st.title, 60))}">More</a></div></article>`; }).join('') || notYet;
+const nextCd = ED.countdowns.filter(c => c.date && c.kind === 'countdown' && daysTo(c.date) > 0).sort((a, b) => daysTo(a.date) - daysTo(b.date))[0];
+const metr = ED.risk.find(r => /METR/.test(r.label || '')), clock = ED.long_term.find(l => l.kind === 'number');
+const projTotal = DC.proj.reduce((a, p) => a + p[2], 0);
+const KEYS = [
+  HJ && [fmt(harm30.length), '', 'AI harm incidents reported, ' + (harmSince ? 'since ' + dShort(harmSince) : 'last 30 days'), deaths ? `${deaths} mention a death; AI's role not established` : 'none mentions a death', 'AI Incident Database', 's-harm'],
+  BJ && [fmt(good30.length), '', 'AI breakthroughs, last 30 days', `${med30} in medicine; labelled by evidence`, 'AI Radar editors, linked sources', 's-good'],
+  providers.length && [`${resp} / ${providers.length}`, '', 'major AI services responding now', watch.length ? `${watch.length} under watch, not confirmed` : 'checked every 15 minutes', 'our test requests', 's-health'],
+  LEAD && [LEAD.top[0][0], '', 'top score in an independent test', `${LEAD.top[0][1]} · ${LEAD.top[0][2]} points, checked ${hd(LEAD.checked)}${leadStale ? ' · may be out of date' : ''}`, 'Artificial Analysis', 's-models'],
+  nextCd && [fmt(daysTo(nextCd.date)), ' days', nextCd.title, hd(nextCd.date), host(nextCd.src), 's-cd'],
+  metr && [metr.big, '', 'AI agents: length of tasks they can finish doubles', 'a trend, not a forecast', 'METR', 's-risk'],
+  clock && [clock.big, ' s', 'Doomsday Clock, seconds to midnight', 'a symbolic judgement, not a measurement', 'Bulletin of the Atomic Scientists', 's-long'],
+  projTotal && [fmt(projTotal), ' MW', 'AI data centres being built or announced', 'tracked projects', 'company statements, Epoch AI', 's-dc']].filter(Boolean);
+document.getElementById('keys').innerHTML = KEYS.map(k => { const cite = `${k[0]}${k[1]} ${k[2]} (${k[3]}). Source: ${k[4]}; AI Radar by TechniHub, ${todayStr}, radar.technihub.net`;
+  return `<div class="key" title="Copy with source"><div class="kv">${esc(k[0])}<small>${esc(k[1])}</small></div><button type="button" class="mini" data-copy="${esc(cite)}" aria-label="Copy ${esc(k[2])} with source">Copy</button><div class="kl">${esc(k[2])}</div><div class="ks">${esc(k[3])} · ${esc(k[4])} · <a href="#${k[5]}" aria-label="More about ${esc(k[2])}">more</a></div></div>`; }).join('');
+document.body.addEventListener('click', async e => {
+  if (e.target.closest('a')) return;
+  const row = e.target.closest('.key'), b = e.target.closest('[data-copy]') || (row && row.querySelector('[data-copy]')); if (!b) return;
+  const label = b;
+  try { await navigator.clipboard.writeText(b.dataset.copy); flash(label, 'Copied'); } catch { flash(label, 'Copy blocked'); }
+});
+
+// ---------- Today's share card: a 1200x675 image for X, LinkedIn and WhatsApp, drawn in the browser
+(() => {
+  const dlg = document.getElementById('cardDlg'), btn = document.getElementById('sharecard'); if (!dlg || !btn) return;
+  const draw = () => {
+    const c = document.createElement('canvas'); c.width = 1200; c.height = 675; const x = c.getContext('2d');
+    const F = (w, px) => `${w} ${px}px Inter, "Segoe UI", Arial, sans-serif`;
+    x.fillStyle = '#060b12'; x.fillRect(0, 0, 1200, 675);
+    const gr = x.createRadialGradient(950, -50, 10, 950, -50, 700); gr.addColorStop(0, '#0d2233'); gr.addColorStop(1, '#060b1200'); x.fillStyle = gr; x.fillRect(0, 0, 1200, 675);
+    x.strokeStyle = '#38d3f2'; x.lineWidth = 3; x.beginPath(); x.arc(78, 70, 22, 0, 7); x.stroke(); x.beginPath(); x.arc(78, 70, 10, 0, 7); x.stroke(); x.beginPath(); x.moveTo(78, 70); x.lineTo(96, 58); x.stroke();
+    x.fillStyle = '#38d3f2'; x.font = F(700, 34); x.fillText('AI Radar', 118, 82);
+    x.fillStyle = '#9aa9ba'; x.font = F(500, 24); x.fillText(fmtD(todayStr) + ' · the state of AI, every item sourced', 290, 81);
+    const wrap = (t, X, Y, W, lh, max) => { const w = t.split(' '); let line = '', n = 0; for (const word of w) { const test = line ? line + ' ' + word : word; if (x.measureText(test).width > W && line) { x.fillText(line, X, Y + n * lh); line = word; if (++n >= max - 1) { const rest = w.slice(w.indexOf(word)).join(' '); x.fillText(clip(rest, 60), X, Y + n * lh); return Y + (n + 1) * lh; } } else line = test; } x.fillText(line, X, Y + n * lh); return Y + (n + 1) * lh; };
+    const top = STORIES[0];
+    if (top) { x.fillStyle = {harm: '#fb7185', good: '#e5e7eb', model: '#38d3f2', cd: '#f5b041', alert: '#fb7185'}[top.kind] || '#38d3f2'; x.font = F(700, 20); x.fillText(top.tag, 60, 158);
+      x.fillStyle = '#f5f8fb'; x.font = F(600, 40); const y2 = wrap(top.title, 60, 208, 1080, 50, 2); if (top.why) { x.fillStyle = '#c5d0dc'; x.font = F(500, 26); wrap(top.why, 60, y2 + 14, 1080, 34, 2); } }
+    const tiles = KEYS.slice(0, 4);
+    tiles.forEach((k, i) => { const X = 60 + i * 275, Y = 400; x.fillStyle = '#0c1622'; x.strokeStyle = '#1b2938'; x.lineWidth = 2; x.beginPath(); x.roundRect ? x.roundRect(X, Y, 255, 170, 14) : x.rect(X, Y, 255, 170); x.fill(); x.stroke();
+      x.fillStyle = '#f5f8fb'; let fs = 46; do { x.font = F(700, fs); fs -= 2; } while (fs > 18 && x.measureText(String(k[0]) + k[1]).width > 220); x.fillText(String(k[0]) + k[1], X + 18, Y + 66); x.fillStyle = '#c5d0dc'; x.font = F(500, 19); wrap(k[2], X + 18, Y + 104, 220, 24, 3); });
+    x.fillStyle = '#9aa9ba'; x.font = F(500, 20); x.fillText('Reported incidents only · rankings from independent tests · sources at radar.technihub.net', 60, 630);
+    return c.toDataURL('image/png'); };
+  btn.onclick = () => {
+    const url = draw(), post = `AI today, ${fmtD(todayStr)}: ` + KEYS.slice(0, 3).map(k => `${k[0]}${k[1]} ${k[2]}`).join('; ') + `. ${STORIES[0] ? STORIES[0].lead + ' ' + clip(STORIES[0].title, 90) + '.' : ''} Every item sourced: ${pageUrl}`;
+    document.getElementById('cardImg').src = url; document.getElementById('cardDl').href = url; document.getElementById('cardPost').value = post;
+    document.getElementById('cardX').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(post);
+    document.getElementById('cardLi').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(pageUrl);
+    dlg.showModal ? dlg.showModal() : dlg.setAttribute('open', ''); };
+  document.getElementById('dlgx').onclick = () => dlg.close ? dlg.close() : dlg.removeAttribute('open');
+  document.getElementById('cardCopy').onclick = async e => { try { await navigator.clipboard.writeText(document.getElementById('cardPost').value); flash(e.currentTarget, 'Copied'); } catch { flash(e.currentTarget, 'Copy blocked'); } };
+})();
+
+// ---------- trending topics: editor explainers (known / not shown / claims) + automatic rising terms from news headlines
+(() => {
+  const box = document.getElementById('topics'); if (!box) return;
+  const T = ED.topics || [];
+  const li = (arr, cls) => arr.map(x => `<li class="${cls}">${esc(x[0])}${srcA(x[1], 'source', x[0].slice(0, 50))}</li>`).join('');
+  box.innerHTML = T.length ? T.map(t => `<article class="topic" id="${esc(t.id)}"><div class="stag">${esc(t.status)} · updated ${esc(hd(t.updated))}</div><h3>${esc(t.title)}</h3><p class="swhy">${esc(t.summary)}</p>
+      ${t.known.length ? `<div class="tk-h">What is known</div><ul>${li(t.known, 'k')}</ul>` : ''}${t.not_shown.length ? `<div class="tk-h">Not shown</div><ul>${li(t.not_shown, 'n')}</ul>` : ''}
+      ${t.claims.length ? `<div class="tk-h">Claims and opinions</div><ul>${li(t.claims, 'c')}</ul>` : ''}${t.act ? `<p class="act">${esc(t.act)}</p>` : ''}
+      ${t.disclosure ? `<p class="t">${esc(t.disclosure)}</p>` : ''}<div class="acts">${link(t.id)}</div></article>`).join('') : notYet;
+  const R = TND && TND.rising || [];
+  document.getElementById('rising').innerHTML = `<div class="tk-h" style="margin-top:16px">Rising in AI news today <span class="small">(automatic, from news headlines; may be noisy)</span></div>` + (R.length
+    ? `<div class="rise">${R.slice(0, 10).map(r => `<a class="mini" href="${esc(r.examples && r.examples[0] && r.examples[0].url || '#s-topics')}" title="${esc((r.examples || []).map(x => x.title).join(' | '))}">${esc(r.term)} <span class="small">${r.count}${r.prev != null ? ' · was ' + r.prev : ''}</span></a>`).join('')}</div><p class="small">Words that appear much more often in today's AI headlines than in the previous week. Source: ${esc(TND.source || 'GDELT')} · ${esc(hd(String(TND.generated_at || '').slice(0, 10)))}. Not checked by our editor.</p>`
+    : '<p class="small">Appears after the first live run.</p>');
+})();
+
+// ---------- AI agents on the web
+(() => {
+  const A = ED.agents_web, box = document.getElementById('agw'); if (!A || !box) return;
+  const src = (u, t) => u ? ` <a href="${esc(u)}">${t || 'source'}</a>` : '';
+  const max = Math.max(...A.who.rows.map(r => r[2]));
+  const who = `<div class="card"><h3>${esc(A.who.title)}</h3><div class="small">Share of AI-agent requests, ${esc(A.who.period)}</div><div class="rk">${A.who.rows.map((r, i) =>
+    `<div class="rr" style="--p:${Math.round(r[2] / max * 100)}%"><span class="n">${i + 1}</span><span class="m">${esc(r[0])} <span>${esc(r[1])}</span></span><span class="v num">${r[2]}%</span></div>`).join('')}</div>
+    <div class="small">${esc(A.who.note)}${src(A.who.src, 'HUMAN')}${src(A.who.src2, 'report')}</div></div>`;
+  const where = `<div class="card"><h3>${esc(A.where.title)}</h3><div class="small">Kinds of sites agents visit most, ${esc(A.where.period)}</div>${A.where.industries.map(r => `<div class="kv"><span>${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('')}
+    <div class="small" style="margin-top:6px">Where on the site</div>${A.where.pages.map(r => `<div class="kv"><span>${esc(r[0])}</span><b class="num">${r[1]}%</b></div>`).join('')}
+    <div class="small">${esc(A.where.note)}${src(A.where.src)}</div><div class="small">${esc(A.where.growth)}${src(A.where.src_growth)}</div></div>`;
+  const ev = `<div class="card" style="grid-column:span 2"><h3>${esc(A.evade.title)}</h3>${A.evade.items.map(it => `<div class="ev2"><b>${esc(it[0])}</b><span>${esc(it[1])}${src(it[2])}${it[3] ? src(it[3], 'both sides') : ''}</span></div>`).join('')}
+    <div class="small">${esc(A.evade.context)}${src(A.evade.src_context)}</div></div>`;
+  const live = AG.hot.length ? `Live on the map: ${AG.hot.length} hotspots and ${AG.traces.length} traces from Cloudflare Radar.` : 'Live hotspots and traces on the map start once Cloudflare Radar data is connected.';
+  box.innerHTML = who + where + ev + `<p class="small" style="grid-column:1/-1;margin:0">${live} Figures above checked ${esc(hd(A.checked))}.</p>`;
+})();
+
+// ---------- first-look tiles: trending topics and future risks
+(() => {
+  const T = (ED.topics || []).slice(0, 2), R = TND && TND.rising || [];
+  document.getElementById('b-trend').innerHTML = (T.length ? T.map(t => `<a class="ti" href="#${esc(t.id)}"><span class="st">${esc(t.status)}</span><b>${esc(t.title)}</b><p>${esc(t.summary)}</p></a>`).join('')
+    : '<p class="small">No trending topic today.</p>') + (R.length ? `<div class="rise"><span class="small">Rising:</span>${R.slice(0, 3).map(r => `<span class="mini">${esc(r.term)}</span>`).join('')}</div>` : '');
+  const L = id => (ED.long_term || []).find(x => x.id === id), RK = id => (ED.risk || []).find(x => x.id === id), rows = [];
+  const l1 = L('l1'), l2 = L('l2'), l3 = L('l3'), r1 = RK('r1');
+  if (l1) rows.push([l1.big, "First general AI: forecasters' median (Metaculus)", l1.id]);
+  if (r1) rows.push([r1.big.replace('every ', ''), 'AI agents: task length they can finish doubles (METR)', r1.id]);
+  if (l2 && l2.values.length > 2) rows.push([l2.values[0][0] + ' / ' + l2.values[2][0], 'Extremely bad outcome: AI researchers vs superforecasters', l2.id]);
+  if (l3) rows.push([l3.big + ' s', 'Doomsday Clock, seconds to midnight', l3.id]);
+  document.getElementById('b-risk').innerHTML = rows.map(r => `<a class="rv" href="#${esc(r[2])}"><b class="num">${esc(r[0])}</b><span>${esc(r[1])}</span></a>`).join('') + '<div class="rnote">Forecasts and expert opinion, not measurements.</div>';
+})();
+
+// ---------- quick answers (for first-time visitors), field filter, glossary, larger text
+(() => {
+  const faq = document.getElementById('faq'); if (!faq) return;
+  const svcLine = !providers.length ? 'Our live checks start at launch.' : providers.filter(p => p.st === 'down').length
+    ? 'Not responding in our checks: ' + providers.filter(p => p.st === 'down').map(p => p.name).join(', ') + '.' : `${resp} of ${providers.length} major AI services answered our latest test (${providers.map(p => p.name).join(', ')}).` + (watch.length ? ` Under watch: ${watch.map(p => p.name).join(', ')} (one failed check, not confirmed).` : '');
+  const scam = (ED.harm_advice['Deepfakes, scams and fraud'] || ['', ''])[1];
+  const rows = [
+    ['Is ChatGPT, Claude or Gemini down right now?', `${esc(svcLine)} We test the companies' developer services every 15 minutes, not the phone apps, so an app can have problems we do not see.`, 's-health', 'See AI services'],
+    ['Has AI caused deaths?', HJ ? `${deaths ? deaths + ' of the ' : 'None of the '}${harm30.length} incidents reported ${harmSince ? 'since ' + dShort(harmSince) : 'in the last 30 days'} mention${deaths === 1 ? 's' : ''} a death. A report does not prove that AI caused it; we mark a link as confirmed only after an official finding by a court, regulator or investigator.` : 'Harm reports appear after the first live run.', 's-harm', 'See harm reports'],
+    ['Which AI is best right now?', LEAD ? `In the ${esc(LEAD.index)}, ${esc(LEAD.top[0][0])} (${esc(LEAD.top[0][1])}) scores highest (${LEAD.top[0][2]}), followed by ${LEAD.top.slice(1, 3).map(t => esc(t[0]) + ' (' + t[2] + ')').join(' and ')}. Checked ${esc(hd(LEAD.checked))}.${ED.leader_open ? ` Best open model, which anyone can download and run: ${esc(ED.leader_open.top[0][0])} (${ED.leader_open.top[0][2]}).` : ''} "Best" depends on the task; one test is not the final word.` : 'Coming soon.', 's-models', 'See top models'],
+    ['What AI rules apply where I live?', `<label class="small" for="ctry">Choose a country or region:</label> <select id="ctry"><option value="">Choose…</option>${jur.map((j, i) => `<option value="${i}">${esc(j.name)}</option>`).join('')}<option value="x">My country is not listed</option></select><div id="ctryout" class="small" aria-live="polite"></div>`, 's-rules', 'See all AI rules'],
+    ['How do I protect myself from AI scams and deepfakes?', `${esc(scam)} Be careful with urgent requests for money or passwords, even in a familiar voice or face. Check a shocking video with a fact-checker before sharing it.`, 's-harm', 'See recent scam reports'],
+    ['Will AI take my job?', 'We do not track jobs yet, and honest answers depend on the job. Reports about AI and work appear under harms (field: Jobs and economy). Planned: how exposed different jobs are to AI, which is exposure, not job losses.', 's-method', 'See what is planned'],
+    ['Who runs this page, and can I trust it?', 'AI Radar is published by TechniHub. Every item links to its source and says what it rests on: our measurement, a company statement or an independent source. Mistakes are corrected and logged with the date.', 'about.html', 'About and corrections']];
+  faq.innerHTML = rows.map((r, i) => `<details${i === 0 ? ' open' : ''}><summary>${esc(r[0])}</summary><div class="ans"><p>${r[1]}</p><a class="mini" href="${r[2].endsWith('.html') ? r[2] : '#' + r[2]}">${esc(r[3])} →</a></div></details>`).join('');
+  const sel = document.getElementById('ctry'), out = document.getElementById('ctryout');
+  sel.onchange = () => { const v = sel.value; if (!v) { out.innerHTML = ''; return; }
+    if (v === 'x') { out.innerHTML = 'Not yet reviewed. ' + esc(RG && RG.not_reviewed || '') + ' Most countries also apply their data-protection and consumer laws to AI.'; return; }
+    const j = jur[+v]; out.innerHTML = `<ul>${j.items.map(it => `<li>${esc(it.title)} <span class="lbl" style="color:${RL[RMAP[it.status] || 'guide'][1]}">${RL[RMAP[it.status] || 'guide'][0]}</span>${it.date && it.date.length === 10 ? ' · ' + (daysTo(it.date) > 0 ? 'starts ' : 'since ') + esc(hd(it.date)) : ''}${srcA(it.src, 'source', it.title)}</li>`).join('')}</ul>Summary only, not legal advice.`; };
+  // field filter for harms and breakthroughs
+  const fb = document.getElementById('fields');
+  fb.innerHTML = FIELDS.map(f => `<button type="button" class="mini fchip" data-f="${f[0]}" aria-pressed="${f[0] === 'all'}">${esc(f[1])}</button>`).join('');
+  const lists = ['s-harm', 's-good'].map(id => document.getElementById(id));
+  fb.onclick = e => { const b = e.target.closest('.fchip'); if (!b) return; const f = b.dataset.f;
+    fb.querySelectorAll('.fchip').forEach(x => x.setAttribute('aria-pressed', x === b));
+    lists.forEach(sec => { const evs = [...sec.querySelectorAll('.body .ev[data-f]')], more = sec.querySelector('.more');
+      if (f === 'all') { evs.forEach((el, i) => { el.classList.remove('ffoff'); el.classList.toggle('hidden', el.classList.contains('x')); }); more.classList.remove('hidden');
+        const mb = more.querySelector('button'); if (mb) { mb.setAttribute('aria-expanded', 'false'); mb.textContent = mb.textContent.replace('Show fewer', 'Show all (' + evs.length + ')'); } }
+      else { let n = 0; evs.forEach(el => { const on = (' ' + el.dataset.f + ' ').includes(' ' + f + ' '); el.classList.toggle('hidden', !on); n += on; }); more.classList.add('hidden');
+        let note = sec.querySelector('.fnote'); if (!note) { note = document.createElement('p'); note.className = 'small fnote'; sec.querySelector('.body').before(note); } note.textContent = n ? `${n} item${n > 1 ? 's' : ''} in this field.` : 'Nothing in this field in the current period.'; }
+      if (f === 'all') { const note = sec.querySelector('.fnote'); if (note) note.remove(); } }); };
+  // glossary (plain-language meanings; general knowledge, kept short)
+  const G = [['API', 'The connection programs use to talk to an AI service. We test this, not the phone apps.'], ['AI agent', 'An AI system that takes actions on its own, such as browsing, buying or writing code, not just answering.'],
+    ['MCP / tool servers', 'Model Context Protocol: a common way to give AI agents tools. The official registry lists servers that offer such tools; it is not a count of agents.'],
+    ['Frontier model', 'One of the most capable AI models at a given time, usually from the largest labs.'], ['Open models', 'Models whose weights anyone can download and run.'],
+    ['MW, GW', 'Megawatt and gigawatt: power. 1 GW = 1,000 MW. Used here for how much power a data centre can draw.'], ['TWh', 'Terawatt-hour: energy used over time, used for yearly electricity use.'],
+    ['AI Incident Database', 'A public, independent collection of news reports about harms involving AI.'], ['Epoch AI', 'An independent research group that tracks AI models, chips and data centres.'],
+    ['METR', 'An independent research group that tests what AI agents can do.'], ['Artificial Analysis', 'An independent company that tests and ranks AI models.'],
+    ['Metaculus, superforecasters', 'An online forecasting community, and people with a proven record of accurate forecasts.'], ['Doomsday Clock', 'A symbolic clock set each year by the Bulletin of the Atomic Scientists to show how close they judge humanity is to catastrophe.'],
+    ['Phase 3 trial', 'The large, final stage of testing a medicine in people before regulators decide on approval.'], ['Executive action', 'An order or measure by a government leader or agency, not a law passed by parliament.'],
+    ['Bill', 'A proposed law that has not yet been passed.'], ['UTC', 'World time used as a common reference; your local time is shown next to it.'], ['CSV, JSON', 'File formats for data: CSV opens in a spreadsheet; JSON is for programs.'], ['CC BY 4.0', 'A licence that lets anyone reuse material if they credit the source.']];
+  document.getElementById('gloss').innerHTML = G.map(g => `<div><dt>${esc(g[0])}</dt><dd>${esc(g[1])}</dd></div>`).join('');
+  // larger text for easier reading (remembered on this device when allowed)
+  const bt = document.getElementById('bigtext'), setBig = on => { document.documentElement.classList.toggle('big', on); bt.setAttribute('aria-pressed', on); bt.textContent = on ? 'A−' : 'A+'; bt.title = on ? 'Normal text' : 'Larger text'; window.dispatchEvent(new Event('resize')); };
+  try { if (localStorage.getItem('radar-big') === '1') setBig(true); } catch (e) {}
+  bt.onclick = () => { const on = !document.documentElement.classList.contains('big'); setBig(on); try { localStorage.setItem('radar-big', on ? '1' : '0'); } catch (e) {} };
+})();
+
+// ---------- trends: sparklines from site/data/trends.json
+(() => {
+  const box = document.getElementById('trends'); if (!box) return;
+  const rows = TRJ && TRJ.rows || [];
+  const spark = vals => { const v = vals.filter(x => x != null); if (v.length < 2) return '';
+    const lo = Math.min(...v), hi = Math.max(...v), W = 240, H = 52, k = (hi - lo) || 1;
+    const pts = vals.map((x, i) => x == null ? null : [(i / (vals.length - 1) * W).toFixed(1), (H - 4 - (x - lo) / k * (H - 8)).toFixed(1)]).filter(Boolean);
+    return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="var(--acc)" stroke-width="2" vector-effect="non-scaling-stroke"/><circle cx="${pts[pts.length - 1][0]}" cy="${pts[pts.length - 1][1]}" r="3" fill="var(--acc)"/></svg>`; };
+  const card = (title, key, unit, note) => { const vals = rows.map(r => r[key]), v = vals.filter(x => x != null), last = v.length ? v[v.length - 1] : null;
+    const ch = v.length > 1 ? last - v[0] : null;
+    return `<div class="trc"><div class="small">${esc(title)}</div><div class="v">${last == null ? '—' : fmt(last)}<small>${unit}</small></div>${spark(vals) || `<div class="small trw">Trend starts building${TRJ && TRJ.started ? ' from ' + esc(hd(TRJ.started)) : ' at launch'}; one point a day.</div>`}<div class="small">${ch == null ? esc(note) : (ch >= 0 ? '+' : '') + fmt(ch) + ' since ' + esc(hd(rows[0].d)) + ' · ' + esc(note)}</div></div>`; };
+  const names = {}; (LT && LT.providers || []).forEach(p => { names[p.id] = p.name; });
+  const av = Object.entries(TRJ && TRJ.availability_30d || {});
+  box.innerHTML = card('AI harm incidents reported, 30-day count', 'harm_30d', '', 'AI Incident Database')
+    + card('AI breakthroughs, 30-day count', 'breakthroughs_30d', '', 'chosen by our editors')
+    + card('Tool servers listed for AI agents', 'agent_tool_servers', '', 'official MCP registry')
+    + card('AI data centres being built or announced', 'dc_projects_mw', ' MW', 'tracked projects')
+    + `<div class="trc"><div class="small">AI services: share of our test requests answered, last 30 days</div>${av.length ? av.map(([id, a]) => `<div class="mw"><div><b>${esc(names[id] || id)}</b> <span class="small">${fmt(a.checks)} checks</span></div><span class="num">${a.responded_pct}%</span><div class="bar"><i style="width:${a.responded_pct}%;background:var(--up)"></i></div></div>`).join('') : '<div class="small trw">Builds from our 15-minute checks once the radar is live.</div>'}<div class="small">Checks with no reading are left out. Not an official uptime figure.</div></div>`;
+})();
+
+// ---------- use our data: downloads, embed box, monthly reports
+(() => {
+  const box = document.getElementById('datause'); if (!box) return;
+  const files = DLJ && DLJ.files || [];
+  const embed = '<iframe src="https://radar.technihub.net/embed.html" width="380" height="230" style="border:0;border-radius:12px" title="AI Radar by TechniHub" loading="lazy"></iframe>';
+  const reps = RPJ && RPJ.reports || [];
+  box.innerHTML = `<div class="card"><div class="dch">Downloads</div>${files.length ? files.map(f => `<div class="ev"><a href="data/${esc(f.file)}" download>${esc(f.file.replace('csv/', ''))}</a> <span class="small">${fmt(f.rows)} rows</span><div class="t">${esc(f.what)} · source: ${esc(f.source)} · ${esc(f.licence)}</div></div>`).join('') : '<p class="small">Spreadsheet (CSV) files appear after the first daily run.</p>'}
+      <p class="small">Live JSON files: ${(DLJ && DLJ.json || ['latest.json', 'harm.json', 'regulation.json']).map(j => `<a href="data/${esc(j)}">${esc(j)}</a>`).join(' · ')}</p>
+      <p class="small">${esc(DLJ && DLJ.licence_note || 'Licence for our own compilations: proposed CC BY 4.0, pending approval. Third-party data keeps its own licence.')}</p></div>
+    <div class="card"><div class="dch">Embed box for your site</div><p class="small">A small live card with today's headline numbers and a link back. Paste this code into your page:</p>
+      <pre class="code" id="embcode">${esc(embed)}</pre><button class="btn" type="button" id="embcopy">Copy code</button> <a class="small" href="embed.html">Preview the box</a></div>
+    <div class="card"><div class="dch">Monthly report</div>${reps.length ? reps.map(r => `<div class="ev"><a href="${esc(r.url)}">${esc(r.title)}</a><div class="t">${esc(r.date || '')}</div></div>`).join('') : '<p class="small">A one-page summary of each month: harms, breakthroughs, service reliability, new rules and what changed. The first report covers December 2026 and is published after editorial review.</p>'}
+      <p class="small">Email sign-up: coming later.</p></div>`;
+  const b = document.getElementById('embcopy'); if (b) b.onclick = () => { try { navigator.clipboard.writeText(embed); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Select the code and copy it'; } };
+})();
+
+// ---------- radar scope (signature visual): rings = today / 7 / 30 days, sectors = topics, blips = items
+(function scope() {
+  const svg = document.getElementById('scope'), R = 122, cx = 160, cy = 160;
+  const SEC = [['Services', '#2ecc71'], ['Harm', '#fb7185'], ['Breakthroughs', '#e5e7eb'], ['Rules', '#a78bfa'], ['Models and infrastructure', '#5eead4']];
+  const blips = [].concat(
+    providers.filter(p => p.st !== 'up').map(p => [0, todayStr, p.name + ': under watch', 's-health', true]),
+    harm.filter(h => within30(h.d)).map(h => [1, h.d, h.t, h.id, false]), good.filter(g => within30(g.d)).map(g => [2, g.d, g.t, g.id, false]),
+    rules.filter(r => r[2] && within30(r[2])).map(r => [3, r[2], r[0] + ': ' + r[1], 's-rules', false]),
+    retire.filter(r => within30(r[2])).map(r => [4, r[2], r[0] + ' ' + r[1] + ' switched off', 's-models', false]),
+    []);
+  const pol = (r, a) => [cx + r * Math.cos(a), cy + r * Math.sin(a)];
+  let h = `<defs><radialGradient id="sg" cx="0" cy="0" r="1"><stop offset="0" stop-color="#2fd0f0" stop-opacity=".35"/><stop offset="1" stop-color="#2fd0f0" stop-opacity="0"/></radialGradient></defs>`;
+  h += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#06101a" stroke="#1f3550"/>`;
+  [[Math.sqrt(1 / 30), ''], [Math.sqrt(7 / 30), '7 days'], [1, '30 days']].forEach(([f, l]) => {
+    h += `<circle cx="${cx}" cy="${cy}" r="${(R * f).toFixed(1)}" fill="none" stroke="#1f3550" stroke-dasharray="${f < 1 ? '2 3' : ''}"/>`;
+    if (l) h += `<text x="${cx + 4}" y="${(cy - R * f + 12).toFixed(1)}" fill="#93a1b2" font-size="11">${l}</text>`; });
+  SEC.forEach((s, i) => {
+    const a0 = i * 2 * Math.PI / 5 - Math.PI / 2, [x, y] = pol(R, a0), [lx, ly] = pol(R + 1, a0 + Math.PI / 5);
+    h += `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#1f3550"/>`;
+    const [tx, ty] = pol(R + 16, a0 + Math.PI / 5);
+    h += `<text x="${tx.toFixed(1)}" y="${(ty + 4).toFixed(1)}" fill="${s[1]}" font-size="11" font-weight="600" text-anchor="middle">${esc(s[0].split(' ')[0])}</text>`; });
+  h += `<g class="sweep"><path d="M${cx} ${cy} L${cx + R} ${cy} A${R} ${R} 0 0 0 ${pol(R, -0.5)[0].toFixed(1)} ${pol(R, -0.5)[1].toFixed(1)} Z" fill="url(#sg)" transform="translate(0 0)"/><line x1="${cx}" y1="${cy}" x2="${cx + R}" y2="${cy}" stroke="#2fd0f0" stroke-width="1.5" opacity=".8"/></g>`;
+  const count = {};
+  blips.forEach(b => {
+    const [si, d, t, target, sample] = b, age = Math.max(0, -daysTo(d)), n = count[si] = (count[si] || 0) + 1;
+    const r = Math.max(10, R * Math.sqrt(Math.min(30, age + 0.6) / 30)) - 6, a = si * 2 * Math.PI / 5 - Math.PI / 2 + (0.18 + ((n * 0.37) % 0.64)) * 2 * Math.PI / 5;
+    const [x, y] = pol(r, a), col = SEC[si][1];
+    h += `<g class="blip" data-t="${esc(target)}" tabindex="0" role="link" aria-label="${esc(t)}"><title>${esc(t)}${sample ? ' (sample)' : ''}</title><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5.5" fill="${sample ? 'none' : col}" stroke="${col}" stroke-width="1.6"/></g>`; });
+  h += `<circle cx="${cx}" cy="${cy}" r="3" fill="#2fd0f0"/>`;
+  svg.innerHTML = h;
+  const go = el => { const t = document.getElementById(el.dataset.t); if (t) t.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center'}); };
+  svg.querySelectorAll('.blip').forEach(el => { el.addEventListener('click', () => go(el)); el.addEventListener('keydown', e => { if (e.key === 'Enter') go(el); }); });
+})();
+
+// ---------- Arabic (draft: headings and headline; item details stay in English for now)
+const ARI = {title:'حالة الذكاء الاصطناعي مباشرة', subtitle:'الأضرار والإنجازات وخدمات الذكاء الاصطناعي ومراكز البيانات والقواعد. كل معلومة موثقة بمصدرها.', copy:'انسخ ملخص اليوم', wall:'اعرض على شاشة',
+  alerts:'تنبيهات مباشرة', scopecap:'كل نقطة معلومة موثقة · المركز = اليوم، الحافة = قبل 30 يومًا · اضغط على نقطة', mapnote:'اضغط في أي مكان لعرض ما بالقرب. المواقع تقريبية والحدود غير معتمدة.', 'h-health':'خدمات الذكاء الاصطناعي الآن', 'h-health-s':'فحص كل 15 دقيقة', 'h-cd':'العد التنازلي والمراحل',
+  'h-harm':'الأضرار المبلغ عنها', 'h-good':'الإنجازات', 'h-changes':'منذ الأمس', 'h-risk':'مؤشرات المخاطر', 'h-long':'كيف يرى الخبراء المخاطر طويلة المدى', 'h-dc':'مراكز بيانات الذكاء الاصطناعي',
+  'h-models':'نماذج تتوقف وأدوات الوكلاء', 'h-rules':'قواعد الذكاء الاصطناعي حول العالم', 'h-method':'المنهجية والتصحيحات'};
+const ENI = {}; document.querySelectorAll('[data-i18n]').forEach(el => { ENI[el.dataset.i18n] = el.textContent; });
+// language menu: English is the reference; other languages open the whole page in Google Translate (Google is contacted only if a visitor picks one)
+document.getElementById('langsel').onchange = e => { const v = e.target.value; if (v === 'en') return;
+  window.location.href = v === 'more' ? 'https://translate.google.com/?sl=en&op=websites'
+    : 'https://translate.google.com/translate?sl=en&tl=' + encodeURIComponent(v) + '&u=' + encodeURIComponent(pageUrl); };
+
+// ---------- map
+const LAYERS = [['AI services', '#2ecc71', 'circle', providers.length], ['Harm reports', '#fb7185', 'circle', harm.filter(h => h.place).length],
+  ['Breakthroughs', '#e5e7eb', 'star', good.filter(g => g.place).length], ['Data centres running', '#5eead4', 'sq', DC.ops.length], ['Data centres being built', '#5eead4', 'sqo', DC.proj.length],
+  ['AI rules', '#a78bfa', 'dia', regions.length], ['Automated web traffic', '#64748b', 'circle', AG.hot.length], ['Where agent tools are hosted', '#94a3b8', 'ring', AG.host.length],
+  ['Cloud probes', '#ffffff', 'circle', probes.length]];
+const sw = (c, k) => k === 'sq' ? `<span class="sw" style="background:${c}"></span>` : k === 'sqo' ? `<span class="sw" style="border:1.5px dashed ${c}"></span>` :
+  k === 'dia' ? `<span class="sw" style="background:${c};transform:rotate(45deg) scale(.8)"></span>` : k === 'star' ? `<span class="sw" style="color:${c};font-size:13px;line-height:11px">★</span>` :
+  k === 'ring' ? `<span class="sw" style="border:2px solid ${c};border-radius:50%"></span>` : `<span class="sw" style="background:${c};border-radius:50%"></span>`;
+const chips = document.getElementById('chips');
+const OFF0 = new Set([6, 7].filter(i => !LAYERS[i][3]));
+chips.innerHTML = LAYERS.map((l, i) => `<label class="chip${OFF0.has(i) ? ' off' : ''}"><input type="checkbox" ${OFF0.has(i) ? '' : 'checked'} data-l="${i}">${sw(l[1], l[2])}${esc(l[0])}<span class="c">${l[3]}</span></label>`).join('') +
+  '<button type="button" class="ctl" id="lp-all">All</button><button type="button" class="ctl" id="lp-none">None</button>';
+const mapEl = document.getElementById('map');
+const loadScript = src => new Promise((ok, no) => { const t = document.createElement('script'); t.src = src; t.onload = ok; t.onerror = no; document.head.appendChild(t); });
+const loadMap = async () => {
+  if (!window.echarts) { try { await loadScript('vendor/echarts.min.js'); } catch (e) { await loadScript('https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js'); } }
+  const hasWorld = () => window.echarts && echarts.getMap && echarts.getMap('world');
+  if (!hasWorld()) { try { await loadScript('vendor/world.js'); } catch (e) {} }
+  if (!hasWorld()) { try { await loadScript('https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js'); } catch (e) {} } };
+const startMap = () => {
+if (window.echarts) {
+  const chart = echarts.init(mapEl); window.__chart = chart;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sz = mw => 9 + Math.sqrt(mw) / 2.2;
+  const HOME = {zoom: 1.15, center: [20, 28]};
+  chart.setOption({
+    backgroundColor: '#03070c',
+    tooltip: {trigger: 'item', backgroundColor: '#0b1420', borderColor: '#1c2a3d', textStyle: {color: '#d6dee8'}, extraCssText: 'max-width:300px;white-space:normal', formatter: p => p.data && p.data.tip ? p.data.tip : ''},
+    legend: {show: false, data: LAYERS.map(l => l[0]), selected: Object.fromEntries(LAYERS.map((l, i) => [l[0], !OFF0.has(i)]))},
+    geo: {map: 'world', roam: matchMedia('(pointer: coarse)').matches ? false : true, zoom: HOME.zoom, center: HOME.center, silent: true, itemStyle: {areaColor: '#142436', borderColor: '#2a4563', borderWidth: .5},
+      regions: [{name: 'Antarctica', itemStyle: {opacity: 0}}]},
+    series: [
+      {name: 'Cloud probes', type: 'lines', coordinateSystem: 'geo', zlevel: 1, silent: true,
+        effect: {show: !reduce, period: 6, trailLength: .3, symbolSize: 3, color: '#2fd0f0'}, lineStyle: {color: '#2fd0f0', width: 1, opacity: .2, curveness: .25},
+        data: providers.map(p => ({coords: [probes[0][1], p.ll]}))},
+      {name: 'Cloud probes', type: 'scatter', coordinateSystem: 'geo', zlevel: 2, symbolSize: 10,
+        label: {show: true, formatter: p => p.data.short, position: 'bottom', color: '#93a1b2', fontSize: 11},
+        data: probes.map(q => ({value: q[1], short: q[2] ? 'probe' : 'probe (planned)', itemStyle: q[2] ? {color: '#fff'} : {color: 'transparent', borderColor: '#fff', borderWidth: 1.2},
+          tip: `<b>${esc(q[0])}</b><br>Cloud data centre, not our office. Lines show the test requests it sends.`}))},
+      {name: 'Automated web traffic', type: 'scatter', coordinateSystem: 'geo', zlevel: 2, itemStyle: {color: 'rgba(100,116,139,.35)', borderColor: '#64748b', borderWidth: 1, opacity: .8},
+        data: AG.hot.map(h => ({value: [h[1][1], h[1][0]], symbolSize: 10 + Math.sqrt(h[2]) * 5,
+          tip: `<b>${esc(h[0])}</b>: ${h[2]}% of automated web traffic (Cloudflare Radar, 7 days)<br>All bots, AI included. Where traffic leaves the internet, often a cloud data centre. A share of traffic, not a count of agents.`}))},
+      {name: 'Automated web traffic', type: 'lines', coordinateSystem: 'geo', zlevel: 2, lineStyle: {color: '#64748b', opacity: .45, curveness: .3},
+        data: AG.traces.map(t => ({coords: [[t[1][1], t[1][0]], [t[3][1], t[3][0]]], lineStyle: {width: Math.max(1, t[4] / 3)},
+          tip: `<b>Trace:</b> declared AI bot traffic from ${esc(t[0])} operated by ${esc(t[2])}, about ${t[4]}% of the total`}))},
+      {name: 'Where agent tools are hosted', type: 'scatter', coordinateSystem: 'geo', zlevel: 2, itemStyle: {color: 'rgba(148,163,184,.05)', borderColor: '#94a3b8', borderWidth: 2, opacity: .8},
+        data: AG.host.map(h => ({value: [h[1][1], h[1][0]], symbolSize: 10 + Math.sqrt(h[2]) * 4,
+          tip: `<b>${esc(h[0])}</b>: ${h[2]}% of placed MCP servers<br>Placed by IP address (DB-IP). ${AG.edge}% sit on global edge networks and are not mapped.`}))},
+      {name: 'Data centres running', type: 'scatter', coordinateSystem: 'geo', zlevel: 2, symbol: 'rect', itemStyle: {color: 'rgba(94,234,212,.5)', borderColor: '#5eead4', borderWidth: 1},
+        data: DC.ops.map(d => ({value: [d[4][1], d[4][0]], symbolSize: sz(d[3]), tip: `<b>${esc(d[0])}</b><br>${esc(d[1])} · ${esc(d[2])}<br>About ${fmt(d[3])} MW now (Epoch AI estimate of current power)`}))},
+      {name: 'Data centres being built', type: 'scatter', coordinateSystem: 'geo', zlevel: 2, symbol: 'rect', itemStyle: {color: 'rgba(94,234,212,.04)', borderColor: '#5eead4', borderWidth: 1.3, borderType: 'dashed'},
+        data: DC.proj.map(p => ({value: [p[6][1], p[6][0]], symbolSize: sz(p[2]), tip: `<b>${esc(p[0])}</b><br>${esc(p[1])}<br>${fmt(p[2])} MW planned: ${esc(p[3])}<br>Based on: ${esc(p[4])}`}))},
+      {name: 'AI rules', type: 'scatter', coordinateSystem: 'geo', zlevel: 2, symbol: 'diamond', symbolSize: 15, itemStyle: {color: 'rgba(167,139,250,.25)', borderColor: '#a78bfa', borderWidth: 1.5},
+        data: regions.map(r => ({value: r[1], tip: `<b>${esc(r[0])}: AI rules</b><br>` + rules.filter(x => x[0] === r[0]).map(x => `${esc(RL[x[3]][0])}: ${esc(x[1])}`).join('<br>')}))},
+      {name: 'Harm reports', type: 'scatter', coordinateSystem: 'geo', zlevel: 3,
+        data: harm.filter(h => h.place).map(h => ({value: [h.place[1][1], h.place[1][0]], symbolSize: h.death ? 20 : 15,
+          itemStyle: {color: h.death ? 'rgba(127,29,29,.9)' : 'rgba(251,113,133,.5)', borderColor: '#fb7185', borderWidth: 1.5},
+          tip: `<b>${esc(h.t)}</b><br>${esc(String(h.label || '').replace(' - ', ' · '))}<br>Place: ${esc(h.place[0])} (approximate, from report text)`}))},
+      {name: 'Breakthroughs', type: 'scatter', coordinateSystem: 'geo', zlevel: 3, symbol: 'path://M50,0 L61,35 L98,35 L68,57 L79,91 L50,70 L21,91 L32,57 L2,35 L39,35 Z', symbolSize: 20,
+        itemStyle: {color: '#e5e7eb', borderColor: '#0b1420', borderWidth: .8},
+        data: good.filter(g => g.place).map(g => ({value: [g.place[1][1], g.place[1][0]], tip: `<b>${esc(g.t)}</b><br>${esc(g.basis)} · ${esc(g.area)} · ${esc(hd(g.d))}<br>Place: ${esc(g.place[0])}`}))},
+      {name: 'AI services', type: 'scatter', coordinateSystem: 'geo', zlevel: 4, symbolSize: 16,
+        data: providers.filter(p => p.st === 'up' || p.st === 'unknown').map(p => ({value: p.ll, itemStyle: {color: C[p.st], borderColor: '#03070c', borderWidth: 1.5}, tip: `<b>${esc(p.name)}</b> (company HQ)<br>${PILL[p.st][1]}<br>Test request answered in ${p.ms != null ? fmt(p.ms) : '—'} ms from our US-East cloud probe`}))},
+      {name: 'AI services', type: 'effectScatter', coordinateSystem: 'geo', zlevel: 4, rippleEffect: {scale: reduce ? 1 : 3.5, brushType: 'stroke'}, symbolSize: 16,
+        data: providers.filter(p => p.st === 'degraded' || p.st === 'down').map(p => ({value: p.ll, itemStyle: {color: C[p.st]}, tip: `<b>${esc(p.name)}</b> (company HQ)<br>${PILL[p.st][1]}<br>${esc(p.note)}`}))}
+    ]});
+  new ResizeObserver(() => chart.resize()).observe(mapEl);
+  const setLayer = (name, on) => chart.dispatchAction({type: on ? 'legendSelect' : 'legendUnSelect', name});
+  chips.addEventListener('change', e => { const i = e.target.dataset.l; if (i != null) { setLayer(LAYERS[i][0], e.target.checked); e.target.closest('.chip').classList.toggle('off', !e.target.checked); } });
+  const setAll = on => chips.querySelectorAll('input').forEach(c => { c.checked = on; c.closest('.chip').classList.toggle('off', !on); setLayer(LAYERS[c.dataset.l][0], on); });
+  document.getElementById('lp-all').onclick = () => setAll(true);
+  document.getElementById('lp-none').onclick = () => setAll(false);
+  const zoomBy = f => { const g = chart.getOption().geo[0]; chart.setOption({geo: {zoom: Math.min(20, Math.max(.8, g.zoom * f)), center: g.center}}); };
+  document.getElementById('zin').onclick = () => zoomBy(1.6);
+  document.getElementById('zout').onclick = () => zoomBy(1 / 1.6);
+  document.getElementById('zreset').onclick = () => chart.setOption({geo: HOME});
+  const nb = document.getElementById('nb'), closeNb = () => { nb.style.display = 'none'; };
+  chart.getZr().on('click', ev => {
+    const opt = chart.getOption(), on = (opt.legend[0] || {}).selected || {}, hits = [];
+    opt.series.forEach(se => {
+      if (on[se.name] === false) return;
+      (se.data || []).forEach(d => {
+        if (!d || !d.tip) return;
+        const v = se.type === 'lines' ? d.coords[0] : d.value, px = chart.convertToPixel({geoIndex: 0}, v);
+        if (px && Math.hypot(px[0] - ev.offsetX, px[1] - ev.offsetY) <= 26) hits.push([se.name, d.tip]);
+      });
+    });
+    if (!hits.length) { closeNb(); return; }
+    nb.innerHTML = `<h5>${hits.length} item${hits.length > 1 ? 's' : ''} here <button type="button" aria-label="Close">×</button></h5>` + hits.map(h => `<div class="it"><div class="ly">${esc(h[0])}</div>${h[1]}</div>`).join('');
+    nb.style.display = 'block'; nb.querySelector('button').onclick = closeNb;
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNb(); });
+} else {
+  mapEl.insertAdjacentHTML('beforeend', '<p class="small" style="position:absolute;top:10px;left:12px">Map library did not load.</p>');
+}
+};
+let mapStarted = false, mapLib = null;
+const libReady = () => mapLib || (mapLib = loadMap().catch(() => {}));
+const goMap = () => { if (mapStarted) return; mapStarted = true; libReady().then(startMap); };
+// thumbnail at the top: a small live copy of the map (main layers only), loaded once the page is idle
+const mtc = document.getElementById('mtc');
+mtc.textContent = [[LAYERS[1][3], 'harm', 'harms'], [LAYERS[2][3], 'breakthrough', 'breakthroughs'], [LAYERS[3][3] + LAYERS[4][3], 'data centre', 'data centres'], [LAYERS[5][3], 'rule area', 'rule areas']]
+  .filter(x => x[0]).map(x => x[0] + ' ' + (x[0] === 1 ? x[1] : x[2])).join(' · ');
+let miniStarted = false;
+const startMini = () => { if (miniStarted) return; miniStarted = true; libReady().then(() => {
+  const el = document.getElementById('mmini');
+  if (!(window.echarts && echarts.getMap && echarts.getMap('world'))) { el.querySelector('.ph').textContent = 'Open the map'; return; }
+  el.innerHTML = '';
+  const mini = echarts.init(el), dot = (name, color, data, size, extra) => Object.assign({name, type: 'scatter', coordinateSystem: 'geo', silent: true, symbolSize: size, itemStyle: {color}, data}, extra || {});
+  mini.setOption({backgroundColor: '#03070c', animation: false,
+    geo: {map: 'world', silent: true, roam: false, zoom: 1.2, center: [15, 22], itemStyle: {areaColor: '#142436', borderColor: '#2a4563', borderWidth: .4}, regions: [{name: 'Antarctica', itemStyle: {opacity: 0}}]},
+    series: [dot('dc', 'rgba(94,234,212,.7)', DC.ops.map(d => [d[4][1], d[4][0]]).concat(DC.proj.map(p => [p[6][1], p[6][0]])), 4, {symbol: 'rect'}),
+      dot('rules', 'rgba(167,139,250,.8)', regions.map(r => r[1]), 6, {symbol: 'diamond'}),
+      dot('harm', 'rgba(251,113,133,.85)', harm.filter(h => h.place).map(h => [h.place[1][1], h.place[1][0]]), 5),
+      dot('good', '#e5e7eb', good.filter(g => g.place).map(g => [g.place[1][1], g.place[1][0]]), 6),
+      dot('hot', 'rgba(148,163,184,.55)', AG.hot.map(h => ({value: [h[1][1], h[1][0]], symbolSize: 5 + Math.sqrt(h[2]) * 2.5})), 6),
+      dot('svc', '#2ecc71', providers.map(p => ({value: p.ll, itemStyle: {color: C[p.st] || '#2ecc71'}})), 5)]});
+  new ResizeObserver(() => mini.resize()).observe(el);
+}); };
+const thumb = document.getElementById('mthumb');
+thumb.addEventListener('pointerenter', startMini, {once: true});
+if ('requestIdleCallback' in window) requestIdleCallback(startMini, {timeout: 3000}); else setTimeout(startMini, 1500);
+// pop-up: the full map moves into the dialog while it is open and back afterwards
+const mapDlg = document.getElementById('mapDlg'), mapDlgBody = document.getElementById('mapDlgBody'), mapHome = document.querySelector('#s-map .mapgrid');
+thumb.onclick = () => {
+  if (!mapDlg.showModal) { location.hash = '#s-map'; goMap(); return; }
+  mapDlgBody.append(mapEl, chips); mapDlg.showModal(); goMap();
+  if (window.__chart) requestAnimationFrame(() => window.__chart.resize()); };
+document.getElementById('mapx').onclick = () => mapDlg.close();
+mapDlg.addEventListener('click', e => { if (e.target === mapDlg) mapDlg.close(); });
+mapDlg.addEventListener('close', () => { mapHome.prepend(mapEl); mapHome.after(chips); if (window.__chart) requestAnimationFrame(() => window.__chart.resize()); thumb.focus(); });
+if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); goMap(); } }, {rootMargin: '800px'}); io.observe(mapEl); } else goMap();
+if (location.hash === '#s-map') goMap();
+})();
+</script>
+</body>
+</html>

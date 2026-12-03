@@ -1,0 +1,503 @@
+{
+ "_note": "Editorial content for the page: countdowns/milestones, risk signals, long-term risk views and per-category advice. Hand-kept and sourced; re-check weekly. Countdowns only for dates already set. Plain text only (the page escapes everything).",
+ "checked": "2026-12-03",
+ "countdowns": [
+  {
+   "id": "c1",
+   "kind": "countdown",
+   "title": "OpenAI retires GPT-4o from its developer API",
+   "date": "2027-01-14",
+   "foot": "Date set by OpenAI. Retirement dates can move.",
+   "src": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+   "id": "c2",
+   "kind": "countdown",
+   "title": "EU strict rules for high-risk AI begin (AI Act, Annex III)",
+   "date": "2027-12-02",
+   "foot": "Date in EU law.",
+   "src": "https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+  },
+  {
+   "id": "c3",
+   "kind": "window",
+   "title": "US FDA decision on Takeda's psoriasis pill zasocitinib",
+   "date": "2027-03-31",
+   "foot": "FDA target: first quarter of 2027, exact day not public. Designed with machine learning and physics-based simulation; its original developer says he would not call it an 'AI drug'.",
+   "src": "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/",
+   "src2": "https://www.pharmavoice.com/news/nimbus-takeda-zasocitinib-ai-drug-discovery/831289/"
+  },
+  {
+   "id": "c4",
+   "kind": "ladder",
+   "title": "Stargate UAE: a 1 GW AI cluster in Abu Dhabi",
+   "steps": [
+    "Announced",
+    "Construction",
+    "First phase running",
+    "1 GW"
+   ],
+   "at": 3,
+   "foot": "Epoch AI lists the first phase as operational (update of 1 Dec 2026); the full 1 GW is still being built.",
+   "src": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-uae"
+  },
+  {
+   "id": "c5",
+   "kind": "ladder",
+   "title": "Rentosertib, lung fibrosis: target found and molecule designed with AI (developer's description)",
+   "steps": [
+    "Found",
+    "Phase 1",
+    "Phase 2",
+    "Phase 3",
+    "Approved"
+   ],
+   "at": 4,
+   "foot": "Phase 3 trial announced Jul 2026; first patient dosed 9 Sep 2026. No AI-discovered drug has full FDA approval yet.",
+   "src": "https://intuitionlabs.ai/articles/ai-drug-discovery-fda-approvals"
+  },
+  {
+   "id": "c6",
+   "kind": "ladder",
+   "title": "Brain implant to restore sight (Neuralink Blindsight, AI-adjacent)",
+   "steps": [
+    "Animal tests",
+    "FDA breakthrough tag",
+    "Human trial",
+    "Results",
+    "Approved"
+   ],
+   "at": 2,
+   "foot": "Breakthrough tag (Sep 2024) is not approval; no registered human trial as of 2 Nov 2026.",
+   "src": "https://drug-dev.com/neuralinks-blindsight-vision-implant-faces-questions-over-clinical-readiness-and-human-trials/"
+  }
+ ],
+ "risk": [
+  {
+   "id": "r1",
+   "label": "AGENT CAPABILITY · METR",
+   "big": "every ~110 days",
+   "text": "The length of task AI agents can finish half the time is doubling roughly every 3.6 months (95% range 2.1 to 4.9 months), up to about 27 hours on METR's verifiable tasks.",
+   "also": "On tasks without clear feedback, METR finds agents show worse judgment than human experts. A trend, not a forecast.",
+   "foot": "METR, 20 Nov 2026.",
+   "src": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+  },
+  {
+   "id": "r2",
+   "label": "ENERGY · IEA",
+   "big": "485 → 950 TWh",
+   "text": "Electricity used by data centres worldwide, 2025 to 2030 (projection), about 3% of global demand by 2030. AI-focused data centres are the fastest-growing part.",
+   "also": "Cooling also uses water, which matters in hot, dry regions.",
+   "foot": "International Energy Agency.",
+   "src": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+  }
+ ],
+ "long_term": [
+  {
+   "id": "l1",
+   "kind": "range",
+   "title": "First general AI system (Metaculus definition): forecasters' median date",
+   "big": "late 2031",
+   "unit": "median",
+   "range": [
+    2026,
+    2044,
+    2027.45,
+    2042.3,
+    2031.9
+   ],
+   "foot": "Metaculus community (1,421 forecasters), checked 3 Dec 2026: median 29 Nov 2031; bar shows the middle half of forecasts, Jun 2027 to Apr 2042. Forecasts move often.",
+   "src": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
+  },
+  {
+   "id": "l2",
+   "kind": "three",
+   "title": "Chance of extremely bad outcomes such as human extinction from advanced AI",
+   "values": [
+    [
+     "5%",
+     "AI researchers, median (2023 survey, 2,778 people)"
+    ],
+    [
+     "3%",
+     "AI experts, 2022 tournament, by 2100"
+    ],
+    [
+     "0.38%",
+     "superforecasters, 2022 tournament, by 2100"
+    ]
+   ],
+   "foot": "Asked in 2023 and 2022 (the tournament ended before ChatGPT). Wide disagreement; opinions, not measurements.",
+   "src": "https://arxiv.org/abs/2401.02843",
+   "src2": "https://www.freethink.com/robots-ai/ai-predictions-superforecasters"
+  },
+  {
+   "id": "l3",
+   "kind": "number",
+   "title": "Doomsday Clock (nuclear, climate, biology and AI risks together)",
+   "big": "85",
+   "unit": "seconds to midnight",
+   "foot": "Set 27 Jan 2026, the closest ever. A symbolic judgement by the Bulletin of the Atomic Scientists, not a measurement. Next setting usually late January.",
+   "src": "https://thebulletin.org/doomsday-clock/2026-statement/"
+  }
+ ],
+ "harm_advice": {
+  "Deepfakes, scams and fraud": [
+   "Fake voices and videos are used to trick people and attack reputations.",
+   "Hang up and call back on a number you know; check a fact-checker before sharing."
+  ],
+  "Autonomous vehicles and robots": [
+   "Self-driving incidents are investigated before any blame is assigned.",
+   "Submit first-hand information to the AI Incident Database."
+  ],
+  "Mental health and chatbots": [
+   "AI chatbots are not a substitute for a counsellor.",
+   "Talk to someone you trust or a helpline."
+  ],
+  "Privacy and surveillance": [
+   "AI tools can record and share more than you expect.",
+   "Ask how recordings and data are kept, and switch off history where you can."
+  ],
+  "Bias and discrimination": [
+   "Automated decisions can treat groups of people unfairly.",
+   "Ask for a human review of decisions that affect you."
+  ],
+  "Misinformation and errors": [
+   "AI can sound sure and still be wrong.",
+   "Check important answers with a qualified person or a second source."
+  ],
+  "Security and outages": [
+   "Flaws in AI software can expose data or systems.",
+   "Keep AI tools updated and report suspected misuse to your national CERT."
+  ],
+  "Jobs, copyright and economy": [
+   "AI is changing work and creative rights.",
+   "Keep records of your own work and know your contract terms."
+  ],
+  "Other": [
+   "A report does not establish that AI caused the harm.",
+   "Submit first-hand information to the AI Incident Database."
+  ],
+  "Courts and legal": [
+   "AI is increasingly at the centre of court cases, from wrongful accusations to who is responsible when it fails.",
+   "If AI was used in a decision about you, ask what it did, who checked it and how to appeal."
+  ]
+ },
+ "helpline": "If you are struggling, you are not alone: talk to someone you trust, or find a free, confidential helpline in your country at findahelpline.com. If you are in danger now, call your local emergency number. AI chatbots are not a substitute for a counsellor.",
+ "leader": {
+  "index": "Artificial Analysis Intelligence Index",
+  "what": "an independent score combining many tests of reasoning, knowledge, coding and agent tasks",
+  "top": [
+   [
+    "Claude Fable 5.2",
+    "Anthropic",
+    65,
+    "Max"
+   ],
+   [
+    "GPT-6.2 Astra",
+    "OpenAI",
+    62,
+    "Max"
+   ],
+   [
+    "Gemini 4 Neon",
+    "Google",
+    62,
+    "Xhigh"
+   ],
+   [
+    "Gemini 4 Carbon",
+    "Google",
+    60,
+    "High"
+   ],
+   [
+    "Claude Opus 5.5",
+    "Anthropic",
+    59,
+    "Max"
+   ],
+   [
+    "GPT-6.2 Sol",
+    "OpenAI",
+    57,
+    "Max"
+   ],
+   [
+    "Claude Sonnet 5.5",
+    "Anthropic",
+    55,
+    "Max"
+   ],
+   [
+    "Gemini 4 Hydrogen",
+    "Google",
+    54,
+    "Xhigh"
+   ],
+   [
+    "GPT-6.1 Terra",
+    "OpenAI",
+    51,
+    "Max"
+   ],
+   [
+    "Gemini 4 Argon",
+    "Google",
+    51,
+    "High"
+   ]
+  ],
+  "checked": "2026-12-03",
+  "src": "https://artificialanalysis.ai/leaderboards/models",
+  "note": "Scores are for each model's highest effort setting (shown next to each name); the same model scores lower on cheaper settings. Ties keep the source's order. One index, not the final word: human-preference rankings such as LMArena can order models differently.",
+  "src2": "https://arena.ai/leaderboard/text"
+ },
+ "oecd": {
+  "text": "For a larger, automatically collected count from world news, see the OECD AI Incidents and Hazards Monitor (over 18,000 incidents and hazards listed). It uses a wider definition, so its numbers are not comparable with ours.",
+  "src": "https://oecd.ai/en/incidents"
+ },
+ "topics": [
+  {
+   "id": "t-crypto",
+   "title": "Can AI break encryption, and Bitcoin?",
+   "updated": "2026-12-03",
+   "status": "Official statement; no practical attack shown",
+   "summary": "AI's rapid progress in mathematics has raised fears that it could break the codes that protect banking, websites and cryptocurrencies. US agencies now say AI companies have found something, but not an immediate threat.",
+   "known": [
+    [
+     "On 2 Dec 2026 the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting the security of some cryptography in use today, and judged this not an immediate and widespread threat.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "The NSA told operators of the most sensitive government networks to speed up the move to quantum-resistant (post-quantum) encryption.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support moving to the post-quantum standards as soon as possible.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Which systems are affected has not been made public, and no practical attack on Bitcoin has been demonstrated. Bitcoin's signatures use elliptic curves, not RSA.",
+     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    ]
+   ],
+   "claims": [
+    [
+     "Some investors warn AI could eventually break Bitcoin's cryptography; research firm K33 says no compromise has been demonstrated.",
+     "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549"
+    ]
+   ],
+   "act": "Expect scams that use this news, such as fake urgent requests to move your coins or reset your wallet: never share recovery phrases. Organisations: plan the move to post-quantum encryption."
+  },
+  {
+   "id": "t-math",
+   "title": "AI is solving famous maths problems",
+   "updated": "2026-11-25",
+   "status": "Verified by independent mathematicians",
+   "summary": "An AI-assisted proof of the Riemann hypothesis, one of mathematics' greatest open problems, has been checked and certified. It follows months of AI-assisted maths results.",
+   "known": [
+    [
+     "On 20 Nov 2026 Levent Alpöge, a mathematician at Anthropic, released a machine-checked proof made with Claude; the Lean and Mathlib maintainers certified it as correct on 21 Nov.",
+     "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
+    ],
+    [
+     "The original proof ran to about 17 million lines of computer-checked code; mathematicians are debating what a proof no person can read in full means for their field.",
+     "https://phys.org/news/2026-11-sacred-mathematics-riemann-hypothesis-ai.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The proof itself gives no method for breaking encryption.",
+     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    ]
+   ],
+   "claims": [],
+   "act": "",
+   "disclosure": "Our AI editor is Claude, made by Anthropic, whose model is involved here; the same evidence rules apply."
+  }
+ ],
+ "leader_open": {
+  "index": "Artificial Analysis Intelligence Index",
+  "top": [
+   [
+    "Kimi K3.1 Pro",
+    "Kimi",
+    47,
+    ""
+   ],
+   [
+    "Amazon Ergo",
+    "Amazon",
+    38,
+    ""
+   ],
+   [
+    "Tencent Hy4",
+    "Tencent",
+    35,
+    ""
+   ],
+   [
+    "DeepSeek V4.1 Flash 1017",
+    "DeepSeek",
+    32,
+    "Max"
+   ],
+   [
+    "ERNIE 5.5 Flash Preview",
+    "Baidu",
+    31,
+    ""
+   ],
+   [
+    "Inkling 2 Small",
+    "Thinking Machines",
+    31,
+    ""
+   ],
+   [
+    "MiMo-V2.6-Pro",
+    "Xiaomi",
+    30,
+    ""
+   ],
+   [
+    "Mistral Large 4",
+    "Mistral",
+    26,
+    "High"
+   ],
+   [
+    "Qwen3.8 27B",
+    "Alibaba",
+    20,
+    "Xhigh"
+   ],
+   [
+    "K2 Horizon 375B A23B",
+    "Institute of Foundation Models",
+    18,
+    ""
+   ]
+  ],
+  "checked": "2026-12-03",
+  "src": "https://artificialanalysis.ai/models/open-source",
+  "note": "Open-weights models can be downloaded and run by anyone (each listed with a Hugging Face link). Same index as the main list, so scores compare directly. Beam 1.0 (Reflection) also scores 18, tied with number 10."
+ },
+ "agents_web": {
+  "checked": "2026-12-03",
+  "who": {
+   "title": "Which AI agents are browsing",
+   "period": "October 2026",
+   "rows": [
+    [
+     "Muse",
+     "Meta",
+     59
+    ],
+    [
+     "ChatGPT Agent",
+     "OpenAI",
+     15.9
+    ],
+    [
+     "Codex browser",
+     "OpenAI",
+     8.8
+    ],
+    [
+     "Codex Chrome extension",
+     "OpenAI",
+     5.2
+    ],
+    [
+     "Comet",
+     "Perplexity",
+     3.6
+    ],
+    [
+     "Claude Chrome extension",
+     "Anthropic",
+     3.5
+    ],
+    [
+     "Gemini agent",
+     "Google",
+     0.8
+    ],
+    [
+     "Grok Agent",
+     "xAI",
+     0.7
+    ]
+   ],
+   "note": "Shares of AI-agent requests on websites protected by HUMAN Security, not the whole internet. Meta and OpenAI agents made nearly 90% of requests.",
+   "src": "https://www.humansecurity.com/learn/blog/october-2026-agentic-traffic/",
+   "src2": "https://www.searchenginejournal.com/meta-muse-ai-agent-requests/"
+  },
+  "where": {
+   "title": "Which websites they use",
+   "period": "October 2026",
+   "industries": [
+    [
+     "Online shops",
+     "about 60%"
+    ],
+    [
+     "Travel",
+     "2nd"
+    ],
+    [
+     "Media and news",
+     "3rd"
+    ]
+   ],
+   "pages": [
+    [
+     "Product and search pages",
+     85
+    ],
+    [
+     "Checkout and payment pages",
+     1.9
+    ]
+   ],
+   "note": "Agents still browse far more than they buy. Same HUMAN data as the list of agents.",
+   "growth": "On DataDome's network, AI agent requests grew 41.5% in one quarter to nearly 25 billion (July to September 2026).",
+   "src": "https://www.humansecurity.com/learn/blog/october-2026-agentic-traffic/",
+   "src_growth": "https://helpnetsecurity.com/2026/10/19/datadome-ai-agent-traffic-report"
+  },
+  "evade": {
+   "title": "Ignoring or dodging website rules",
+   "items": [
+    [
+     "30%",
+     "of AI bot visits ignored a site's robots.txt 'do not crawl' rule in late 2025. ChatGPT-User was highest at 42% (TollBit, Q4 2025).",
+     "https://digiday.com/media/in-graphic-detail-ai-licensing-deals-protection-measures-arent-slowing-web-scraping"
+    ],
+    [
+     "~15%",
+     "of AI page-fetchers reached pages European sites had marked off-limits (first half of 2026). ChatGPT-User, Bytespider and YouBot did so on nearly half of the European sites that named them (TollBit).",
+     "https://ppc.land/15-of-ai-page-fetchers-in-europe-reached-disallowed-urls-tollbit-finds/"
+    ],
+    [
+     "Disguise",
+     "Data scrapers tested by TollBit posed as ordinary Chrome browsers, and none checked robots.txt first (April 2026).",
+     "https://tollbit.com/blog/scraper-index-and-audit/"
+    ],
+    [
+     "Disputed",
+     "Cloudflare said Perplexity changed its identity and network to keep reaching sites that blocked it (Aug 2025). Perplexity denied this, saying the visits were fetches its users asked for.",
+     "https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/",
+     "https://searchengineland.com/cloudflare-vs-perplexity-ai-crawling-460016"
+    ]
+   ],
+   "context": "Not all of this breaks a rule: OpenAI and Google say robots.txt does not bind fetches a person asked for, and Google documented this for its Google-Agent in March 2026. robots.txt is a request, not a lock.",
+   "src_context": "https://tollbit.com/blog/google-agent-robots-txt/"
+  }
+ }
+}
