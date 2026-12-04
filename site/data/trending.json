@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:56:27+00:00",
+ "generated_at": "2026-12-04T20:56:56+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -79,7 +79,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 16
   },
   {
    "outlet": "Engadget",
@@ -87,15 +87,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 61,
- "headlines_7d_sample": 111,
+ "headlines_24h": 59,
+ "headlines_7d_sample": 116,
  "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
  "rising": [
   {
    "term": "revenue",
    "count": 3,
    "prev": 0,
-   "lift": 5.5,
+   "lift": 5.9,
    "examples": [
     {
      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
@@ -115,25 +115,25 @@
    ]
   },
   {
-   "term": "senate",
+   "term": "trump",
    "count": 4,
    "prev": 1,
-   "lift": 3.6,
+   "lift": 3.9,
    "examples": [
     {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+     "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "domain": "The Verge"
     },
     {
-     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-     "domain": "TechCrunch"
+     "title": "Martin Rowson on Trump and AI – cartoon",
+     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
+     "domain": "The Guardian"
     },
     {
-     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-     "domain": "CNBC"
+     "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+     "domain": "The Guardian"
     }
    ]
   },
@@ -141,7 +141,7 @@
    "term": "nvidia ceo",
    "count": 5,
    "prev": 2,
-   "lift": 3.0,
+   "lift": 3.3,
    "examples": [
     {
      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
@@ -161,33 +161,10 @@
    ]
   },
   {
-   "term": "trump",
-   "count": 3,
-   "prev": 1,
-   "lift": 2.7,
-   "examples": [
-    {
-     "title": "Martin Rowson on Trump and AI – cartoon",
-     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
-     "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Trump seems more than willing to hand control to the Huang gang",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "rules",
    "count": 3,
    "prev": 1,
-   "lift": 2.7,
+   "lift": 2.9,
    "examples": [
     {
      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
@@ -210,7 +187,7 @@
    "term": "data",
    "count": 3,
    "prev": 1,
-   "lift": 2.7,
+   "lift": 2.9,
    "examples": [
     {
      "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
@@ -230,10 +207,33 @@
    ]
   },
   {
+   "term": "hearing",
+   "count": 4,
+   "prev": 3,
+   "lift": 2.0,
+   "examples": [
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
    "term": "security",
    "count": 3,
    "prev": 3,
-   "lift": 1.4,
+   "lift": 1.5,
    "examples": [
     {
      "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
@@ -256,7 +256,7 @@
    "term": "world",
    "count": 3,
    "prev": 4,
-   "lift": 1.1,
+   "lift": 1.2,
    "examples": [
     {
      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
@@ -276,48 +276,25 @@
    ]
   },
   {
-   "term": "amazon",
-   "count": 3,
-   "prev": 4,
-   "lift": 1.1,
+   "term": "encryption",
+   "count": 4,
+   "prev": 11,
+   "lift": 0.7,
    "examples": [
     {
-     "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
-     "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+     "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+     "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
      "domain": "CNBC"
     },
     {
-     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-     "domain": "Ars Technica"
+     "title": "Bitcoin hits two-year low over AI encryption fears",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
-     "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-     "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "anthropic",
-   "count": 3,
-   "prev": 5,
-   "lift": 0.9,
-   "examples": [
-    {
-     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+     "title": "AI, quantum computing and encryption security explained",
+     "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic rises 8%, closing above $111.50 debut price",
-     "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-     "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-     "domain": "The New York Times"
     }
    ]
   }
