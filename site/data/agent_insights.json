@@ -1,0 +1,214 @@
+{
+ "generated_at": "2026-12-04T06:08:38+00:00",
+ "window": "27 Nov to 3 Dec 2026",
+ "previous_window": "20 Nov to 26 Nov",
+ "blocks": {
+  "agents": [
+   [
+    "Googlebot",
+    29.48,
+    28.81,
+    0.67
+   ],
+   [
+    "ClaudeBot",
+    10.49,
+    10.8,
+    -0.31
+   ],
+   [
+    "ShapBot",
+    9.87,
+    9.43,
+    0.44
+   ],
+   [
+    "GPTBot",
+    8.54,
+    8.17,
+    0.37
+   ],
+   [
+    "Bingbot",
+    8.43,
+    8.53,
+    -0.1
+   ],
+   [
+    "Applebot",
+    7.17,
+    8.13,
+    -0.96
+   ],
+   [
+    "Meta-ExternalAgent",
+    7.07,
+    8.5,
+    -1.43
+   ],
+   [
+    "OAI-SearchBot",
+    6.4,
+    5.16,
+    1.24
+   ],
+   [
+    "Amazonbot",
+    3.62,
+    3.52,
+    0.1
+   ],
+   [
+    "Other",
+    8.93,
+    8.97,
+    -0.04
+   ]
+  ],
+  "purpose": [
+   [
+    "Mixed Purpose",
+    45.07,
+    45.46,
+    -0.39
+   ],
+   [
+    "Training",
+    42.85,
+    43.7,
+    -0.85
+   ],
+   [
+    "Search",
+    10.92,
+    9.49,
+    1.43
+   ],
+   [
+    "User Action",
+    0.76,
+    0.94,
+    -0.18
+   ],
+   [
+    "Undeclared",
+    0.39,
+    0.41,
+    -0.02
+   ]
+  ],
+  "industry": [
+   [
+    "Retail",
+    35.2
+   ],
+   [
+    "Computer Software",
+    11.91
+   ],
+   [
+    "Internet",
+    5.28
+   ],
+   [
+    "Information Technology and Services",
+    4.48
+   ],
+   [
+    "Information Services",
+    3.28
+   ],
+   [
+    "Telecommunications",
+    2.47
+   ],
+   [
+    "Hospitality",
+    2.24
+   ],
+   [
+    "software",
+    2.23
+   ],
+   [
+    "Online Media",
+    2.03
+   ],
+   [
+    "Other",
+    30.88
+   ]
+  ],
+  "response": [
+   [
+    "2xx",
+    76.63
+   ],
+   [
+    "4xx",
+    13.59
+   ],
+   [
+    "3xx",
+    9.35
+   ],
+   [
+    "5xx",
+    0.39
+   ],
+   [
+    "1xx",
+    0.04
+   ]
+  ],
+  "crawl_refer": [
+   [
+    "Mistral",
+    Infinity
+   ],
+   [
+    "Perplexity",
+    4513.18
+   ],
+   [
+    "OpenAI",
+    1374.28
+   ],
+   [
+    "Anthropic",
+    429.64
+   ],
+   [
+    "Baidu",
+    38.28
+   ],
+   [
+    "Microsoft",
+    37.44
+   ],
+   [
+    "Yandex",
+    33.9
+   ],
+   [
+    "ByteDance",
+    8.6
+   ],
+   [
+    "Google",
+    3.47
+   ],
+   [
+    "DuckDuckGo",
+    1.33
+   ]
+  ]
+ },
+ "flags": [],
+ "missing": [
+  "operators_cur: HTTPError",
+  "operators_prev: HTTPError"
+ ],
+ "caveat": "Shares of sampled requests on Cloudflare's network, not counts of agents. Week on week = the last 7 full days against the 7 before.",
+ "credit": "Cloudflare Radar (third-party data), radar.cloudflare.com/ai-insights"
+}

@@ -1,0 +1,231 @@
+{
+ "generated_at": "2026-12-04T06:08:38+00:00",
+ "window": "7 days",
+ "hotspots": [
+  {
+   "cc": "US",
+   "name": "United States",
+   "share": 45.3107,
+   "ll": [
+    39.5,
+    -98.35
+   ]
+  },
+  {
+   "cc": "DE",
+   "name": "Germany",
+   "share": 5.314614,
+   "ll": [
+    51.2,
+    10.4
+   ]
+  },
+  {
+   "cc": "NL",
+   "name": "Netherlands",
+   "share": 4.456959,
+   "ll": [
+    52.1,
+    5.3
+   ]
+  },
+  {
+   "cc": "SG",
+   "name": "Singapore",
+   "share": 3.961183,
+   "ll": [
+    1.35,
+    103.82
+   ]
+  },
+  {
+   "cc": "CN",
+   "name": "China",
+   "share": 3.089487,
+   "ll": [
+    35.9,
+    104.2
+   ]
+  },
+  {
+   "cc": "GB",
+   "name": "United Kingdom",
+   "share": 2.723527,
+   "ll": [
+    54.0,
+    -2.5
+   ]
+  },
+  {
+   "cc": "BR",
+   "name": "Brazil",
+   "share": 2.660619,
+   "ll": [
+    -14.2,
+    -51.9
+   ]
+  },
+  {
+   "cc": "JP",
+   "name": "Japan",
+   "share": 2.527427,
+   "ll": [
+    36.2,
+    138.25
+   ]
+  },
+  {
+   "cc": "FR",
+   "name": "France",
+   "share": 2.476812,
+   "ll": [
+    46.2,
+    2.2
+   ]
+  },
+  {
+   "cc": "IN",
+   "name": "India",
+   "share": 2.408114,
+   "ll": [
+    20.6,
+    78.96
+   ]
+  },
+  {
+   "cc": "CA",
+   "name": "Canada",
+   "share": 1.410479,
+   "ll": [
+    56.1,
+    -106.3
+   ]
+  },
+  {
+   "cc": "KR",
+   "name": "Korea, South",
+   "share": 1.213006,
+   "ll": [
+    35.9,
+    127.8
+   ]
+  }
+ ],
+ "traces": [
+  {
+   "from_cc": "US",
+   "from": [
+    39.5,
+    -98.35
+   ],
+   "operator": "Anthropic",
+   "to": [
+    37.79,
+    -122.4
+   ],
+   "weight": 13.6,
+   "operator_share": 30.026019
+  },
+  {
+   "from_cc": "US",
+   "from": [
+    39.5,
+    -98.35
+   ],
+   "operator": "OpenAI",
+   "to": [
+    37.77,
+    -122.42
+   ],
+   "weight": 11.14,
+   "operator_share": 24.585871
+  },
+  {
+   "from_cc": "US",
+   "from": [
+    39.5,
+    -98.35
+   ],
+   "operator": "Meta",
+   "to": [
+    37.48,
+    -122.15
+   ],
+   "weight": 9.3,
+   "operator_share": 20.521101
+  },
+  {
+   "from_cc": "US",
+   "from": [
+    39.5,
+    -98.35
+   ],
+   "operator": "Amazon",
+   "to": [
+    47.62,
+    -122.34
+   ],
+   "weight": 4.01,
+   "operator_share": 8.844617
+  },
+  {
+   "from_cc": "DE",
+   "from": [
+    51.2,
+    10.4
+   ],
+   "operator": "Meta",
+   "to": [
+    37.48,
+    -122.15
+   ],
+   "weight": 3.47,
+   "operator_share": 65.333333
+  },
+  {
+   "from_cc": "NL",
+   "from": [
+    52.1,
+    5.3
+   ],
+   "operator": "Meta",
+   "to": [
+    37.48,
+    -122.15
+   ],
+   "weight": 4.3,
+   "operator_share": 96.471601
+  },
+  {
+   "from_cc": "SG",
+   "from": [
+    1.35,
+    103.82
+   ],
+   "operator": "Meta",
+   "to": [
+    37.48,
+    -122.15
+   ],
+   "weight": 0.0,
+   "operator_share": 0.017034
+  },
+  {
+   "from_cc": "GB",
+   "from": [
+    54.0,
+    -2.5
+   ],
+   "operator": "Meta",
+   "to": [
+    37.48,
+    -122.15
+   ],
+   "weight": 2.59,
+   "operator_share": 95.223577
+  }
+ ],
+ "label": "AI agent and bot activity: where automated web traffic seen by Cloudflare comes from, and which AI operators it belongs to",
+ "caveat": "Shares of sampled requests on Cloudflare's network, not counts of agents. Location is where the traffic leaves the internet (often a cloud data centre), not where the owner is.",
+ "credit": "Cloudflare Radar (third-party data), radar.cloudflare.com"
+}

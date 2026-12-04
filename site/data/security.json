@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-03T20:25:25+00:00",
+ "generated_at": "2026-12-04T06:06:45+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-144587",
+   "keyword": "llm",
+   "published": "2026-12-04T02:17:02.420",
+   "severity": [
+    "MEDIUM",
+    6.8
+   ],
+   "summary": "Graphify 0.9.70 through 0.9.126 contains a file disclosure vulnerability that allows attackers to read local host files by bypassing include-directive stripping in Fortran preprocessing. Malicious capital-F Fortran files can use #import, #include_next, line splices, comments, or ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144587"
+  },
   {
    "id": "CVE-2026-142652",
    "keyword": "llm",
@@ -45,7 +56,10 @@
    "id": "CVE-2026-143270",
    "keyword": "llm",
    "published": "2026-12-03T10:18:10.770",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bridge: disable MRP ports before the FDB flush in del_nbp()\n\ndel_nbp() flushes the port's FDB entries before it unregisters the RX\nhandler. For a normal port, br_stp_disable_port() moves the port to\nBR_STAT",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143270"
   },
@@ -69,7 +83,10 @@
    "id": "CVE-2026-143210",
    "keyword": "llm",
    "published": "2026-12-03T10:17:58.860",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: skbuff: uncharge trimmed zerocopy frags on error\n\n__zerocopy_sg_from_iter() accounts for the frags that it adds even when\nit returns an error: it adds the growth of skb->truesize to\nsk_wmem_queued and, unle",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143210"
   },
@@ -77,7 +94,10 @@
    "id": "CVE-2026-143161",
    "keyword": "llm",
    "published": "2026-12-03T10:17:51.243",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/rds: Do not unpin a page after a failed atomic pin\n\nrds_cmsg_atomic() assumes that a non-NULL output from rds_pin_pages()\nrepresents a pin that it owns. However, pin_user_pages_fast() can roll\nback a fast-GU",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143161"
   },
@@ -109,7 +129,10 @@
    "id": "CVE-2026-143138",
    "keyword": "llm",
    "published": "2026-12-03T10:17:47.543",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: avoid parsing headers from shared fragments\n\nWhen an skb has an empty linear head, skb_gro_reset_offset() can expose\nthe first page fragment directly to GRO header parsers. For an\nSKBFL_SHARED_FRAG skb",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143138"
   },
@@ -125,7 +148,10 @@
    "id": "CVE-2026-143136",
    "keyword": "llm",
    "published": "2026-12-03T10:17:47.240",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    8.1
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: invalidate frag0 after a pull\n\nSince commit bd56a29c7a4e (\"net: gro: change skb_gro_network_header()\"),\nskb_gro_header_slow() no longer invalidates NAPI_GRO_CB(skb)->frag0\nafter pskb_may_pull(). skb_gr",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143136"
   },
@@ -149,7 +175,10 @@
    "id": "CVE-2026-143083",
    "keyword": "llm",
    "published": "2026-12-03T10:17:38.913",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: avoid requeueing pending control chunks\n\nThe T4 and RE-CONFIG timeout handlers take a reference to their cached\ncontrol chunk and submit it through SCTP_CMD_REPLY. A previous\ntransmission can still be on t",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143083"
   },
@@ -181,7 +210,10 @@
    "id": "CVE-2026-143068",
    "keyword": "llm",
    "published": "2026-12-03T10:17:36.690",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    8.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: drain link readers before stopping removed links\n\nRemoving an MLO link can leave work queued on its link container after\nthe container is freed.\n\nieee80211_tear_down_links() stops each link befor",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143068"
   },
@@ -347,17 +379,6 @@
    ],
    "summary": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\nThe admin changelist allows staff users with view permission on a registered model to enumerate model values via repeated lookup searches using crafted query strings that reference rever",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-127929"
-  },
-  {
-   "id": "CVE-2026-141343",
-   "keyword": "pytorch",
-   "published": "2026-12-01T16:18:27.990",
-   "severity": [
-    "HIGH",
-    8.5
-   ],
-   "summary": "DLOmix 0.2.8 before 0.4.1 contains an unsafe deserialization vulnerability that allows attackers to execute code by supplying malicious PyTorch model files to InferencePipeline.load. Attackers can publish a crafted model.pt in a Hugging Face Hub repository loaded via from_pretrai",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141343"
   }
  ]
 }

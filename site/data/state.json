@@ -52,6 +52,41 @@
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-112253"
   ],
+  "CVE-2026-143270": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-143270"
+  ],
+  "CVE-2026-143210": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-143210"
+  ],
+  "CVE-2026-143161": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-143161"
+  ],
+  "CVE-2026-143138": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-143138"
+  ],
+  "CVE-2026-143136": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-143136"
+  ],
+  "CVE-2026-143083": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-143083"
+  ],
+  "CVE-2026-143068": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-143068"
+  ],
   "CVE-2026-128876": [
    "model context protocol",
    "HIGH",
@@ -81,14 +116,69 @@
    "model context protocol",
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-75519"
-  ],
-  "CVE-2026-141343": [
-   "pytorch",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-141343"
   ]
  },
  "harm": {
+  "1868": [
+   "College Board confirms data breach after unauthorized password changes",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1868"
+  ],
+  "1867": [
+   "Il Garante della privacy ha multato il chatbot Character.AI per carenze nel sistema di verifica dell’età",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1867"
+  ],
+  "1866": [
+   "HP Investigates Claims of 'Racist' Computers",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1866"
+  ],
+  "1865": [
+   "投稿記事削除請求事件（令和７年（ワ）第７０６３５号）",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1865"
+  ],
+  "1864": [
+   "Peritos alertam para prisões injustas geradas por 'comparações faciais'",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1864"
+  ],
+  "1863": [
+   "«Повалили на асфальт»: московские полицейские задержали режиссера и угрожали ему, перепутав с вором приставок",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1863"
+  ],
+  "1862": [
+   "Betrüger brachten mit Promivideo Flachgauer Pensionistin um 60.000 Euro",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1862"
+  ],
+  "1861": [
+   "GU Faced ‘Aggressive,’ AI-Driven Cyberattack This Fall, Officials Say",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1861"
+  ],
+  "1860": [
+   "FDA warns firm for inappropriate use of AI in drug manufacturing",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1860"
+  ],
+  "1859": [
+   "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student",
+   false,
+   "Reported - AI's role not established",
+   "https://incidentdatabase.ai/cite/1859"
+  ],
   "1858": [
    "AI-Generated Videos Circulate in an Attempt to Discredit Tornike Razmadze",
    false,
@@ -179,18 +269,6 @@
    "Reported - AI's role not established",
    "https://incidentdatabase.ai/cite/1835"
   ],
-  "1860": [
-   "FDA warns firm for inappropriate use of AI in drug manufacturing",
-   false,
-   "Reported - AI's role not established",
-   "https://incidentdatabase.ai/cite/1860"
-  ],
-  "1859": [
-   "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student",
-   false,
-   "Reported - AI's role not established",
-   "https://incidentdatabase.ai/cite/1859"
-  ],
   "1834": [
    "123 Reg discloses 'AI cyberattack' on customer data, suspects China nexus",
    false,
@@ -257,14 +335,14 @@
  },
  "trending": [
   "Amazon-FMR/Ergo",
+  "Qwen/Qwen4-35B-A3B",
   "baidu/Unlimited-SVG",
   "thinkingmachines/Inkling-2-Mini",
-  "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-  "kandinskylab/Kandinsky-ImageSR-2.0"
+  "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
  ],
  "agents": [
-  "2026-12-03",
-  81538
+  "2026-12-04",
+  81920
  ],
  "retired": [
   "Anthropic claude-opus-4-1-20250805",
