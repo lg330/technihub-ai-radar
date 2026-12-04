@@ -41,6 +41,7 @@ jobs:
         env:
           CLOUDFLARE_RADAR_TOKEN: ${{ secrets.CLOUDFLARE_RADAR_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}   # optional and paid; X stays off until this secret exists (GM budget approval first)
         run: |
           if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py hourly site/data/social.json; then
             python3 probe/feeds.py

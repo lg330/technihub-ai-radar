@@ -14,6 +14,10 @@ Free sources, no keys needed (GitHub uses the workflow's own GITHUB_TOKEN when p
                  compared with the rate stored in site/data/social_history.json (baseline builds over the first day).
   GitHub       - new repositories with AI topics, created in the last 7 days, by stars.
   arXiv        - words rising in the titles of new AI papers (cs.AI, cs.CL, cs.LG); refreshed every 20 hours.
+  X (optional) - OFF unless the secret X_BEARER_TOKEN exists (paid, needs GM budget approval). Uses only X's
+                 "recent counts" request: hourly NUMBERS of matching posts for the last 7 days, no post is read,
+                 so today and the usual level come from one request. Every 2 hours, 2 requests per company
+                 (mentions, and mentions with problem words); hard daily cap X_MAX_REQUESTS_PER_DAY (default 300).
 Each source is optional: if one fails, the others still publish and the failed one keeps its previous data.
 Writes site/data/social.json and site/data/social_history.json.
 Usage: python3 probe/social.py"""
@@ -59,8 +63,8 @@ EVENTS = [  # (id, label, pattern, serious)
 ]
 _ENT = [(i, lab, re.compile(s, re.I), re.compile(w, re.I) if w else None) for i, lab, s, w in ENTITIES]
 _EVT = [(i, lab, re.compile(p, re.I), ser) for i, lab, p, ser in EVENTS]
-LABEL = {i: lab for i, lab, *_ in ENTITIES} | {i: lab for i, lab, *_ in EVENTS}
-SERIOUS = {i for i, _, _, ser in EVENTS if ser}
+LABEL = {i: lab for i, lab, *_ in ENTITIES} | {i: lab for i, lab, *_ in EVENTS} | {"trouble": "problem reports (outage, leak, breach or legal)"}
+SERIOUS = {i for i, _, _, ser in EVENTS if ser} | {"trouble"}
 BLOCK = re.compile(r"uncensored|abliterat|nsfw|porn|nude|jailbreak|crack|keygen|undress|deepnude", re.I)  # never listed
 
 
@@ -307,6 +311,67 @@ def arxiv(now):
     return {"ok": True, "papers_sampled": len(papers), "rising": arxiv_rising(papers, now), "fetched_at": now.isoformat()}
 
 
+# ---------------------------------------------------------------- X (optional, paid; off without X_BEARER_TOKEN)
+X_COUNTS = "https://api.x.com/2/tweets/counts/recent"
+X_TERMS = {  # X search syntax; kept short and specific to avoid ordinary words
+    "openai": '(OpenAI OR ChatGPT OR "GPT-5" OR Sora)', "anthropic": '(Anthropic OR "Claude AI" OR "Claude Code" OR "Claude Opus")',
+    "google": '("Google Gemini" OR DeepMind OR "Gemini app")', "meta": '("Meta AI" OR Llama)', "xai": '(xAI OR Grok)',
+    "microsoft": '(Copilot)', "mistral": '("Mistral AI" OR "Le Chat")', "deepseek": '(DeepSeek)', "qwen": '(Qwen)',
+    "nvidia": '(Nvidia)', "perplexity": '("Perplexity AI")', "huggingface": '("Hugging Face")'}
+X_TROUBLE = '(outage OR "is down" OR "not working" OR leak OR leaked OR breach OR hacked OR jailbreak OR lawsuit OR sued OR banned)'
+X_EVERY = dt.timedelta(minutes=110)
+
+
+def x_counts(query, token, now):
+    q = urllib.parse.urlencode({"query": f"{query} lang:en -is:retweet", "granularity": "hour",
+                                "start_time": (now - dt.timedelta(days=6, hours=23)).strftime("%Y-%m-%dT%H:00:00Z")})
+    return [b.get("tweet_count", 0) for b in json.loads(get(f"{X_COUNTS}?{q}", headers={"Authorization": f"Bearer {token}"})).get("data", [])]
+
+
+def x_spike(hourly, min_now):
+    """hourly: counts oldest to newest; the newest bucket is the current, partial hour, so the last full hour is compared
+    with the median hour of the week before."""
+    if len(hourly) < 26: return None
+    now_n, past = hourly[-2], hourly[:-2]
+    usual = statistics.median(past)
+    lift = now_n / (usual + 1)
+    return {"now": now_n, "usual": round(usual), "lift": round(lift, 1), "unit": "posts in the last hour", "examples": []} if now_n >= min_now and lift >= 3 else None
+
+
+def x_signals(token, now, budget, meter):
+    """Up to 2 requests per company; meter["used"] counts every request sent, even if a later one fails."""
+    spikes, top = {}, []
+    for k, q in X_TERMS.items():
+        if meter["used"] + 2 > budget: break
+        meter["used"] += 1; h = x_counts(q, token, now)
+        meter["used"] += 1; t = x_counts(f"{q} {X_TROUBLE}", token, now)
+        if h: top.append([label(k), h[-2] if len(h) > 1 else h[-1]])
+        if (sp := x_spike(h, 50)): spikes[k] = sp
+        if (sp := x_spike(t, 15)): spikes[f"{k}+trouble"] = sp
+    top.sort(key=lambda x: -x[1])
+    return {"ok": True, "requests": meter["used"], "spikes": spikes, "most_mentioned": top[:6], "method": "X recent counts (numbers only, no posts read)"}
+
+
+def x_run(now, hist, prev_x):
+    """Runs X only if a token exists, 110 minutes have passed and today's request budget is not used up."""
+    token = os.environ.get("X_BEARER_TOKEN")
+    if not token: return None, None
+    cap = int(os.environ.get("X_MAX_REQUESTS_PER_DAY", "300"))
+    day = now.date().isoformat()
+    spent = hist.setdefault("x_requests", {}).get(day, 0)
+    last = (prev_x or {}).get("as_of")
+    if last and now - dt.datetime.fromisoformat(last) < X_EVERY: return prev_x, None      # not due: keep the last result
+    if spent + 2 > cap: return (prev_x or {}) | {"ok": False, "spikes": {}, "note": "daily request cap reached"}, None
+    meter = {"used": 0}
+    try:
+        block = x_signals(token, now, cap - spent, meter)
+    finally:   # spending is recorded even when a request fails
+        hist["x_requests"] = {d: n for d, n in hist["x_requests"].items() if d >= (now - dt.timedelta(days=40)).date().isoformat()}
+        hist["x_requests"][day] = spent + meter["used"]
+    block["as_of"], block["requests_today"], block["daily_cap"] = now.isoformat(), spent + meter["used"], cap
+    return block, None
+
+
 # ---------------------------------------------------------------- combine
 def combine(sources):
     """One list of rising items across platforms. An item is 'urgent' (for the hourly urgent watch to check) when it pairs
@@ -355,6 +420,11 @@ def main(now=None):
         hist["samples"].append({"t": now.isoformat(), "src": "bluesky", "seconds": smp["seconds"], "posts": smp["posts"], "counts": smp["counts"]})
     except Exception as e: errors["bluesky"] = str(e)[:200]
 
+    try:
+        xb, _ = x_run(now, hist, psrc.get("x"))
+        if xb: sources["x"] = xb
+    except Exception as e: errors["x"] = str(e)[:200]
+
     try: gh = github_new(now)
     except Exception as e: gh = (prev.get("github") or {}) | {"ok": False}; errors["github"] = str(e)[:200]
 
@@ -367,6 +437,7 @@ def main(now=None):
     for s in ("hacker_news", "bluesky"):   # a failed source keeps its previous numbers, marked as such (no spikes from old data)
         if s not in sources and psrc.get(s): sources[s] = psrc[s] | {"ok": False, "spikes": {}, "as_of": psrc[s].get("as_of") or prev.get("generated_at")}
     for s in sources.values(): s.setdefault("as_of", now.isoformat())
+    if "x" in errors and psrc.get("x"): sources["x"] = psrc["x"] | {"ok": False, "spikes": {}}
 
     rising = combine({k: v for k, v in sources.items() if v.get("ok")})
     cutoff = (now - dt.timedelta(days=HISTORY_DAYS)).isoformat()
@@ -375,7 +446,7 @@ def main(now=None):
            "github": gh, "arxiv": ax, "errors": errors,
            "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. "
                    "Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
-           "source_urls": {"hacker_news": "https://hn.algolia.com/api", "bluesky": "https://docs.bsky.app/blog/jetstream",
+           "source_urls": {"hacker_news": "https://hn.algolia.com/api", "bluesky": "https://docs.bsky.app/blog/jetstream", "x": "https://docs.x.com/x-api/getting-started/pricing",
                            "github": "https://docs.github.com/en/rest/search", "arxiv": "https://info.arxiv.org/help/api/"}}
     (DATA / "social.json").write_text(json.dumps(out, indent=1, ensure_ascii=False, allow_nan=False))
     (DATA / "social_history.json").write_text(json.dumps(hist, separators=(",", ":"), ensure_ascii=False))

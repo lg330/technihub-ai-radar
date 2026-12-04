@@ -737,18 +737,19 @@ document.body.addEventListener('click', async e => {
     : `<p class="small">${TND ? 'No word stands out in today\'s AI headlines.' : 'The news feed is not available right now.'}</p>`);
   // early signals from social and developer platforms: counted, never republished, never treated as fact
   const fN = n => n == null ? '–' : fmt(n), S = SOJ, cbox = document.getElementById('chatter'); if (!S || !cbox) return;
-  const PN = {hacker_news: 'Hacker News', bluesky: 'Bluesky'}, src = S.sources || {}, rs = S.rising || [];
-  const plat = (k, v) => `${PN[k] || k}: ${fN(v.now)} ${k === 'bluesky' ? 'posts an hour' : 'stories today'} (usually ${fN(v.usual)})`;
+  const PN = {hacker_news: 'Hacker News', bluesky: 'Bluesky', x: 'X'}, src = S.sources || {}, rs = S.rising || [];
+  const plat = (k, v) => `${PN[k] || k}: ${fN(v.now)} ${v.unit ? v.unit.replace(' (estimate)', '').replace('per hour', 'an hour') : (k === 'bluesky' ? 'posts an hour' : 'stories today')} (usually ${fN(v.usual)})`;
   const items = rs.slice(0, 6).map(i => `<div class="ci"><b>${esc(i.label)}</b><span class="nc">Not confirmed</span>${i.urgent ? '<span class="nc" style="color:var(--down);border-color:#ff4d4f55">Being checked</span>' : ''}
     <div class="pl">${Object.entries(i.platforms).map(([k, v]) => plat(k, v)).join(' · ')}</div>
     ${Object.values(i.platforms).flatMap(v => v.examples || []).slice(0, 2).map(x => `<div class="pl">↳ <a href="${esc(safeUrl(x.url))}">${esc(x.title)}</a></div>`).join('')}</div>`).join('');
   const bs = src.bluesky || {}, hn = src.hacker_news || {};
   const status = [hn.ok ? `Hacker News: ${fN(hn.stories_24h)} stories checked today` : (hn.as_of ? 'Hacker News: not reached this hour' : ''),
-    bs.ok ? `Bluesky: ${fN(bs.posts_sampled)} posts sampled` + (bs.baseline_ready ? '' : ` (learning the usual level: ${bs.samples_in_baseline} of 12 samples)`) : (bs.as_of ? 'Bluesky: not reached this hour' : '')].filter(Boolean).join(' · ');
+    bs.ok ? `Bluesky: ${fN(bs.posts_sampled)} posts sampled` + (bs.baseline_ready ? '' : ` (learning the usual level: ${bs.samples_in_baseline} of 12 samples)`) : (bs.as_of ? 'Bluesky: not reached this hour' : ''),
+    src.x ? (src.x.ok ? 'X: post counts for 12 AI companies' : 'X: paused') : ''].filter(Boolean).join(' · ');
   const gh = (S.github || {}).repos || [], ax = (S.arxiv || {}).rising || [];
   cbox.innerHTML = `<div class="chat"><div class="tk-h">Rising chatter on social media <span class="small">(early signal, not confirmed)</span></div>
     ${items || '<p class="small">Nothing unusual right now: mentions of AI companies and models are at their usual level.</p>'}
-    <p class="small">We count how fast mentions of AI companies and models rise, alone and with words like outage, leak or lawsuit, compared with the usual level. We do not republish anyone's posts. A spike is only a reason to look: it becomes news on the radar after an official or reputable source confirms it. ${esc(status)}. Updated ${esc(hd(String(S.generated_at || '').slice(0, 10)))}.</p>
+    <p class="small">We count how fast mentions of AI companies and models rise on Hacker News${src.x ? ', Bluesky and X' : ' and Bluesky'}, alone and with words like outage, leak or lawsuit, compared with the usual level. We do not republish anyone's posts. A spike is only a reason to look: it becomes news on the radar after an official or reputable source confirms it. ${esc(status)}. Updated ${esc(hd(String(S.generated_at || '').slice(0, 10)))}.</p>
     <div class="cols"><div><div class="tk-h">New AI projects drawing attention <span class="small">(GitHub, last 7 days)</span></div>${gh.length ? gh.slice(0, 5).map(r => `<div class="pl" style="padding:3px 0"><a href="${esc(safeUrl(r.url))}">${esc(r.name)}</a> · ★ ${fN(r.stars)}${r.about ? ' · ' + esc(r.about) : ''}</div>`).join('') + '<p class="small">Stars show attention, not quality or safety.</p>' : '<p class="small">Appears after the first live run.</p>'}</div>
     <div><div class="tk-h">Rising in AI research <span class="small">(arXiv paper titles, last 2 days)</span></div>${ax.length ? `<div class="rise">${ax.slice(0, 8).map(r => `<a class="mini" href="${esc(safeUrl(r.examples && r.examples[0] && r.examples[0].url || '#s-topics'))}" title="${esc((r.examples || []).map(x => x.title).join(' | '))}">${esc(r.term)} <span class="small">${r.count}</span></a>`).join('')}</div><p class="small">Automatic; words, not findings.</p>` : '<p class="small">Appears after the first live run.</p>'}</div></div></div>`;
 })();

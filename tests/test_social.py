@@ -86,3 +86,36 @@ class Main(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class XCounts(unittest.TestCase):
+    def test_off_without_token(self):
+        with mock.patch.dict(so.os.environ, {}, clear=True):
+            self.assertEqual(so.x_run(NOW, {}, None), (None, None))
+
+    def test_spike_uses_last_full_hour(self):
+        week = [10] * 160
+        self.assertIsNone(so.x_spike(week + [12, 5], 50))
+        sp = so.x_spike(week + [90, 7], 50)                 # 90 in the last full hour vs usual 10
+        self.assertEqual((sp["now"], sp["usual"]), (90, 10))
+
+    def test_cap_and_spacing_and_failure_accounting(self):
+        calls = []
+        def fake(q, token, now):
+            calls.append(q); return [10] * 160 + [100, 3] if "outage" in q else [10] * 162
+        hist = {}
+        with mock.patch.dict(so.os.environ, {"X_BEARER_TOKEN": "t", "X_MAX_REQUESTS_PER_DAY": "10"}), mock.patch.object(so, "x_counts", fake):
+            b, _ = so.x_run(NOW, hist, None)
+            self.assertEqual(len(calls), 10)                   # cap respected: 5 companies x 2
+            self.assertIn("openai+trouble", b["spikes"])
+            self.assertEqual(hist["x_requests"][NOW.date().isoformat()], 10)
+            again, _ = so.x_run(NOW + dt.timedelta(minutes=30), hist, b)
+            self.assertIs(again, b)                            # not due yet: no new requests
+            self.assertEqual(len(calls), 10)
+            later, _ = so.x_run(NOW + dt.timedelta(hours=3), hist, b)
+            self.assertFalse(later["ok"])                      # today's cap used up
+        boom = mock.Mock(side_effect=[[10] * 162, OSError("x down")])
+        hist2 = {}
+        with mock.patch.dict(so.os.environ, {"X_BEARER_TOKEN": "t"}), mock.patch.object(so, "x_counts", boom):
+            with self.assertRaises(OSError): so.x_run(NOW, hist2, None)
+        self.assertEqual(hist2["x_requests"][NOW.date().isoformat()], 2)   # both requests counted
