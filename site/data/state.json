@@ -44,6 +44,11 @@
   ]
  },
  "cves": {
+  "CVE-2026-145358": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-145358"
+  ],
   "CVE-2026-145153": [
    "langchain",
    "CRITICAL",
@@ -344,7 +349,7 @@
  ],
  "agents": [
   "2026-12-04",
-  81963
+  82661
  ],
  "retired": [
   "Anthropic claude-opus-4-1-20250805",

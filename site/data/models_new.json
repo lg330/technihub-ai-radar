@@ -1,0 +1,603 @@
+{
+ "generated_at": "2026-12-04T22:38:46+00:00",
+ "source": "OpenRouter public model list",
+ "source_url": "https://openrouter.ai/models",
+ "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
+ "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
+ "models_listed": 432,
+ "new_7d": 7,
+ "new_14d": 15,
+ "free_models": 6,
+ "open_weight_share_pct": 41,
+ "median_price_in": 0.5,
+ "median_price_out": 2.0,
+ "cheapest_1m_context": [
+  {
+   "id": "scaledown/summarize",
+   "name": "Summarize",
+   "maker": "ScaleDown",
+   "org": "scaledown",
+   "added": "2026-10-13",
+   "in": 0.04,
+   "out": 0.0,
+   "free": false,
+   "context": 1000000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/scaledown/summarize"
+  },
+  {
+   "id": "scaledown/extract",
+   "name": "Extract",
+   "maker": "ScaleDown",
+   "org": "scaledown",
+   "added": "2026-10-13",
+   "in": 0.04,
+   "out": 0.0,
+   "free": false,
+   "context": 1000000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/scaledown/extract"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash:batch",
+   "name": "GLM 5.3 Flash (batch)",
+   "maker": "Z.ai",
+   "org": "z-ai",
+   "added": "2026-08-26",
+   "in": 0.023,
+   "out": 0.068,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash:batch"
+  }
+ ],
+ "new": [
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen4 35B A3B",
+   "maker": "Qwen",
+   "org": "qwen",
+   "added": "2026-12-04",
+   "in": 0.06,
+   "out": 0.36,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+  },
+  {
+   "id": "minimax/minimax-m4",
+   "name": "MiniMax M4",
+   "maker": "MiniMax",
+   "org": "minimax",
+   "added": "2026-12-03",
+   "in": 0.8,
+   "out": 3.1,
+   "free": false,
+   "context": 1000000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/minimax/minimax-m4"
+  },
+  {
+   "id": "z-ai/glm-5.4",
+   "name": "GLM 5.4",
+   "maker": "Z.ai",
+   "org": "z-ai",
+   "added": "2026-12-02",
+   "in": 1.4,
+   "out": 4.4,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/z-ai/glm-5.4"
+  },
+  {
+   "id": "recursive/flint-v1.1:free",
+   "name": "Flint 1.1 (free)",
+   "maker": "Recursive",
+   "org": "recursive",
+   "added": "2026-12-02",
+   "in": 0.0,
+   "out": 0.0,
+   "free": true,
+   "context": 262144,
+   "open": true,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/recursive/flint-v1.1"
+  },
+  {
+   "id": "scaledown/toolcall:free",
+   "name": "Toolcall (free)",
+   "maker": "ScaleDown",
+   "org": "scaledown",
+   "added": "2026-12-01",
+   "in": 0.0,
+   "out": 0.0,
+   "free": true,
+   "context": 1000000,
+   "open": false,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/scaledown/toolcall"
+  },
+  {
+   "id": "amazon/ergo-1.0",
+   "name": "Amazon Ergo",
+   "maker": "amazon",
+   "org": "amazon",
+   "added": "2026-12-01",
+   "in": 1.0,
+   "out": 3.0,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/amazon/ergo-1.0"
+  },
+  {
+   "id": "stepfun/step-5",
+   "name": "Step 5",
+   "maker": "StepFun",
+   "org": "stepfun",
+   "added": "2026-11-30",
+   "in": 1.0,
+   "out": 2.7,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/stepfun/step-5"
+  },
+  {
+   "id": "inclusionai/lingsante-3.1-air-vl",
+   "name": "LingSante 3.1 Air VL",
+   "maker": "inclusionAI",
+   "org": "inclusionai",
+   "added": "2026-11-26",
+   "in": 0.06,
+   "out": 0.18,
+   "free": false,
+   "context": 131072,
+   "open": true,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl"
+  },
+  {
+   "id": "inclusionai/ling-3.2-air",
+   "name": "Ling 3.2 Air",
+   "maker": "inclusionAI",
+   "org": "inclusionai",
+   "added": "2026-11-25",
+   "in": 0.5,
+   "out": 1.0,
+   "free": false,
+   "context": 262144,
+   "open": true,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/inclusionai/ling-3.2-air"
+  },
+  {
+   "id": "upstage/solar-pro-4-contributor",
+   "name": "Solar Pro 4 Contributor",
+   "maker": "Upstage",
+   "org": "upstage",
+   "added": "2026-11-24",
+   "in": 0.09,
+   "out": 0.36,
+   "free": false,
+   "context": 524288,
+   "open": false,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/upstage/solar-pro-4-contributor"
+  },
+  {
+   "id": "upstage/solar-mini-4-5",
+   "name": "Solar Mini 4.5",
+   "maker": "Upstage",
+   "org": "upstage",
+   "added": "2026-11-24",
+   "in": 0.01,
+   "out": 0.04,
+   "free": false,
+   "context": 524288,
+   "open": false,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/upstage/solar-mini-4-5"
+  },
+  {
+   "id": "xiaomi/mimo-v2.6-flash-mopd",
+   "name": "MiMo-V2.6-Flash-MOPD",
+   "maker": "Xiaomi",
+   "org": "xiaomi",
+   "added": "2026-11-23",
+   "in": 0.25,
+   "out": 0.5,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video",
+    "audio"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd"
+  },
+  {
+   "id": "thinkingmachines/inkling-2-mini",
+   "name": "Inkling 2 Mini",
+   "maker": "Thinking Machines",
+   "org": "thinkingmachines",
+   "added": "2026-11-21",
+   "in": 0.06,
+   "out": 0.24,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini"
+  },
+  {
+   "id": "radixark/daisyrose-27b",
+   "name": "DaisyRose 27B",
+   "maker": "RadixArk",
+   "org": "radixark",
+   "added": "2026-11-21",
+   "in": 0.15,
+   "out": 1.875,
+   "free": false,
+   "context": 262144,
+   "open": true,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/radixark/daisyrose-27b"
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "name": "Pixtral Large 2502",
+   "maker": "Mistral",
+   "org": "mistralai",
+   "added": "2026-11-20",
+   "in": 2.0,
+   "out": 6.0,
+   "free": false,
+   "context": 128000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/mistralai/pixtral-large-2502"
+  }
+ ],
+ "newest_by_company": [
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "name": "GPT-6.2 Astra Pro",
+   "maker": "OpenAI",
+   "org": "openai",
+   "added": "2026-11-17",
+   "in": 8.0,
+   "out": 40.0,
+   "free": false,
+   "context": 1050000,
+   "open": false,
+   "inputs": [
+    "file",
+    "image",
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+   "company": "OpenAI"
+  },
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "name": "Claude Fable 5.2",
+   "maker": "Anthropic",
+   "org": "anthropic",
+   "added": "2026-11-09",
+   "in": 8.0,
+   "out": 40.0,
+   "free": false,
+   "context": 1000000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/anthropic/claude-fable-5.2",
+   "company": "Anthropic"
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "maker": "Google",
+   "org": "google",
+   "added": "2026-11-18",
+   "in": 3.0,
+   "out": 15.0,
+   "free": false,
+   "context": 1048576,
+   "open": false,
+   "inputs": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/google/gemini-4-neon",
+   "company": "Google"
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "name": "Grok 4.7",
+   "maker": "SpaceXSI",
+   "org": "x-ai",
+   "added": "2026-09-21",
+   "in": 2.0,
+   "out": 6.0,
+   "free": false,
+   "context": 500000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/x-ai/grok-4.7",
+   "company": "xAI"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "name": "DeepSeek V4.1 Flash 1017",
+   "maker": "DeepSeek",
+   "org": "deepseek",
+   "added": "2026-10-17",
+   "in": 0.02,
+   "out": 0.2,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "company": "DeepSeek"
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "name": "Pixtral Large 2502",
+   "maker": "Mistral",
+   "org": "mistralai",
+   "added": "2026-11-20",
+   "in": 2.0,
+   "out": 6.0,
+   "free": false,
+   "context": 128000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/mistralai/pixtral-large-2502",
+   "company": "Mistral AI"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen4 35B A3B",
+   "maker": "Qwen",
+   "org": "qwen",
+   "added": "2026-12-04",
+   "in": 0.06,
+   "out": 0.36,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+   "company": "Alibaba (Qwen)"
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "name": "Llama Guard 4 12B",
+   "maker": "Meta",
+   "org": "meta-llama",
+   "added": "2025-04-30",
+   "in": 0.18,
+   "out": 0.18,
+   "free": false,
+   "context": 163840,
+   "open": true,
+   "inputs": [
+    "image",
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/meta-llama/llama-guard-4-12b",
+   "company": "Meta"
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro",
+   "name": "Kimi K3.1 Pro",
+   "maker": "MoonshotAI",
+   "org": "moonshotai",
+   "added": "2026-10-23",
+   "in": 0.253,
+   "out": 8.8,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+   "company": "Moonshot AI"
+  },
+  {
+   "id": "z-ai/glm-5.4",
+   "name": "GLM 5.4",
+   "maker": "Z.ai",
+   "org": "z-ai",
+   "added": "2026-12-02",
+   "in": 1.4,
+   "out": 4.4,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/z-ai/glm-5.4",
+   "company": "Z.ai"
+  }
+ ]
+}

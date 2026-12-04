@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-04T21:55:14+00:00",
+ "generated_at": "2026-12-04T22:34:16+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-145358",
+   "keyword": "llm",
+   "published": "2026-12-04T22:18:16.903",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145358"
+  },
   {
    "id": "CVE-2026-145153",
    "keyword": "langchain",
@@ -368,17 +379,6 @@
    ],
    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow,",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867"
-  },
-  {
-   "id": "CVE-2026-120038",
-   "keyword": "openai",
-   "published": "2026-12-03T03:18:40.457",
-   "severity": [
-    "MEDIUM",
-    6.5
-   ],
-   "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated attacker to obtain provider credentials due to improper credential-to-endpoint binding in the unified model-instantiation path. A user can specify an attacker-controlled OpenAI base_url, causing the server to tran",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-120038"
   }
  ]
 }

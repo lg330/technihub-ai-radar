@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:46:53+00:00",
+ "generated_at": "2026-12-04T22:44:21+00:00",
  "files": [
   {
    "file": "csv/harm.csv",
@@ -10,10 +10,10 @@
   },
   {
    "file": "csv/breakthroughs.csv",
-   "rows": 5,
+   "rows": 6,
    "what": "AI breakthroughs chosen by our editors, with evidence level",
    "source": "TechniHub AI Radar (links to each original)",
-   "licence": "TechniHub compilation"
+   "licence": "CC BY 4.0 (TechniHub)"
   },
   {
    "file": "csv/datacenters_running.csv",
@@ -27,21 +27,21 @@
    "rows": 10,
    "what": "Biggest AI data centres being built or announced",
    "source": "Company statements and Epoch AI (links per row)",
-   "licence": "TechniHub compilation"
+   "licence": "CC BY 4.0 (TechniHub)"
   },
   {
    "file": "csv/ai_rules.csv",
-   "rows": 35,
+   "rows": 36,
    "what": "AI laws, executive actions, guidance and bills worldwide (summary, not legal advice)",
    "source": "TechniHub AI Radar (links per row)",
-   "licence": "TechniHub compilation"
+   "licence": "CC BY 4.0 (TechniHub)"
   },
   {
    "file": "csv/trends.csv",
    "rows": 2,
    "what": "Daily trend points",
    "source": "TechniHub AI Radar",
-   "licence": "TechniHub compilation"
+   "licence": "CC BY 4.0 (TechniHub)"
   }
  ],
  "json": [
@@ -53,7 +53,10 @@
   "trends.json",
   "changes.json",
   "graveyard.json",
-  "agents.json"
+  "agents.json",
+  "models_new.json",
+  "arena.json",
+  "harm_history.json"
  ],
- "licence_note": "Licence for TechniHub compilations: proposed CC BY 4.0, pending approval. Third-party data keeps its own licence."
+ "licence_note": "Our own compilations are free to reuse under CC BY 4.0: share and adapt them, also commercially, crediting \"AI Radar by TechniHub\" with a link. Third-party data keeps its own licence (named in each file)."
 }

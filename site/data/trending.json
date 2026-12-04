@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:57:17+00:00",
+ "generated_at": "2026-12-04T22:35:50+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,18 +84,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 7
+   "items": 6
   }
  ],
- "headlines_24h": 57,
- "headlines_7d_sample": 120,
+ "headlines_24h": 56,
+ "headlines_7d_sample": 123,
  "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
  "rising": [
   {
    "term": "revenue",
    "count": 3,
    "prev": 0,
-   "lift": 6.3,
+   "lift": 6.6,
    "examples": [
     {
      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
@@ -118,7 +118,7 @@
    "term": "trump",
    "count": 4,
    "prev": 1,
-   "lift": 4.2,
+   "lift": 4.4,
    "examples": [
     {
      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -138,33 +138,10 @@
    ]
   },
   {
-   "term": "nvidia ceo",
-   "count": 5,
-   "prev": 2,
-   "lift": 3.5,
-   "examples": [
-    {
-     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-     "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
-     "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "data",
    "count": 3,
    "prev": 1,
-   "lift": 3.2,
+   "lift": 3.3,
    "examples": [
     {
      "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
@@ -184,48 +161,25 @@
    ]
   },
   {
-   "term": "hearing",
-   "count": 4,
-   "prev": 3,
-   "lift": 2.1,
+   "term": "huang",
+   "count": 13,
+   "prev": 12,
+   "lift": 2.2,
    "examples": [
     {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+     "domain": "The Guardian"
     },
     {
-     "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-     "domain": "CNBC"
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
-     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "security",
-   "count": 3,
-   "prev": 3,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
-     "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "AI, quantum computing and encryption security explained",
-     "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-     "domain": "CNBC"
+     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+     "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "domain": "The Verge"
     }
    ]
   },
