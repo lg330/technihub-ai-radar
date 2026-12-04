@@ -65,13 +65,16 @@ jobs:
             echo "agents count skipped this run"
           fi
       - name: Change log (every run)
-        run: python3 probe/changes.py
+        run: |
+          python3 probe/changes.py
+          python3 probe/feed.py || echo "feed failed; previous feed kept"
       - name: Daily outlook (first run after 04:00 UTC; drafts only, never posted)
         run: |
           if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py daily site/data/trends.json 4; then
             python3 probe/outlook.py
             python3 probe/trends.py || echo "trends failed; previous file kept"
             python3 probe/harm_history.py || echo "harm history failed; previous file kept"
+            python3 probe/digest.py || echo "weekly digest failed; previous page kept"
             python3 probe/exports.py || echo "exports failed; previous files kept"
           else
             echo "outlook skipped this run"
@@ -84,7 +87,7 @@ jobs:
       - name: Commit data
         run: |
           git config user.name "ai-radar-bot"; git config user.email "radar@technihub.net"
-          git add site/data reports_drafts 2>/dev/null || git add site/data
+          git add site/data site/feed.xml site/weekly reports_drafts 2>/dev/null || git add site/data site/feed.xml site/weekly
           git commit -m "radar data $(date -u +%FT%TZ)" || echo "no change"
           git push
       - name: Self-host the map library (pinned version; visitors do not call a third-party CDN)

@@ -7,7 +7,7 @@
 <meta name="description" content="Live, sourced daily view of AI: which services respond, reported harms, verified breakthroughs, data-centre build-out, risk signals and AI rules worldwide. Free, by TechniHub.">
 <meta property="og:title" content="AI Radar: the state of AI, live">
 <meta property="og:description" content="Reported harms, breakthroughs, AI services, data centres and rules. Every item sourced.">
-<meta property="og:type" content="website"><meta property="og:url" content="https://radar.technihub.net/"><link rel="canonical" href="https://radar.technihub.net/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://radar.technihub.net/"><link rel="canonical" href="https://radar.technihub.net/"><link rel="alternate" type="application/rss+xml" title="AI Radar by TechniHub" href="https://radar.technihub.net/feed.xml">
 <meta property="og:image" content="https://radar.technihub.net/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Radar: the state of AI, live">
 <meta name="theme-color" content="#05090f">
@@ -445,6 +445,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
 </main>
 <footer>
   <div class="byth"><b>Made by <a href="https://technihub.net">TechniHub</a></b>: we design control rooms for mission-critical operations and, as this radar shows, for the AI they depend on. <a href="https://technihub.net">Talk to us about AI monitoring for your operation →</a></div>
+  <div><b>Follow:</b> <a href="feed.xml">RSS feed</a> (new items as they appear) · <a href="weekly/">AI this week</a> (weekly digest, with sources)</div>
   <div><b>Cite as:</b> AI Radar by TechniHub, <span id="citedate"></span>, radar.technihub.net · Data credits: Epoch AI, AI Incident Database, Cloudflare Radar, DB-IP, news outlets' headline feeds, Hacker News, Bluesky, GitHub, arXiv, IEA, METR and the sources linked on each item.</div>
   <div><b>Languages:</b> the page is written in English. Other languages in the menu at the top are machine-translated by Google and may contain errors; the English page is the reference.</div>
   <div><b>Corrections and right of reply:</b> <a href="https://technihub.net/contact">use our contact form</a> and include a link to the item. We fix mistakes and log every correction with its date.</div>
@@ -992,7 +993,7 @@ document.body.addEventListener('click', async e => {
   const files = DLJ && DLJ.files || [];
   const embed = '<iframe src="https://radar.technihub.net/embed.html" width="380" height="230" style="border:0;border-radius:12px" title="AI Radar by TechniHub" loading="lazy"></iframe>';
   const reps = RPJ && RPJ.reports || [];
-  box.innerHTML = `<div class="card"><div class="dch">Downloads</div>${files.length ? files.map(f => `<div class="ev"><a href="data/${esc(f.file)}" download>${esc(f.file.replace('csv/', ''))}</a> <span class="small">${fmt(f.rows)} rows</span><div class="t">${esc(f.what)} · source: ${esc(f.source)} · ${esc(f.licence)}</div></div>`).join('') : '<p class="small">Spreadsheet (CSV) files appear after the first daily run.</p>'}
+  box.innerHTML = `<div class="card"><div class="dch">Follow</div><div class="ev"><a href="feed.xml">RSS feed</a><div class="t">Every new item on the radar, with its label and source link, for feed readers and newsrooms.</div></div><div class="ev"><a href="weekly/">AI this week</a><div class="t">A weekly digest page built from the radar's data: harms, breakthroughs, new models, rules and outages, each with its source.</div></div></div><div class="card"><div class="dch">Downloads</div>${files.length ? files.map(f => `<div class="ev"><a href="data/${esc(f.file)}" download>${esc(f.file.replace('csv/', ''))}</a> <span class="small">${fmt(f.rows)} rows</span><div class="t">${esc(f.what)} · source: ${esc(f.source)} · ${esc(f.licence)}</div></div>`).join('') : '<p class="small">Spreadsheet (CSV) files appear after the first daily run.</p>'}
       <p class="small">Live JSON files: ${(DLJ && DLJ.json || ['latest.json', 'harm.json', 'regulation.json']).map(j => `<a href="data/${esc(j)}">${esc(j)}</a>`).join(' · ')}</p>
       <p class="small">${esc(DLJ && DLJ.licence_note || 'Our own compilations are free to reuse under CC BY 4.0, with credit to "AI Radar by TechniHub" and a link. Third-party data keeps its own licence.')}</p></div>
     <div class="card"><div class="dch">Embed box for your site</div><p class="small">A small live card with today's headline numbers and a link back. Paste this code into your page:</p>
