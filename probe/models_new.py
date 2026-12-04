@@ -37,7 +37,7 @@ def clean(raw):
         arch = m.get("architecture") or {}
         name = m.get("name") or i
         out.append({"id": i, "name": name.split(": ", 1)[-1] if ": " in name else name,
-                    "maker": name.split(": ", 1)[0] if ": " in name else i.split("/")[0],
+                    "maker": name.split(": ", 1)[0] if ": " in name else MAJOR.get(i.split("/")[0], i.split("/")[0].replace("-", " ").title()),
                     "org": i.split("/")[0],
                     "added": dt.datetime.fromtimestamp(int(m.get("created") or 0), dt.timezone.utc).date().isoformat(),
                     "in": pin, "out": pout, "free": pin == 0 and pout == 0,
