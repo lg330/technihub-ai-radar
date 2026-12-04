@@ -3,7 +3,7 @@ Compares words and two-word phrases in English-language AI news headlines from t
 7 days, using the free GDELT DOC 2.0 API (no key). Writes site/data/trending.json. Automatic and noisy by nature:
 the page labels it "not checked by our editor". If GDELT does not answer, the previous file is kept.
 Usage: python3 probe/trending.py"""
-import datetime as dt, json, re, urllib.parse, urllib.request
+import datetime as dt, json, re, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -17,10 +17,17 @@ they them we you he she i not no yes up out off amid vs via ai artificial intell
 company companies firm firms report reports news week year years day days first just now also could amid use uses using used make makes made
 get gets got set sets launch launches launched plan plans warns warn us u.s uk one two three top big latest""".split())
 
-def get(params):
+def get(params, tries=3):
+    """GDELT allows about one request every 5 seconds per address: wait before each call and back off on 429."""
     url = API + "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
-        return json.loads(r.read().decode("utf-8", "replace") or "{}")
+    for n in range(tries):
+        time.sleep(6 * (n + 1))
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
+                return json.loads(r.read().decode("utf-8", "replace") or "{}")
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or n == tries - 1: raise
+            time.sleep(20)
 
 def articles(timespan):
     j = get({"query": QUERY, "mode": "artlist", "maxrecords": 250, "timespan": timespan, "format": "json", "sort": "hybridrel"})
