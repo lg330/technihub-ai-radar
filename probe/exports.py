@@ -34,7 +34,7 @@ def main():
     if br:
         n = table("breakthroughs.csv", ["date", "area", "title", "evidence", "source_url", "also_raises"],
                   [[i.get("date"), i.get("area"), i.get("title"), i.get("basis"), i.get("src"), i.get("also")] for i in br.get("curated", [])])
-        files.append({"file": "csv/breakthroughs.csv", "rows": n, "what": "AI breakthroughs chosen by our editors, with evidence level", "source": "TechniHub AI Radar (links to each original)", "licence": "TechniHub compilation"})
+        files.append({"file": "csv/breakthroughs.csv", "rows": n, "what": "AI breakthroughs chosen by our editors, with evidence level", "source": "TechniHub AI Radar (links to each original)", "licence": "CC BY 4.0 (TechniHub)"})
     dc = load("datacenters.json")
     if dc:
         n = table("datacenters_running.csv", ["name", "owner", "country", "power_mw_estimate"],
@@ -42,20 +42,20 @@ def main():
         files.append({"file": "csv/datacenters_running.csv", "rows": n, "what": "Largest running AI data centres, estimated power", "source": "Epoch AI", "licence": "CC BY 4.0 (Epoch AI)"})
         n = table("datacenters_planned.csv", ["name", "owner", "place", "status", "planned_mw", "detail", "evidence", "source_url"],
                   [[p.get("name"), p.get("owner"), p.get("place"), p.get("status"), p.get("planned_mw"), p.get("detail"), p.get("basis"), p.get("src")] for p in dc.get("projects", [])])
-        files.append({"file": "csv/datacenters_planned.csv", "rows": n, "what": "Biggest AI data centres being built or announced", "source": "Company statements and Epoch AI (links per row)", "licence": "TechniHub compilation"})
+        files.append({"file": "csv/datacenters_planned.csv", "rows": n, "what": "Biggest AI data centres being built or announced", "source": "Company statements and Epoch AI (links per row)", "licence": "CC BY 4.0 (TechniHub)"})
     rg = load("regulation.json")
     if rg:
         n = table("ai_rules.csv", ["jurisdiction", "rule", "status", "date", "source_url"],
                   [[j["name"], i.get("title"), i.get("status"), i.get("date"), i.get("src")] for j in rg.get("jurisdictions", []) for i in j.get("items", [])])
-        files.append({"file": "csv/ai_rules.csv", "rows": n, "what": "AI laws, executive actions, guidance and bills worldwide (summary, not legal advice)", "source": "TechniHub AI Radar (links per row)", "licence": "TechniHub compilation"})
+        files.append({"file": "csv/ai_rules.csv", "rows": n, "what": "AI laws, executive actions, guidance and bills worldwide (summary, not legal advice)", "source": "TechniHub AI Radar (links per row)", "licence": "CC BY 4.0 (TechniHub)"})
     tr = load("trends.json")
     if tr:
         cols = ["d", "harm_30d", "deaths_reported_30d", "breakthroughs_30d", "services_responding", "services_total", "agent_tool_servers", "dc_projects_mw", "alerts"]
         n = table("trends.csv", cols, [[r.get(c) for c in cols] for r in tr.get("rows", [])])
-        files.append({"file": "csv/trends.csv", "rows": n, "what": "Daily trend points", "source": "TechniHub AI Radar", "licence": "TechniHub compilation"})
+        files.append({"file": "csv/trends.csv", "rows": n, "what": "Daily trend points", "source": "TechniHub AI Radar", "licence": "CC BY 4.0 (TechniHub)"})
     idx = {"generated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "files": files,
            "json": ["latest.json", "harm.json", "breakthroughs.json", "datacenters.json", "regulation.json", "trends.json", "changes.json", "graveyard.json", "agents.json"],
-           "licence_note": "Licence for TechniHub compilations: proposed CC BY 4.0, pending approval. Third-party data keeps its own licence."}
+           "licence_note": "Our own compilations are free to reuse under CC BY 4.0: share and adapt them, also commercially, crediting \"AI Radar by TechniHub\" with a link. Third-party data keeps its own licence (named in each file)."}
     (DATA / "downloads.json").write_text(json.dumps(idx, indent=1))
     print("exports ok:", len(files), "files")
 

@@ -28,3 +28,8 @@ Use the contact form at https://technihub.net/contact and include a link to the 
 ## Running it
 
 Scheduled runs are on when the repository variable `RADAR_LIVE` is `true`. Optional secrets: provider API keys (for response-time checks), `CLOUDFLARE_RADAR_TOKEN` (agent traffic layers), `CF_WEB_ANALYTICS_TOKEN` (cookie-free visitor counts). Without them the page still works with the public sources.
+
+
+## Licence
+
+Our own compilations and page text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit "AI Radar by TechniHub" with a link to radar.technihub.net. Third-party data keeps its own licence, named in each download.
