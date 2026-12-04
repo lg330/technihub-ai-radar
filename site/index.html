@@ -764,7 +764,7 @@ document.body.addEventListener('click', async e => {
   const notes = (ED.agent_notes || []).filter(n => n.text);
   const F = AIJ && AIJ.flags || [];
   const flagCard = (F.length || notes.length) ? `<div class="card" style="grid-column:1/-1"><h3>Unusual this week</h3>${F.map(f => `<div class="kv"><span>${esc(f.text)}</span></div>`).join('') || '<div class="small">No unusual week-on-week moves.</div>'}${notes.length ? '<div class="small" style="margin-top:8px"><b>What this may mean</b> (editor, approved)</div>' + notes.map(n => `<p style="margin:4px 0">${esc(n.text)} ${n.src ? `<a href="${esc(n.src)}">source</a>` : ''}</p>`).join('') : ''}</div>` : '';
-  const liveBlock = liveCards ? `<h3 style="grid-column:1/-1;margin:8px 0 0">Live analysis · ${esc(AIJ.window)}</h3>${liveCards}${flagCard}<p class="small" style="grid-column:1/-1;margin:0">${esc(AIJ.caveat)} Source: ${esc(AIJ.credit)}. Updated ${esc(hd(AIJ.generated_at.slice(0, 10)))}.</p>` : '';
+  const liveBlock = liveCards ? `<h3 style="grid-column:1/-1;margin:8px 0 0">Live analysis · ${esc(AIJ.window)}</h3>${liveCards}${flagCard}<p class="small" style="grid-column:1/-1;margin:0">${esc(AIJ.caveat)}${JSON.stringify(B).includes('Anthropic') ? ' Disclosure: the radar\'s AI editor, Claude, is made by Anthropic; these figures are Cloudflare\'s, shown unedited.' : ''} Source: ${esc(AIJ.credit)}. Updated ${esc(hd(AIJ.generated_at.slice(0, 10)))}.</p>` : '';
   box.innerHTML = liveBlock + who + where + ev + `<p class="small" style="grid-column:1/-1;margin:0">${live} Research figures above checked ${esc(hd(A.checked))}.</p>`;
 })();
 
