@@ -14,7 +14,7 @@ SITE = "https://radar.technihub.net/"
 KEEP_DAYS, MAX_ITEMS = 30, 40
 KIND = {"incident": "Incident", "health": "AI services", "infra": "Cloud", "security": "Security", "harm": "Harm reported",
         "breakthrough": "Breakthrough", "graveyard": "Models", "rules": "AI rules", "countdown": "Countdown", "models": "Top model",
-        "newmodel": "New model", "agents": "AI agents", "topic": "Trending", "retire": "Models", "rule": "AI rules"}
+        "newmodel": "New model", "court": "AI in court", "agents": "AI agents", "topic": "Trending", "retire": "Models", "rule": "AI rules"}
 
 def load(name, default=None):
     p = DATA / name

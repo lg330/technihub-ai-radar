@@ -47,6 +47,7 @@ jobs:
             python3 probe/feeds.py
             python3 probe/balance.py
             python3 probe/trending.py || echo "trending failed; previous file kept"
+            (cd probe && python3 money.py) || echo "money moves failed; previous file kept"
             python3 probe/agent_traffic.py || echo "agent traffic failed; previous file kept"
             python3 probe/agent_insights.py || echo "agent insights failed; previous file kept"
             python3 probe/social.py || echo "early signals failed; previous file kept"

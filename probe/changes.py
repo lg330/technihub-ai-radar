@@ -182,6 +182,10 @@ def ticker(now):
     for tp in ed.get("topics", []):   # trending topic explainers updated in the last 3 days
         if tp.get("updated") and (today - dt.date.fromisoformat(tp["updated"])).days <= 3:
             add(48, "topic", f"{tp['title']} ({tp.get('status')}){conf_note(tp)}", None)
+    for c in ed.get("cases", []):   # a court date in the next 7 days
+        if c.get("next") and len(c["next"]) == 10:
+            d = (dt.date.fromisoformat(c["next"]) - today).days
+            if 0 <= d <= 7: add(43, "court", f"{'Today' if d == 0 else 'In ' + str(d) + ' day' + ('s' if d > 1 else '')}: {c['name']}: {c.get('next_what')}", c.get("src"))
     for m in (load("models_new.json") or {}).get("newest_by_company", []):   # a big company's new model, first 3 days
         if m.get("added") and days_ago(m["added"]) <= 3:
             add(44, "newmodel", f"{m['company']} adds {m['name']} (price per million tokens: ${m['in']:g} in, ${m['out']:g} out; OpenRouter list)", m.get("url"), m["added"])

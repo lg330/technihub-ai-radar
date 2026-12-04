@@ -672,5 +672,124 @@
    "context": "Not all of this breaks a rule: OpenAI and Google say robots.txt does not bind fetches a person asked for, and Google documented this for its Google-Agent in March 2026. robots.txt is a request, not a lock.",
    "src_context": "https://tollbit.com/blog/google-agent-robots-txt/"
   }
- }
+ },
+ "cases_note": "The AI court cases most likely to change what AI companies may do, chosen by our editor. Status as reported by the court or legal press, checked on the date shown. Not legal advice. Cases about suicide or self-harm are left out, following safe-messaging practice.",
+ "cases": [
+  {
+   "id": "k-nyt",
+   "name": "New York Times and other news outlets v. OpenAI and Microsoft",
+   "court": "US federal court, New York (In re OpenAI Copyright Litigation, 25-md-03143)",
+   "about": "Whether training ChatGPT on news articles, and answers that repeat them, break copyright.",
+   "status": "active",
+   "latest": "Both sides asked the judge in September 2026 to rule on fair use before any trial; the US Justice Department backed OpenAI on 1 Sep 2026. No trial date set.",
+   "next": "2026-12-11",
+   "next_what": "OpenAI's response due to the news outlets' new motion on ChatGPT answers (their reply due 18 Dec)",
+   "src": "https://ailawsuittracker.com/ai-copyright-lawsuits/",
+   "src2": "https://news.bloomberglaw.com/ip-law/trump-administration-backs-openai-in-ny-times-copyright-suit"
+  },
+  {
+   "id": "k-carreyrou",
+   "name": "Authors (Carreyrou and others) v. Anthropic",
+   "court": "US federal court, Northern California",
+   "about": "New author claims over AI training, filed after Anthropic's 2025 settlement with another group of authors.",
+   "status": "active",
+   "latest": "Anthropic asked the court on 24 Sep 2026 to dismiss the consolidated cases.",
+   "next": "2026-12-17",
+   "next_what": "Hearing on Anthropic's request to dismiss",
+   "src": "https://ailawsuittracker.com/copyright/"
+  },
+  {
+   "id": "k-midjourney",
+   "name": "Disney and Universal v. Midjourney",
+   "court": "US federal court, Los Angeles (2:25-cv-05275)",
+   "about": "Hollywood studios say Midjourney's image maker copies characters such as Darth Vader and the Minions.",
+   "status": "active",
+   "latest": "Filed June 2025; in the evidence-gathering stage. In June 2026 a judge ordered the studios to share some data on their own AI use.",
+   "next": null,
+   "next_what": null,
+   "src": "https://www.law360.com/cases/6849920dbaefe0fe54b77b08/articles"
+  },
+  {
+   "id": "k-getty",
+   "name": "Getty Images v. Stability AI",
+   "court": "UK High Court, and US federal court, Northern California",
+   "about": "Whether training an image generator on millions of Getty photos breaks copyright and trademark law.",
+   "status": "active",
+   "latest": "UK, Nov 2025: Stability won on almost every point; the court found the AI model holds no copies of Getty's photos. US, Apr 2026: most of Getty's claims may go ahead.",
+   "next": null,
+   "next_what": null,
+   "src": "https://cms.law/en/int/publication/artificial-intelligence-and-copyright-case-tracker/united-kingdom-getty-images-us-inc-ors-v-stability-ai-ltd",
+   "src2": "https://news.bloomberglaw.com/ip-law/gettys-ai-copyright-suit-survives-stabilitys-bid-for-dismissal"
+  },
+  {
+   "id": "k-ross",
+   "name": "Thomson Reuters v. ROSS Intelligence",
+   "court": "US Court of Appeals, Third Circuit",
+   "decided": "2026-09-29",
+   "about": "First US appeals court ruling on using copyrighted material to train AI.",
+   "status": "decided",
+   "latest": "Not fair use: copying Westlaw's legal summaries to train a rival research tool broke copyright. The court said it did not decide the question for generative AI such as chatbots.",
+   "next": null,
+   "next_what": null,
+   "src": "https://www2.ca3.uscourts.gov/opinarch/252153p.pdf",
+   "src2": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/third-circuit-finds-ai-training-use-of-westlaw-headnotes-is-not-fair-use-thomson-reuters-enterprise-centre-gmbh-v-ross-intelligence-inc"
+  },
+  {
+   "id": "k-musk",
+   "name": "Elon Musk v. OpenAI, Sam Altman and others",
+   "court": "US federal court, Oakland, California",
+   "decided": "2026-05-18",
+   "about": "Musk said OpenAI broke its promise to stay a non-profit.",
+   "status": "decided",
+   "latest": "A jury found Musk sued too late; the judge accepted the verdict and dismissed his claims. Musk said he would appeal.",
+   "next": null,
+   "next_what": null,
+   "src": "https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time"
+  }
+ ],
+ "cases_checked": "2026-12-05",
+ "usage_note": "How many people use AI, and what employers say it does to jobs. Company figures are the company's own claims; surveys and job-cut counts are independent.",
+ "usage": [
+  {
+   "id": "u-jobs",
+   "label": "JOBS · CHALLENGER, GRAY & CHRISTMAS",
+   "big": "20,992",
+   "unit": "US job cuts blamed on AI in November",
+   "text": "28% of the 75,321 job cuts US employers announced in November 2026. 142,393 so far this year, a record. October was 1,265.",
+   "foot": "What employers say when announcing cuts, not a measured effect of AI. Report of 3 Dec 2026.",
+   "src": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+   "kind": "independent"
+  },
+  {
+   "id": "u-pew",
+   "label": "USE · PEW RESEARCH CENTER",
+   "big": "49%",
+   "unit": "of US adults use AI chatbots",
+   "text": "Up from 33% in 2024. About a quarter use them every day. Most used: ChatGPT (44% of adults), Gemini (24%), Copilot (17%).",
+   "foot": "Survey of over 5,000 US adults, 17–23 Feb 2026, published June 2026.",
+   "src": "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/",
+   "kind": "independent"
+  },
+  {
+   "id": "u-chatgpt",
+   "label": "USE · OPENAI (COMPANY CLAIM)",
+   "big": "1.2 billion",
+   "unit": "people use ChatGPT each week",
+   "text": "OpenAI's figure at its developer conference on 29 Sep 2026, up from 900 million in February 2026.",
+   "foot": "Company claim, not independently checked.",
+   "src": "https://fourweekmba.com/ai-chatgpt-12b-weekly-users-devday-2026-distribution/",
+   "kind": "claim"
+  },
+  {
+   "id": "u-gemini",
+   "label": "USE · GOOGLE (COMPANY CLAIM)",
+   "big": "1 billion+",
+   "unit": "people use the Gemini app each month",
+   "text": "Alphabet's figure in its results of 28 Oct 2026, up from 650 million a year earlier. Monthly, so not directly comparable with ChatGPT's weekly figure.",
+   "foot": "Company claim, not independently checked.",
+   "src": "https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/",
+   "kind": "claim"
+  }
+ ],
+ "usage_checked": "2026-12-05"
 }
