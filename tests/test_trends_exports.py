@@ -116,3 +116,13 @@ class NewsFeeds(unittest.TestCase):
             with mock.patch.object(self.t, "DATA", Path(d)), mock.patch.object(self.t, "collect", return_value=({}, [{"outlet": "A", "ok": False}])):
                 self.t.main(self.now)
             self.assertEqual(json.loads((Path(d) / "trending.json").read_text()), {"keep": 1})
+
+
+class RisingMerge(unittest.TestCase):
+    def test_words_from_the_same_headlines_merge(self):
+        import trending
+        today = [{"title": f"Jensen Huang warns senators story {i}", "url": str(i)} for i in range(5)] + \
+                [{"title": f"Quantum chip record claim {i}", "url": "q%d" % i} for i in range(4)]
+        terms = [x["term"] for x in trending.rising(today, [{"title": "unrelated", "url": "w"}] * 30)]
+        self.assertEqual(sum(1 for t in terms if "jensen" in t or "huang" in t or "senators" in t or "warns" in t), 1)
+        self.assertTrue(any("quantum" in t or "chip" in t or "record" in t for t in terms))

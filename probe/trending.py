@@ -40,7 +40,8 @@ STOP = set("""a an the and or but of to in on for with by from at as is are was 
 before about than then new says say said will would could can may might more most how why what when who whom which your our their his her
 they them we you he she i not no yes up out off amid vs via ai artificial intelligence chatbot chatbots model models agent agents tech technology
 company companies firm firms report reports news week year years day days first just now also could amid use uses using used make makes made
-get gets got set sets launch launches launched plan plans warns warn us u.s uk one two three top big latest""".split())
+get gets got set sets launch launches launched plan plans warns warn us u.s uk one two three top big latest
+has have had does did don't isn't can't won't there here where while still even back down own like just very much many""".split())
 
 def fetch(url, timeout=30):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
@@ -135,12 +136,15 @@ def rising(today, week, n=10):
         if k < 3: continue
         prev_share = c7.get(t, 0) / n7
         lift = (k / n1) / (prev_share + 1 / n7)           # smoothed: new words do not explode
-        out.append((lift, k, t))
-    out.sort(reverse=True)
-    picked, seen = [], set()
-    for lift, k, t in out:
+        out.append((lift, k, t.count(" "), t))
+    out.sort(reverse=True)                                  # ties: the two-word phrase wins (more specific)
+    picked, seen, used = [], set(), []
+    heads = lambda t: {i for i, a in enumerate(today) if t in terms(a["title"])}
+    for lift, k, _, t in out:
         if any(t in s or s in t for s in seen): continue  # "riemann" and "riemann hypothesis": keep one
-        seen.add(t)
+        h = heads(t)
+        if any(len(h & u) >= 0.6 * min(len(h), len(u)) for u in used): continue  # "jensen" and "huang": same headlines, keep one
+        seen.add(t); used.append(h)
         ex = [{"title": a["title"][:160], "url": a.get("url"), "domain": a.get("domain")} for a in today if t in terms(a["title"])][:3]
         picked.append({"term": t, "count": k, "prev": c7.get(t, 0), "lift": round(lift, 1), "examples": ex})
         if len(picked) >= n: break
