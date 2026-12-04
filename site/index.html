@@ -405,7 +405,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
 </main>
 <footer>
   <div class="byth"><b>Made by <a href="https://technihub.net">TechniHub</a></b>: we design control rooms for mission-critical operations and, as this radar shows, for the AI they depend on. <a href="https://technihub.net">Talk to us about AI monitoring for your operation →</a></div>
-  <div><b>Cite as:</b> AI Radar by TechniHub, <span id="citedate"></span>, radar.technihub.net · Data credits: Epoch AI, AI Incident Database, Cloudflare Radar, DB-IP, GDELT, Hacker News, Bluesky, GitHub, arXiv, IEA, METR and the sources linked on each item.</div>
+  <div><b>Cite as:</b> AI Radar by TechniHub, <span id="citedate"></span>, radar.technihub.net · Data credits: Epoch AI, AI Incident Database, Cloudflare Radar, DB-IP, news outlets' headline feeds, Hacker News, Bluesky, GitHub, arXiv, IEA, METR and the sources linked on each item.</div>
   <div><b>Languages:</b> the page is written in English. Other languages in the menu at the top are machine-translated by Google and may contain errors; the English page is the reference.</div>
   <div><b>Corrections and right of reply:</b> <a href="https://technihub.net/contact">use our contact form</a> and include a link to the item. We fix mistakes and log every correction with its date.</div>
   <div><a href="about.html">About AI Radar, who runs it and how to correct us</a></div>
@@ -733,8 +733,8 @@ document.body.addEventListener('click', async e => {
   box.addEventListener('click', e => { const b = e.target.closest('.tshow'); if (!b) return; const a = b.closest('.topic'), on = a.classList.toggle('open'); b.setAttribute('aria-expanded', on); b.textContent = on ? 'Show less' : 'Read what is known and not shown'; });
   const R = TND && TND.rising || [];
   document.getElementById('rising').innerHTML = `<div class="tk-h" style="margin-top:16px">Rising in AI news today <span class="small">(automatic, from news headlines; may be noisy)</span></div>` + (R.length
-    ? `<div class="rise">${R.slice(0, 10).map(r => `<a class="mini" href="${esc(safeUrl(r.examples && r.examples[0] && r.examples[0].url || '#s-topics'))}" title="${esc((r.examples || []).map(x => x.title).join(' | '))}">${esc(r.term)} <span class="small">${r.count}${r.prev != null ? ' · was ' + r.prev : ''}</span></a>`).join('')}</div><p class="small">Words that appear much more often in today's AI headlines than in the previous week. Source: ${esc(TND.source || 'GDELT')} · ${esc(hd(String(TND.generated_at || '').slice(0, 10)))}. Not checked by our editor.</p>`
-    : '<p class="small">Appears after the first live run.</p>');
+    ? `<div class="rise">${R.slice(0, 10).map(r => `<a class="mini" href="${esc(safeUrl(r.examples && r.examples[0] && r.examples[0].url || '#s-topics'))}" title="${esc((r.examples || []).map(x => x.title).join(' | '))}">${esc(r.term)} <span class="small">${r.count}${r.prev != null ? ' · was ' + r.prev : ''}</span></a>`).join('')}</div><p class="small">Words that appear much more often in today's AI headlines than in the previous week. Source: ${esc(TND.source || 'news headlines')} · ${esc(hd(String(TND.generated_at || '').slice(0, 10)))}. Not checked by our editor.${TND.baseline_note ? ' ' + esc(TND.baseline_note) : ''}</p>`
+    : `<p class="small">${TND ? 'No word stands out in today\'s AI headlines.' : 'The news feed is not available right now.'}</p>`);
   // early signals from social and developer platforms: counted, never republished, never treated as fact
   const fN = n => n == null ? '–' : fmt(n), S = SOJ, cbox = document.getElementById('chatter'); if (!S || !cbox) return;
   const PN = {hacker_news: 'Hacker News', bluesky: 'Bluesky'}, src = S.sources || {}, rs = S.rising || [];

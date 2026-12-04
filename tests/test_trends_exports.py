@@ -65,3 +65,54 @@ class Rising(unittest.TestCase):
         self.assertEqual(sum(1 for t in terms if "bitcoin" in t), 1)    # "bitcoin" and "bitcoin encryption" merged
         top = next(x for x in r if "bitcoin" in x["term"])
         self.assertEqual(top["count"], 3); self.assertLessEqual(len(top["examples"]), 3)
+
+
+class NewsFeeds(unittest.TestCase):
+    RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>T</title>
+      <item><title>OpenAI unveils new model</title><link>https://ex.com/a</link><pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate></item>
+      <item><title>Phone prices rise</title><link>https://ex.com/b</link><pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate></item>
+      <item><title>No date here</title><link>https://ex.com/c</link></item></channel></rss>"""
+    ATOM = b"""<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"><title>R</title>
+      <entry><title>Chatbot  outage hits users</title><link rel="alternate" href="https://ex.org/x"/><updated>2026-12-03T22:10:00Z</updated></entry></feed>"""
+
+    def setUp(self):
+        import trending; self.t = trending
+        self.now = __import__("datetime").datetime(2026, 12, 4, 7, 0, tzinfo=__import__("datetime").timezone.utc)
+
+    def test_parse_rss_and_atom(self):
+        r = self.t.parse_feed(self.RSS)
+        self.assertEqual([x[0] for x in r], ["OpenAI unveils new model", "Phone prices rise"])   # undated item skipped
+        a = self.t.parse_feed(self.ATOM)
+        self.assertEqual(a[0][:2], ("Chatbot outage hits users", "https://ex.org/x"))
+        self.assertEqual(a[0][2].hour, 22)
+
+    def test_collect_filters_general_feeds_and_survives_failures(self):
+        from unittest import mock
+        feeds = [("Gen", "https://gen", False), ("AIfeed", "https://ai", True), ("Down", "https://down", True)]
+        def fake(url, timeout=30):
+            if url == "https://down": raise OSError("refused")
+            return self.RSS
+        with mock.patch.object(self.t, "fetch", fake), mock.patch.object(self.t.time, "sleep"):
+            got, status = self.t.collect(self.now, feeds)
+        self.assertEqual(set(got), {"https://ex.com/a", "https://ex.com/b"})       # AI feed keeps both, general keeps AI only
+        self.assertEqual([s["ok"] for s in status], [True, True, False])
+        self.assertEqual(status[0]["items"], 1)
+
+    def test_merge_prunes_and_split_dedupes(self):
+        old = {"u-old": ["Old AI story", "2026-11-20T00:00:00+00:00", "X"], "u1": ["AI wins prize", "2026-12-01T00:00:00+00:00", "X"]}
+        new = {"u2": ["AI wins prize", "2026-12-04T05:00:00+00:00", "Y"], "u3": ["AI wins prize!", "2026-12-04T06:00:00+00:00", "Z"]}
+        h = self.t.merge(old, new, self.now)
+        self.assertNotIn("u-old", h)
+        today, week = self.t.split(h, self.now)
+        self.assertEqual(len(today), 1)       # syndicated copy counted once
+        self.assertEqual(len(week), 1)
+
+    def test_main_keeps_previous_file_when_every_feed_fails(self):
+        import tempfile, json
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "trending.json").write_text('{"keep": 1}')
+            with mock.patch.object(self.t, "DATA", Path(d)), mock.patch.object(self.t, "collect", return_value=({}, [{"outlet": "A", "ok": False}])):
+                self.t.main(self.now)
+            self.assertEqual(json.loads((Path(d) / "trending.json").read_text()), {"keep": 1})
