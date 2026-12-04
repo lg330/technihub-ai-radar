@@ -76,10 +76,13 @@ def to_date(s):
 
 def monthly(rows, today, months=MONTHS):
     """Counts incidents per month by incident date. Header row: needs an id column and a 'date' column."""
-    head = [h.strip().lower() for h in rows[0]]
-    di = next((i for i, h in enumerate(head) if h in ("date", "incident date", "incident_date")), None)
-    ii = next((i for i, h in enumerate(head) if h in ("incident_id", "incident id", "id")), None)
-    if di is None: raise ValueError("no date column in export: " + ", ".join(head[:12]))
+    DATE, ID = ("date", "incident date", "incident_date"), ("incident_id", "incident id", "id", "incident")
+    hr = next((k for k, r in enumerate(rows[:15]) if any(str(h).strip().lower() in DATE for h in r)), None)
+    if hr is None: raise ValueError("no date column in export: " + " | ".join(str(x) for x in rows[0][:12]))
+    head = [str(h).strip().lower() for h in rows[hr]]
+    di = next(i for i, h in enumerate(head) if h in DATE)
+    ii = next((i for i, h in enumerate(head) if h in ID), None)
+    rows = rows[hr:]
     idx = today.year * 12 + today.month - 1
     keys = [f"{(idx - k) // 12}-{(idx - k) % 12 + 1:02d}" for k in range(months - 1, -1, -1)]
     counts, seen = dict.fromkeys(keys, 0), set()

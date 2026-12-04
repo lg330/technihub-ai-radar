@@ -15,7 +15,7 @@ API = "https://datasets-server.huggingface.co/rows"
 BOARDS = [  # (config, short title, what it measures)
     ("text_style_control", "Chat", "everyday questions and writing; style and length adjusted"),
     ("webdev", "Coding", "building working web apps from a request"),
-    ("agent", "AI agents", "carrying out multi-step tasks with tools"),
+    ("agent", "AI agents", "carrying out multi-step tasks with tools; a score from 0 to 1, not points"),
     ("text_to_image", "Images", "making a picture from a description"),
     ("text_to_video", "Video", "making a video from a description")]
 TOP = 8
@@ -30,16 +30,20 @@ def fetch_rows(config, length=100):
         return [x.get("row") or {} for x in json.loads(r.read(10_000_000)).get("rows", [])]
 
 def top(rows, n=TOP):
-    """Top n of the 'overall' category (or all rows if the board has no categories), by rank then rating."""
+    """Top n of the 'overall' category (or all rows if the board has no categories), by rank then value.
+    Most boards give an Elo-style 'rating'; the agent board gives a 'score' between 0 and 1 instead."""
     cats = {r.get("category") for r in rows}
     rows = [r for r in rows if r.get("category") == "overall"] if "overall" in cats else rows
-    rows = [r for r in rows if r.get("model_name") and r.get("rating") is not None]
-    rows.sort(key=lambda r: (r.get("rank") or 9999, -(r.get("rating") or 0)))
+    val = lambda r: r.get("rating") if r.get("rating") is not None else r.get("score")
+    lo = lambda r: r.get("rating_lower") if r.get("rating_lower") is not None else r.get("score_ci_lower")
+    hi = lambda r: r.get("rating_upper") if r.get("rating_upper") is not None else r.get("score_ci_upper")
+    rows = [r for r in rows if r.get("model_name") and val(r) is not None]
+    rows.sort(key=lambda r: (r.get("rank") or 9999, -(val(r) or 0)))
     org = lambda o: ORG.get(str(o or "").lower(), str(o or "").title())
-    return [{"rank": r.get("rank"), "model": r["model_name"], "org": org(r.get("organization")), "rating": round(r["rating"]),
-             "low": round(r["rating_lower"]) if r.get("rating_lower") is not None else None,
-             "high": round(r["rating_upper"]) if r.get("rating_upper") is not None else None,
-             "votes": int(r["vote_count"]) if r.get("vote_count") is not None else None,
+    rnd = lambda x: None if x is None else (round(x) if abs(x) > 5 else round(x, 3))
+    votes = lambda r: r.get("vote_count") if r.get("vote_count") is not None else r.get("session_count")
+    return [{"rank": r.get("rank"), "model": r["model_name"], "org": org(r.get("organization")), "rating": rnd(val(r)),
+             "low": rnd(lo(r)), "high": rnd(hi(r)), "votes": int(votes(r)) if votes(r) is not None else None,
              "open": str(r.get("license") or "").lower() not in ("", "proprietary")} for r in rows[:n]], \
            max((str(r.get("leaderboard_publish_date") or "") for r in rows), default=None)
 

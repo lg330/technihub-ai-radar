@@ -32,6 +32,10 @@ class HarmHistory(unittest.TestCase):
     def test_finds_newest_export(self):
         html = '<a href="https://pub-x.r2.dev/AIID_Excel_Export-20261123.xlsx">a</a> <a href="https://pub-x.r2.dev/AIID_Excel_Export-20261130.xlsx">b</a>'
         self.assertEqual(hh.latest_export(html), ("https://pub-x.r2.dev/AIID_Excel_Export-20261130.xlsx", "20261130"))
+    def test_title_row_above_header(self):
+        x = make_xlsx([["AI Incident Database - Incidents", "1,844 incidents"], [], ["incident_id", "title", "date"], ["1", "a", "2026-11-03"]])
+        series, total = hh.monthly(hh.sheet_rows(x), dt.date(2026, 12, 5))
+        self.assertEqual({s["m"]: s["n"] for s in series}["2026-11"], 1); self.assertEqual(total, 1)
     def test_no_date_column_fails_loudly(self):
         with self.assertRaises(ValueError): hh.monthly([["incident_id", "title"], ["1", "a"]], dt.date(2026, 12, 5))
 

@@ -40,3 +40,8 @@ class Arena(unittest.TestCase):
         t, pub = arena.top(rows)
         self.assertEqual([r["model"] for r in t], ["A", "B"]); self.assertEqual(pub, "2026-11-09")
         self.assertEqual((t[0]["org"], t[0]["open"], t[1]["votes"], t[1]["low"]), ("Google", True, 900, 1490))
+    def test_score_boards(self):
+        rows = [{"model_name": "X", "organization": "anthropic", "license": "Proprietary", "score": 0.2094, "score_ci_lower": 0.1879, "score_ci_upper": 0.2309,
+                 "session_count": 13584.0, "rank": 1, "category": "overall", "leaderboard_publish_date": "2026-10-28"}] * 3
+        t, _ = arena.top(rows)
+        self.assertEqual((t[0]["rating"], t[0]["low"], t[0]["votes"]), (0.209, 0.188, 13584))
