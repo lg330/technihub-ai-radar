@@ -13,7 +13,7 @@ Each call may fail on its own (renamed dimension, no data): that block is left o
 "Flags" are factual week-on-week changes large enough to be worth a look; what they MAY mean is written
 by the editor and published only after approval. Shares of sampled requests, not counts of agents.
 Writes site/data/agent_insights.json and keeps a 60-day daily history in site/data/agent_insights_history.json."""
-import datetime as dt, json, os, urllib.parse, urllib.request
+import datetime as dt, json, os, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -99,14 +99,24 @@ def collect(token, now):
     w = windows(now)
     res, missing = {}, []
 
-    def get(key, path, params):
-        try:
-            res[key] = parse_summary(call(path, params, token))
-        except Exception as e:  # one block failing must not stop the others
-            missing.append(f"{key}: {type(e).__name__}")
+    def get(key, path, *variants):
+        last = None
+        for params in variants:   # first variant that works wins
+            try:
+                res[key] = parse_summary(call(path, params, token))
+                return
+            except urllib.error.HTTPError as e:   # keep Cloudflare's own short error text (never the token)
+                try:
+                    errs = json.loads(e.read()).get("errors") or []
+                    last = f"HTTP {e.code} " + "; ".join(str(x.get("message", ""))[:80] for x in errs[:2])
+                except Exception:
+                    last = f"HTTP {e.code}"
+            except Exception as e:  # one block failing must not stop the others
+                last = type(e).__name__
+        missing.append(f"{key}: {last}")
 
     for when in ("cur", "prev"):
-        get(f"operators_{when}", "/bots/summary/BOT_OPERATOR", dict(w[when], botCategory=AI_CATS.split(",")))
+        get(f"operators_{when}", "/bots/summary/BOT_OPERATOR", dict(w[when], botCategory=AI_CATS.split(",")), dict(w[when], botCategory="AI_CRAWLER"))
         get(f"agents_{when}", "/ai/bots/summary/USER_AGENT", w[when])
         get(f"purpose_{when}", "/ai/bots/summary/CRAWL_PURPOSE", w[when])
     get("industry", "/ai/bots/summary/INDUSTRY", w["cur"])
