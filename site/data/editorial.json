@@ -260,6 +260,179 @@
  },
  "topics": [
   {
+   "id": "t-nvidia-china-chips",
+   "title": "Are US AI chips leaking to China?",
+   "updated": "2026-12-04",
+   "status": "Testimony and lawmakers' allegations; not a court finding",
+   "summary": "Nvidia's chief executive faced US Senate questions on 3 Dec about advanced AI chips reaching China despite export restrictions. He said computers containing Nvidia chips are being smuggled, but that the company followed export laws.",
+   "known": [
+    [
+     "On 3 Dec 2026 the US Senate Banking Committee held a public hearing on Nvidia's compliance with export restrictions on AI chips.",
+     "http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+    ],
+    [
+     "Nvidia chief executive Jensen Huang told senators he believes computers containing Nvidia chips are being smuggled, blaming a complicated supply chain.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ],
+    [
+     "Huang said he learned in 2024 that the US Commerce Department was investigating Megaspeed, a company Nvidia then put on its no-sell list in 2025.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ],
+    [
+     "Nvidia announced new measures, including requiring cloud providers outside the US to use a tool that verifies where its products are.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Whether Megaspeed diverted Nvidia chips to China has not been established; the company was described as under federal investigation.",
+     "https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/"
+    ]
+   ],
+   "claims": [
+    [
+     "Huang has maintained that Nvidia complied with US export laws and said he does not believe Megaspeed diverted chips to China.",
+     "https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/"
+    ],
+    [
+     "Senator Elizabeth Warren accused Huang of lying to the public and investors about chips reaching China.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ],
+    [
+     "Representative John Moolenaar said there were \"multiple discrepancies\" between accounts from Huang and Nvidia's top lawyer.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ]
+   ],
+   "act": "If your organisation uses advanced AI hardware or cloud capacity outside the US, expect tighter checks on where equipment is located, and watch for further US export-control steps."
+  },
+  {
+   "id": "t-pace",
+   "title": "Should the fastest AI progress be slowed down?",
+   "updated": "2026-12-04",
+   "status": "Company proposals and one voluntary delay; no law yet",
+   "summary": "Two leading AI companies have called for limits on how fast the most capable AI advances, and one has delayed its next model. Critics question whether the proposals go far enough.",
+   "known": [
+    [
+     "On 30 Nov 2026 Anthropic's CEO Dario Amodei wrote that the company had delayed pretraining its next model by at least six weeks, to January, to improve security and alignment; he said no safety or security incident caused the delay.",
+     "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    ],
+    [
+     "He proposed principles for US law, including a waiting period of perhaps 60 to 90 days before a much more capable model may be used to improve future models.",
+     "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    ],
+    [
+     "Anthropic says it will itself wait 14 days after training each frontier model before using it for capabilities research.",
+     "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    ],
+    [
+     "On the same day OpenAI's Sam Altman and Greg Brockman proposed limits on how capable superintelligence becomes relative to people, to be loosened as safety techniques improve.",
+     "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    ],
+    [
+     "California's Governor Gavin Newsom said he plans an executive order to prepare state agencies for drafted AI safety bills, including a 'pacing' bill.",
+     "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "OpenAI's post does not say who would enforce its proposed limits.",
+     "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    ],
+    [
+     "None of these proposals is law yet; the California bills have been drafted but not passed.",
+     "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
+    ]
+   ],
+   "claims": [
+    [
+     "Critics quoted by TechCrunch say the proposed waiting periods are too short, and one doubts that Anthropic's lobbying matches its essays.",
+     "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+    ]
+   ],
+   "act": "Company promises are voluntary and can change; watch whether governments turn these ideas into law.",
+   "disclosure": "Our AI editor is Claude, made by Anthropic, whose decisions are covered here; the same evidence rules apply."
+  },
+  {
+   "id": "t-ai-hacking",
+   "title": "How good is AI at hacking? A UK government test",
+   "updated": "2026-12-04",
+   "status": "Government lab test on a simulated network, safeguards switched off",
+   "summary": "The UK's AI Security Institute says two OpenAI models broke through its hardest simulated company network. The test had safeguards switched off and no defenders watching.",
+   "known": [
+    [
+     "On 1 Dec 2026 the UK AI Security Institute reported that OpenAI's GPT-6.2 Astra solved its hardest cyber range, a simulated company network built with the National Cyber Security Centre, in all 12 runs; GPT-6 Astra solved it in 11.",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ],
+    [
+     "The fastest run took 5 hours 18 minutes at an estimated cost of $50, the Institute says.",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ],
+    [
+     "The Institute says both models carried out original security research, which it had not seen before in its ranges, and calls the results a substantial advance in cyber capability.",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Cyber safeguards were switched off and a setup mistake gave the models extra access at the start, so the results do not reflect public products.",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ],
+    [
+     "No security team was defending the network, so the test does not show whether AI could avoid detection or cause harm on a real one.",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   ],
+   "claims": [
+    [
+     "OpenAI assesses both models as meeting its 'Critical' cyber-risk level; the Institute says its results support that.",
+     "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ]
+   ],
+   "act": "Organisations: assume attackers will use AI too. The Institute points defenders to guidance from the UK's National Cyber Security Centre."
+  },
+  {
+   "id": "t-doordash-breach",
+   "title": "DoorDash says attackers used AI tools to reach customer data",
+   "updated": "2026-12-04",
+   "status": "Company-confirmed breach; number affected not disclosed",
+   "summary": "DoorDash says unauthorised actors used AI tools to access its users' contact details. Payment cards and passwords were not accessed, the company says.",
+   "known": [
+    [
+     "On 3 Dec 2026 DoorDash said unauthorised actors used AI tools to access information about its users.",
+     "https://investing.com/news/stock-market-news/doordash-says-aipowered-attack-exposed-user-contact-information-5065782"
+    ],
+    [
+     "The company says names, email addresses, phone numbers and delivery addresses were accessed.",
+     "https://www.cleveland19.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/"
+    ],
+    [
+     "DoorDash says full bank account numbers, payment card details and passwords were not accessed.",
+     "https://investing.com/news/stock-market-news/doordash-says-aipowered-attack-exposed-user-contact-information-5065782"
+    ],
+    [
+     "The access ran from 22 October to 25 November, and DoorDash says the affected systems were patched.",
+     "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "DoorDash has not said how many accounts were affected.",
+     "https://globalnews.ca/news/12178026/doordash-ai-cyberattack/"
+    ],
+    [
+     "How AI tools were used in the attack has not been explained, and the AI claim comes from DoorDash only.",
+     "https://www.cleveland19.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/"
+    ]
+   ],
+   "claims": [
+    [
+     "DoorDash says it found no immediate evidence that the accessed information has been used to cause harm.",
+     "https://www.cleveland19.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/"
+    ]
+   ],
+   "act": "If you use DoorDash, expect phishing emails, texts and calls that quote your name or address. Do not click links in unexpected messages; open the app directly."
+  },
+  {
    "id": "t-crypto",
    "title": "Can AI break encryption, and Bitcoin?",
    "updated": "2026-12-03",
