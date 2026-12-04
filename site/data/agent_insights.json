@@ -1,8 +1,70 @@
 {
- "generated_at": "2026-12-04T06:17:28+00:00",
+ "generated_at": "2026-12-04T06:26:47+00:00",
  "window": "27 Nov to 3 Dec 2026",
  "previous_window": "20 Nov to 26 Nov",
  "blocks": {
+  "operators": [
+   [
+    "Anthropic",
+    28.65,
+    27.7,
+    0.95
+   ],
+   [
+    "OpenAI",
+    23.5,
+    21.28,
+    2.22
+   ],
+   [
+    "Meta",
+    19.74,
+    22.23,
+    -2.49
+   ],
+   [
+    "Amazon",
+    8.42,
+    8.02,
+    0.4
+   ],
+   [
+    "Reflection AI",
+    8.18,
+    7.61,
+    0.57
+   ],
+   [
+    "Google",
+    6.72,
+    6.47,
+    0.25
+   ],
+   [
+    "Huawei",
+    4.24,
+    5.17,
+    -0.93
+   ],
+   [
+    "Cloudflare",
+    0.25,
+    0.22,
+    0.03
+   ],
+   [
+    "Semrush",
+    0.15,
+    null,
+    null
+   ],
+   [
+    "Other",
+    0.15,
+    0.14,
+    0.01
+   ]
+  ],
   "agents": [
    [
     "Googlebot",
@@ -68,21 +130,21 @@
   "purpose": [
    [
     "Mixed Purpose",
-    45.07,
+    45.08,
     45.46,
-    -0.39
+    -0.38
    ],
    [
     "Training",
-    42.85,
+    42.84,
     43.7,
-    -0.85
+    -0.86
    ],
    [
     "Search",
-    10.92,
+    10.94,
     9.49,
-    1.43
+    1.45
    ],
    [
     "User Action",
@@ -205,10 +267,7 @@
   ]
  },
  "flags": [],
- "missing": [
-  "operators_cur: HTTPError",
-  "operators_prev: HTTPError"
- ],
+ "missing": [],
  "caveat": "Shares of sampled requests on Cloudflare's network, not counts of agents. Week on week = the last 7 full days against the 7 before.",
  "credit": "Cloudflare Radar (third-party data), radar.cloudflare.com/ai-insights"
 }
