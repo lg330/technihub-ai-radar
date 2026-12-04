@@ -1,0 +1,326 @@
+{
+ "generated_at": "2026-12-04T07:38:26+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "outlets": [
+  "The Guardian",
+  "BBC News",
+  "TechCrunch",
+  "The Verge",
+  "Ars Technica",
+  "MIT Technology Review",
+  "Wired",
+  "The Register",
+  "ZDNET",
+  "The New York Times",
+  "CNBC",
+  "Engadget"
+ ],
+ "feeds": [
+  {
+   "outlet": "The Guardian",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "outlet": "BBC News",
+   "ok": true,
+   "items": 5
+  },
+  {
+   "outlet": "TechCrunch",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "outlet": "The Verge",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "outlet": "Ars Technica",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "outlet": "MIT Technology Review",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "outlet": "Wired",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "outlet": "VentureBeat",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "outlet": "The Register",
+   "ok": true,
+   "items": 50
+  },
+  {
+   "outlet": "ZDNET",
+   "ok": true,
+   "items": 25
+  },
+  {
+   "outlet": "AI News",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+  },
+  {
+   "outlet": "The New York Times",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "outlet": "CNBC",
+   "ok": true,
+   "items": 14
+  },
+  {
+   "outlet": "Engadget",
+   "ok": true,
+   "items": 7
+  }
+ ],
+ "headlines_24h": 75,
+ "headlines_7d_sample": 64,
+ "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
+ "rising": [
+  {
+   "term": "huang",
+   "count": 16,
+   "prev": 2,
+   "lift": 4.6,
+   "examples": [
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Trump seems more than willing to hand control to the Huang gang",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "senate",
+   "count": 5,
+   "prev": 0,
+   "lift": 4.3,
+   "examples": [
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+     "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "jensen",
+   "count": 14,
+   "prev": 2,
+   "lift": 4.0,
+   "examples": [
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "advanced",
+   "count": 4,
+   "prev": 0,
+   "lift": 3.4,
+   "examples": [
+    {
+     "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
+     "url": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "urgent",
+   "count": 3,
+   "prev": 0,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Tech companies issue urgent call for advanced security over AI threat",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "tool",
+   "count": 3,
+   "prev": 0,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+     "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+     "domain": "The Verge"
+    },
+    {
+     "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+     "url": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+     "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "testimony",
+   "count": 3,
+   "prev": 0,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+     "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+     "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "spy",
+   "count": 3,
+   "prev": 0,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+     "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+     "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "The Woman at the Center of the Nvidia Spy Saga",
+     "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "nvidia lawyer",
+   "count": 3,
+   "prev": 0,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+     "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+     "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "chips",
+   "count": 3,
+   "prev": 0,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+     "domain": "CNBC"
+    }
+   ]
+  }
+ ],
+ "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
+}
