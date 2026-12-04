@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-04T07:38:53+00:00",
+ "generated_at": "2026-12-04T19:57:05+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1261,
-   "stories_7d": 7073,
+   "stories_24h": 1196,
+   "stories_7d": 7342,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     22
+     18
     ],
     [
      "OpenAI / ChatGPT",
-     20
+     17
     ],
     [
      "Nvidia",
-     17
+     12
+    ],
+    [
+     "DeepSeek",
+     5
     ],
     [
      "Qwen (Alibaba)",
      4
     ],
     [
-     "DeepSeek",
-     4
-    ],
-    [
-     "xAI / Grok",
+     "Meta AI / Llama",
      3
     ]
    ],
-   "as_of": "2026-12-04T07:38:53+00:00"
+   "as_of": "2026-12-04T19:57:05+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": false,
-   "samples_in_baseline": 2,
-   "sample_seconds": 121,
-   "posts_sampled": 1982,
-   "ai_posts_per_hour": 417,
+   "samples_in_baseline": 3,
+   "sample_seconds": 120,
+   "posts_sampled": 4250,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     179
+     150
     ],
     [
      "OpenAI / ChatGPT",
-     149
+     90
     ],
     [
      "Anthropic / Claude",
-     60
+     90
     ],
     [
-     "Hugging Face",
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-04T07:38:53+00:00"
+   "as_of": "2026-12-04T19:57:05+00:00"
   }
  },
  "rising": [],
@@ -72,58 +72,58 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 6024,
+    "stars": 7433,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "mocasus/unprompted",
     "url": "https://github.com/mocasus/unprompted",
-    "stars": 622,
+    "stars": 643,
     "about": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate ",
     "created": "2026-11-29"
    },
    {
     "name": "lumtekvn/lumreels",
     "url": "https://github.com/lumtekvn/lumreels",
-    "stars": 495,
+    "stars": 525,
     "about": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP",
     "created": "2026-11-27"
    },
    {
     "name": "itsthecsguy/ratchet",
     "url": "https://github.com/itsthecsguy/ratchet",
-    "stars": 388,
+    "stars": 393,
     "about": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
     "created": "2026-11-28"
    },
    {
-    "name": "matheusmongarde/zapflow",
-    "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 329,
-    "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
-    "created": "2026-12-02"
-   },
-   {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 277,
+    "stars": 369,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
+    "name": "matheusmongarde/zapflow",
+    "url": "https://github.com/matheusmongarde/zapflow",
+    "stars": 347,
+    "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
+    "created": "2026-12-02"
+   },
+   {
     "name": "CodeGeek04/agent-desktop-fleet",
     "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
-    "stars": 256,
+    "stars": 259,
     "about": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
     "created": "2026-11-27"
    },
    {
-    "name": "PrivateInverter/ComfyUI",
-    "url": "https://github.com/PrivateInverter/ComfyUI",
-    "stars": 214,
-    "about": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows",
-    "created": "2026-12-02"
+    "name": "xintu1314/screenbench",
+    "url": "https://github.com/xintu1314/screenbench",
+    "stars": 229,
+    "about": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+    "created": "2026-11-30"
    }
   ]
  },
@@ -259,6 +259,7 @@
  "source_urls": {
   "hacker_news": "https://hn.algolia.com/api",
   "bluesky": "https://docs.bsky.app/blog/jetstream",
+  "x": "https://docs.x.com/x-api/getting-started/pricing",
   "github": "https://docs.github.com/en/rest/search",
   "arxiv": "https://info.arxiv.org/help/api/"
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:45:58+00:00",
+ "generated_at": "2026-12-04T19:54:51+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -15,7 +15,14 @@
    "status_page": {
     "indicator": "none",
     "description": "All Systems Operational",
-    "incidents": []
+    "incidents": [
+     {
+      "name": "Intermittent errors starting and resuming Codex Cloud tasks",
+      "impact": "none",
+      "status": "monitoring",
+      "updated": "2026-12-04T19:40:22Z"
+     }
+    ]
    },
    "api": null
   },

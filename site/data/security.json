@@ -1,8 +1,74 @@
 {
- "generated_at": "2026-12-04T07:36:53+00:00",
+ "generated_at": "2026-12-04T19:54:53+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-145153",
+   "keyword": "langchain",
+   "published": "2026-12-04T17:19:46.360",
+   "severity": [
+    "CRITICAL",
+    9.2
+   ],
+   "summary": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values,",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153"
+  },
+  {
+   "id": "CVE-2026-145073",
+   "keyword": "ollama",
+   "published": "2026-12-04T17:19:39.190",
+   "severity": [
+    "HIGH",
+    8.2
+   ],
+   "summary": "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiCon",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073"
+  },
+  {
+   "id": "CVE-2026-145037",
+   "keyword": "vllm",
+   "published": "2026-12-04T17:19:28.687",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows remote callers to supply untrusted chat templates through the /v1/systemone endpoint's chat_template_kwargs, skipping validate_chat_template(). Attackers can replace operator-pinned system blocks",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037"
+  },
+  {
+   "id": "CVE-2026-144774",
+   "keyword": "openai",
+   "published": "2026-12-04T17:19:21.867",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A vulnerability was determined in OpenAirInterface oai-cn5g-amf 2.2.2. This impacts the function Nssai::Decode of the file src/common-src/nas/ies/Nssai.cpp of the component NAS. This manipulation causes out-of-bounds read. The attack may be initiated remotely. The exploit has bee",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144774"
+  },
+  {
+   "id": "CVE-2026-144770",
+   "keyword": "vllm",
+   "published": "2026-12-04T17:19:20.657",
+   "severity": [
+    "LOW",
+    2.1
+   ],
+   "summary": "A vulnerability was detected in vLLM Project vLLM up to 0.34.0. Impacted is the function SuffixSpeculator of the file vllm/v1/worker/gpu/spec_decode/suffix/speculator.py of the component V2 GPU Suffix Speculative Decoding. Performing a manipulation results in exposure of resource",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144770"
+  },
+  {
+   "id": "CVE-2026-144769",
+   "keyword": "vllm",
+   "published": "2026-12-04T17:19:20.313",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A security vulnerability has been detected in vllm-project vLLM up to 0.31.0. This issue affects the function validate_transfer_block_ids of the file vllm/distributed/kv_transfer/kv_connector/v1/moriio/moriio_layout.py of the component MoRIIO Connector. Such manipulation leads to",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769"
+  },
   {
    "id": "CVE-2026-144587",
    "keyword": "llm",
@@ -313,72 +379,6 @@
    ],
    "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated attacker to obtain provider credentials due to improper credential-to-endpoint binding in the unified model-instantiation path. A user can specify an attacker-controlled OpenAI base_url, causing the server to tran",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-120038"
-  },
-  {
-   "id": "CVE-2026-142491",
-   "keyword": "hugging face",
-   "published": "2026-12-02T18:19:01.047",
-   "severity": [
-    "HIGH",
-    8.5
-   ],
-   "summary": "eole through 0.6.8 contains an eval injection vulnerability in pydantic configuration validators that allows attackers to execute Python code by supplying a crafted model directory. Attackers can distribute a model or Hugging Face repository whose config.json contains malicious s",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142491"
-  },
-  {
-   "id": "CVE-2026-142216",
-   "keyword": "llm",
-   "published": "2026-12-02T17:17:44.080",
-   "severity": [
-    "HIGH",
-    7.7
-   ],
-   "summary": "gemini-mcp-tool through 1.1.8 contains an argument injection vulnerability in executeGeminiCLI() that allows attackers controlling MCP tool arguments to inject Gemini CLI options via the model parameter. Attackers can prompt-inject the calling LLM agent to pass values like --yolo",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142216"
-  },
-  {
-   "id": "CVE-2026-142197",
-   "keyword": "llama",
-   "published": "2026-12-02T17:17:41.110",
-   "severity": [
-    "MEDIUM",
-    6.0
-   ],
-   "summary": "llama-index-tools-requests through 0.8.0 contains a URL parser differential vulnerability in RequestsToolSpec that allows attackers to redirect per-domain secret headers by embedding a backslash in URLs. Attackers can use prompt injection or user-supplied URLs so urlparse() match",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142197"
-  },
-  {
-   "id": "CVE-2026-142196",
-   "keyword": "pytorch",
-   "published": "2026-12-02T17:17:40.960",
-   "severity": [
-    "HIGH",
-    7.3
-   ],
-   "summary": "PyTorch Lightning through 2.6.6 contains an insecure deserialization vulnerability in FSDPStrategy.load_checkpoint that ignores weights_only=True when loading local single-file checkpoints. Attackers who supply a crafted checkpoint can embed a pickle payload that _LazyLoadingUnpi",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142196"
-  },
-  {
-   "id": "CVE-2026-75519",
-   "keyword": "model context protocol",
-   "published": "2026-12-02T16:17:56.720",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "anymd is a Model Context Protocol server for reading PDF documents. Prior to version 2.4.1, the read_pdf tool accepted URL sources with no SSRF or scheme validation. The URL branch passed source.url directly to PDF.js, which could fetch internal HTTP endpoints (SSRF), follow redi",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-75519"
-  },
-  {
-   "id": "CVE-2026-127929",
-   "keyword": "openai",
-   "published": "2026-12-02T14:17:11.777",
-   "severity": [
-    "MEDIUM",
-    5.1
-   ],
-   "summary": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\nThe admin changelist allows staff users with view permission on a registered model to enumerate model values via repeated lookup searches using crafted query strings that reference rever",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-127929"
   }
  ]
 }

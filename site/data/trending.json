@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:38:26+00:00",
+ "generated_at": "2026-12-04T19:56:27+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -24,7 +24,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "outlet": "TechCrunch",
@@ -74,12 +74,12 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "outlet": "Engadget",
@@ -87,38 +87,38 @@
    "items": 7
   }
  ],
- "headlines_24h": 75,
- "headlines_7d_sample": 64,
+ "headlines_24h": 61,
+ "headlines_7d_sample": 111,
  "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
  "rising": [
   {
-   "term": "huang",
-   "count": 16,
-   "prev": 2,
-   "lift": 4.6,
+   "term": "revenue",
+   "count": 3,
+   "prev": 0,
+   "lift": 5.5,
    "examples": [
     {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Trump seems more than willing to hand control to the Huang gang",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
      "domain": "CNBC"
+    },
+    {
+     "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+     "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+     "domain": "The Guardian"
     }
    ]
   },
   {
    "term": "senate",
-   "count": 5,
-   "prev": 0,
-   "lift": 4.3,
+   "count": 4,
+   "prev": 1,
+   "lift": 3.6,
    "examples": [
     {
      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -138,20 +138,20 @@
    ]
   },
   {
-   "term": "jensen",
-   "count": 14,
+   "term": "nvidia ceo",
+   "count": 5,
    "prev": 2,
-   "lift": 4.0,
+   "lift": 3.0,
    "examples": [
     {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+     "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+     "domain": "CNBC"
     },
     {
-     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-     "domain": "CNBC"
+     "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+     "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+     "domain": "Engadget"
     },
     {
      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -161,163 +161,163 @@
    ]
   },
   {
-   "term": "advanced",
-   "count": 4,
-   "prev": 0,
-   "lift": 3.4,
+   "term": "trump",
+   "count": 3,
+   "prev": 1,
+   "lift": 2.7,
    "examples": [
     {
-     "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+     "title": "Martin Rowson on Trump and AI – cartoon",
+     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
      "domain": "The Guardian"
     },
     {
-     "title": "Tech companies issue urgent call for advanced security over AI threat",
-     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+     "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+     "domain": "The Guardian"
     },
     {
-     "title": "Art Basel Miami 2026: artists confront onset of AI and advanced technology",
-     "url": "https://www.theguardian.com/artanddesign/2026/dec/03/art-basel-miami-ai-technology",
+     "title": "Trump seems more than willing to hand control to the Huang gang",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
      "domain": "The Guardian"
     }
    ]
   },
   {
-   "term": "urgent",
+   "term": "rules",
    "count": 3,
-   "prev": 0,
-   "lift": 2.6,
+   "prev": 1,
+   "lift": 2.7,
    "examples": [
     {
-     "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Tech companies issue urgent call for advanced security over AI threat",
-     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+     "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
     },
     {
-     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-     "domain": "The Verge"
+     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "domain": "Ars Technica"
     }
    ]
   },
   {
-   "term": "tool",
+   "term": "data",
    "count": 3,
-   "prev": 0,
-   "lift": 2.6,
+   "prev": 1,
+   "lift": 2.7,
    "examples": [
     {
-     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-     "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-     "domain": "The Verge"
-    },
-    {
-     "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
-     "url": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+     "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
+     "url": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
      "domain": "ZDNET"
     },
     {
-     "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-     "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-     "domain": "TechCrunch"
+     "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+     "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+     "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+     "domain": "Engadget"
     }
    ]
   },
   {
-   "term": "testimony",
+   "term": "security",
    "count": 3,
-   "prev": 0,
-   "lift": 2.6,
+   "prev": 3,
+   "lift": 1.4,
    "examples": [
+    {
+     "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+     "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "AI, quantum computing and encryption security explained",
+     "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
-     "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
-     "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
-     "domain": "Engadget"
     }
    ]
   },
   {
-   "term": "spy",
+   "term": "world",
    "count": 3,
-   "prev": 0,
-   "lift": 2.6,
+   "prev": 4,
+   "lift": 1.1,
    "examples": [
     {
-     "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
-     "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
-     "domain": "The New York Times"
+     "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+     "domain": "The Guardian"
     },
     {
-     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-     "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+     "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+     "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
      "domain": "CNBC"
     },
     {
-     "title": "The Woman at the Center of the Nvidia Spy Saga",
-     "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+     "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+     "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "amazon",
+   "count": 3,
+   "prev": 4,
+   "lift": 1.1,
+   "examples": [
+    {
+     "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+     "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+     "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
      "domain": "The New York Times"
     }
    ]
   },
   {
-   "term": "nvidia lawyer",
+   "term": "anthropic",
    "count": 3,
-   "prev": 0,
-   "lift": 2.6,
+   "prev": 5,
+   "lift": 0.9,
    "examples": [
     {
-     "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
-     "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+     "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic rises 8%, closing above $111.50 debut price",
+     "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+     "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-     "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
-     "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
-     "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "chips",
-   "count": 3,
-   "prev": 0,
-   "lift": 2.6,
-   "examples": [
-    {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-     "domain": "CNBC"
     }
    ]
   }

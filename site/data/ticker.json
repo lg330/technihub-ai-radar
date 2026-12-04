@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-04T18:45:58+00:00",
+ "generated_at": "2026-12-04T19:59:35+00:00",
  "items": [
+  {
+   "score": 75,
+   "kind": "security",
+   "text": "CRITICAL AI-software vulnerability CVE-2026-145153 (langchain)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+   "t": "2026-12-04T17:19:46.360"
+  },
+  {
+   "score": 58,
+   "kind": "health",
+   "text": "OpenAI reports: Intermittent errors starting and resuming Codex Cloud tasks",
+   "link": null,
+   "t": "2026-12-04T19:59:35+00:00"
+  },
+  {
+   "score": 55,
+   "kind": "security",
+   "text": "HIGH AI-software vulnerability CVE-2026-145073 (ollama)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
+   "t": "2026-12-04T17:19:39.190"
+  },
+  {
+   "score": 55,
+   "kind": "security",
+   "text": "HIGH AI-software vulnerability CVE-2026-145037 (vllm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037",
+   "t": "2026-12-04T17:19:28.687"
+  },
   {
    "score": 55,
    "kind": "security",
@@ -77,34 +105,6 @@
    "text": "HIGH AI-software vulnerability CVE-2026-128867 (model context protocol)",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867",
    "t": "2026-12-03T03:18:43.417"
-  },
-  {
-   "score": 55,
-   "kind": "security",
-   "text": "HIGH AI-software vulnerability CVE-2026-142491 (hugging face)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142491",
-   "t": "2026-12-02T18:19:01.047"
-  },
-  {
-   "score": 55,
-   "kind": "security",
-   "text": "HIGH AI-software vulnerability CVE-2026-142216 (llm)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142216",
-   "t": "2026-12-02T17:17:44.080"
-  },
-  {
-   "score": 55,
-   "kind": "security",
-   "text": "HIGH AI-software vulnerability CVE-2026-142196 (pytorch)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142196",
-   "t": "2026-12-02T17:17:40.960"
-  },
-  {
-   "score": 55,
-   "kind": "security",
-   "text": "HIGH AI-software vulnerability CVE-2026-75519 (model context protocol)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-75519",
-   "t": "2026-12-02T16:17:56.720"
   }
  ],
  "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Every item keeps its label (our measurement, provider statement, role not established, company claim)."
