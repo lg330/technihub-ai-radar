@@ -573,18 +573,18 @@ if (INC && INC.active && INC.confirmed_by) { const el = document.getElementById(
   el.innerHTML = `<b>INCIDENT MODE: ${esc(INC.title)}</b> · confirmed by ${esc(INC.confirmed_by)}` + (INC.updates || []).map(u => ` · ${esc(u.time)} ${esc(u.text)}${u.src ? ` <a href="${esc(safeUrl(u.src))}">source</a>` : ''}`).join(''); }
 document.getElementById('citedate').textContent = todayStr;
 
-// latest strip: always the most important recent news; items scoring 70+ are alerts (red); never suicide-related reports
+// latest strip: always the most important recent news; red = alerts (70+), harm reports and critical news; never suicide-related reports
 const KIND = {incident: 'INCIDENT', health: 'SERVICES', infra: 'CLOUD', security: 'SECURITY', harm: 'HARM REPORTED', breakthrough: 'BREAKTHROUGH', graveyard: 'MODELS', rules: 'AI RULES', countdown: 'COUNTDOWN', models: 'TOP MODEL', topic: 'TRENDING'};
-let tick = (TKJ && TKJ.items || []).map(t => ({hot: t.score >= 70, k: KIND[t.kind] || String(t.kind).toUpperCase(), text: t.text, link: t.link}));
+let tick = (TKJ && TKJ.items || []).map(t => ({hot: t.score >= 70, red: !!t.red || t.score >= 70 || t.kind === 'harm', k: KIND[t.kind] || String(t.kind).toUpperCase(), text: t.text, link: t.link}));
 if (!tick.length) tick = []   // fallback when the strip file is missing: build it from the page's own data
-  .concat(harm.filter(h => daysTo(h.d) >= -7).map(h => ({hot: h.death, k: 'HARM', text: h.t + ' (' + String(h.label || '').replace('Reported - ', '') + ')', link: h.src})))
+  .concat(harm.filter(h => daysTo(h.d) >= -7).map(h => ({hot: h.death, red: true, k: 'HARM', text: h.t + ' (' + String(h.label || '').replace('Reported - ', '') + ')', link: h.src})))
   .concat(good.filter(g => daysTo(g.d) >= -14).map(g => ({hot: false, k: 'BREAKTHROUGH', text: g.t + ' (' + g.basis + ')' + CONFT(g.conf), link: g.src})))
   .concat(rules.filter(r => r[2] && daysTo(r[2]) > 0 && daysTo(r[2]) <= 30).map(r => ({hot: false, k: 'AI RULES', text: r[0] + ': ' + r[1] + ' on ' + r[2], link: r[4]})));
 const tkbar = document.getElementById('tkbar'), anyHot = tick.some(t => t.hot);
 tkbar.classList.toggle('alert', anyHot);
 tkbar.querySelector('[data-i18n=alerts]').textContent = anyHot ? (lang === 'ar' ? 'تنبيه' : 'Alert') : (lang === 'ar' ? 'آخر الأخبار' : 'Latest');
 if (tick.length) {
-  const one = t => `<span class="${t.hot ? 'hot' : ''}"><i>${t.hot ? '⚠ ' : ''}${esc(t.k)}</i>${t.link ? `<a href="${esc(safeUrl(t.link))}" tabindex="-1">${esc(t.text)}</a>` : esc(t.text)}</span>`;
+  const one = t => `<span class="${t.hot || t.red ? 'hot' : ''}"><i>${t.hot ? '⚠ ' : ''}${esc(t.k)}</i>${t.link ? `<a href="${esc(safeUrl(t.link))}" tabindex="-1">${esc(t.text)}</a>` : esc(t.text)}</span>`;
   const run = tick.map(one).join('');
   document.getElementById('tkt').innerHTML = run + run.replace(/<span class="/g, '<span aria-hidden="true" class="');
   const tkt = document.getElementById('tkt'), setSpeed = () => { tkt.style.animationDuration = Math.max(15, (tkt.scrollWidth / 2) / (innerWidth < 640 ? 40 : 60)) + 's'; };

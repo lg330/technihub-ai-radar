@@ -1,25 +1,28 @@
 {
- "generated_at": "2026-12-04T21:45:57+00:00",
+ "generated_at": "2026-12-04T21:54:17.109656+00:00",
  "items": [
   {
    "score": 62,
    "kind": "security",
    "text": "Critical flaw in langchain, software used to build AI apps (CVE-2026-145153): developers should update",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
-   "t": "2026-12-04T17:19:46.360"
+   "t": "2026-12-04T17:19:46.360",
+   "red": true
   },
   {
    "score": 58,
    "kind": "health",
    "text": "OpenAI reports: Intermittent errors starting and resuming Codex Cloud tasks",
    "link": null,
-   "t": "2026-12-04T21:45:57+00:00"
+   "t": "2026-12-04T21:54:17.109656+00:00",
+   "red": false
   },
   {
    "score": 52,
    "kind": "security",
    "t": "2026-12-04T17:19:39.190",
    "link": "https://nvd.nist.gov/vuln/search",
+   "red": false,
    "text": "13 serious flaws found in AI software this week (ollama, vllm, llm, transformers, and others): developers should update"
   },
   {
@@ -27,64 +30,73 @@
    "kind": "infra",
    "text": "Cloudflare: Changes to Cloudflare Workers are not producing Event Subscription events",
    "link": null,
-   "t": "2026-12-04T21:45:57+00:00"
+   "t": "2026-12-04T21:54:17.109656+00:00",
+   "red": false
   },
   {
    "score": 48,
    "kind": "topic",
    "text": "Are US AI chips leaking to China? (Testimony and lawmakers' allegations; not a court finding)",
    "link": null,
-   "t": "2026-12-04T21:45:57+00:00"
+   "t": "2026-12-04T21:54:17.109656+00:00",
+   "red": false
   },
   {
    "score": 48,
    "kind": "topic",
    "text": "Should the fastest AI progress be slowed down? (Company proposals and one voluntary delay; no law yet)",
    "link": null,
-   "t": "2026-12-04T21:45:57+00:00"
+   "t": "2026-12-04T21:54:17.109656+00:00",
+   "red": false
   },
   {
    "score": 45,
    "kind": "rules",
    "text": "United States (federal and states): New York RAISE Act (frontier AI models) on 1 Jan 2027",
    "link": "https://fpf.org/blog/from-proposal-to-passage-enacted-u-s-ai-laws-2023-2025",
-   "t": "2026-12-04T21:45:57+00:00"
+   "t": "2026-12-04T21:54:17.109656+00:00",
+   "red": false
   },
   {
    "score": 45,
    "kind": "breakthrough",
    "text": "OpenAI and Cisco release Shirudo, open-source Linux software that applies temporary “shields” while patches roll out; operators approve shields before deployment, the companies say (company announcement)",
    "link": "https://openai.com/index/introducing-shirudo/",
-   "t": "2026-11-23"
+   "t": "2026-11-23",
+   "red": false
   },
   {
    "score": 45,
    "kind": "breakthrough",
    "text": "Mathematician Levent Alpöge, working with Anthropic's Claude, releases a computer-checked proof of the Riemann hypothesis, a 167-year-old problem about prime numbers; Lean and Mathlib maintainers certified it as correct on 21 Nov (third-party evaluation)",
    "link": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
-   "t": "2026-11-20"
+   "t": "2026-11-20",
+   "red": false
   },
   {
    "score": 42,
    "kind": "countdown",
    "text": "41 days: OpenAI retires GPT-4o from its developer API",
    "link": "https://developers.openai.com/api/docs/deprecations",
-   "t": "2026-12-04T21:45:57+00:00"
+   "t": "2026-12-04T21:54:17.109656+00:00",
+   "red": false
   },
   {
    "score": 40,
    "kind": "harm",
    "text": "College Board confirms data breach after unauthorized password changes (AI's role not established)",
    "link": "https://incidentdatabase.ai/cite/1868",
-   "t": "2026-12-03"
+   "t": "2026-12-03",
+   "red": true
   },
   {
    "score": 40,
    "kind": "harm",
    "text": "Il Garante della privacy ha multato il chatbot Character.AI per carenze nel sistema di verifica dell’età (AI's role not established)",
    "link": "https://incidentdatabase.ai/cite/1867",
-   "t": "2026-12-03"
+   "t": "2026-12-03",
+   "red": true
   }
  ],
- "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Every item keeps its label (our measurement, provider statement, role not established, company claim)."
+ "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Red marks alerts, harm reports and critical flaws. Every item keeps its label (our measurement, provider statement, role not established, company claim)."
 }

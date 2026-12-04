@@ -99,8 +99,8 @@ CVE_RE = re.compile(r"^(CRITICAL|HIGH) AI-software vulnerability (CVE-[\d-]+) \(
 
 def readable(items):
     """A strip of near-identical vulnerability codes reads as broken to most visitors. Security notices become plain words:
-    the newest critical one gets its own line (not a red alert: red is kept for outages, confirmed incidents and deaths),
-    the rest fold into one line naming the affected software."""
+    the newest critical one gets its own line, the rest fold into one line naming the affected software.
+    Critical flaws are shown in red (a flag, not an alert: the 'Alert' label stays for outages, incidents and deaths)."""
     sec = [(i, CVE_RE.match(i["text"])) for i in items if i["kind"] == "security"]
     if not sec: return items
     rest = [i for i in items if i["kind"] != "security"]
@@ -108,7 +108,7 @@ def readable(items):
     out = []
     if crit:
         i, m = crit[0]
-        out.append(i | {"score": 62, "text": f"Critical flaw in {m.group(3)}, software used to build AI apps ({m.group(2)}): developers should update"})
+        out.append(i | {"score": 62, "red": True, "text": f"Critical flaw in {m.group(3)}, software used to build AI apps ({m.group(2)}): developers should update"})
     others = [(i, m) for i, m in sec if not (crit and i is crit[0][0])]
     if others:
         names = []
@@ -118,6 +118,7 @@ def readable(items):
         shown = ", ".join(names[:4]) + (", and others" if len(names) > 4 else "")
         newest = max(others, key=lambda x: str(x[0]["t"]))[0]
         out.append({"score": 52, "kind": "security", "t": newest["t"], "link": "https://nvd.nist.gov/vuln/search",
+                    "red": any(m and m.group(1) == "CRITICAL" for _, m in others),
                     "text": f"{len(others)} serious flaw{'s' if len(others) > 1 else ''} found in AI software this week ({shown}): developers should update"})
     return rest + out
 
@@ -185,10 +186,12 @@ def ticker(now):
     if lead:
         add(35, "models", f"Top score in an independent test: {lead[0][0]} ({lead[0][1]}), {lead[0][2]} on the {ed['leader'].get('index')}, checked {ed['leader'].get('checked')}", ed["leader"].get("src"))
     items = readable(items)
+    for i in items:   # red in the strip: alerts (70+), every harm report, and critical news
+        i["red"] = bool(i.get("red") or i["score"] >= 70 or i["kind"] in ("harm", "incident"))
     items.sort(key=lambda i: (-i["score"], -dt.datetime.fromisoformat(str(i["t"]) if "T" in str(i["t"]) else str(i["t"]) + "T00:00:00+00:00").timestamp()))
     items = per_kind(items, 2)
     return {"generated_at": now.isoformat(), "items": items[:12],
-            "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Every item keeps its label (our measurement, provider statement, role not established, company claim)."}
+            "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Red marks alerts, harm reports and critical flaws. Every item keeps its label (our measurement, provider statement, role not established, company claim)."}
 
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
