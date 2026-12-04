@@ -1,0 +1,265 @@
+{
+ "generated_at": "2026-12-04T07:06:38+00:00",
+ "sources": {
+  "hacker_news": {
+   "ok": true,
+   "stories_24h": 1267,
+   "stories_7d": 7077,
+   "spikes": {},
+   "most_mentioned": [
+    [
+     "Anthropic / Claude",
+     22
+    ],
+    [
+     "OpenAI / ChatGPT",
+     20
+    ],
+    [
+     "Nvidia",
+     17
+    ],
+    [
+     "DeepSeek",
+     5
+    ],
+    [
+     "Qwen (Alibaba)",
+     4
+    ],
+    [
+     "xAI / Grok",
+     3
+    ]
+   ],
+   "as_of": "2026-12-04T07:06:38+00:00"
+  },
+  "bluesky": {
+   "ok": true,
+   "baseline_ready": false,
+   "samples_in_baseline": 0,
+   "sample_seconds": 120,
+   "posts_sampled": 2360,
+   "ai_posts_per_hour": 420,
+   "spikes": {},
+   "most_mentioned": [
+    [
+     "Nvidia",
+     240
+    ],
+    [
+     "OpenAI / ChatGPT",
+     120
+    ],
+    [
+     "DeepSeek",
+     30
+    ],
+    [
+     "Anthropic / Claude",
+     30
+    ]
+   ],
+   "as_of": "2026-12-04T07:06:38+00:00"
+  }
+ },
+ "rising": [],
+ "urgent": [],
+ "github": {
+  "ok": true,
+  "since": "2026-11-27",
+  "repos": [
+   {
+    "name": "wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "stars": 5957,
+    "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "created": "2026-12-02"
+   },
+   {
+    "name": "mocasus/unprompted",
+    "url": "https://github.com/mocasus/unprompted",
+    "stars": 617,
+    "about": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate ",
+    "created": "2026-11-29"
+   },
+   {
+    "name": "lumtekvn/lumreels",
+    "url": "https://github.com/lumtekvn/lumreels",
+    "stars": 494,
+    "about": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP",
+    "created": "2026-11-27"
+   },
+   {
+    "name": "itsthecsguy/ratchet",
+    "url": "https://github.com/itsthecsguy/ratchet",
+    "stars": 388,
+    "about": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+    "created": "2026-11-28"
+   },
+   {
+    "name": "matheusmongarde/zapflow",
+    "url": "https://github.com/matheusmongarde/zapflow",
+    "stars": 329,
+    "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
+    "created": "2026-12-02"
+   },
+   {
+    "name": "l0K1ngg/how-to-train-your-gpt-zh",
+    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "stars": 263,
+    "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "created": "2026-12-01"
+   },
+   {
+    "name": "CodeGeek04/agent-desktop-fleet",
+    "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+    "stars": 256,
+    "about": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+    "created": "2026-11-27"
+   },
+   {
+    "name": "PrivateInverter/ComfyUI",
+    "url": "https://github.com/PrivateInverter/ComfyUI",
+    "stars": 214,
+    "about": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows",
+    "created": "2026-12-02"
+   }
+  ]
+ },
+ "arxiv": {
+  "ok": true,
+  "papers_sampled": 1500,
+  "rising": [
+   {
+    "term": "sequential",
+    "count": 7,
+    "lift": 7.5,
+    "examples": [
+     {
+      "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
+      "url": "http://arxiv.org/abs/2612.05651v1"
+     },
+     {
+      "title": "G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance",
+      "url": "http://arxiv.org/abs/2612.05442v1"
+     }
+    ]
+   },
+   {
+    "term": "forecasts",
+    "count": 6,
+    "lift": 6.4,
+    "examples": [
+     {
+      "title": "Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?",
+      "url": "http://arxiv.org/abs/2612.06081v1"
+     },
+     {
+      "title": "Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S",
+      "url": "http://arxiv.org/abs/2612.05767v1"
+     }
+    ]
+   },
+   {
+    "term": "self-improvement",
+    "count": 5,
+    "lift": 5.4,
+    "examples": [
+     {
+      "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+      "url": "http://arxiv.org/abs/2612.06134v1"
+     },
+     {
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.05815v1"
+     }
+    ]
+   },
+   {
+    "term": "trees",
+    "count": 4,
+    "lift": 4.3,
+    "examples": [
+     {
+      "title": "Using Decision Trees and Neural Networks to assess risk factors towards mediation of IP-related disputes",
+      "url": "http://arxiv.org/abs/2612.05852v1"
+     },
+     {
+      "title": "Insertable Tensor Representations for Trees in PyTorch",
+      "url": "http://arxiv.org/abs/2612.05561v1"
+     }
+    ]
+   },
+   {
+    "term": "rlvr",
+    "count": 4,
+    "lift": 4.3,
+    "examples": [
+     {
+      "title": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "url": "http://arxiv.org/abs/2612.06002v1"
+     },
+     {
+      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+      "url": "http://arxiv.org/abs/2612.04814v1"
+     }
+    ]
+   },
+   {
+    "term": "observations",
+    "count": 4,
+    "lift": 4.3,
+    "examples": [
+     {
+      "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+      "url": "http://arxiv.org/abs/2612.04833v1"
+     },
+     {
+      "title": "Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations",
+      "url": "http://arxiv.org/abs/2612.04622v1"
+     }
+    ]
+   },
+   {
+    "term": "much",
+    "count": 4,
+    "lift": 4.3,
+    "examples": [
+     {
+      "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
+      "url": "http://arxiv.org/abs/2612.05890v1"
+     },
+     {
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "http://arxiv.org/abs/2612.05657v1"
+     }
+    ]
+   },
+   {
+    "term": "era",
+    "count": 4,
+    "lift": 4.3,
+    "examples": [
+     {
+      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "url": "http://arxiv.org/abs/2612.06157v1"
+     },
+     {
+      "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
+      "url": "http://arxiv.org/abs/2612.05644v1"
+     }
+    ]
+   }
+  ],
+  "fetched_at": "2026-12-04T07:06:38+00:00"
+ },
+ "errors": {},
+ "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
+ "source_urls": {
+  "hacker_news": "https://hn.algolia.com/api",
+  "bluesky": "https://docs.bsky.app/blog/jetstream",
+  "github": "https://docs.github.com/en/rest/search",
+  "arxiv": "https://info.arxiv.org/help/api/"
+ }
+}
