@@ -1,12 +1,17 @@
 # AI Radar (radar.technihub.net): data runs and the Pages deploy.
-# One 15-minute schedule; the security/infrastructure feeds run in the first run of each hour,
+# One 15-minute schedule (plus an external timer that starts quick manual runs); the hourly feeds run in the first run of each hour,
 # the MCP-registry agent-tools count (about 600 page requests) once a day at 03:00 UTC, the change log
 # every run, and the daily outlook at 04:00 UTC.
 name: ai-radar-probe
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Run every feed now (hourly and daily jobs too). Leave unticked for a quick 15-minute check, as the timer does."
+        type: boolean
+        default: false
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: radar, cancel-in-progress: false}
 jobs:
@@ -32,22 +37,24 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: python3 probe/probe.py
-      - name: Security, infrastructure, harm, breakthrough and agent-traffic feeds (first run of each hour)
+      - name: Security, infrastructure, harm, breakthrough, agent-traffic and early-signal feeds (first run of each hour)
         env:
           CLOUDFLARE_RADAR_TOKEN: ${{ secrets.CLOUDFLARE_RADAR_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%M)" -lt 15 ]; then
+          if [ "${{ inputs.full }}" = "true" ] || [ "$(date -u +%M)" -lt 15 ]; then
             python3 probe/feeds.py
             python3 probe/balance.py
             python3 probe/trending.py || echo "trending failed; previous file kept"
             python3 probe/agent_traffic.py || echo "agent traffic failed; previous file kept"
             python3 probe/agent_insights.py || echo "agent insights failed; previous file kept"
+            python3 probe/social.py || echo "early signals failed; previous file kept"
           else
             echo "feeds skipped this run"
           fi
       - name: Agent-tools count, MCP registry (daily, 03:00 UTC run)
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$(date -u +%H)" = "03" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
+          if [ "${{ inputs.full }}" = "true" ] || { [ "$(date -u +%H)" = "03" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
             python3 probe/agents.py || echo "agents count failed; previous agents.json kept"
             python3 probe/datacenters.py || echo "data-centre update failed; previous file kept"
             python3 probe/agent_hosting.py || echo "agent hosting failed; previous file kept"
@@ -58,7 +65,7 @@ jobs:
         run: python3 probe/changes.py
       - name: Daily outlook (04:00 UTC run; drafts only, never posted)
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$(date -u +%H)" = "04" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
+          if [ "${{ inputs.full }}" = "true" ] || { [ "$(date -u +%H)" = "04" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
             python3 probe/outlook.py
             python3 probe/trends.py || echo "trends failed; previous file kept"
             python3 probe/exports.py || echo "exports failed; previous files kept"

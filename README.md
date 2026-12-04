@@ -19,7 +19,7 @@ Live page: https://radar.technihub.net · Published by [TechniHub](https://techn
 
 ## Data sources
 
-AI Incident Database, Epoch AI, Artificial Analysis, Cloudflare Radar, DB-IP, the official MCP registry, Hugging Face, GDELT, IEA, METR, Metaculus, providers' status and deprecation pages, and the sources linked on each item. Third-party data keeps its own licence.
+AI Incident Database, Epoch AI, Artificial Analysis, Cloudflare Radar, DB-IP, the official MCP registry, Hugging Face, GDELT, Hacker News (Algolia API), Bluesky (Jetstream), GitHub, arXiv, IEA, METR, Metaculus, providers' status and deprecation pages, and the sources linked on each item. Third-party data keeps its own licence.
 
 ## Corrections
 
