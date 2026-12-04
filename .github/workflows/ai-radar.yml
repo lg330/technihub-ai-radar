@@ -50,6 +50,7 @@ jobs:
             python3 probe/agent_traffic.py || echo "agent traffic failed; previous file kept"
             python3 probe/agent_insights.py || echo "agent insights failed; previous file kept"
             python3 probe/social.py || echo "early signals failed; previous file kept"
+            python3 probe/models_new.py || echo "new models failed; previous file kept"
           else
             echo "feeds skipped this run"
           fi
@@ -59,6 +60,7 @@ jobs:
             python3 probe/agents.py || echo "agents count failed; previous agents.json kept"
             python3 probe/datacenters.py || echo "data-centre update failed; previous file kept"
             python3 probe/agent_hosting.py || echo "agent hosting failed; previous file kept"
+            python3 probe/arena.py || echo "vote leaderboards failed; previous file kept"
           else
             echo "agents count skipped this run"
           fi
@@ -69,6 +71,7 @@ jobs:
           if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py daily site/data/trends.json 4; then
             python3 probe/outlook.py
             python3 probe/trends.py || echo "trends failed; previous file kept"
+            python3 probe/harm_history.py || echo "harm history failed; previous file kept"
             python3 probe/exports.py || echo "exports failed; previous files kept"
           else
             echo "outlook skipped this run"

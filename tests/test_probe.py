@@ -1,3 +1,4 @@
+import unittest
 """Offline self-tests for the AI Radar probe (stdlib unittest; no network, no keys).
 Run: python3 -m unittest discover -s tests -v   (from products/ai_radar)"""
 import json, sys, tempfile, unittest
@@ -68,5 +69,15 @@ class History(unittest.TestCase):
             rows = (Path(d) / "history.jsonl").read_text().splitlines()
             self.assertEqual(len(rows), 1)  # 2020 row trimmed, new row kept
 
-if __name__ == "__main__":
-    unittest.main()
+
+class Keyless(unittest.TestCase):
+    def test_refusal_means_up(self):
+        a = probe.classify_keyless(401, 120, b"")
+        self.assertEqual(a["state"], "ok")
+        self.assertEqual(probe.overall(None, a), ("up", "our measurement (API answered; no key used)"))
+    def test_server_error_is_failure(self):
+        self.assertEqual(probe.classify_keyless(503, 1, b"")["state"], "fail")
+        self.assertEqual(probe.classify_keyless(None, None, "TimeoutError")["state"], "fail")
+    def test_rate_limit_is_ours(self):
+        self.assertEqual(probe.classify_keyless(429, 1, b"")["state"], "probe_issue")
+

@@ -1,6 +1,7 @@
 """TechniHub AI Radar - Step 1 probe worker (stdlib only, no installs).
 Checks each provider's public status page and, when an API key is set in the environment,
-times a cheap 'list models' call (no tokens spent). Writes site/data/latest.json and appends
+times a cheap 'list models' call (no tokens spent). Without a key it calls the same
+address unauthenticated: a quick 401/403 refusal proves the service is answering. Writes site/data/latest.json and appends
 site/data/history.jsonl (trimmed to 7 days). Keys are read from env only and never written out.
 
 Alarm rules (catastrophe readiness C2, see README):
@@ -69,7 +70,9 @@ def status_page(p):
 
 def api_probe(api):
     key = os.environ.get(api["env"])
-    if not key: return None
+    if not key:   # no key: still ask the API's front door; a refusal (401/403) proves the service answered
+        code, ms, err = fetch(api["url"])
+        return classify_keyless(code, ms, err)
     url, headers = api["url"], {}
     if api["auth"] == "bearer": headers["Authorization"] = f"Bearer {key}"
     elif api["auth"] == "anthropic": headers.update({"x-api-key": key, "anthropic-version": "2023-06-01"})
@@ -84,6 +87,15 @@ def classify_api(code, ms, err):
         return {"state": "probe_issue", "http": code, "latency_ms": None, "error": f"HTTP {code}"}
     return {"state": "fail", "http": code, "latency_ms": None, "error": err if code is None else f"HTTP {code}"}
 
+def classify_keyless(code, ms, err):
+    """Without a key the API should refuse us politely (401/403). Any quick answer means the service is up;
+    5xx or no answer is a failure; 400/404/429 are our problem, not the provider's."""
+    if code is not None and (200 <= code < 300 or code in (401, 403)):
+        return {"state": "ok", "http": code, "latency_ms": ms, "error": None, "keyless": True}
+    if code in PROBE_ISSUE_CODES:
+        return {"state": "probe_issue", "http": code, "latency_ms": None, "error": f"HTTP {code}", "keyless": True}
+    return {"state": "fail", "http": code, "latency_ms": None, "error": err if code is None else f"HTTP {code}", "keyless": True}
+
 def overall(sp, ap, prev_api_state=None):
     """Returns (status, basis). basis says what the colour rests on, shown on the page."""
     ind = (sp or {}).get("indicator")
@@ -96,7 +108,8 @@ def overall(sp, ap, prev_api_state=None):
     if api_state == "ok" and ap["latency_ms"] and ap["latency_ms"] > SLOW_MS:
         return "degraded", f"our measurement, slow (> {SLOW_MS} ms)"
     if api_state == "ok" or ind == "none":
-        return "up", "our measurement" if api_state == "ok" else "provider statement"
+        if api_state != "ok": return "up", "provider statement"
+        return "up", "our measurement (API answered; no key used)" if ap.get("keyless") else "our measurement"
     return "unknown", "no data"
 
 def last_api_states(hist_rows):

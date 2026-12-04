@@ -54,7 +54,7 @@ def main():
         n = table("trends.csv", cols, [[r.get(c) for c in cols] for r in tr.get("rows", [])])
         files.append({"file": "csv/trends.csv", "rows": n, "what": "Daily trend points", "source": "TechniHub AI Radar", "licence": "CC BY 4.0 (TechniHub)"})
     idx = {"generated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "files": files,
-           "json": ["latest.json", "harm.json", "breakthroughs.json", "datacenters.json", "regulation.json", "trends.json", "changes.json", "graveyard.json", "agents.json"],
+           "json": ["latest.json", "harm.json", "breakthroughs.json", "datacenters.json", "regulation.json", "trends.json", "changes.json", "graveyard.json", "agents.json", "models_new.json", "arena.json", "harm_history.json"],
            "licence_note": "Our own compilations are free to reuse under CC BY 4.0: share and adapt them, also commercially, crediting \"AI Radar by TechniHub\" with a link. Third-party data keeps its own licence (named in each file)."}
     (DATA / "downloads.json").write_text(json.dumps(idx, indent=1))
     print("exports ok:", len(files), "files")

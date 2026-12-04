@@ -174,7 +174,7 @@ footer b{color:var(--hi)}
 .trg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .trc{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
 .trc .v{font:600 30px/1.1 "Space Grotesk",sans-serif;color:var(--hi);font-variant-numeric:tabular-nums}.trc .v small{font-size:15px;color:var(--mute);font-weight:500}
-.spark{width:100%;height:52px;display:block}.trw{border:1px dashed var(--line2);border-radius:8px;padding:10px;min-height:52px}
+.spark{width:100%;height:52px;display:block}.trwide{grid-column:1/-1}.hbars{display:flex;align-items:flex-end;gap:3px;height:110px;border-bottom:1px solid var(--line2)}.hbars i{flex:1;background:var(--acc);border-radius:2px 2px 0 0;min-height:2px}.hbars i.inc{opacity:.4}.hbl{display:flex;justify-content:space-between}.trw{border:1px dashed var(--line2);border-radius:8px;padding:10px;min-height:52px}
 #s-trends{border-top:3px solid var(--acc)}#s-data{border-top:3px solid var(--line2)}
 pre.code{white-space:pre-wrap;word-break:break-all;background:#141414;border:1px solid var(--line2);border-radius:8px;padding:10px;font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace;color:#cfe8f3;margin:8px 0}
 #datause .card{margin:0}
@@ -219,7 +219,7 @@ h2.eyebrow{margin:0 0 10px}
 .t-trend .ti .st{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:#fbbf24}.t-trend .ti b{display:block;color:var(--hi);font-size:15px;line-height:1.28;margin:2px 0 3px}
 .t-trend .ti p{margin:0;font-size:13px;color:var(--mute);line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.t-trend .ti:hover b{color:#fde68a}
 .t-trend .tb.has-rise .ti:nth-of-type(2) p{display:none}.t-trend .rise{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:5px}.t-trend .rise .mini{font-size:11.5px;padding:3px 8px}
-.rtabs{display:flex;gap:3px;background:#07101a;border:1px solid var(--line2);border-radius:999px;padding:2px}.rtabs button{font:600 11.5px Inter,sans-serif;padding:3px 10px;border-radius:999px;border:0;background:transparent;color:var(--mute);cursor:pointer}.rtabs button[aria-selected=true]{background:var(--acc);color:#04202a}
+.rtabs.ab{flex-wrap:wrap;border-radius:12px;margin-top:6px}.rtabs{display:flex;gap:3px;background:#07101a;border:1px solid var(--line2);border-radius:999px;padding:2px}.rtabs button{font:600 11.5px Inter,sans-serif;padding:3px 10px;border-radius:999px;border:0;background:transparent;color:var(--mute);cursor:pointer}.rtabs button[aria-selected=true]{background:var(--acc);color:#04202a}
 .rk{display:flex;flex-direction:column;gap:3px;flex:1}.rk[hidden]{display:none}
 .rr{display:grid;grid-template-columns:18px minmax(0,1fr) auto;align-items:center;gap:6px;font-size:12.5px;line-height:1;padding:3px 7px;border-radius:7px;background:linear-gradient(90deg,var(--rc,#38d3f226) var(--p),transparent var(--p))}
 .rr .n{color:var(--faint);font-size:11px}.rr .m{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rr .m span{color:var(--faint);font-size:11px}.rr .v{font-weight:700;color:var(--hi);font-variant-numeric:tabular-nums}
@@ -362,7 +362,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
   <div class="todayrow"><p class="today" id="today"></p><div class="asof" id="asof"></div></div>
   <div class="bento" id="bento" aria-label="First look">
     <article class="tile t-trend" aria-labelledby="bt-trend"><div class="th"><h2 id="bt-trend">Trending now</h2><a class="tmore" href="#s-topics">All topics →</a></div><div class="tb" id="b-trend"></div></article>
-    <article class="tile t-rank" id="s-rank" aria-labelledby="bt-rank"><div class="th"><h2 id="bt-rank">Top AI models</h2><div class="rtabs" role="tablist" aria-label="Model ranking"><button type="button" role="tab" id="rt-all" aria-selected="true" aria-controls="rp-all">All</button><button type="button" role="tab" id="rt-open" aria-selected="false" aria-controls="rp-open">Open</button></div></div><div class="tb" id="rank"></div></article>
+    <article class="tile t-rank" id="s-rank" aria-labelledby="bt-rank"><div class="th"><h2 id="bt-rank">Top AI models</h2><div class="rtabs" role="tablist" aria-label="Model ranking"><button type="button" role="tab" id="rt-all" aria-selected="true" aria-controls="rp-all">All</button><button type="button" role="tab" id="rt-open" aria-selected="false" aria-controls="rp-open">Open</button><button type="button" role="tab" id="rt-vote" aria-selected="false" aria-controls="rp-vote">Votes</button></div></div><div class="tb" id="rank"></div></article>
     <button type="button" class="tile t-map" id="mthumb" aria-label="Open the live world map in a larger view"><span class="th"><span class="h2">AI agents worldwide, live</span><span class="tmore">Map ⤢</span></span><span id="mmini" aria-hidden="true"><span class="ph">Loading map…</span></span><span class="mcount small" id="mtc"></span></button>
     <article class="tile t-risk" aria-labelledby="bt-risk"><div class="th"><h2 id="bt-risk">Future risks</h2><a class="tmore" href="#s-long">Details →</a></div><div class="tb" id="b-risk"></div></article>
   </div>
@@ -421,7 +421,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
 
   <div class="grid3">
     <section id="s-changes"><h2><span data-i18n="h-changes">Since yesterday</span> <span class="small">UTC</span></h2><div class="sub">One line per real change, newest first. Corrections are logged here too.</div><div class="body"></div><div class="more"></div></section>
-    <section id="s-models"><h2 data-i18n="h-models">Models: who leads, who retires, agent tools</h2><div class="sub">The full top 10 lists with notes, which models are being switched off, what is trending on Hugging Face, and rough tracking of where AI agents act and where their tools run.</div><div class="body"></div><div class="more"></div></section>
+    <section id="s-models"><h2 data-i18n="h-models">Models: what's new, what it costs, who leads, who retires</h2><div class="sub">New models and their prices, the top 10 lists from an independent test and from public votes, which models are being switched off, what is trending on Hugging Face, and rough tracking of where AI agents act and where their tools run.</div><div class="body"></div><div class="more"></div></section>
     <section id="s-rules"><h2><span data-i18n="h-rules">AI rules worldwide</span></h2><div class="sub">Laws, executive actions, official guidance and bills in the EU, US, China, Korea, Japan, India, the UK, Brazil and the Gulf, each linked to its source. Summary only, not legal advice.</div><div class="body"></div><div class="more"></div></section>
   </div>
 
@@ -468,9 +468,9 @@ const PILL = {up:['p-up','✓ Responding'], degraded:['p-deg','! Under watch'], 
 
 // ---------- data: every file is optional; a missing file leaves its section saying "not yet available"
 const getJSON = async f => { try { const r = await fetch('data/' + f, {cache: 'no-store'}); return r.ok ? await r.json() : null; } catch { return null; } };
-const [LT, HJ, BJ, GY, RG, DCJ, AGJ, ATJ, AHJ, CHJ, TKJ, EDJ, INC, OLJ, TRJ, DLJ, RPJ, TND, AIJ, SOJ, INFJ] = await Promise.all(['latest.json', 'harm.json', 'breakthroughs.json', 'graveyard.json', 'regulation.json',
+const [LT, HJ, BJ, GY, RG, DCJ, AGJ, ATJ, AHJ, CHJ, TKJ, EDJ, INC, OLJ, TRJ, DLJ, RPJ, TND, AIJ, SOJ, INFJ, HHJ, MNJ, ARJ] = await Promise.all(['latest.json', 'harm.json', 'breakthroughs.json', 'graveyard.json', 'regulation.json',
   'datacenters.json', 'agents.json', 'agent_traffic.json', 'agent_hosting.json', 'changes.json', 'ticker.json', 'editorial.json', 'incident.json', 'outlook.json',
-  'trends.json', 'downloads.json', 'reports.json', 'trending.json', 'agent_insights.json', 'social.json', 'infra.json'].map(getJSON));
+  'trends.json', 'downloads.json', 'reports.json', 'trending.json', 'agent_insights.json', 'social.json', 'infra.json', 'harm_history.json', 'models_new.json', 'arena.json'].map(getJSON));
 const ED = EDJ || {countdowns: [], risk: [], long_term: [], harm_advice: {}, helpline: ''};
 const KNOWN = {openai: 'OpenAI (ChatGPT)', anthropic: 'Anthropic (Claude)', google: 'Google Gemini', mistral: 'Mistral AI (Le Chat)', deepseek: 'DeepSeek'};
 const providers = (LT && LT.providers || []).map(p => ({name: KNOWN[p.id] || p.name, city: p.city, ll: [p.lng, p.lat], st: p.status, ms: p.api && p.api.latency_ms,
@@ -574,7 +574,7 @@ if (INC && INC.active && INC.confirmed_by) { const el = document.getElementById(
 document.getElementById('citedate').textContent = todayStr;
 
 // latest strip: always the most important recent news; red = alerts (70+), harm reports and critical news; never suicide-related reports
-const KIND = {incident: 'INCIDENT', health: 'SERVICES', infra: 'CLOUD', security: 'SECURITY', harm: 'HARM REPORTED', breakthrough: 'BREAKTHROUGH', graveyard: 'MODELS', rules: 'AI RULES', countdown: 'COUNTDOWN', models: 'TOP MODEL', topic: 'TRENDING'};
+const KIND = {incident: 'INCIDENT', health: 'SERVICES', infra: 'CLOUD', security: 'SECURITY', harm: 'HARM REPORTED', breakthrough: 'BREAKTHROUGH', graveyard: 'MODELS', rules: 'AI RULES', countdown: 'COUNTDOWN', models: 'TOP MODEL', newmodel: 'NEW MODEL', agents: 'AI AGENTS', topic: 'TRENDING'};
 let tick = (TKJ && TKJ.items || []).map(t => ({hot: t.score >= 70, red: !!t.red || t.score >= 70 || t.kind === 'harm', k: KIND[t.kind] || String(t.kind).toUpperCase(), text: t.text, link: t.link}));
 if (!tick.length) tick = []   // fallback when the strip file is missing: build it from the page's own data
   .concat(harm.filter(h => daysTo(h.d) >= -7).map(h => ({hot: h.death, red: true, k: 'HARM', text: h.t + ' (' + String(h.label || '').replace('Reported - ', '') + ')', link: h.src})))
@@ -649,8 +649,8 @@ const cdHtml = c => {
   return `<div class="cd" id="${c.id}"><div class="k">${esc(c.k)} ${link(c.id)}</div><div class="n">${c.n != null ? esc(c.n) + ' <small>' + esc(c.u) + '</small>' : ''}</div><h3>${esc(c.h)}</h3><div>${mid}</div><div class="f">${c.f}</div></div>`;
 };
 const srcA = (src, label = 'source', about = '') => src ? ` <a href="${esc(safeUrl(src))}"${about ? ` aria-label="${esc(label + ' for ' + about)}"` : ''}>${label}</a>` : '';
-document.getElementById('cds').innerHTML = ED.countdowns.map(c => c.kind === 'ladder'
-  ? {id: c.id, k: '▣ WHERE IT STANDS', h: c.title, lad: c.steps, at: c.at, f: esc(c.foot) + srcA(c.src, 'source', c.title)}
+document.getElementById('cds').innerHTML = ED.countdowns.slice().sort((a, b) => (a.kind === 'ladder') - (b.kind === 'ladder') || (a.date && b.date ? daysTo(a.date) - daysTo(b.date) : 0)).map(c => c.kind === 'ladder'
+  ? {id: c.id, k: '▣ MILESTONE · NO DATE SET YET', h: c.title, n: `${c.at} of ${c.steps.length}`, u: 'steps', lad: c.steps, at: c.at, f: esc(c.foot) + srcA(c.src, 'source', c.title)}
   : {id: c.id, k: c.kind === 'window' ? '⏱ COUNTDOWN · WINDOW' : '⏱ COUNTDOWN', h: c.title, n: (c.kind === 'window' ? '≤ ' : '') + daysTo(c.date), u: 'days', f: esc(c.foot) + ' (' + esc(hd(c.date)) + ')' + srcA(c.src, 'source', c.title) + srcA(c.src2, 'second source', c.title)}).map(cdHtml).join('') || notYet;
 
 // ---------- risk signals
@@ -680,17 +680,34 @@ const trend = (BJ && BJ.open_models || []).slice(0, 5);
 const trendCard = `<div class="card"><div class="small">Trending open models on Hugging Face (filtered: no uncensored models, no duplicate re-uploads)</div>${trend.length ? trend.map(m => `<div class="ev" style="padding:6px 0"><a href="${esc(safeUrl(m.url))}">${esc(m.id)}</a><div class="t">${esc(m.task || 'model')}${m.likes != null ? ' · ' + fmt(m.likes) + ' likes' : ''}${m.created ? ' · created ' + esc(hd(m.created)) : ''}</div></div>`).join('') : '<p class="small">Appears after the first live run.</p>'}<div class="small">Popularity, not quality or safety.</div></div>`;
 const rkList = (L, id, cls, hid) => `<div class="rk ${cls}" role="tabpanel" id="${id}" aria-labelledby="rt-${id.slice(3)}"${hid ? ' hidden' : ''}>${L.top.slice(0, 10).map((t, i) =>
   `<div class="rr" style="--p:${t[2]}%" title="${esc(t[0] + ' · ' + t[1] + (t[3] ? ' · ' + t[3] + ' setting' : '') + ': ' + t[2])}"><span class="n">${i + 1}</span><span class="m">${esc(t[0])} <span>${esc(t[1])}</span></span><span class="v num">${t[2]}</span></div>`).join('')}</div>`;
-document.getElementById('rank').innerHTML = LEAD ? rkList(LEAD, 'rp-all', '', false) + (OPEN ? rkList(OPEN, 'rp-open', 'open', true) : '') +
-  `<div class="rfoot">${esc(LEAD.index)} · checked ${esc(hd(LEAD.checked))} · <a href="#s-models">full lists and notes</a></div>` : '<p class="small">Rankings not yet available.</p>';
+const CHAT = (ARJ && ARJ.boards || []).find(b => b.id === 'text_style_control');
+const VOTE = CHAT && CHAT.rows.length ? {top: CHAT.rows.map(r => [r.model, r.org, r.rating, null])} : null;
+const vmin = VOTE ? Math.min(...VOTE.top.map(t => t[2])) - 20 : 0, vmax = VOTE ? Math.max(...VOTE.top.map(t => t[2])) : 1;
+const rkVote = VOTE ? `<div class="rk vote" role="tabpanel" id="rp-vote" aria-labelledby="rt-vote" hidden>${VOTE.top.slice(0, 10).map((t, i) =>
+  `<div class="rr" style="--p:${((t[2] - vmin) / (vmax - vmin) * 100).toFixed(0)}%" title="${esc(t[0] + ' · ' + t[1] + ': ' + t[2] + ' points from public votes')}"><span class="n">${i + 1}</span><span class="m">${esc(t[0])} <span>${esc(t[1])}</span></span><span class="v num">${t[2]}</span></div>`).join('')}</div>` : '';
+const RFOOT = {all: LEAD ? `${esc(LEAD.index)} · checked ${esc(hd(LEAD.checked))}` : '', open: LEAD ? `${esc(LEAD.index)} · open models only` : '',
+  vote: CHAT ? `LMArena public votes (chat) · ${esc(hd(CHAT.published))}` : ''};
+document.getElementById('rank').innerHTML = LEAD ? rkList(LEAD, 'rp-all', '', false) + (OPEN ? rkList(OPEN, 'rp-open', 'open', true) : '') + rkVote +
+  `<div class="rfoot"><span id="rfoot-t">${RFOOT.all}</span> · <a href="#s-models">full lists and notes</a></div>` : '<p class="small">Rankings not yet available.</p>';
 if (!OPEN) document.getElementById('rt-open').hidden = true;
-const rtab = which => ['all', 'open'].forEach(k => { const t = document.getElementById('rt-' + k), pn = document.getElementById('rp-' + k); t.setAttribute('aria-selected', k === which); if (pn) pn.hidden = k !== which; });
-document.getElementById('rt-all').onclick = () => rtab('all'); document.getElementById('rt-open').onclick = () => rtab('open');
-fill(...sec('s-models'), [leadCard, openCard, trendCard,
+if (!VOTE) document.getElementById('rt-vote').hidden = true;
+const rtab = which => { ['all', 'open', 'vote'].forEach(k => { const t = document.getElementById('rt-' + k), pn = document.getElementById('rp-' + k); t.setAttribute('aria-selected', k === which); if (pn) pn.hidden = k !== which; });
+  const f = document.getElementById('rfoot-t'); if (f) f.innerHTML = RFOOT[which]; };
+['all', 'open', 'vote'].forEach(k => { document.getElementById('rt-' + k).onclick = () => rtab(k); });
+const usd = v => v == null ? '—' : v === 0 ? 'free' : '$' + (v < 0.1 ? v.toFixed(3) : v < 10 ? v.toFixed(2) : Math.round(v));
+const MN = MNJ || null, mnew = MN ? (MN.new || []).filter(m => !m.free).slice(0, 8) : [];
+const newCard = MN ? `<div class="card"><div class="rh"><b>New AI models</b><span class="small">${MN.new_7d} added in 7 days</span></div><div class="small desc">Newest models from all companies, with their list price for a million tokens in (what you send) / out (the answer). A token is about 3/4 of a word.</div>${mnew.map(m => `<div class="ev" style="padding:5px 0"><div class="row"><a href="${esc(safeUrl(m.url))}"><b>${esc(m.name)}</b></a><span class="small num">${usd(m.in)} / ${usd(m.out)}</span></div><div class="t">${esc(m.maker)} · added ${esc(hd(m.added))}${m.context ? ' · reads ' + fmt(Math.round(m.context * 0.75 / 1000)) + 'k words at once' : ''}${m.open ? ' · open weights' : ''}${(m.inputs || []).filter(x => x !== 'text').length ? ' · also ' + esc(m.inputs.filter(x => x !== 'text').join(', ')) : ''}</div></div>`).join('') || '<p class="small">No new paid models this week.</p>'}<div class="small foot">${esc(MN.note)} <a href="${esc(safeUrl(MN.source_url))}">source</a></div></div>` : '';
+const priceCard = MN ? `<div class="card"><div class="rh"><b>What AI costs</b><span class="small">US$ per million tokens, in / out</span></div><div class="small desc">Newest model from each big AI company and its list price.</div>${(MN.newest_by_company || []).map(m => `<div class="ev" style="padding:5px 0"><div class="row"><span><b>${esc(m.company)}</b> <span class="small">${esc(m.name)}</span></span><span class="num">${usd(m.in)} / ${usd(m.out)}</span></div></div>`).join('')}<div class="small" style="margin-top:6px">Typical price across ${fmt(MN.models_listed)} listed models: ${usd(MN.median_price_in)} / ${usd(MN.median_price_out)}. ${fmt(MN.free_models)} can be tried free. ${MN.open_weight_share_pct != null ? MN.open_weight_share_pct + '% have open weights (anyone can download them).' : ''}</div><div class="small foot">List prices on OpenRouter; buying direct may differ. <a href="${esc(safeUrl(MN.source_url))}">source</a></div></div>` : '';
+const AB = ARJ && ARJ.boards || [];
+const arenaCard = AB.length ? `<div class="card"><div class="rh"><b>Ranked by public votes</b><span class="small">LMArena</span></div><div class="small desc">People compare two anonymous answers and vote for the better one. What people prefer, not a test of accuracy or safety.</div><div class="rtabs ab" role="tablist" aria-label="Vote boards">${AB.map((b, i) => `<button type="button" role="tab" data-ab="${esc(b.id)}" aria-selected="${i === 0}">${esc(b.title)}</button>`).join('')}</div>${AB.map((b, i) => `<div class="abp" data-abp="${esc(b.id)}"${i ? ' hidden' : ''}><div class="small" style="margin:6px 0 2px">${esc(b.what)}</div>${b.rows.map(r => `<div class="ev" style="padding:3px 0"><div class="row"><span>${r.rank}. <b>${esc(r.model)}</b> <span class="small">${esc(r.org)}${r.open ? ' · open' : ''}</span></span><span class="num" title="${r.low != null ? esc('range ' + r.low + ' to ' + r.high) : ''}">${r.rating}</span></div></div>`).join('')}<div class="small">Published ${esc(hd(b.published))}${b.rows[0] && b.rows[0].votes ? ' · leader rated from ' + fmt(b.rows[0].votes) + ' votes' : ''}.</div></div>`).join('')}<div class="small foot">${esc(ARJ.note)} <a href="${esc(safeUrl(ARJ.source_url))}">source</a></div></div>` : '';
+fill(...sec('s-models'), [newCard, priceCard, leadCard, arenaCard, openCard, trendCard,
   `<div class="card"><div class="small">Automated web traffic by country (all bots, AI included)</div><div class="small">${AG.hot.length ? AG.hot.slice(0, 5).map(h => esc(h[0]) + ' ' + h[2] + '%').join(' · ') : 'Not yet available (needs the Cloudflare Radar feed).'}</div><div class="small">Cloudflare Radar, third-party data. Shares of traffic, not counts of agents.</div></div>`,
   `<div class="card"><div class="small">Where agent tools are hosted</div><div class="small">${AG.host.length ? AG.host.slice(0, 5).map(h => esc(h[0]) + ' ' + h[2] + '%').join(' · ') + ` · ${AG.edge}% on worldwide cloud networks that cannot be pinned to one country` : 'Not yet available: the first daily run fills this in.'}</div><div class="small">Servers placed by their internet address (IP geolocation by DB-IP). Where agent tools run, not where agents or users are.</div></div>`,
   `<div class="card"><div class="small">Tool servers listed for AI agents (official MCP registry)</div><div class="big">${mcpCount != null ? fmt(mcpCount) : '—'}</div><div class="small">Each server can offer many tools; not a count of running agents.</div></div>`]
   .concat(soon.map(r => `<div class="ev"><b class="num">${daysTo(r[2])} days</b> · ${esc(r[0])} <b>${esc(r[1])}</b> retires<div class="t">${esc(hd(r[2]))} → replaced by ${esc(r[3])} · <a href="${esc(safeUrl(SRC[r[0]] || ''))}">source</a></div></div>`))
-  .concat(gone.map(r => `<div class="ev"><span class="small">Retired ${esc(hd(r[2]))}:</span> ${esc(r[0])} ${esc(r[1])}<div class="t"><a href="${esc(safeUrl(SRC[r[0]] || ''))}">source</a></div></div>`)), 5);
+  .concat(gone.map(r => `<div class="ev"><span class="small">Retired ${esc(hd(r[2]))}:</span> ${esc(r[0])} ${esc(r[1])}<div class="t"><a href="${esc(safeUrl(SRC[r[0]] || ''))}">source</a></div></div>`)).filter(Boolean), 6);
+document.querySelectorAll('.ab button').forEach(b => b.onclick = () => { const id = b.dataset.ab, c = b.closest('.card');
+  c.querySelectorAll('.ab button').forEach(x => x.setAttribute('aria-selected', x === b)); c.querySelectorAll('.abp').forEach(p => { p.hidden = p.dataset.abp !== id; }); });
 fill(...sec('s-rules'), rules.map(r => `<div class="ev"><div class="row"><b>${esc(r[0])}</b><span class="small num">${r[2] ? (daysTo(r[2]) > 0 ? 'starts in ' + daysTo(r[2]) + ' days' : (r[3] === 'law' ? 'in force since ' + esc(hd(r[2])) : esc(hd(r[2])))) : ''}</span></div>${esc(r[1])}<br>
   <span class="lbl" style="color:${RL[r[3]][1]}">${RL[r[3]][0]}</span> <a class="small" href="${esc(safeUrl(r[4]))}" aria-label="Source for ${esc(r[0])}: ${esc(r[1])}">source</a></div>`), jur.length, '', '<p class="small">' + esc(RG && RG.not_reviewed || 'Other countries: not yet reviewed.') + ' Summary only, not legal advice.</p>');
 fill(...sec('s-method'), [
@@ -957,7 +974,12 @@ document.body.addEventListener('click', async e => {
     return `<div class="trc"><div class="small">${esc(title)}</div><div class="v">${last == null ? '—' : fmt(last)}<small>${unit}</small></div>${spark(vals) || `<div class="small trw">Trend starts building${TRJ && TRJ.started ? ' from ' + esc(hd(TRJ.started)) : ' at launch'}; one point a day.</div>`}<div class="small">${ch == null ? esc(note) : (ch >= 0 ? '+' : '') + fmt(ch) + ' since ' + esc(hd(rows[0].d)) + ' · ' + esc(note)}</div></div>`; };
   const names = {}; (LT && LT.providers || []).forEach(p => { names[p.id] = p.name; });
   const av = Object.entries(TRJ && TRJ.availability_30d || {});
-  box.innerHTML = card('AI harm incidents reported, 30-day count', 'harm_30d', '', 'AI Incident Database')
+  const hm = HHJ && HHJ.months || [], hmax = Math.max(1, ...hm.map(m => m.n)), MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const hist = hm.length ? `<div class="trc trwide"><div class="small">AI harm incidents per month, last 2 years (by the month they happened)</div>
+    <div class="hbars" role="img" aria-label="${esc(hm.map(m => m.m + ': ' + m.n).join(', '))}">${hm.map((m, i) => `<i class="${i >= hm.length - 3 ? 'inc' : ''}" style="height:${Math.max(2, m.n / hmax * 100).toFixed(1)}%" title="${esc(MON[+m.m.slice(5) - 1] + ' ' + m.m.slice(0, 4) + ': ' + m.n + ' incidents' + (i >= hm.length - 3 ? ' (still being added)' : ''))}"></i>`).join('')}</div>
+    <div class="hbl small"><span>${esc(MON[+hm[0].m.slice(5) - 1] + ' ' + hm[0].m.slice(0, 4))}</span><span>${esc(MON[+hm[hm.length - 1].m.slice(5) - 1] + ' ' + hm[hm.length - 1].m.slice(0, 4))}</span></div>
+    <div class="small">Reported incidents, AI's role not established. The last three months (paler) are incomplete: the database adds incidents weeks later. Source: <a href="${esc(safeUrl(HHJ.source_url))}">AI Incident Database</a>, full export of ${esc(String(HHJ.export).replace(/(\d{4})(\d{2})(\d{2})/, '$3/$2/$1'))}.</div></div>` : '';
+  box.innerHTML = hist + card('AI harm incidents reported, 30-day count', 'harm_30d', '', 'AI Incident Database')
     + card('AI breakthroughs, 30-day count', 'breakthroughs_30d', '', 'chosen by our editors')
     + card('Tool servers listed for AI agents', 'agent_tool_servers', '', 'official MCP registry')
     + card('AI data centres being built or announced', 'dc_projects_mw', ' MW', 'tracked projects')
