@@ -9,6 +9,10 @@ class AgentInsights(unittest.TestCase):
         rows = ai.parse_summary({"summary_0": {"Other": "3.1", "OpenAI": "40.5", "Meta": "22", "bad": "x"}})
         self.assertEqual(rows, [["OpenAI", 40.5], ["Meta", 22.0], ["Other", 3.1]])
 
+    def test_infinite_ratio_becomes_none_and_sorts_first(self):
+        rows = ai.parse_summary({"summary_0": {"OpenAI": "1374.2", "Mistral": "Infinity", "Odd": "NaN"}})
+        self.assertEqual(rows, [["Mistral", None], ["OpenAI", 1374.2]])
+
     def test_compare_and_flags(self):
         rows = ai.compare([["Meta", 30.0], ["OpenAI", 25.0], ["NewCo", 6.0], ["Tiny", 1.0]], [["Meta", 12.0], ["OpenAI", 24.0], ["Tiny", 0.2]])
         self.assertEqual(rows[0], ["Meta", 30.0, 12.0, 18.0])

@@ -758,8 +758,9 @@ document.body.addEventListener('click', async e => {
   if (B.purpose) liveCards += card('Why they crawl', 'Training, search, or acting for a person now', shareList(B.purpose.map(r => [nice(r[0]), r[1], r[2], r[3]]), true, 6));
   if (B.agents) liveCards += card('Which bots', 'Busiest AI bots by name', shareList(B.agents, true));
   if (B.industry) liveCards += card('Where they go', 'Industries of the sites visited', shareList(B.industry.map(r => [nice(r[0]), r[1]]), false, 6));
-  if (B.crawl_refer) liveCards += card('Take vs give back', 'Pages read for each visitor sent back (higher = takes more)', `<div class="rk">${B.crawl_refer.filter(r => r[0] !== 'Other').slice(0, 6).map(r => `<div class="kv"><span>${esc(r[0])}</span><b class="num">${r[1]} : 1</b></div>`).join('')}</div>`);
-  if (B.response) liveCards += card('How sites respond', 'Share of AI bot requests by answer type', shareList(B.response.map(r => [nice(r[0]), r[1]]), false, 5));
+  if (B.crawl_refer) liveCards += card('Take vs give back', 'Pages read for each visitor sent back (higher = takes more)', `<div class="rk">${B.crawl_refer.filter(r => r[0] !== 'Other').slice(0, 6).map(r => `<div class="kv"><span>${esc(r[0])}</span><b class="num">${r[1] == null ? 'sends none back' : Math.round(r[1]).toLocaleString('en') + ' : 1'}</b></div>`).join('')}</div>`);
+  const RESP = {'2xx': 'Page served', '3xx': 'Sent elsewhere (redirect)', '4xx': 'Refused or blocked', '5xx': 'Site error', '1xx': 'Other'};
+  if (B.response) liveCards += card('How sites respond', 'Share of AI bot requests by answer type', shareList(B.response.map(r => [RESP[r[0]] || r[0], r[1]]), false, 5));
   const notes = (ED.agent_notes || []).filter(n => n.text);
   const F = AIJ && AIJ.flags || [];
   const flagCard = (F.length || notes.length) ? `<div class="card" style="grid-column:1/-1"><h3>Unusual this week</h3>${F.map(f => `<div class="kv"><span>${esc(f.text)}</span></div>`).join('') || '<div class="small">No unusual week-on-week moves.</div>'}${notes.length ? '<div class="small" style="margin-top:8px"><b>What this may mean</b> (editor, approved)</div>' + notes.map(n => `<p style="margin:4px 0">${esc(n.text)} ${n.src ? `<a href="${esc(n.src)}">source</a>` : ''}</p>`).join('') : ''}</div>` : '';

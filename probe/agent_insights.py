@@ -42,15 +42,20 @@ def parse_summary(result, top=12):
             f = float(v)
         except (TypeError, ValueError):
             continue
+        if f != f:  # NaN
+            continue
+        if f in (float("inf"), float("-inf")):  # e.g. crawl-to-refer with no referrals at all
+            rows.append((str(k), None))
+            continue
         if str(k).lower() == "other":
             other = f
         else:
             rows.append((str(k), f))
-    rows.sort(key=lambda x: -x[1])
+    rows.sort(key=lambda x: -(x[1] if x[1] is not None else float('inf')))
     rows = rows[:top]
     if other is not None:
         rows.append(("Other", other))
-    return [[k, round(v, 2)] for k, v in rows]
+    return [[k, round(v, 2) if v is not None else None] for k, v in rows]
 
 
 def windows(now):
@@ -68,7 +73,7 @@ def compare(cur, prev):
     out = []
     for k, v in cur:
         b = p.get(k)
-        out.append([k, v, b, round(v - b, 2) if b is not None else None])
+        out.append([k, v, b, round(v - b, 2) if (b is not None and v is not None) else None])
     return out
 
 
@@ -76,7 +81,7 @@ def flags(block_name, rows, label):
     """Factual week-on-week moves: at least 5 points AND 1.5x (or new and at least 5%)."""
     out = []
     for name, now, before, ch in rows:
-        if name == "Other" or now < FLAG_MIN_SHARE and (before or 0) < FLAG_MIN_SHARE:
+        if now is None or name == "Other" or now < FLAG_MIN_SHARE and (before or 0) < FLAG_MIN_SHARE:
             continue
         if before is None:
             if now >= FLAG_MIN_POINTS:
@@ -101,7 +106,7 @@ def collect(token, now):
             missing.append(f"{key}: {type(e).__name__}")
 
     for when in ("cur", "prev"):
-        get(f"operators_{when}", "/bots/summary/BOT_OPERATOR", dict(w[when], botCategory=AI_CATS))
+        get(f"operators_{when}", "/bots/summary/BOT_OPERATOR", dict(w[when], botCategory=AI_CATS.split(",")))
         get(f"agents_{when}", "/ai/bots/summary/USER_AGENT", w[when])
         get(f"purpose_{when}", "/ai/bots/summary/CRAWL_PURPOSE", w[when])
     get("industry", "/ai/bots/summary/INDUSTRY", w["cur"])
@@ -151,7 +156,7 @@ def main():
         print("agent insights: no block returned, previous file kept;", "; ".join(missing))
         return
     out = build(res, missing, w, now)
-    (DATA / "agent_insights.json").write_text(json.dumps(out, indent=1))
+    (DATA / "agent_insights.json").write_text(json.dumps(out, indent=1, allow_nan=False))
     hp = DATA / "agent_insights_history.json"
     hp.write_text(json.dumps(update_history(out, hp, now), indent=1))
     print(f"agent insights: {len(out['blocks'])} blocks, {len(out['flags'])} flags; missing: {', '.join(missing) or 'none'}")
