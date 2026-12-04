@@ -261,7 +261,9 @@ PAPER_STOP = set("""a an the and or of to in on for with by from at as is are vi
 through without within between across large language languages model models learning deep neural network networks data dataset datasets
 approach approaches method methods framework frameworks analysis study task tasks efficient effective improving improved improve new
 towards benchmark benchmarks evaluation evaluating evaluate generation generative agents agent llm llms multi multimodal reasoning
-performance training fine tuning tuned robust scalable adaptive can how what when do does we our their its your via vs ai paper""".split())
+performance training fine tuning tuned robust scalable adaptive can how what when do does we our their its your via vs ai paper
+much more less many most era observations observation beyond toward rethinking revisiting understanding case cases role study
+system systems problem problems results simple novel general free better best one two three all not without only less matters""".split())
 ARXIV = "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=1500"
 
 
