@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-04T22:36:18+00:00",
+ "generated_at": "2026-12-04T22:47:11+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1190,
-   "stories_7d": 7394,
+   "stories_24h": 1193,
+   "stories_7d": 7396,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     21
+     23
     ],
     [
      "Anthropic / Claude",
@@ -17,7 +17,7 @@
     ],
     [
      "Nvidia",
-     15
+     16
     ],
     [
      "DeepSeek",
@@ -32,35 +32,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-04T22:36:18+00:00"
+   "as_of": "2026-12-04T22:47:11+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": false,
-   "samples_in_baseline": 6,
+   "samples_in_baseline": 7,
    "sample_seconds": 120,
-   "posts_sampled": 4261,
-   "ai_posts_per_hour": 960,
+   "posts_sampled": 4035,
+   "ai_posts_per_hour": 660,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     660
-    ],
-    [
-     "Anthropic / Claude",
-     180
+     300
     ],
     [
      "OpenAI / ChatGPT",
-     90
+     180
+    ],
+    [
+     "Anthropic / Claude",
+     120
+    ],
+    [
+     "Google Gemini",
+     30
     ],
     [
      "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-04T22:36:18+00:00"
+   "as_of": "2026-12-04T22:47:11+00:00"
   }
  },
  "rising": [],
@@ -72,7 +76,7 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 7608,
+    "stars": 7628,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },

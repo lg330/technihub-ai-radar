@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:44:19+00:00",
+ "generated_at": "2026-12-04T22:55:11+00:00",
  "source": "LMArena leaderboard dataset (official, on Hugging Face)",
  "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
  "note": "Ranked by blind votes from the public comparing two answers side by side: what people prefer, not a test of accuracy or safety. Scores whose ranges overlap are close to a tie.",
@@ -177,6 +177,95 @@
      "low": 1739,
      "high": 1763,
      "votes": 3162,
+     "open": false
+    }
+   ],
+   "url": "https://lmarena.ai/leaderboard"
+  },
+  {
+   "id": "agent",
+   "title": "AI agents",
+   "what": "carrying out multi-step tasks with tools; a score from 0 to 1, not points",
+   "published": "2026-12-03",
+   "rows": [
+    {
+     "rank": 1,
+     "model": "Claude Fable 5.2 (Max)",
+     "org": "Anthropic",
+     "rating": 0.335,
+     "low": 0.298,
+     "high": 0.372,
+     "votes": 9136,
+     "open": false
+    },
+    {
+     "rank": 2,
+     "model": "Claude Opus 5.5 (Max)",
+     "org": "Anthropic",
+     "rating": 0.25,
+     "low": 0.223,
+     "high": 0.277,
+     "votes": 9993,
+     "open": false
+    },
+    {
+     "rank": 3,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "rating": 0.213,
+     "low": 0.192,
+     "high": 0.233,
+     "votes": 9721,
+     "open": false
+    },
+    {
+     "rank": 4,
+     "model": "Gemini 4 Carbon (High)",
+     "org": "Google",
+     "rating": 0.204,
+     "low": 0.195,
+     "high": 0.214,
+     "votes": 50204,
+     "open": false
+    },
+    {
+     "rank": 5,
+     "model": "GPT-6 Astra (Max)",
+     "org": "OpenAI",
+     "rating": 0.183,
+     "low": 0.156,
+     "high": 0.21,
+     "votes": 11824,
+     "open": false
+    },
+    {
+     "rank": 6,
+     "model": "Claude Sonnet 5.5 (Max)",
+     "org": "Anthropic",
+     "rating": 0.18,
+     "low": 0.142,
+     "high": 0.218,
+     "votes": 6231,
+     "open": false
+    },
+    {
+     "rank": 7,
+     "model": "Claude Opus 5.5 (High)",
+     "org": "Anthropic",
+     "rating": 0.177,
+     "low": 0.162,
+     "high": 0.192,
+     "votes": 18741,
+     "open": false
+    },
+    {
+     "rank": 8,
+     "model": "Claude Fable 5.1 (Max)",
+     "org": "Anthropic",
+     "rating": 0.171,
+     "low": 0.143,
+     "high": 0.2,
+     "votes": 11686,
      "open": false
     }
    ],

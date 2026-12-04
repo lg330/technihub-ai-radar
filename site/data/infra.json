@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-04T22:34:16+00:00",
+ "generated_at": "2026-12-04T22:45:07+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Workers for Platforms deploy errors in Wrangler",
+     "impact": "minor",
+     "status": "identified",
+     "updated": "2026-12-04T22:40:03.907Z"
+    },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
