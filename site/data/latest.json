@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:15:55+00:00",
+ "generated_at": "2026-12-04T22:33:38+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -11,7 +11,7 @@
    "lat": 37.77,
    "lng": -122.42,
    "status": "up",
-   "basis": "provider statement",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": {
     "indicator": "none",
     "description": "All Systems Operational",
@@ -24,7 +24,13 @@
      }
     ]
    },
-   "api": null
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 124,
+    "error": null,
+    "keyless": true
+   }
   },
   {
    "id": "anthropic",
@@ -34,13 +40,19 @@
    "lat": 37.79,
    "lng": -122.4,
    "status": "up",
-   "basis": "provider statement",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": {
     "indicator": "none",
     "description": "All Systems Operational",
     "incidents": []
    },
-   "api": null
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 109,
+    "error": null,
+    "keyless": true
+   }
   },
   {
    "id": "google",
@@ -50,13 +62,19 @@
    "lat": 37.42,
    "lng": -122.08,
    "status": "up",
-   "basis": "provider statement",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": {
     "indicator": "none",
     "description": "0 ongoing Google Cloud incident(s) mentioning Gemini, Vertex AI",
     "incidents": []
    },
-   "api": null
+   "api": {
+    "state": "ok",
+    "http": 403,
+    "latency_ms": 73,
+    "error": null,
+    "keyless": true
+   }
   },
   {
    "id": "mistral",
@@ -65,10 +83,16 @@
    "country": "FR",
    "lat": 48.86,
    "lng": 2.35,
-   "status": "unknown",
-   "basis": "no data",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": null,
-   "api": null
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 199,
+    "error": null,
+    "keyless": true
+   }
   },
   {
    "id": "deepseek",
@@ -77,10 +101,16 @@
    "country": "CN",
    "lat": 30.27,
    "lng": 120.15,
-   "status": "unknown",
-   "basis": "no data",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": null,
-   "api": null
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 444,
+    "error": null,
+    "keyless": true
+   }
   }
  ]
 }
