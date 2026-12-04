@@ -240,7 +240,7 @@ h2.eyebrow{margin:0 0 10px}
 #s-agents{border-top:3px solid var(--ag)}
 @media(max-width:1180px){.agw{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.agw{grid-template-columns:1fr}}
 .mdlg{width:min(1240px,96vw);max-height:94vh;overflow:auto}.mdlg #map{height:min(70vh,720px)}.mdlg .chips{margin-top:10px}
-.mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .glance{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;justify-content:center;gap:8px}
 .glance #scope{max-width:268px;margin:0 auto}
 .dlg{background:#1c1c1c;color:var(--txt);border:1px solid var(--line2);border-radius:16px;padding:18px;width:min(760px,94vw);box-shadow:0 30px 80px #000c}
@@ -307,6 +307,8 @@ html.big .hero,html.big main>section,html.big main>.grid2,html.big main>.grid3,h
 .t-new b.nt{display:block;color:var(--hi);font-size:16px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}.t-new .lbl{margin-top:8px}.t-new p{margin:8px 0 0;font-size:13px;color:var(--mute);line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .cdn{display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}.cdn:first-child{border-top:0}.cdn b{font:800 26px/1 Inter,sans-serif;color:var(--hi);letter-spacing:-.5px}.cdn b small{display:block;font-size:10.5px;font-weight:600;color:#fbbf24;letter-spacing:.8px;text-transform:uppercase;margin-top:3px}.cdn span{font-size:13px;color:var(--txt);line-height:1.35}
 .bento.b2{margin-top:-8px}
+.t-scope{--tc:#2fd0f0;margin:0;align-items:center;justify-content:flex-start;gap:4px}.t-scope .th{width:100%}.t-scope #scope{max-width:200px;width:100%;margin:0 auto}.t-scope figcaption{text-align:center;font-size:11px;line-height:1.35}
+@media(max-width:640px){.t-scope #scope{max-width:230px}}
 /* language menu */
 .langsel{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);border-radius:10px;padding:0 4px 0 12px;min-height:40px;color:var(--mute);transition:border-color .15s}.langsel:hover,.langsel:focus-within{border-color:var(--acc);color:var(--acc)}.langsel select{background:transparent;color:var(--txt);border:0;font:500 13.5px Inter,sans-serif;cursor:pointer;padding:8px 6px;width:100px;outline:none;text-overflow:ellipsis}.langsel select option,.langsel select optgroup{background:#1c1c1c;color:#dddcd7}
 /* ---------- compact top: brand, actions, section links and today's line in three slim rows ---------- */
@@ -367,7 +369,8 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
   <div class="bento b2" id="bento2" aria-label="More at a glance">
     <a class="tile t-bots" href="#s-agents" aria-labelledby="bt-bots"><span class="th"><span class="h2" id="bt-bots">AI bots on the web</span><span class="tmore">This week →</span></span><span class="tb" id="b-bots"></span></a>
     <a class="tile t-why" href="#s-agents" aria-labelledby="bt-why"><span class="th"><span class="h2" id="bt-why">What AI bots want</span><span class="tmore">Details →</span></span><span class="tb" id="b-why"></span></a>
-    <a class="tile t-new" href="#s-good" aria-labelledby="bt-new"><span class="th"><span class="h2" id="bt-new">Latest breakthrough</span><span class="tmore">All →</span></span><span class="tb" id="b-new"></span></a>
+    <figure class="tile t-scope glance" aria-labelledby="bt-scope"><span class="th"><span class="h2" id="bt-scope">This month on the radar</span><a class="tmore" href="#s-map">Map →</a></span><svg id="scope" viewBox="0 0 320 320" role="img" aria-label="Radar scope: this month's sourced items by topic and age"></svg>
+      <figcaption class="small" data-i18n="scopecap">Each dot is one sourced item · centre = today, edge = 30 days ago · tap a dot</figcaption></figure>
     <a class="tile t-next" href="#s-cd" aria-labelledby="bt-next"><span class="th"><span class="h2" id="bt-next">Coming up</span><span class="tmore">All dates →</span></span><span class="tb" id="b-next"></span></a>
   </div>
   <div class="hero-grid">
@@ -398,8 +401,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
       <div id="map"><div class="zm"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zreset" aria-label="Reset view" style="font-size:12px">↺</button></div>
         <div class="nb" id="nb" role="dialog" aria-label="Items near this spot"></div>
         <div class="mnote" data-i18n="mapnote">Tap or click anywhere to list what is near; use + and − to zoom. Positions approximate; boundaries not authoritative.</div></div>
-      <figure class="glance"><div class="eyebrow"><span>This month at a glance</span></div><svg id="scope" viewBox="0 0 320 320" role="img" aria-label="Radar scope: this month's sourced items by topic and age"></svg>
-    <figcaption class="small" style="text-align:center" data-i18n="scopecap">Each dot is one sourced item · centre = today, edge = 30 days ago · tap a dot</figcaption></figure></div>
+</div>
       <div class="chips" id="chips" role="group" aria-label="Map layers"></div>
     </div>
 
@@ -585,7 +587,7 @@ if (tick.length) {
   const one = t => `<span class="${t.hot ? 'hot' : ''}"><i>${t.hot ? '⚠ ' : ''}${esc(t.k)}</i>${t.link ? `<a href="${esc(safeUrl(t.link))}" tabindex="-1">${esc(t.text)}</a>` : esc(t.text)}</span>`;
   const run = tick.map(one).join('');
   document.getElementById('tkt').innerHTML = run + run.replace(/<span class="/g, '<span aria-hidden="true" class="');
-  const tkt = document.getElementById('tkt'), setSpeed = () => { tkt.style.animationDuration = Math.max(15, (tkt.scrollWidth / 2) / (innerWidth < 640 ? 50 : 75)) + 's'; };
+  const tkt = document.getElementById('tkt'), setSpeed = () => { tkt.style.animationDuration = Math.max(15, (tkt.scrollWidth / 2) / (innerWidth < 640 ? 40 : 60)) + 's'; };
   setSpeed(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(setSpeed);
 } else document.getElementById('tkt').textContent = 'Latest news appears here once the first data run is complete.';
 
@@ -714,7 +716,7 @@ const STORIES = (() => {
   const h = harm.slice().sort((a, b) => String(b.d).localeCompare(String(a.d)))[0];
   if (h) out.push({kind: 'harm', tag: /confirmed/i.test(h.label || '') ? 'AI LINK CONFIRMED BY OFFICIAL FINDING' : (h.death ? 'DEATH REPORTED' : 'HARM REPORTED') + ' · AI\'S ROLE NOT ESTABLISHED', title: h.t, link: h.src, why: h.why, meta: `AI Incident Database · ${fmtD(h.d)} · ${String(h.label || '').replace(' - ', ' · ')}`, anchor: h.id, lead: h.death ? 'AI-linked death reported (AI\'s role not established):' : 'AI harm reported:', src: 'AI Incident Database', d: h.d});
   const g = good.slice().sort((a, b) => String(b.d).localeCompare(String(a.d)))[0];
-  if (g && !document.getElementById('bento2')) out.push({kind: 'good', tag: 'BREAKTHROUGH', title: g.t, link: g.src, why: g.why, also: g.also, meta: `${g.basis}${CONFT(g.conf)} · ${g.area} · ${fmtD(g.d)}`, anchor: g.id, lead: 'AI breakthrough:', src: host(g.src), d: g.d});
+  if (g) out.push({kind: 'good', tag: 'BREAKTHROUGH', title: g.t, link: g.src, why: g.why, also: g.also, meta: `${g.basis}${CONFT(g.conf)} · ${g.area} · ${fmtD(g.d)}`, anchor: g.id, lead: 'AI breakthrough:', src: host(g.src), d: g.d});
   { const iH = out.findIndex(o => o.kind === 'harm'), iG = out.findIndex(o => o.kind === 'good');   // newest of the two first
     if (iH >= 0 && iG > iH && String(out[iG].d) > String(out[iH].d)) out.splice(iH, 0, out.splice(iG, 1)[0]); }
   if (sec[0]) out.push({kind: 'security', tag: 'SECURITY · FOR DEVELOPERS', title: sec[0].text, link: sec[0].link,
@@ -856,7 +858,7 @@ document.body.addEventListener('click', async e => {
   const notes = (ED.agent_notes || []).filter(n => n.text);
   const F = AIJ && AIJ.flags || [];
   const flagCard = (F.length || notes.length) ? `<div class="card" style="grid-column:1/-1"><h3>Unusual this week</h3>${F.map(f => `<div class="kv"><span>${esc(f.text)}</span></div>`).join('') || '<div class="small">No unusual week-on-week moves.</div>'}${notes.length ? '<div class="small" style="margin-top:8px"><b>What this may mean</b> (editor, approved)</div>' + notes.map(n => `<p style="margin:4px 0">${esc(n.text)} ${n.src ? `<a href="${esc(n.src)}">source</a>` : ''}</p>`).join('') : ''}</div>` : '';
-  const liveBlock = liveCards ? `<h3 style="grid-column:1/-1;margin:8px 0 0">Live analysis · ${esc(AIJ.window)}</h3>${liveCards}${flagCard}<p class="small" style="grid-column:1/-1;margin:0">${esc(AIJ.caveat)}${JSON.stringify(B).includes('Anthropic') ? ' Disclosure: AI Radar uses Claude, made by Anthropic, for research; these figures are Cloudflare\'s, shown unedited.' : ''} Source: ${esc(AIJ.credit)}. Updated ${esc(hd(AIJ.generated_at.slice(0, 10)))}.</p>` : '';
+  const liveBlock = liveCards ? `<h3 style="grid-column:1/-1;margin:8px 0 0">Live analysis · ${esc(AIJ.window)}</h3>${liveCards}${flagCard}<p class="small" style="grid-column:1/-1;margin:0">${esc(AIJ.caveat)}${JSON.stringify(B).includes('Anthropic') ? ' Disclosure: our research tools include an AI model made by Anthropic; these figures are Cloudflare\'s, shown unedited.' : ''} Source: ${esc(AIJ.credit)}. Updated ${esc(hd(AIJ.generated_at.slice(0, 10)))}.</p>` : '';
   box.innerHTML = liveBlock + who + where + ev + `<p class="small" style="grid-column:1/-1;margin:0">${live} Research figures above checked ${esc(hd(A.checked))}.</p>`;
 })();
 
@@ -875,7 +877,7 @@ document.body.addEventListener('click', async e => {
   document.getElementById('b-risk').innerHTML = rows.map(r => `<a class="rv" href="#${esc(r[2])}"><b class="num">${esc(r[0])}</b><span>${esc(r[1])}</span></a>`).join('') + '<div class="rnote">Forecasts and expert opinion, not measurements.</div>';
   { // second row of tiles: AI bots, what they want, latest breakthrough, coming up
     const B = (AIJ && AIJ.blocks) || {}, ops = (B.operators || []).filter(r => r[0] !== 'Other' && r[1] != null).slice(0, 5), mx = Math.max(1, ...ops.map(r => r[1]));
-    const anth = JSON.stringify([B.operators, B.crawl_refer]).includes('Anthropic') ? ' · we use Claude (Anthropic) for research' : '';
+    const anth = JSON.stringify([B.operators, B.crawl_refer]).includes('Anthropic') ? ' · our research tools include an Anthropic model' : '';
     const dlt = d => d == null ? '<span class="bd">new</span>' : `<span class="bd ${d > 0.05 ? 'up' : d < -0.05 ? 'dn' : ''}">${d > 0.05 ? '▲' : d < -0.05 ? '▼' : '='} ${Math.abs(d).toFixed(1)}</span>`;
     const el = id => document.getElementById(id);
     el('b-bots').innerHTML = ops.length ? ops.map(r => `<span class="bbar"><span class="bn">${esc(r[0])}</span><span class="bt"><i style="width:${(r[1] / mx * 100).toFixed(0)}%"></i></span><span class="bv">${Math.round(r[1])}%</span>${dlt(r[3])}</span>`).join('')
@@ -887,7 +889,7 @@ document.body.addEventListener('click', async e => {
       + (cr ? `<span class="ban"><span class="num">${Math.round(cr[1]).toLocaleString('en')}<small> : 1</small></span><p>${esc(cr[0])}'s bots fetch about ${Math.round(cr[1]).toLocaleString('en')} pages for every visitor they send back to websites (highest this week).</p></span>` : '')
       + `<span class="tfoot">Cloudflare Radar, unedited${anth}.</span>` : '<span class="tfoot">Appears after the first live run.</span>';
     const g = good.slice().sort((a, b) => String(b.d).localeCompare(String(a.d)))[0];
-    el('b-new').innerHTML = g ? `<b class="nt">${esc(g.t)}</b><span><span class="lbl">${esc(g.basis)}</span>${CONF(g.conf)}</span><p>${esc(g.why || '')}</p><span class="tfoot">${esc(g.area)} · ${esc(hd(g.d))}</span>` : '<span class="tfoot">No breakthrough in the last 30 days.</span>';
+    if (el('b-new')) el('b-new').innerHTML = g ? `<b class="nt">${esc(g.t)}</b><span><span class="lbl">${esc(g.basis)}</span>${CONF(g.conf)}</span><p>${esc(g.why || '')}</p><span class="tfoot">${esc(g.area)} · ${esc(hd(g.d))}</span>` : '<span class="tfoot">No breakthrough in the last 30 days.</span>';
     const nx = (ED.countdowns || []).filter(c => c.date && daysTo(c.date) > 0).sort((a, b) => daysTo(a.date) - daysTo(b.date)).slice(0, 3);
     el('b-next').innerHTML = nx.length ? nx.map(c => `<span class="cdn"><b>${daysTo(c.date)}<small>days</small></b><span>${esc(c.title)}</span></span>`).join('') + '<span class="tfoot">Dates set by companies, regulators or in law; they can move.</span>' : '<span class="tfoot">No dated milestones right now.</span>';
   }
