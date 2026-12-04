@@ -2,8 +2,8 @@
  "providers": {
   "openai": [
    "OpenAI",
-   "up",
-   "our measurement (API answered; no key used)"
+   "degraded",
+   "provider statement"
   ],
   "anthropic": [
    "Anthropic",
@@ -27,6 +27,7 @@
   ]
  },
  "p_incidents": [
+  "OpenAI: Elevated error rates in the Agents API",
   "OpenAI: Intermittent errors starting and resuming Codex Cloud tasks"
  ],
  "cloud": {
