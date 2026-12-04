@@ -17,7 +17,7 @@ they them we you he she i not no yes up out off amid vs via ai artificial intell
 company companies firm firms report reports news week year years day days first just now also could amid use uses using used make makes made
 get gets got set sets launch launches launched plan plans warns warn us u.s uk one two three top big latest""".split())
 
-def get(params, tries=3):
+def get(params, tries=2):
     """GDELT allows about one request every 5 seconds per address: wait before each call and back off on 429."""
     url = API + "?" + urllib.parse.urlencode(params)
     for n in range(tries):
