@@ -131,6 +131,7 @@ section h2 .small{font:500 12.5px Inter,sans-serif;color:var(--faint);letter-spa
 .why{font-size:14.5px;color:#d6d5cf;margin-top:6px}.why::before{content:"→ ";color:var(--acc)}
 .also{font-size:13.5px;color:#fda4af;margin-top:4px}.also::before{content:"Also raises: ";color:var(--mute)}
 .act{font-size:13.5px;color:#bae6fd;margin-top:4px}.act::before{content:"What you can do: ";color:var(--mute)}
+.unc{display:inline-block;font:700 10.5px Inter,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#fbbf24;border:1px solid #fbbf2466;border-radius:6px;padding:1px 6px;margin:0 4px;white-space:nowrap;vertical-align:middle}
 .lbl{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);margin:6px 4px 0 0;background:var(--panel2)}
 .lbl.death{border-color:#7f1d1d;color:#fca5a5;background:#1e0a0d}
 .lnk{background:none;border:0;color:var(--mute);font-size:13px;cursor:pointer;padding:0 6px;min-width:24px;min-height:24px;opacity:.3}
@@ -441,7 +442,11 @@ const allHarm = (HJ && HJ.items || []).map(h => { const adv = ED.harm_advice[h.c
   return {id: 'h' + h.id, d: h.date, t: h.headline, cat: h.category, death: h.death_reported, sensitive: !!h.sensitive, label: h.label,
     place: h.where ? [h.where.name, h.where.ll] : null, src: h.url || AIID(h.id), why: adv[0], act: adv[1]}; });
 const harm = allHarm.filter(h => !h.sensitive), sensitiveHarm = allHarm.filter(h => h.sensitive);
-const good = (BJ && BJ.curated || []).map((g, i) => ({id: 'b' + (i + 1), d: g.date, area: g.area, t: g.title, basis: g.basis, via: g.via || '', src: g.src,
+// items published before full confirmation (standing editorial rule, 5 Dec 2026): visible label everywhere they appear
+const CONFTXT = {unconfirmed: 'Unconfirmed: single source so far', disputed: 'Disputed: sources disagree'};
+const CONF = c => CONFTXT[c] ? ` <span class="unc" title="Published while still being checked. The label goes when a second independent source confirms it; the item is removed if it proves wrong.">${CONFTXT[c]}</span>` : '';
+const CONFT = c => CONFTXT[c] ? ' · ' + CONFTXT[c] : '';
+const good = (BJ && BJ.curated || []).map((g, i) => ({id: 'b' + (i + 1), d: g.date, area: g.area, t: g.title, basis: g.basis, conf: g.confidence, via: g.via || '', src: g.src,
   place: g.ll ? [g.place, g.ll] : null, why: g.why || '', also: g.also || '', src2: g.src2 || '', editor: g.editor || ''}));
 const changes = (CHJ && CHJ.events || []).slice(-15).reverse().map(e => [String(e.t).slice(11, 16), e.level, e.text, false, e.link]);
 const SRC = (GY && GY.sources) || {};
@@ -515,7 +520,7 @@ const KIND = {incident: 'INCIDENT', health: 'SERVICES', infra: 'CLOUD', security
 let tick = (TKJ && TKJ.items || []).map(t => ({hot: t.score >= 70, k: KIND[t.kind] || String(t.kind).toUpperCase(), text: t.text, link: t.link}));
 if (!tick.length) tick = []   // fallback when the strip file is missing: build it from the page's own data
   .concat(harm.filter(h => daysTo(h.d) >= -7).map(h => ({hot: h.death, k: 'HARM', text: h.t + ' (' + String(h.label || '').replace('Reported - ', '') + ')', link: h.src})))
-  .concat(good.filter(g => daysTo(g.d) >= -14).map(g => ({hot: false, k: 'BREAKTHROUGH', text: g.t + ' (' + g.basis + ')', link: g.src})))
+  .concat(good.filter(g => daysTo(g.d) >= -14).map(g => ({hot: false, k: 'BREAKTHROUGH', text: g.t + ' (' + g.basis + ')' + CONFT(g.conf), link: g.src})))
   .concat(rules.filter(r => r[2] && daysTo(r[2]) > 0 && daysTo(r[2]) <= 30).map(r => ({hot: false, k: 'AI RULES', text: r[0] + ': ' + r[1] + ' on ' + r[2], link: r[4]})));
 const tkbar = document.getElementById('tkbar'), anyHot = tick.some(t => t.hot);
 tkbar.classList.toggle('alert', anyHot);
@@ -571,7 +576,7 @@ fill(...sec('s-harm'), harm.map(h => `<div class="ev" id="${h.id}" data-f="${fie
   (sensitiveHarm.length ? `<details class="card"><summary>${sensitiveHarm.length} report(s) involving suicide or self-harm (listed without details)</summary>${sensitiveHarm.map(h => `<div class="ev"><a href="${esc(safeUrl(h.src))}">AI Incident Database entry ${esc(h.id.slice(1))}</a> · ${esc(hd(h.d))} · ${esc(String(h.label).replace(' - ', ' · '))}</div>`).join('')}</details>` : '') +
   `<div class="help">Reports involving suicide or self-harm are listed separately, never in alerts or on the map, and without method details. If you are struggling, you are not alone: talk to someone you trust, or find a free, confidential helpline in your country at <a href="https://findahelpline.com">findahelpline.com</a>. If you are in danger now, call your local emergency number. AI chatbots are not a substitute for a counsellor.</div>
   <p class="small">Source: <a href="https://incidentdatabase.ai/">AI Incident Database</a> (public reports). Labels and "what you can do" lines are ours. "Confirmed" appears only with an official finding (court, regulator, investigator).</p>` + (ED.oecd ? `<p class="small">${esc(ED.oecd.text)} <a href="${esc(safeUrl(ED.oecd.src))}">OECD monitor</a></p>` : ''));
-fill(...sec('s-good'), good.map(g => `<div class="ev" id="${g.id}" data-f="${fieldOf(g.area, g.t)}"><a href="${esc(safeUrl(g.src))}">${esc(g.t)}</a> ${link(g.id)}<br><span class="lbl">${esc(g.basis)}</span>${g.via ? ' <span class="lbl">' + esc(g.via) + '</span>' : ''}${g.editor ? ' <span class="lbl">added by AI editor</span>' : ''}${g.src2 ? ' <a class="small" href="' + esc(g.src2) + '">second source</a>' : ''}
+fill(...sec('s-good'), good.map(g => `<div class="ev" id="${g.id}" data-f="${fieldOf(g.area, g.t)}"><a href="${esc(safeUrl(g.src))}">${esc(g.t)}</a>${CONF(g.conf)} ${link(g.id)}<br><span class="lbl">${esc(g.basis)}</span>${g.via ? ' <span class="lbl">' + esc(g.via) + '</span>' : ''}${g.editor ? ' <span class="lbl">added by AI editor</span>' : ''}${g.src2 ? ' <a class="small" href="' + esc(g.src2) + '">second source</a>' : ''}
   <div class="why">${esc(g.why)}</div>${g.also ? '<div class="also">' + esc(g.also) + '</div>' : ''}<div class="t">${esc(g.area)} · ${esc(hd(g.d))}${within30(g.d) ? '' : ' · older than 30 days, not counted'}</div>${/Disclosure/.test(g.editor) ? '<div class="t">' + esc(g.editor.replace(/^AI editor \(Claude\)\. /, '')) + '</div>' : ''}</div>`), 3,
   BJ ? `<div class="big">${good30.length}</div>` : notYet, '<p class="small">"Via trade press" marks items sourced from reporting about the announcement, until we can link the original.</p>');
 fill(...sec('s-changes'), changes.map(c => `<div class="ev ${esc(c[1])}"><span class="t">${esc(c[0])} UTC</span><br>${esc(c[2])}${c[4] ? ` <a href="${esc(safeUrl(c[4]))}">source</a>` : ''}</div>`), 5, changes.length ? '' : notYet);
@@ -653,8 +658,8 @@ const STORIES = (() => {
   const h = harm.slice().sort((a, b) => String(b.d).localeCompare(String(a.d)))[0];
   if (h) out.push({kind: 'harm', tag: /confirmed/i.test(h.label || '') ? 'AI LINK CONFIRMED BY OFFICIAL FINDING' : (h.death ? 'DEATH REPORTED' : 'HARM REPORTED') + ' · AI\'S ROLE NOT ESTABLISHED', title: h.t, link: h.src, why: h.why, meta: `AI Incident Database · ${fmtD(h.d)} · ${String(h.label || '').replace(' - ', ' · ')}`, anchor: h.id, lead: h.death ? 'AI-linked death reported (AI\'s role not established):' : 'AI harm reported:', src: 'AI Incident Database', d: h.d});
   const g = good.slice().sort((a, b) => String(b.d).localeCompare(String(a.d)))[0];
-  if (g) out.push({kind: 'good', tag: 'BREAKTHROUGH', title: g.t, link: g.src, why: g.why, also: g.also, meta: `${g.basis} · ${g.area} · ${fmtD(g.d)}`, anchor: g.id, lead: 'AI breakthrough:', src: host(g.src), d: g.d});
-  if (!document.getElementById('bento')) (ED.topics || []).filter(t => daysTo(t.updated) >= -3).slice(0, 1).forEach(t => out.push({kind: 'topic', tag: 'TRENDING TOPIC · ' + t.status.toUpperCase(), title: t.title, link: '', why: t.summary,
+  if (g) out.push({kind: 'good', tag: 'BREAKTHROUGH', title: g.t, link: g.src, why: g.why, also: g.also, meta: `${g.basis}${CONFT(g.conf)} · ${g.area} · ${fmtD(g.d)}`, anchor: g.id, lead: 'AI breakthrough:', src: host(g.src), d: g.d});
+  if (!document.getElementById('bento')) (ED.topics || []).filter(t => daysTo(t.updated) >= -3).slice(0, 1).forEach(t => out.push({kind: 'topic', tag: 'TRENDING TOPIC · ' + t.status.toUpperCase() + CONFT(t.confidence).toUpperCase(), title: t.title, link: '', why: t.summary,
     meta: `Updated ${fmtD(t.updated)} · ${t.known.length + t.not_shown.length + t.claims.length} sourced points`, anchor: t.id, lead: 'Trending in AI:', src: 'AI Radar', d: t.updated}));
   if (LEAD && !document.getElementById('bento')) out.push({kind: 'model', tag: 'TOP MODEL', title: `${LEAD.top[0][0]} (${LEAD.top[0][1]}) leads the ${LEAD.index} with ${LEAD.top[0][2]}`, link: LEAD.src,
     why: 'Next: ' + LEAD.top.slice(1, 3).map(t => `${t[0]} (${t[1]}) ${t[2]}`).join(', ') + '. One independent test, not the final word.', meta: `Artificial Analysis · checked ${fmtD(LEAD.checked)}`, anchor: 's-models', lead: 'Top AI model today:', src: 'Artificial Analysis'});
@@ -726,7 +731,7 @@ document.body.addEventListener('click', async e => {
   const box = document.getElementById('topics'); if (!box) return;
   const T = ED.topics || [];
   const li = (arr, cls) => arr.map(x => `<li class="${cls}">${esc(x[0])}${srcA(x[1], 'source', x[0].slice(0, 50))}</li>`).join('');
-  box.innerHTML = T.length ? T.map(t => `<article class="topic" id="${esc(t.id)}"><div class="stag">${esc(t.status)} · updated ${esc(hd(t.updated))}</div><h3>${esc(t.title)}</h3><p class="swhy">${esc(t.summary)}</p><button type="button" class="mini tshow" aria-expanded="false">Read what is known and not shown</button><div class="tmore-body">
+  box.innerHTML = T.length ? T.map(t => `<article class="topic" id="${esc(t.id)}"><div class="stag">${esc(t.status)} · updated ${esc(hd(t.updated))}${CONF(t.confidence)}</div><h3>${esc(t.title)}</h3><p class="swhy">${esc(t.summary)}</p><button type="button" class="mini tshow" aria-expanded="false">Read what is known and not shown</button><div class="tmore-body">
       ${t.known.length ? `<div class="tk-h">What is known</div><ul>${li(t.known, 'k')}</ul>` : ''}${t.not_shown.length ? `<div class="tk-h">Not shown</div><ul>${li(t.not_shown, 'n')}</ul>` : ''}
       ${t.claims.length ? `<div class="tk-h">Claims and opinions</div><ul>${li(t.claims, 'c')}</ul>` : ''}${t.act ? `<p class="act">${esc(t.act)}</p>` : ''}
       ${t.disclosure ? `<p class="t">${esc(t.disclosure)}</p>` : ''}</div><div class="acts">${link(t.id)}</div></article>`).join('') : notYet;
@@ -792,7 +797,7 @@ document.body.addEventListener('click', async e => {
 // ---------- first-look tiles: trending topics and future risks
 (() => {
   const T = (ED.topics || []).slice(0, 2), R = TND && TND.rising || [], U = (SOJ && SOJ.urgent) || [];
-  document.getElementById('b-trend').innerHTML = (T.length ? T.map(t => `<a class="ti" href="#${esc(t.id)}"><span class="st">${esc(t.status)}</span><b>${esc(t.title)}</b><p>${esc(t.summary)}</p></a>`).join('')
+  document.getElementById('b-trend').innerHTML = (T.length ? T.map(t => `<a class="ti" href="#${esc(t.id)}">${t.confidence ? `<span class="unc" style="margin:0 0 4px;align-self:flex-start">${CONFTXT[t.confidence] || ''}</span>` : ''}<span class="st">${esc(t.status)}</span><b>${esc(t.title)}</b><p>${esc(t.summary)}</p></a>`).join('')
     : '<p class="small">No trending topic today.</p>') + ((R.length || U.length) ? `<div class="rise">${U.length ? `<span class="small">Chatter, not confirmed:</span><a class="mini" href="#chatter">${esc(U[0].label)}</a>` : ''}${R.length ? `<span class="small">Rising:</span>${R.slice(0, U.length ? 2 : 3).map(r => `<span class="mini">${esc(r.term)}</span>`).join('')}` : ''}</div>` : '');
   document.getElementById('b-trend').classList.toggle('has-rise', !!document.querySelector('#b-trend .rise'));
   const L = id => (ED.long_term || []).find(x => x.id === id), RK = id => (ED.risk || []).find(x => x.id === id), rows = [];
@@ -822,7 +827,7 @@ document.body.addEventListener('click', async e => {
   const sel = document.getElementById('ctry'), out = document.getElementById('ctryout');
   sel.onchange = () => { const v = sel.value; if (!v) { out.innerHTML = ''; return; }
     if (v === 'x') { out.innerHTML = 'Not yet reviewed. ' + esc(RG && RG.not_reviewed || '') + ' Most countries also apply their data-protection and consumer laws to AI.'; return; }
-    const j = jur[+v]; out.innerHTML = `<ul>${j.items.map(it => `<li>${esc(it.title)} <span class="lbl" style="color:${RL[RMAP[it.status] || 'guide'][1]}">${RL[RMAP[it.status] || 'guide'][0]}</span>${it.date && it.date.length === 10 ? ' · ' + (daysTo(it.date) > 0 ? 'starts ' : 'since ') + esc(hd(it.date)) : ''}${srcA(it.src, 'source', it.title)}</li>`).join('')}</ul>Summary only, not legal advice.`; };
+    const j = jur[+v]; out.innerHTML = `<ul>${j.items.map(it => `<li>${esc(it.title)}${CONF(it.confidence)} <span class="lbl" style="color:${RL[RMAP[it.status] || 'guide'][1]}">${RL[RMAP[it.status] || 'guide'][0]}</span>${it.date && it.date.length === 10 ? ' · ' + (daysTo(it.date) > 0 ? 'starts ' : 'since ') + esc(hd(it.date)) : ''}${srcA(it.src, 'source', it.title)}</li>`).join('')}</ul>Summary only, not legal advice.`; };
   // field filter for harms and breakthroughs
   const fb = document.getElementById('fields');
   fb.innerHTML = FIELDS.map(f => `<button type="button" class="mini fchip" data-f="${f[0]}" aria-pressed="${f[0] === 'all'}">${esc(f[1])}</button>`).join('');
@@ -994,7 +999,7 @@ if (window.echarts) {
           tip: `<b>${esc(h.t)}</b><br>${esc(String(h.label || '').replace(' - ', ' · '))}<br>Place: ${esc(h.place[0])} (approximate, from report text)`}))},
       {name: 'Breakthroughs', type: 'scatter', coordinateSystem: 'geo', zlevel: 3, symbol: 'path://M50,0 L61,35 L98,35 L68,57 L79,91 L50,70 L21,91 L32,57 L2,35 L39,35 Z', symbolSize: 20,
         itemStyle: {color: '#e5e7eb', borderColor: '#0b1420', borderWidth: .8},
-        data: good.filter(g => g.place).map(g => ({value: [g.place[1][1], g.place[1][0]], tip: `<b>${esc(g.t)}</b><br>${esc(g.basis)} · ${esc(g.area)} · ${esc(hd(g.d))}<br>Place: ${esc(g.place[0])}`}))},
+        data: good.filter(g => g.place).map(g => ({value: [g.place[1][1], g.place[1][0]], tip: `<b>${esc(g.t)}</b><br>${esc(g.basis)}${esc(CONFT(g.conf))} · ${esc(g.area)} · ${esc(hd(g.d))}<br>Place: ${esc(g.place[0])}`}))},
       {name: 'AI services', type: 'scatter', coordinateSystem: 'geo', zlevel: 4, symbolSize: 16,
         data: providers.filter(p => p.st === 'up' || p.st === 'unknown').map(p => ({value: p.ll, itemStyle: {color: C[p.st], borderColor: '#0d0d0d', borderWidth: 1.5}, tip: `<b>${esc(p.name)}</b> (company HQ)<br>${PILL[p.st][1]}<br>Test request answered in ${p.ms != null ? fmt(p.ms) : '—'} ms from our US-East cloud probe`}))},
       {name: 'AI services', type: 'effectScatter', coordinateSystem: 'geo', zlevel: 4, rippleEffect: {scale: reduce ? 1 : 3.5, brushType: 'stroke'}, symbolSize: 16,

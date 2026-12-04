@@ -11,6 +11,12 @@ DATA = ROOT / "site" / "data"
 KEEP_DAYS, KEEP_MAX = 30, 400
 ORDER = {"unknown": 0, "up": 1, "degraded": 2, "down": 3}
 
+
+def conf_note(item):
+    """Items published before full confirmation carry "confidence": "unconfirmed" (one source so far) or "disputed"."""
+    c = (item or {}).get("confidence")
+    return " - UNCONFIRMED, single source so far" if c == "unconfirmed" else " - DISPUTED, sources disagree" if c == "disputed" else ""
+
 def load(name):
     p = DATA / name
     try: return json.loads(p.read_text()) if p.exists() else None
@@ -117,7 +123,7 @@ def ticker(now):
         if h["death_reported"]: add(70, "harm", f"{h['headline']} - {h['label']}", h["url"], h.get("date"))
         else: add(40, "harm", f"{h['headline']} ({h['label'].replace('Reported - ', '')})", h["url"], h.get("date"))
     for b in (load("breakthroughs.json") or {}).get("curated", []):
-        if days_ago(b.get("date")) <= 14: add(45, "breakthrough", f"{b['title']} ({b['basis']})", b["src"], b.get("date"))
+        if days_ago(b.get("date")) <= 14: add(45, "breakthrough", f"{b['title']} ({b['basis']}){conf_note(b)}", b["src"], b.get("date"))
     for m in (load("graveyard.json") or {}).get("models", []):
         if m.get("retires"):
             d = (dt.date.fromisoformat(m["retires"]) - today).days
@@ -126,7 +132,7 @@ def ticker(now):
     for j in (load("regulation.json") or {}).get("jurisdictions", []):
         for i in j["items"]:
             if i.get("date") and len(i["date"]) == 10 and 0 <= (dt.date.fromisoformat(i["date"]) - today).days <= 30:
-                add(45, "rules", f"{j['name']}: {i['title']} on {dt.date.fromisoformat(i['date']).strftime('%-d %b %Y')}", i.get("src"))
+                add(45, "rules", f"{j['name']}: {i['title']} on {dt.date.fromisoformat(i['date']).strftime('%-d %b %Y')}{conf_note(i)}", i.get("src"))
     ai = load("agent_insights.json") or {}
     for f in (ai.get("flags") or [])[:2]:   # factual week-on-week moves in AI bot traffic (Cloudflare Radar)
         add(46, "agents", f"AI agent trend: {f['text']} (Cloudflare Radar)", "#s-agents", ai.get("generated_at"))
@@ -137,7 +143,7 @@ def ticker(now):
             if 0 < d <= 60: add(42, "countdown", f"{d} days: {c.get('title')}", c.get("src"))
     for tp in ed.get("topics", []):   # trending topic explainers updated in the last 3 days
         if tp.get("updated") and (today - dt.date.fromisoformat(tp["updated"])).days <= 3:
-            add(48, "topic", f"{tp['title']} ({tp.get('status')})", None)
+            add(48, "topic", f"{tp['title']} ({tp.get('status')}){conf_note(tp)}", None)
     lead = (ed.get("leader") or {}).get("top") or []
     if lead:
         add(35, "models", f"Top score in an independent test: {lead[0][0]} ({lead[0][1]}), {lead[0][2]} on the {ed['leader'].get('index')}, checked {ed['leader'].get('checked')}", ed["leader"].get("src"))
