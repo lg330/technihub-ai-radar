@@ -1,5 +1,5 @@
 # AI Radar (radar.technihub.net): data runs and the Pages deploy.
-# One 15-minute schedule (plus an external timer that starts quick manual runs); the hourly feeds run in the first run of each hour,
+# One 15-minute schedule (plus an external timer that starts quick manual runs); hourly, daily and monthly jobs run when their data is due (probe/due.py),
 # the MCP-registry agent-tools count (about 600 page requests) once a day at 03:00 UTC, the change log
 # every run, and the daily outlook at 04:00 UTC.
 name: ai-radar-probe
@@ -37,12 +37,12 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: python3 probe/probe.py
-      - name: Security, infrastructure, harm, breakthrough, agent-traffic and early-signal feeds (first run of each hour)
+      - name: Security, infrastructure, harm, breakthrough, agent-traffic and early-signal feeds (hourly, when due)
         env:
           CLOUDFLARE_RADAR_TOKEN: ${{ secrets.CLOUDFLARE_RADAR_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ "${{ inputs.full }}" = "true" ] || [ "$(date -u +%M)" -lt 15 ]; then
+          if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py hourly site/data/social.json; then
             python3 probe/feeds.py
             python3 probe/balance.py
             python3 probe/trending.py || echo "trending failed; previous file kept"
@@ -52,9 +52,9 @@ jobs:
           else
             echo "feeds skipped this run"
           fi
-      - name: Agent-tools count, MCP registry (daily, 03:00 UTC run)
+      - name: Agent-tools count, MCP registry (daily, first run after 03:00 UTC)
         run: |
-          if [ "${{ inputs.full }}" = "true" ] || { [ "$(date -u +%H)" = "03" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
+          if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py daily site/data/agents.json 3; then
             python3 probe/agents.py || echo "agents count failed; previous agents.json kept"
             python3 probe/datacenters.py || echo "data-centre update failed; previous file kept"
             python3 probe/agent_hosting.py || echo "agent hosting failed; previous file kept"
@@ -63,18 +63,18 @@ jobs:
           fi
       - name: Change log (every run)
         run: python3 probe/changes.py
-      - name: Daily outlook (04:00 UTC run; drafts only, never posted)
+      - name: Daily outlook (first run after 04:00 UTC; drafts only, never posted)
         run: |
-          if [ "${{ inputs.full }}" = "true" ] || { [ "$(date -u +%H)" = "04" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
+          if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py daily site/data/trends.json 4; then
             python3 probe/outlook.py
             python3 probe/trends.py || echo "trends failed; previous file kept"
             python3 probe/exports.py || echo "exports failed; previous files kept"
           else
             echo "outlook skipped this run"
           fi
-      - name: Monthly report DRAFT (1st of the month, 04:00 UTC run; saved to reports_drafts/, never published automatically)
+      - name: Monthly report DRAFT (from 04:00 UTC on the 1st until it exists; saved to reports_drafts/, never published automatically)
         run: |
-          if { [ "$(date -u +%d)" = "01" ] && [ "$(date -u +%H)" = "04" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
+          if python3 probe/due.py monthly reports_drafts 4; then
             python3 probe/monthly.py || echo "monthly draft failed"
           fi
       - name: Commit data
