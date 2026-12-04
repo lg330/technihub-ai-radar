@@ -147,3 +147,18 @@ class HarmHistory(unittest.TestCase):
         out = balance.merge_history(dict(new), prev, now)
         self.assertEqual([i["id"] for i in out["items"]], [3, 2])          # old one dropped, duplicate not doubled
         self.assertEqual((out["coverage_from"], out["full_window"]), ("2026-11-03", True))
+
+
+class TickerReadable(unittest.TestCase):
+    def test_cve_codes_fold_into_plain_lines_and_kinds_are_capped(self):
+        mk = lambda s, k, t: {"score": s, "kind": k, "text": t, "link": None, "t": "2026-12-04T10:00:00+00:00"}
+        items = [mk(75, "security", "CRITICAL AI-software vulnerability CVE-2026-1 (langchain)")] + \
+                [mk(55, "security", f"HIGH AI-software vulnerability CVE-2026-{n} ({w})") for n, w in [(2, "llm"), (3, "llm"), (4, "vllm"), (5, "ollama"), (6, "mcp"), (7, "transformers")]] + \
+                [mk(48, "topic", f"Topic {n}") for n in range(4)]
+        out = changes.per_kind(sorted(changes.readable(items), key=lambda i: -i["score"]), 2)
+        sec = [i for i in out if i["kind"] == "security"]
+        self.assertEqual(len(sec), 2)
+        self.assertTrue(sec[0]["text"].startswith("Critical flaw in langchain"))
+        self.assertLess(sec[0]["score"], 70)                       # not a red alert
+        self.assertIn("6 serious flaws", sec[1]["text"]); self.assertIn("and others", sec[1]["text"])
+        self.assertEqual(sum(1 for i in out if i["kind"] == "topic"), 2)

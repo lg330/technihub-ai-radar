@@ -568,7 +568,7 @@ if (tick.length) {
   const one = t => `<span class="${t.hot ? 'hot' : ''}"><i>${t.hot ? '⚠ ' : ''}${esc(t.k)}</i>${t.link ? `<a href="${esc(safeUrl(t.link))}" tabindex="-1">${esc(t.text)}</a>` : esc(t.text)}</span>`;
   const run = tick.map(one).join('');
   document.getElementById('tkt').innerHTML = run + run.replace(/<span class="/g, '<span aria-hidden="true" class="');
-  const tkt = document.getElementById('tkt'), setSpeed = () => { tkt.style.animationDuration = Math.max(15, (tkt.scrollWidth / 2) / (innerWidth < 640 ? 170 : 280)) + 's'; };
+  const tkt = document.getElementById('tkt'), setSpeed = () => { tkt.style.animationDuration = Math.max(15, (tkt.scrollWidth / 2) / (innerWidth < 640 ? 210 : 280)) + 's'; };
   setSpeed(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(setSpeed);
 } else document.getElementById('tkt').textContent = 'Latest news appears here once the first data run is complete.';
 

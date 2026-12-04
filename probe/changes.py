@@ -3,7 +3,7 @@ Compares the current data files with the snapshot from the previous run (site/da
 and appends one event per real change to site/data/changes.json (kept 30 days, max 400).
 The first run only records a baseline, so the log never floods with "new" items.
 Usage: python3 probe/changes.py"""
-import datetime as dt, json
+import datetime as dt, re, json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -93,6 +93,43 @@ def diff(old, new):
         add("incident", "alert" if new["incident_mode"] else "info", "Incident mode ON (human-confirmed)" if new["incident_mode"] else "Incident mode ended")
     return ev
 
+
+CVE_RE = re.compile(r"^(CRITICAL|HIGH) AI-software vulnerability (CVE-[\d-]+) \((.+)\)$")
+
+
+def readable(items):
+    """A strip of near-identical vulnerability codes reads as broken to most visitors. Security notices become plain words:
+    the newest critical one gets its own line (not a red alert: red is kept for outages, confirmed incidents and deaths),
+    the rest fold into one line naming the affected software."""
+    sec = [(i, CVE_RE.match(i["text"])) for i in items if i["kind"] == "security"]
+    if not sec: return items
+    rest = [i for i in items if i["kind"] != "security"]
+    crit = [(i, m) for i, m in sec if m and m.group(1) == "CRITICAL"]
+    out = []
+    if crit:
+        i, m = crit[0]
+        out.append(i | {"score": 62, "text": f"Critical flaw in {m.group(3)}, software used to build AI apps ({m.group(2)}): developers should update"})
+    others = [(i, m) for i, m in sec if not (crit and i is crit[0][0])]
+    if others:
+        names = []
+        for _, m in others:
+            n = m.group(3) if m else "AI software"
+            if n not in names: names.append(n)
+        shown = ", ".join(names[:4]) + (", and others" if len(names) > 4 else "")
+        newest = max(others, key=lambda x: str(x[0]["t"]))[0]
+        out.append({"score": 52, "kind": "security", "t": newest["t"], "link": "https://nvd.nist.gov/vuln/search",
+                    "text": f"{len(others)} serious flaw{'s' if len(others) > 1 else ''} found in AI software this week ({shown}): developers should update"})
+    return rest + out
+
+
+def per_kind(items, cap):
+    """At most `cap` items of one kind, so the strip mixes services, topics, breakthroughs, rules and agents."""
+    seen, out = {}, []
+    for i in items:
+        seen[i["kind"]] = seen.get(i["kind"], 0) + 1
+        if seen[i["kind"]] <= cap or i["score"] >= 70: out.append(i)
+    return out
+
 def ticker(now):
     """Items for the 'Latest' strip at the top of the page, ranked by severity then recency, built from current data.
     The strip always runs the most important recent news; items scoring 70+ are shown as alerts (red).
@@ -147,8 +184,10 @@ def ticker(now):
     lead = (ed.get("leader") or {}).get("top") or []
     if lead:
         add(35, "models", f"Top score in an independent test: {lead[0][0]} ({lead[0][1]}), {lead[0][2]} on the {ed['leader'].get('index')}, checked {ed['leader'].get('checked')}", ed["leader"].get("src"))
+    items = readable(items)
     items.sort(key=lambda i: (-i["score"], -dt.datetime.fromisoformat(str(i["t"]) if "T" in str(i["t"]) else str(i["t"]) + "T00:00:00+00:00").timestamp()))
-    return {"generated_at": now.isoformat(), "items": items[:15],
+    items = per_kind(items, 2)
+    return {"generated_at": now.isoformat(), "items": items[:12],
             "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Every item keeps its label (our measurement, provider statement, role not established, company claim)."}
 
 def main(now=None):
