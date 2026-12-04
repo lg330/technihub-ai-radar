@@ -424,9 +424,9 @@ const PILL = {up:['p-up','✓ Responding'], degraded:['p-deg','! Under watch'], 
 
 // ---------- data: every file is optional; a missing file leaves its section saying "not yet available"
 const getJSON = async f => { try { const r = await fetch('data/' + f, {cache: 'no-store'}); return r.ok ? await r.json() : null; } catch { return null; } };
-const [LT, HJ, BJ, GY, RG, DCJ, AGJ, ATJ, AHJ, CHJ, TKJ, EDJ, INC, OLJ, TRJ, DLJ, RPJ, TND] = await Promise.all(['latest.json', 'harm.json', 'breakthroughs.json', 'graveyard.json', 'regulation.json',
+const [LT, HJ, BJ, GY, RG, DCJ, AGJ, ATJ, AHJ, CHJ, TKJ, EDJ, INC, OLJ, TRJ, DLJ, RPJ, TND, AIJ] = await Promise.all(['latest.json', 'harm.json', 'breakthroughs.json', 'graveyard.json', 'regulation.json',
   'datacenters.json', 'agents.json', 'agent_traffic.json', 'agent_hosting.json', 'changes.json', 'ticker.json', 'editorial.json', 'incident.json', 'outlook.json',
-  'trends.json', 'downloads.json', 'reports.json', 'trending.json'].map(getJSON));
+  'trends.json', 'downloads.json', 'reports.json', 'trending.json', 'agent_insights.json'].map(getJSON));
 const ED = EDJ || {countdowns: [], risk: [], long_term: [], harm_advice: {}, helpline: ''};
 const KNOWN = {openai: 'OpenAI (ChatGPT)', anthropic: 'Anthropic (Claude)', google: 'Google Gemini', mistral: 'Mistral AI (Le Chat)', deepseek: 'DeepSeek'};
 const providers = (LT && LT.providers || []).map(p => ({name: KNOWN[p.id] || p.name, city: p.city, ll: [p.lng, p.lat], st: p.status, ms: p.api && p.api.latency_ms,
@@ -747,7 +747,24 @@ document.body.addEventListener('click', async e => {
   const ev = `<div class="card" style="grid-column:span 2"><h3>${esc(A.evade.title)}</h3>${A.evade.items.map(it => `<div class="ev2"><b>${esc(it[0])}</b><span>${esc(it[1])}${src(it[2])}${it[3] ? src(it[3], 'both sides') : ''}</span></div>`).join('')}
     <div class="small">${esc(A.evade.context)}${src(A.evade.src_context)}</div></div>`;
   const live = AG.hot.length ? `Live on the map: ${AG.hot.length} hotspots and ${AG.traces.length} traces from Cloudflare Radar.` : 'Live hotspots and traces on the map start once Cloudflare Radar data is connected.';
-  box.innerHTML = who + where + ev + `<p class="small" style="grid-column:1/-1;margin:0">${live} Figures above checked ${esc(hd(A.checked))}.</p>`;
+  // live analysis from Cloudflare Radar (only blocks that came back are shown)
+  const B = AIJ && AIJ.blocks || {}, pts = c => c == null ? '<span class="small">new</span>' : `<span class="small" style="color:${c > 0 ? 'var(--deg)' : 'var(--mute)'}">${c > 0 ? '▲ +' : c < 0 ? '▼ ' : ''}${c} pts</span>`;
+  const shareList = (rows, withChange, n) => { const m = Math.max(...rows.filter(r => r[0] !== 'Other').map(r => r[1]), 1); return `<div class="rk">${rows.filter(r => r[0] !== 'Other').slice(0, n || 8).map((r, i) =>
+    `<div class="rr" style="--p:${Math.round(r[1] / m * 100)}%"><span class="n">${i + 1}</span><span class="m">${esc(r[0])}${withChange ? ' ' + pts(r[3]) : ''}</span><span class="v num">${r[1]}%</span></div>`).join('')}</div>`; };
+  const card = (title, sub, body) => `<div class="card"><h3>${title}</h3><div class="small">${sub}</div>${body}</div>`;
+  const nice = t => esc(String(t).replace(/_/g, ' ').toLowerCase().replace(/^./, c => c.toUpperCase()));
+  let liveCards = '';
+  if (B.operators) liveCards += card('Which companies\' AI bots', 'Share of AI bot traffic, last 7 days, change vs the week before', shareList(B.operators, true));
+  if (B.purpose) liveCards += card('Why they crawl', 'Training, search, or acting for a person now', shareList(B.purpose.map(r => [nice(r[0]), r[1], r[2], r[3]]), true, 6));
+  if (B.agents) liveCards += card('Which bots', 'Busiest AI bots by name', shareList(B.agents, true));
+  if (B.industry) liveCards += card('Where they go', 'Industries of the sites visited', shareList(B.industry.map(r => [nice(r[0]), r[1]]), false, 6));
+  if (B.crawl_refer) liveCards += card('Take vs give back', 'Pages read for each visitor sent back (higher = takes more)', `<div class="rk">${B.crawl_refer.filter(r => r[0] !== 'Other').slice(0, 6).map(r => `<div class="kv"><span>${esc(r[0])}</span><b class="num">${r[1]} : 1</b></div>`).join('')}</div>`);
+  if (B.response) liveCards += card('How sites respond', 'Share of AI bot requests by answer type', shareList(B.response.map(r => [nice(r[0]), r[1]]), false, 5));
+  const notes = (ED.agent_notes || []).filter(n => n.text);
+  const F = AIJ && AIJ.flags || [];
+  const flagCard = (F.length || notes.length) ? `<div class="card" style="grid-column:1/-1"><h3>Unusual this week</h3>${F.map(f => `<div class="kv"><span>${esc(f.text)}</span></div>`).join('') || '<div class="small">No unusual week-on-week moves.</div>'}${notes.length ? '<div class="small" style="margin-top:8px"><b>What this may mean</b> (editor, approved)</div>' + notes.map(n => `<p style="margin:4px 0">${esc(n.text)} ${n.src ? `<a href="${esc(n.src)}">source</a>` : ''}</p>`).join('') : ''}</div>` : '';
+  const liveBlock = liveCards ? `<h3 style="grid-column:1/-1;margin:8px 0 0">Live analysis · ${esc(AIJ.window)}</h3>${liveCards}${flagCard}<p class="small" style="grid-column:1/-1;margin:0">${esc(AIJ.caveat)} Source: ${esc(AIJ.credit)}. Updated ${esc(hd(AIJ.generated_at.slice(0, 10)))}.</p>` : '';
+  box.innerHTML = liveBlock + who + where + ev + `<p class="small" style="grid-column:1/-1;margin:0">${live} Research figures above checked ${esc(hd(A.checked))}.</p>`;
 })();
 
 // ---------- first-look tiles: trending topics and future risks

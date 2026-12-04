@@ -92,7 +92,7 @@ def ticker(now):
     The strip always runs the most important recent news; items scoring 70+ are shown as alerts (red).
     Score bands: 100 incident mode | 90 provider down | 80 cloud major | 75 critical CVE | 70 death reported |
     60 provider degraded (confirmed) | 55 high CVE | 50 cloud minor / retirement within 14 days | 45 breakthrough / rule date within 30 days |
-    48 trending topic updated within 3 days | 42 countdown within 60 days | 40 new harm report (7 days) | 38 one unconfirmed failed check | 35 top-scoring model. Suicide/self-harm reports never appear."""
+    48 trending topic updated within 3 days | 46 AI agent trend (week-on-week move) | 42 countdown within 60 days | 40 new harm report (7 days) | 38 one unconfirmed failed check | 35 top-scoring model. Suicide/self-harm reports never appear."""
     items, today = [], now.date()
     add = lambda score, kind, text, link=None, t=None: items.append({"score": score, "kind": kind, "text": text, "link": link, "t": t or now.isoformat()})
     days_ago = lambda iso: (today - dt.date.fromisoformat(iso[:10])).days if iso else 999
@@ -127,6 +127,9 @@ def ticker(now):
         for i in j["items"]:
             if i.get("date") and len(i["date"]) == 10 and 0 <= (dt.date.fromisoformat(i["date"]) - today).days <= 30:
                 add(45, "rules", f"{j['name']}: {i['title']} on {dt.date.fromisoformat(i['date']).strftime('%-d %b %Y')}", i.get("src"))
+    ai = load("agent_insights.json") or {}
+    for f in (ai.get("flags") or [])[:2]:   # factual week-on-week moves in AI bot traffic (Cloudflare Radar)
+        add(46, "agents", f"AI agent trend: {f['text']} (Cloudflare Radar)", "#s-agents", ai.get("generated_at"))
     ed = load("editorial.json") or {}
     for c in ed.get("countdowns", []):
         if c.get("date") and len(c["date"]) == 10:
