@@ -90,7 +90,8 @@ jobs:
           git config user.name "ai-radar-bot"; git config user.email "radar@technihub.net"
           git add site/data site/feed.xml site/weekly reports_drafts 2>/dev/null || git add site/data site/feed.xml site/weekly
           git commit -m "radar data $(date -u +%FT%TZ)" || echo "no change"
-          git push
+          # code updates can land while a run is going: replay this data commit on top (this run's data wins on a clash), up to 3 tries
+          for i in 1 2 3; do git push && break; git pull --rebase -X theirs || { git rebase --abort; exit 1; }; sleep 3; done
       - name: Self-host the map library (pinned version; visitors do not call a third-party CDN)
         run: |
           mkdir -p site/vendor
