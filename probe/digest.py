@@ -58,7 +58,7 @@ def sections(today):
     names = {p["id"]: p["name"] for p in (load("latest.json", {}) or {}).get("providers", [])}
     S = []
     S.append(("In numbers", "<ul>" + "".join(f"<li>{x}</li>" for x in [
-        f"<b>{len(harm)}</b> AI harm incidents first reported ({sum(1 for h in harm if h.get('death_reported'))} mention a death; AI's role not established)",
+        f"<b>{len(harm)}</b> AI harm incidents first reported ({sum(1 for h in harm if h.get('death_reported'))} mention a death)",
         f"<b>{len(br)}</b> breakthrough{'' if len(br) == 1 else 's'} chosen by our editors",
         f"<b>{len(newm)}</b> new paid AI models listed on OpenRouter",
         (lambda bz: f"AI buzz score this week: average <b>{round(sum(bz) / len(bz))}</b> (100 = a normal day; high {max(bz)})" if bz else "AI buzz score: not enough history yet")(

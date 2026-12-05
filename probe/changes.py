@@ -159,7 +159,7 @@ def ticker(now):
     for h in (load("harm.json") or {}).get("items", []):
         if days_ago(h.get("date")) > 7: continue   # all reports, suicide-related included (owner rule, 5 Dec 2026)
         if h["death_reported"]: add(70, "harm", f"{h['headline']} - {h['label']}", h["url"], h.get("date"))
-        else: add(40, "harm", f"{h['headline']} ({h['label'].replace('Reported - ', '')})", h["url"], h.get("date"))
+        else: add(40, "harm", f"AI harm reported: {h['headline']}", h["url"], h.get("date"))
     for b in (load("breakthroughs.json") or {}).get("curated", []):
         if days_ago(b.get("date")) <= 14: add(45, "breakthrough", f"{b['title']} ({b['basis']}){conf_note(b)}", b["src"], b.get("date"))
     for m in (load("graveyard.json") or {}).get("models", []):
@@ -201,7 +201,7 @@ def ticker(now):
     items.sort(key=lambda i: (-i["score"], -dt.datetime.fromisoformat(str(i["t"]) if "T" in str(i["t"]) else str(i["t"]) + "T00:00:00+00:00").timestamp()))
     items = per_kind(items, 2)
     return {"generated_at": now.isoformat(), "items": items[:12],
-            "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Red marks alerts, harm reports and critical flaws. Every item keeps its label (our measurement, provider statement, role not established, company claim)."}
+            "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Red marks alerts, harm reports and critical flaws. Every item keeps its label (our measurement, provider statement, reported, official finding, company claim)."}
 
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc).replace(microsecond=0)

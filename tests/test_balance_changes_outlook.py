@@ -25,10 +25,10 @@ class Harm(unittest.TestCase):
         self.assertEqual(ids, [1902, 1901])                 # 1000 outside 30 days, unlinked item dropped
         crash = h["items"][1]
         self.assertEqual((crash["reports"], crash["date"], crash["death_reported"]), (2, "2026-11-30", True))
-        self.assertEqual(crash["label"], "Death reported - AI's role not established")
+        self.assertEqual(crash["label"], "Death reported")
         self.assertEqual(crash["category"], "Autonomous vehicles and robots")
         self.assertEqual(h["items"][0]["category"], "Deepfakes, scams and fraud")
-        self.assertEqual(h["items"][0]["label"], "Reported - AI's role not established")
+        self.assertEqual(h["items"][0]["label"], "Reported")
         self.assertEqual(h["counts"]["death_reported"], 1)
     def test_confirmed_only_from_official_list(self):
         h = balance.parse_aiid(RSS, NOW, {"1901": "https://court.example/ruling"})
@@ -58,11 +58,11 @@ class ChangesAndOutlook(unittest.TestCase):
         self.assertEqual(changes.main(NOW), [])                  # nothing changed -> nothing logged
         self.latest("down")
         self.write("harm.json", {"items": [{"id": 1901, "headline": "Crash", "death_reported": True,
-                                            "label": "Death reported - AI's role not established", "url": "u"}]})
+                                            "label": "Death reported", "url": "u"}]})
         ev = changes.main(NOW)
         self.assertEqual(sorted(e["kind"] for e in ev), ["harm", "health"])
         self.assertEqual([e["level"] for e in ev if e["kind"] == "health"], ["alert"])
-        self.assertIn("AI's role not established", [e["text"] for e in ev if e["kind"] == "harm"][0])
+        self.assertIn("Death reported", [e["text"] for e in ev if e["kind"] == "harm"][0])
     def test_weather(self):
         self.assertEqual(outlook.build(NOW)["weather"], "green")
         self.latest("degraded"); self.assertEqual(outlook.build(NOW)["weather"], "amber")
@@ -87,7 +87,7 @@ class SafeMessaging(unittest.TestCase):
         h = balance.parse_aiid(rss, NOW)
         it = h["items"][0]
         self.assertTrue(it["sensitive"]); self.assertIsNone(it["where"])
-        self.assertEqual(it["label"], "Death reported - AI's role not established")
+        self.assertEqual(it["label"], "Death reported")
         tmp = Path(tempfile.mkdtemp()); changes.DATA = tmp
         try:
             (tmp / "harm.json").write_text(json.dumps(h)); (tmp / "incident.json").write_text("{}")
@@ -108,13 +108,13 @@ class Extras(unittest.TestCase):
         try:
             (tmp / "latest.json").write_text(json.dumps({"providers": [
                 {"name": "OpenAI", "status": "degraded", "basis": "b"}, {"name": "Anthropic", "status": "down", "basis": "b"}]}))
-            (tmp / "harm.json").write_text(json.dumps({"items": [{"headline": "Crash", "label": "Death reported - AI's role not established",
+            (tmp / "harm.json").write_text(json.dumps({"items": [{"headline": "Crash", "label": "Death reported",
                 "death_reported": True, "url": "u", "date": "2026-12-02"}]}))
             (tmp / "incident.json").write_text(json.dumps({"active": False}))
             t = changes.ticker(NOW)
             self.assertEqual([i["kind"] for i in t["items"]], ["health", "harm", "health"])
             self.assertTrue(t["items"][0]["text"].startswith("Anthropic down"))
-            self.assertIn("role not established", t["items"][1]["text"])
+            self.assertIn("Death reported", t["items"][1]["text"])
         finally:
             shutil.rmtree(tmp)
 
@@ -122,13 +122,13 @@ class Extras(unittest.TestCase):
         tmp = Path(tempfile.mkdtemp()); changes.DATA = tmp
         try:
             (tmp / "harm.json").write_text(json.dumps({"items": [
-                {"headline": "Deepfake", "label": "Reported - AI's role not established", "death_reported": False, "url": "u1", "date": "2026-12-02"},
-                {"headline": "Private", "label": "Death reported - AI's role not established", "death_reported": True, "sensitive": True, "url": "u2", "date": "2026-12-02"}]}))
+                {"headline": "Deepfake", "label": "Reported", "death_reported": False, "url": "u1", "date": "2026-12-02"},
+                {"headline": "Private", "label": "Death reported", "death_reported": True, "sensitive": True, "url": "u2", "date": "2026-12-02"}]}))
             (tmp / "editorial.json").write_text(json.dumps({"countdowns": [{"title": "Model retires", "date": "2027-01-14", "src": "s"}],
                 "leader": {"index": "Index", "checked": "2026-12-03", "src": "s", "top": [["M", "Lab", 65]]}}))
             items = changes.ticker(NOW)["items"]
             texts = " | ".join(i["text"] for i in items)
-            self.assertIn("Deepfake (AI's role not established)", texts)
+            self.assertIn("AI harm reported: Deepfake", texts)
             self.assertIn("Private - Death reported", texts)
             self.assertTrue(any(i["kind"] == "countdown" for i in items))
             self.assertEqual(items[-1]["kind"], "models")

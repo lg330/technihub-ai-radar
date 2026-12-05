@@ -52,14 +52,14 @@ def build(now=None):
         lines.append(f"Tools for AI agents: {agents['totals']['servers']:,}" + (f" ({c7:+,} in 7 days)" if c7 is not None else "") + ".")
     if hc:
         lines.append(f"Harm reports, last {harm.get('window_days', 30)} days: {hc.get('incidents', 0)} incidents; "
-                     f"{hc.get('death_reported', 0)} mention a death (AI's role not established).")
+                     f"{hc.get('death_reported', 0)} mention a death.")
     if good: lines.append(f"Breakthrough: {good['title']} ({good['basis']}).")
     if soon: lines.append(f"Next model retirement: {soon[0]['provider']} {soon[0]['model']} in {days(soon[0]['retires'])} days.")
     if nxt_rule: lines.append(f"Next AI-rule deadline: {nxt_rule[0]['where']} - {nxt_rule[0]['title']} in {days(nxt_rule[0]['date'])} days.")
     lines.append(f"{len(changes_24h)} change(s) recorded in the last 24 hours.")
     word_en = {"green": "Clear", "amber": "Mostly clear", "red": "Disrupted", "grey": "No reading"}[code]
     word_ar = {"green": "تعمل بشكل طبيعي", "amber": "تعمل في الغالب", "red": "اضطراب", "grey": "لا قراءة"}[code]
-    harm_bit = (f"{hc.get('incidents', 0)} AI harm reports this month ({hc.get('death_reported', 0)} mention a death; AI's role not established). "
+    harm_bit = (f"{hc.get('incidents', 0)} AI harm reports this month ({hc.get('death_reported', 0)} mention a death). "
                 if hc else "")
     good_bit = f"{len(br.get('curated') or [])} recent breakthroughs. " if br.get("curated") else ""
     post_en = (harm_bit + good_bit + f"AI services today: {word_en}, {up}/{len(provs)} major services responding."

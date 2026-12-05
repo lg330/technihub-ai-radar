@@ -108,7 +108,7 @@ def main(now=None):
            "source": "AI Incident Database, weekly export of all numbered incidents", "incidents_in_export": total,
            "months": series,
            "note": "Incidents counted by the month they happened (the incident's own date), from the database's full export. "
-                   "Reported incidents, AI's role not established. Recent months rise later as the database catches up, so the last "
+                   "Reported incidents. Recent months rise later as the database catches up, so the last "
                    "two or three bars are incomplete. A different count from the live harm line, which counts by first report date."}
     out_p.write_text(json.dumps(out, indent=1))
     print("harm history ok:", stamp, total, "incidents")

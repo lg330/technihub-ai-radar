@@ -2,9 +2,10 @@
 
 HARM: the AI Incident Database (AIID) public RSS feed (checked 3 Dec 2026: RSS 2.0, latest
 100 *reports*; each report's description links to its parent incident as .../cite/<id>).
-Reports are grouped into incidents. Labels are deliberately careful:
-  - every automatic item: "reported" (a public report exists, AI's role not established)
-  - a death mentioned in the report: "Death reported - AI's role not established"
+Reports are grouped into incidents. Labels state plainly what is known (Layla, chief editor, 6 Dec 2026:
+"dont downplay an existing risk or harms"; no hedging phrases in headlines):
+  - every automatic item: "Reported" (public news reports exist; the count of reports is shown)
+  - a death mentioned in the report: "Death reported"
   - "AI link confirmed" ONLY for incidents listed by hand in probe/harm_confirmed.json with
     an official finding (court ruling, regulator or investigator report) as the source.
 BREAKTHROUGHS: hand-curated, sourced items in probe/breakthroughs_manual.json (company claims
@@ -105,11 +106,11 @@ def parse_aiid(xml_bytes, now, confirmed=None):
         if conf:
             label, basis = "AI link confirmed by an official finding", conf
         elif death and sensitive:
-            label, basis = "Death reported - AI's role not established", None
+            label, basis = "Death reported", None
         elif death:
-            label, basis = "Death reported - AI's role not established", None
+            label, basis = "Death reported", None
         else:
-            label, basis = "Reported - AI's role not established", None
+            label, basis = "Reported", None
         items.append({"id": inc["id"], "headline": inc["headline"], "url": inc["url"], "report_url": inc["report_url"],
                       "reports": inc["reports"], "date": inc["first_seen"].date().isoformat() if inc["first_seen"] else None,
                       "category": category(inc["text"]), "death_reported": death, "label": label,
