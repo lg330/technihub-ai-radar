@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-05T16:18:05+00:00",
+ "generated_at": "2026-12-05T16:23:06+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 945,
-   "stories_7d": 7576,
+   "stories_24h": 948,
+   "stories_7d": 7575,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     25
+     24
     ],
     [
      "Anthropic / Claude",
@@ -32,39 +32,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-05T16:18:05+00:00"
+   "as_of": "2026-12-05T16:23:06+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 26,
    "sample_seconds": 120,
-   "posts_sampled": 3970,
-   "ai_posts_per_hour": 600,
+   "posts_sampled": 3820,
+   "ai_posts_per_hour": 870,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     240
+     390
     ],
     [
      "OpenAI / ChatGPT",
-     180
-    ],
-    [
-     "Hugging Face",
-     60
+     150
     ],
     [
      "Anthropic / Claude",
-     60
+     120
     ],
     [
      "Google Gemini",
-     60
+     90
+    ],
+    [
+     "DeepSeek",
+     30
+    ],
+    [
+     "Hugging Face",
+     30
     ]
    ],
-   "as_of": "2026-12-05T16:18:05+00:00"
+   "as_of": "2026-12-05T16:23:06+00:00"
   },
   "x": {
    "ok": true,
@@ -113,21 +117,21 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 9100,
+    "stars": 9108,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "rinbayconra1977/mit-institute-free-ai-api",
     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "stars": 716,
+    "stars": 719,
     "about": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. ",
     "created": "2026-12-04"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 707,
+    "stars": 708,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
@@ -148,7 +152,7 @@
    {
     "name": "itsthecsguy/ratchet",
     "url": "https://github.com/itsthecsguy/ratchet",
-    "stars": 418,
+    "stars": 420,
     "about": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
     "created": "2026-11-28"
    },
