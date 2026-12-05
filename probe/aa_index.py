@@ -9,7 +9,7 @@ view on the page, we keep each model's best setting and show that setting next t
 Writes the "top" lists and "checked" date of "leader" (all models) and "leader_open" (open-weights models only) in
 site/data/editorial.json, keeping every other field. A failure leaves the file as it was.
 Usage: python3 probe/aa_index.py"""
-import datetime as dt, json, os, re, sys, urllib.request
+import datetime as dt, json, os, re, sys, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -81,5 +81,10 @@ def main():
 
 if __name__ == "__main__":
     try: main()
+    except urllib.error.HTTPError as e:   # the answer's own message helps tell a bad key from a blocked request (never prints the key)
+        body = ""
+        try: body = e.read(400).decode("utf-8", "replace").replace("\n", " ")
+        except Exception: pass
+        print("aa_index failed; editorial.json unchanged:", e.code, e.reason, "| server:", e.headers.get("server"), "| answer:", body[:300]); sys.exit(0)
     except Exception as e:
         print("aa_index failed; editorial.json unchanged:", str(e)[:200]); sys.exit(0)

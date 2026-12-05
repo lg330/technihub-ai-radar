@@ -1,0 +1,15 @@
+name: model-rankings-check
+# Manual test of the Artificial Analysis key: runs probe/aa_index.py once and shows the result. Commits nothing.
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch rankings (result printed, nothing saved)
+        env:
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
+        run: |
+          python3 probe/aa_index.py
+          git diff --stat
