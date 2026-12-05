@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ED = ROOT / "site" / "data" / "editorial.json"
-API = "https://artificialanalysis.ai/api/v2/data/llms/models"   # free tier (the newer /api/v2/language/models list needs Pro)
+API = "https://artificialanalysis.ai/api/v2/language/models/free"   # free tier (fewer fields; /api/v2/language/models needs Pro)
 TOP = 10
 SETTING = re.compile(r"\s*\(([^()]*)\)\s*$")
 
