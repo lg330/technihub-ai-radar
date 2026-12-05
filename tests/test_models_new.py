@@ -31,7 +31,17 @@ class Models(unittest.TestCase):
 
 if __name__ == "__main__": unittest.main()
 
-import arena
+import arena, tempfile
+from pathlib import Path as _P
+class Snapshot(unittest.TestCase):
+    def test_once_per_day_monthly_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            now = dt.datetime(2026, 12, 5, 8, tzinfo=dt.timezone.utc)
+            m = mn.clean(RAW)
+            self.assertTrue(mn.snapshot(m, now, _P(d))); self.assertFalse(mn.snapshot(m, now, _P(d)))
+            j = __import__("json").loads((_P(d) / "2026-12.json").read_text())
+            self.assertEqual(j["2026-12-05"]["qwen/qwen4-35b-a3b"], [0.06, 0.36])
+
 class Arena(unittest.TestCase):
     def test_top_overall_only_and_sorted(self):
         rows = [{"model_name": "B", "organization": "openai", "license": "Proprietary", "rating": 1500.4, "rating_lower": 1490, "rating_upper": 1510, "vote_count": 900.0, "rank": 2, "category": "overall", "leaderboard_publish_date": "2026-11-09"},

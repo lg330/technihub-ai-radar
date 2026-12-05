@@ -65,6 +65,19 @@ def build(raw, today):
             "cheapest_1m_context": sorted([m for m in paid if (m["context"] or 0) >= 1_000_000], key=lambda m: m["in"] + m["out"])[:3],
             "new": new[:20], "newest_by_company": [newest[k] for k in MAJOR if k in newest]}
 
+def snapshot(models, now, folder=None):
+    """C1 (5 Dec 2026): once a day, keep every listed model's price, so a price index can compare the same models over time.
+    One file per month, site/data/prices/<YYYY-MM>.json = {"<YYYY-MM-DD>": {"<model id>": [in, out], ...}, ...}."""
+    folder = folder or DATA / "prices"
+    folder.mkdir(parents=True, exist_ok=True)
+    f = folder / f"{now:%Y-%m}.json"
+    month = json.loads(f.read_text()) if f.exists() else {}
+    day = now.date().isoformat()
+    if day in month: return False
+    month[day] = {m["id"]: [m["in"], m["out"]] for m in models}
+    f.write_text(json.dumps(month, separators=(",", ":")))
+    return True
+
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     with urllib.request.urlopen(urllib.request.Request(URL, headers=UA), timeout=40) as r:
@@ -75,6 +88,7 @@ def main(now=None):
            "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model "
                    "appeared on OpenRouter, usually its release day. A listing is not a quality rating."} | build(raw, now.date())
     (DATA / "models_new.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    if snapshot(clean(raw), now): print("price snapshot saved for", now.date())
     print("models ok:", out["models_listed"], "listed,", out["new_7d"], "new in 7 days")
 
 if __name__ == "__main__":
