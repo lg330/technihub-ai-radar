@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:17:27+00:00",
+ "generated_at": "2026-12-05T19:57:18+00:00",
  "window_days": 30,
  "feed_from": "2026-11-28",
  "source": "AI Incident Database (third-party, public reports)",
@@ -7,14 +7,14 @@
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. A reported death means a report mentions a death; it does not establish that AI caused it. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
   "located": 13,
-  "incidents": 31,
+  "incidents": 32,
   "death_reported": 0,
   "confirmed": 0,
   "by_category": {
+   "Other": 3,
    "Privacy and surveillance": 8,
    "Mental health and chatbots": 1,
    "Deepfakes, scams and fraud": 5,
-   "Other": 2,
    "Security and outages": 6,
    "Misinformation and errors": 3,
    "Bias and discrimination": 1,
@@ -23,6 +23,20 @@
   }
  },
  "items": [
+  {
+   "id": 1869,
+   "headline": "Utilizan imagen de Persio Maldonado en video creado con IA para promocionar plataforma piramidal",
+   "url": "https://incidentdatabase.ai/cite/1869",
+   "report_url": "https://elnuevodiario.com.do/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal/",
+   "reports": 6,
+   "date": "2026-12-05",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported - AI's role not established",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
   {
    "id": 1868,
    "headline": "College Board confirms data breach after unauthorized password changes",
