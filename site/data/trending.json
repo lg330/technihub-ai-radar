@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:26:49+00:00",
+ "generated_at": "2026-12-05T10:24:35+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -87,15 +87,15 @@
    "items": 6
   }
  ],
- "headlines_24h": 53,
- "headlines_7d_sample": 135,
+ "headlines_24h": 51,
+ "headlines_7d_sample": 137,
  "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
  "rising": [
   {
    "term": "revenue",
    "count": 5,
    "prev": 0,
-   "lift": 12.7,
+   "lift": 13.4,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -115,33 +115,10 @@
    ]
   },
   {
-   "term": "fears",
-   "count": 4,
-   "prev": 1,
-   "lift": 5.1,
-   "examples": [
-    {
-     "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-     "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-     "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "trump",
    "count": 4,
    "prev": 2,
-   "lift": 3.4,
+   "lift": 3.6,
    "examples": [
     {
      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
@@ -161,33 +138,10 @@
    ]
   },
   {
-   "term": "world",
-   "count": 4,
-   "prev": 4,
-   "lift": 2.0,
-   "examples": [
-    {
-     "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-     "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "huang",
    "count": 11,
    "prev": 16,
-   "lift": 1.6,
+   "lift": 1.7,
    "examples": [
     {
      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
@@ -202,6 +156,29 @@
     {
      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "world",
+   "count": 3,
+   "prev": 5,
+   "lift": 1.3,
+   "examples": [
+    {
+     "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+     "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
      "domain": "CNBC"
     }
    ]
