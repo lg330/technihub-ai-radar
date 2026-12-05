@@ -1,4 +1,4 @@
-import base64, datetime as dt, hashlib, hmac, sys, unittest, urllib.parse
+import base64, datetime as dt, hashlib, os, sys, tempfile, unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "probe"))
 import xpost
@@ -11,16 +11,6 @@ def item(g, title, hours_ago):
 
 
 class XPost(unittest.TestCase):
-    def test_oauth_signature_matches_manual(self):
-        keys = {"api_key": "ck", "api_secret": "cs&x", "access_token": "at", "access_secret": "as"}
-        h = xpost.oauth_header("POST", xpost.API, keys, nonce="n1", ts=1700000000)
-        params = "oauth_consumer_key=ck&oauth_nonce=n1&oauth_signature_method=HMAC-SHA1&oauth_timestamp=1700000000&oauth_token=at&oauth_version=1.0"
-        q = lambda s: urllib.parse.quote(s, safe="~-._")
-        base = "POST&" + q(xpost.API) + "&" + q(params)
-        sig = base64.b64encode(hmac.new(b"cs%26x&as", base.encode(), hashlib.sha1).digest()).decode()
-        self.assertIn(f'oauth_signature="{q(sig)}"', h)
-        self.assertTrue(h.startswith("OAuth "))
-
     def test_labels_move_to_front_and_text_is_clipped(self):
         self.assertEqual(xpost.post_text("Trending: Big claim - UNCONFIRMED, single source so far"), "Unconfirmed: Trending: Big claim")
         self.assertEqual(xpost.post_text("Trending: X - DISPUTED, sources disagree"), "Disputed: Trending: X")
@@ -47,6 +37,27 @@ class XPost(unittest.TestCase):
                '<pubDate>Sat, 05 Dec 2026 20:45:55 +0000</pubDate></item></channel></rss>')
         it = xpost.feed_items(xml)
         self.assertEqual(it[0]["title"], "AI services: OpenAI & co"); self.assertEqual(it[0]["guid"], "radar-1")
+
+
+class XAuth(unittest.TestCase):
+    def test_pkce_and_link(self):
+        import xauth
+        v = xauth.verifier("st", "secret")
+        self.assertEqual(v, xauth.verifier("st", "secret")); self.assertNotEqual(v, xauth.verifier("st2", "secret"))
+        self.assertTrue(43 <= len(v) <= 128)
+        link = xauth.auth_link("st", "cid", "secret")
+        self.assertIn("code_challenge=" + xauth.challenge(v), link); self.assertIn("offline.access", link.replace("%20", " "))
+
+    def test_token_encryption_round_trip(self):
+        import xauth
+        with tempfile.TemporaryDirectory() as d:
+            old = xauth.TOKEN_FILE; xauth.TOKEN_FILE = Path(d) / "t.enc"
+            try:
+                xauth.save({"refresh_token": "r1"}, "secret")
+                self.assertNotIn(b"r1", xauth.TOKEN_FILE.read_bytes())
+                self.assertEqual(xauth._crypt(xauth.TOKEN_FILE.read_bytes(), "secret", decrypt=True), b'{"refresh_token": "r1"}')
+            finally:
+                xauth.TOKEN_FILE = old
 
 
 if __name__ == "__main__":

@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>rAIdar · X connection</title><style>body{font:16px/1.5 system-ui,sans-serif;background:#141414;color:#dddcd7;max-width:640px;margin:40px auto;padding:0 16px}code{display:block;background:#232323;padding:10px;border-radius:8px;word-break:break-all;color:#f5f5f2;margin:6px 0 14px}button{background:#38d3f2;border:0;border-radius:8px;padding:6px 12px;font-weight:600;cursor:pointer}</style></head>
+<body><h1>rAIdar · X connection</h1><div id="out">No code in this address.</div>
+<script>
+const q=new URLSearchParams(location.search),c=q.get('code'),s=q.get('state'),e=q.get('error'),out=document.getElementById('out');
+function row(label,val){const p=document.createElement('p');p.textContent=label+' ';const b=document.createElement('button');b.textContent='copy';b.onclick=()=>navigator.clipboard.writeText(val);p.append(b);const k=document.createElement('code');k.textContent=val;out.append(p,k);}
+if(e){out.textContent='X did not authorise the app: '+e;}
+else if(c&&s){out.innerHTML='<p>Authorised. In GitHub: <b>Actions → x-connect → Run workflow</b>, choose step <b>exchange</b> and paste these two values (the code works once, for a few minutes):</p>';
+row('code',c);row('state',s);const a=document.createElement('a');a.href='https://github.com/lg330/technihub-ai-radar/actions/workflows/x-connect.yml';a.textContent='Open the x-connect workflow';a.style.color='#38d3f2';out.append(a);}
+</script></body></html>
