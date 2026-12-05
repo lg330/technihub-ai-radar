@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:57:19+00:00",
+ "generated_at": "2026-12-05T21:02:40+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,38 @@
    "items": 1
   }
  ],
- "headlines_24h": 37,
- "headlines_7d_sample": 172,
+ "headlines_24h": 36,
+ "headlines_7d_sample": 175,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "openai anthropic",
+   "count": 4,
+   "prev": 1,
+   "lift": 9.7,
+   "examples": [
+    {
+     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+     "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "domain": "The Verge"
+    }
+   ]
+  },
   {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.0,
+   "lift": 7.3,
    "examples": [
     {
      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
@@ -114,7 +137,7 @@
    "term": "revenue",
    "count": 3,
    "prev": 2,
-   "lift": 4.6,
+   "lift": 4.9,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -134,33 +157,10 @@
    ]
   },
   {
-   "term": "anthropic",
-   "count": 5,
-   "prev": 9,
-   "lift": 2.3,
-   "examples": [
-    {
-     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "domain": "The Verge"
-    },
-    {
-     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-     "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "nvidia",
    "count": 9,
    "prev": 27,
-   "lift": 1.5,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
@@ -182,9 +182,14 @@
   {
    "term": "encryption",
    "count": 4,
-   "prev": 14,
+   "prev": 15,
    "lift": 1.2,
    "examples": [
+    {
+     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+     "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
     {
      "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
@@ -194,11 +199,6 @@
      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-     "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-     "domain": "Wired"
     }
    ]
   },
