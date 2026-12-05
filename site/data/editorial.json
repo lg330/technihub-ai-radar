@@ -260,6 +260,170 @@
  },
  "topics": [
   {
+   "id": "t-us-agency-hacks",
+   "title": "Did hackers use an AI tool to break into US spy agencies?",
+   "updated": "2026-12-05",
+   "status": "Newspaper reports citing unnamed officials; attacker and AI role not confirmed",
+   "confidence": "unconfirmed",
+   "editor": "TechniHub editor",
+   "summary": "The New York Times reports, citing US officials, that hackers broke into unclassified systems used by several US agencies, and that an AI-powered hacking tool called Artex may have been used. Who was behind it has not been confirmed.",
+   "known": [
+    [
+     "Artex is AI software that runs attack tasks with language models; it was first published as a tool for authorised security testing and later misused.",
+     "https://decrypt.co/383997/what-is-artex-ai-hacking-tool-us-spy-agency-breach"
+    ],
+    [
+     "The FBI said in a 13 Nov advisory that Artex-related activity was linked to attacks on South Korean financial institutions, Decrypt reported.",
+     "https://decrypt.co/383997/what-is-artex-ai-hacking-tool-us-spy-agency-breach"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No agency has confirmed on the record that Artex or AI was used in the breaches, and who carried them out is unconfirmed.",
+     "https://decrypt.co/383997/what-is-artex-ai-hacking-tool-us-spy-agency-breach"
+    ],
+    [
+     "What information, if any, was taken remains unclear; officials said classified information was not compromised, according to the reports.",
+     "https://techradar.com/pro/security/hackers-breach-cia-system-in-possible-artex-cyberattack-and-leak-unclassified-data"
+    ]
+   ],
+   "claims": [
+    [
+     "The New York Times reported on 24 Nov that an unclassified intelligence system shared by the CIA, the National Geospatial-Intelligence Agency and the Office of the Director of National Intelligence was breached.",
+     "https://techradar.com/pro/security/hackers-breach-cia-system-in-possible-artex-cyberattack-and-leak-unclassified-data"
+    ],
+    [
+     "On 4 Dec the newspaper reported, citing US officials, that China-linked hackers likely breached several agencies, including networks used by the CIA and FBI, using AI.",
+     "https://www.asiaone.com/china/china-linked-hackers-used-ai-breach-us-agencies-nyt-reports"
+    ],
+    [
+     "China denies such allegations; the US administration denied that recent government network outages were coordinated attacks.",
+     "https://decrypt.co/383997/what-is-artex-ai-hacking-tool-us-spy-agency-breach"
+    ]
+   ],
+   "act": "Organisations: treat AI-assisted attacks as a present risk. Patch quickly, watch for fast automated scanning and follow your national cyber agency's guidance."
+  },
+  {
+   "id": "t-crypto",
+   "title": "Can AI break encryption, and Bitcoin?",
+   "updated": "2026-12-05",
+   "status": "Official statement and market reaction; no practical attack shown",
+   "summary": "AI's rapid progress in mathematics has raised fears that it could break the codes that protect banking, websites and cryptocurrencies. US agencies say AI companies have found something, but not an immediate threat; Bitcoin fell below $50,000 as investors reacted.",
+   "known": [
+    [
+     "On 2 Dec 2026 the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting the security of some cryptography in use today, and judged this not an immediate and widespread threat.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "The NSA told operators of the most sensitive government networks to speed up the move to quantum-resistant (post-quantum) encryption.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support moving to the post-quantum standards as soon as possible.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "On 4 Dec 2026 Bitcoin fell below $50,000 for the first time since August 2024, down about 17% in five days, after warnings that AI and quantum computers threaten encryption.",
+     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+    ],
+    [
+     "Tokens that claim resistance to quantum attacks rose and cybersecurity shares jumped, Reuters reported.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Which systems are affected has not been made public, and no practical attack on Bitcoin has been demonstrated. Bitcoin's signatures use elliptic curves, not RSA.",
+     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    ],
+    [
+     "There is still no publicly disclosed practical attack on Bitcoin, a wealth adviser told Fox Business.",
+     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+    ]
+   ],
+   "claims": [
+    [
+     "Some investors warn AI could eventually break Bitcoin's cryptography; research firm K33 says no compromise has been demonstrated.",
+     "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549"
+    ],
+    [
+     "The chief executive of a quantum-security crypto project said the NSA has not specified the risk, but its relevance to blockchains is clear.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ],
+    [
+     "Crypto executives have tried to play down the immediate risk, Reuters reported.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ]
+   ],
+   "act": "Expect scams that use this news, such as fake urgent requests to move your coins or reset your wallet: never share recovery phrases. Organisations: plan the move to post-quantum encryption."
+  },
+  {
+   "id": "t-nvidia-china-chips",
+   "title": "Are US AI chips leaking to China?",
+   "updated": "2026-12-05",
+   "status": "Testimony, lawmakers' allegations and a company board investigation; not a court finding",
+   "summary": "Nvidia's chief executive faced US Senate questions on 3 Dec about advanced AI chips reaching China despite export restrictions. A day later Nvidia said it would file its quarterly report late, citing weaknesses in its financial controls found during a board investigation that includes export-control questions.",
+   "known": [
+    [
+     "On 3 Dec 2026 the US Senate Banking Committee held a public hearing on Nvidia's compliance with export restrictions on AI chips.",
+     "http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+    ],
+    [
+     "Nvidia chief executive Jensen Huang told senators he believes computers containing Nvidia chips are being smuggled, blaming a complicated supply chain.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ],
+    [
+     "Huang said he learned in 2024 that the US Commerce Department was investigating Megaspeed, a company Nvidia then put on its no-sell list in 2025.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ],
+    [
+     "Nvidia announced new measures, including requiring cloud providers outside the US to use a tool that verifies where its products are.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ],
+    [
+     "On 4 Dec 2026 Nvidia told the US Securities and Exchange Commission it would file its quarterly report late, after finding material weaknesses in its financial-reporting controls.",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    ],
+    [
+     "Nvidia's filing says its board began an investigation on 8 Nov 2026, run by outside lawyers, into the chief executive's relationship with a former Megaspeed International executive, other relationships and possible export-control violations.",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    ],
+    [
+     "Nvidia says earlier conclusions that its controls were effective, including its auditor's report on them, should no longer be relied upon, but that its published financial statements were not misstated.",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Whether Megaspeed diverted Nvidia chips to China has not been established; the company was described as under federal investigation.",
+     "https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/"
+    ],
+    [
+     "The board investigation is not finished, and Nvidia's filing does not say any export law was broken.",
+     "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    ]
+   ],
+   "claims": [
+    [
+     "Huang has maintained that Nvidia complied with US export laws and said he does not believe Megaspeed diverted chips to China.",
+     "https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/"
+    ],
+    [
+     "Senator Elizabeth Warren accused Huang of lying to the public and investors about chips reaching China.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ],
+    [
+     "Representative John Moolenaar said there were \"multiple discrepancies\" between accounts from Huang and Nvidia's top lawyer.",
+     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
+    ],
+    [
+     "Nvidia says it intends to file the delayed quarterly report within the five-day extension, by 9 Dec.",
+     "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+    ]
+   ],
+   "act": "If your organisation uses advanced AI hardware or cloud capacity outside the US, expect tighter checks on where equipment is located, and watch for further US export-control steps."
+  },
+  {
    "id": "t-openai-revenue",
    "title": "Is OpenAI's growth slowing? A newspaper report shakes AI stocks",
    "updated": "2026-12-04",
@@ -310,52 +474,6 @@
     ]
    ],
    "act": "If your plans depend on an AI supplier's prices or long-term support, watch for funding and pricing changes, and avoid decisions based on a single unconfirmed report."
-  },
-  {
-   "id": "t-nvidia-china-chips",
-   "title": "Are US AI chips leaking to China?",
-   "updated": "2026-12-04",
-   "status": "Testimony and lawmakers' allegations; not a court finding",
-   "summary": "Nvidia's chief executive faced US Senate questions on 3 Dec about advanced AI chips reaching China despite export restrictions. He said computers containing Nvidia chips are being smuggled, but that the company followed export laws.",
-   "known": [
-    [
-     "On 3 Dec 2026 the US Senate Banking Committee held a public hearing on Nvidia's compliance with export restrictions on AI chips.",
-     "http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
-    ],
-    [
-     "Nvidia chief executive Jensen Huang told senators he believes computers containing Nvidia chips are being smuggled, blaming a complicated supply chain.",
-     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
-    ],
-    [
-     "Huang said he learned in 2024 that the US Commerce Department was investigating Megaspeed, a company Nvidia then put on its no-sell list in 2025.",
-     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
-    ],
-    [
-     "Nvidia announced new measures, including requiring cloud providers outside the US to use a tool that verifies where its products are.",
-     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
-    ]
-   ],
-   "not_shown": [
-    [
-     "Whether Megaspeed diverted Nvidia chips to China has not been established; the company was described as under federal investigation.",
-     "https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/"
-    ]
-   ],
-   "claims": [
-    [
-     "Huang has maintained that Nvidia complied with US export laws and said he does not believe Megaspeed diverted chips to China.",
-     "https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/"
-    ],
-    [
-     "Senator Elizabeth Warren accused Huang of lying to the public and investors about chips reaching China.",
-     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
-    ],
-    [
-     "Representative John Moolenaar said there were \"multiple discrepancies\" between accounts from Huang and Nvidia's top lawyer.",
-     "https://www.forbes.com/sites/saradorn/2026/12/03/heres-what-we-learned-from-jensen-huangs-senate-testimony/"
-    ]
-   ],
-   "act": "If your organisation uses advanced AI hardware or cloud capacity outside the US, expect tighter checks on where equipment is located, and watch for further US export-control steps."
   },
   {
    "id": "t-pace",
@@ -482,40 +600,6 @@
     ]
    ],
    "act": "If you use DoorDash, expect phishing emails, texts and calls that quote your name or address. Do not click links in unexpected messages; open the app directly."
-  },
-  {
-   "id": "t-crypto",
-   "title": "Can AI break encryption, and Bitcoin?",
-   "updated": "2026-12-03",
-   "status": "Official statement; no practical attack shown",
-   "summary": "AI's rapid progress in mathematics has raised fears that it could break the codes that protect banking, websites and cryptocurrencies. US agencies now say AI companies have found something, but not an immediate threat.",
-   "known": [
-    [
-     "On 2 Dec 2026 the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting the security of some cryptography in use today, and judged this not an immediate and widespread threat.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ],
-    [
-     "The NSA told operators of the most sensitive government networks to speed up the move to quantum-resistant (post-quantum) encryption.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ],
-    [
-     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support moving to the post-quantum standards as soon as possible.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ]
-   ],
-   "not_shown": [
-    [
-     "Which systems are affected has not been made public, and no practical attack on Bitcoin has been demonstrated. Bitcoin's signatures use elliptic curves, not RSA.",
-     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
-    ]
-   ],
-   "claims": [
-    [
-     "Some investors warn AI could eventually break Bitcoin's cryptography; research firm K33 says no compromise has been demonstrated.",
-     "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549"
-    ]
-   ],
-   "act": "Expect scams that use this news, such as fake urgent requests to move your coins or reset your wallet: never share recovery phrases. Organisations: plan the move to post-quantum encryption."
   },
   {
    "id": "t-math",
@@ -736,6 +820,18 @@
    "next_what": "OpenAI's response due to the news outlets' new motion on ChatGPT answers (their reply due 18 Dec)",
    "src": "https://ailawsuittracker.com/ai-copyright-lawsuits/",
    "src2": "https://news.bloomberglaw.com/ip-law/trump-administration-backs-openai-in-ny-times-copyright-suit"
+  },
+  {
+   "id": "k-rawstory",
+   "name": "Raw Story and AlterNet v. OpenAI",
+   "court": "US Court of Appeals, Second Circuit; case returns to US federal court, New York",
+   "about": "News publishers say OpenAI removed authors' names, titles and other copyright information from their articles when using them to train ChatGPT.",
+   "status": "active",
+   "latest": "4 Dec 2026: in a split decision the appeals court revived the lawsuit, which had been dismissed in OpenAI's favour; it found the publishers plausibly alleged that OpenAI's text extraction involved unauthorised copying, giving them the right to sue. One judge dissented.",
+   "next": null,
+   "next_what": null,
+   "src": "https://news.bloomberglaw.com/ip-law/openai-win-in-news-outlets-copyright-case-overturned-on-appeal-48",
+   "src2": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/"
   },
   {
    "id": "k-chatgpt-deaths",
