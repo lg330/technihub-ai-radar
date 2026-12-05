@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:17:32+00:00",
+ "generated_at": "2026-12-05T19:17:28+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -69,7 +69,7 @@
   {
    "outlet": "AI News",
    "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 119"
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "outlet": "The New York Times",
@@ -84,18 +84,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 1
+   "items": 0
   }
  ],
- "headlines_24h": 38,
- "headlines_7d_sample": 162,
+ "headlines_24h": 37,
+ "headlines_7d_sample": 165,
  "baseline_note": null,
  "rising": [
   {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 6.4,
+   "lift": 6.7,
    "examples": [
     {
      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
@@ -118,7 +118,7 @@
    "term": "revenue",
    "count": 3,
    "prev": 2,
-   "lift": 4.3,
+   "lift": 4.5,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -138,16 +138,34 @@
    ]
   },
   {
-   "term": "huang",
-   "count": 9,
-   "prev": 21,
-   "lift": 1.7,
+   "term": "anthropic",
+   "count": 3,
+   "prev": 8,
+   "lift": 1.5,
    "examples": [
     {
-     "title": "Jensen Huang does not recall",
-     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "domain": "TechCrunch"
+     "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+     "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+     "domain": "The Guardian"
     },
+    {
+     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Anthropic investor warns of 'human extinction' threat from AI",
+     "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 9,
+   "prev": 27,
+   "lift": 1.4,
+   "examples": [
     {
      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
      "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
@@ -157,6 +175,11 @@
      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
      "domain": "The New York Times"
+    },
+    {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -179,6 +202,29 @@
     {
      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "jensen huang",
+   "count": 3,
+   "prev": 19,
+   "lift": 0.7,
+   "examples": [
+    {
+     "title": "Jensen Huang does not recall",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+     "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
      "domain": "CNBC"
     }
    ]
