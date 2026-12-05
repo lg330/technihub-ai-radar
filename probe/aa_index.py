@@ -39,7 +39,7 @@ def split_name(name):
     """'GPT-6.2 Astra (xhigh)' -> ('GPT-6.2 Astra', 'Xhigh')."""
     m = SETTING.search(name or "")
     if not m: return (name or "").strip(), ""
-    s = m.group(1).strip()
+    s = m.group(1).split(",")[0].strip()   # "Max, Default Fallback" -> "Max"
     return name[:m.start()].strip(), (s[:1].upper() + s[1:]) if s else ""
 
 

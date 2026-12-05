@@ -9,7 +9,7 @@ M = lambda name, maker, sc, open_=False: {"name": name, "model_creator": {"name"
 
 class AAIndex(unittest.TestCase):
     def test_best_setting_per_model_and_open_list(self):
-        ms = [M("Model A (high)", "Lab1", 60.4), M("Model A (max)", "Lab1", 64.6), M("Model B", "Lab2", 62),
+        ms = [M("Model A (high)", "Lab1", 60.4), M("Model A (max, Default Fallback)", "Lab1", 64.6), M("Model B", "Lab2", 62),
               M("Open C (high)", "Lab3", 40, True), M("Open D", "Lab4", 35, True), M("No score", "Lab5", None)]
         top = aa.ranking(ms)
         self.assertEqual(top[0], ["Model A", "Lab1", 65, "Max"])
