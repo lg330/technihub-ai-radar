@@ -6,4 +6,5 @@ render(){ google-chrome --headless=new --disable-gpu --hide-scrollbars --force-d
   --window-size="$2" --screenshot="$PWD/$1.png" "file://$PWD/$1.html" >/dev/null 2>&1; }
 render x-header 1500,500
 render x-avatar 400,400
+render linkedin-cover 2256,382
 ls -la *.png

@@ -91,6 +91,14 @@ jobs:
           if python3 probe/due.py monthly reports_drafts 4; then
             python3 probe/monthly.py || echo "monthly draft failed"
           fi
+      - name: Posts on X (@rAIdar_live) from the feed; only when X_POST_ENABLED is true and the user-token secrets exist
+        env:
+          X_POST_ENABLED: ${{ vars.X_POST_ENABLED }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: python3 probe/xpost.py || echo "x posts failed; site update continues"
       - name: Commit data
         run: |
           git config user.name "ai-radar-bot"; git config user.email "radar@technihub.net"
