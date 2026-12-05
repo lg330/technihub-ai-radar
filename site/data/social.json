@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T04:47:49+00:00",
+ "generated_at": "2026-12-05T04:52:55+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
    "stories_24h": 1115,
-   "stories_7d": 7505,
+   "stories_7d": 7506,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,15 +32,15 @@
      2
     ]
    ],
-   "as_of": "2026-12-05T04:47:49+00:00"
+   "as_of": "2026-12-05T04:52:55+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 13,
    "sample_seconds": 120,
-   "posts_sampled": 2733,
-   "ai_posts_per_hour": 450,
+   "posts_sampled": 2918,
+   "ai_posts_per_hour": 660,
    "spikes": {},
    "most_mentioned": [
     [
@@ -48,15 +48,27 @@
      390
     ],
     [
-     "OpenAI / ChatGPT",
-     30
+     "Anthropic / Claude",
+     90
+    ],
+    [
+     "Microsoft Copilot",
+     60
     ],
     [
      "xAI / Grok",
      30
+    ],
+    [
+     "DeepSeek",
+     30
+    ],
+    [
+     "OpenAI / ChatGPT",
+     30
     ]
    ],
-   "as_of": "2026-12-05T04:47:49+00:00"
+   "as_of": "2026-12-05T04:52:55+00:00"
   }
  },
  "rising": [],
@@ -68,7 +80,7 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 8011,
+    "stars": 8015,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
@@ -82,14 +94,14 @@
    {
     "name": "rinbayconra1977/mit-institute-free-ai-api",
     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "stars": 407,
+    "stars": 410,
     "about": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. ",
     "created": "2026-12-04"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 400,
+    "stars": 402,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
