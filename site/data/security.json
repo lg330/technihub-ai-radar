@@ -1,35 +1,8 @@
 {
- "generated_at": "2026-12-05T06:50:40+00:00",
+ "generated_at": "2026-12-05T07:46:01+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
-  {
-   "id": "CVE-2026-143436",
-   "keyword": "llm",
-   "published": "2026-12-05T03:19:55.380",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: conntrack: fix unlikely UaF in gc worker\n\nWhen early-drop scan is enabled, gc_worker() reads tmp->ct_net, resolves\ncnet with nf_ct_pernet(), and reads cnet->count with RCU read lock held but\nbefore ac",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143436"
-  },
-  {
-   "id": "CVE-2026-143432",
-   "keyword": "llm",
-   "published": "2026-12-05T03:19:54.837",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\npppoe: drop discovery frames with no MAC header\n\nCommit 8540827ebac6 (\"pppoe: fix reception of frames with no mac\nheader\") drops PPPoE session frames with no MAC header to avoid reading\nuninitialized memory.\n\nAp",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143432"
-  },
-  {
-   "id": "CVE-2026-145358",
-   "keyword": "llm",
-   "published": "2026-12-04T22:18:16.903",
-   "severity": [
-    "HIGH",
-    7.1
-   ],
-   "summary": "markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust server memory or hang requests by supplying URLs to slow or oversized responses. Attackers can steer an LLM agent via prompt injection into calling webpage-to",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145358"
-  },
   {
    "id": "CVE-2026-145153",
    "keyword": "langchain",
@@ -97,28 +70,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769"
   },
   {
-   "id": "CVE-2026-144587",
-   "keyword": "llm",
-   "published": "2026-12-04T02:17:02.420",
-   "severity": [
-    "MEDIUM",
-    6.8
-   ],
-   "summary": "Graphify 0.9.70 through 0.9.126 contains a file disclosure vulnerability that allows attackers to read local host files by bypassing include-directive stripping in Fortran preprocessing. Malicious capital-F Fortran files can use #import, #include_next, line splices, comments, or ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144587"
-  },
-  {
-   "id": "CVE-2026-142652",
-   "keyword": "llm",
-   "published": "2026-12-03T17:18:06.347",
-   "severity": [
-    "HIGH",
-    7.7
-   ],
-   "summary": "Agenta is an open-source LLMOps platform. Prior to 0.122.5, the full-text content filter accepted by POST /api/spans/query passes a user-supplied search term through api/oss/src/dbs/postgres/tracing/utils.py in _handle_fts_field without parameter binding or escaping, allowing an ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142652"
-  },
-  {
    "id": "CVE-2026-112253",
    "keyword": "transformers",
    "published": "2026-12-03T12:18:00.393",
@@ -130,71 +81,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-112253"
   },
   {
-   "id": "CVE-2026-143400",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:33.960",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio_net: check RX buffer length before DMA sync\n\nAn RX queue that uses the DMA API (rq->use_page_pool_dma, for example\nwith VIRTIO_F_ACCESS_PLATFORM) syncs each received buffer with\npage_pool_dma_sync_for_cpu",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143400"
-  },
-  {
-   "id": "CVE-2026-143319",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:19.170",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: hci_core: Initialize IRK before publication\n\nhci_add_irk() initializes the identity address and address type of a newly\nallocated IRK, publishes it on hdev->identity_resolving_keys, and only then\ninit",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143319"
-  },
-  {
-   "id": "CVE-2026-143270",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:10.770",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bridge: disable MRP ports before the FDB flush in del_nbp()\n\ndel_nbp() flushes the port's FDB entries before it unregisters the RX\nhandler. For a normal port, br_stp_disable_port() moves the port to\nBR_STAT",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143270"
-  },
-  {
-   "id": "CVE-2026-143265",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:09.873",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack_sip: fix OOB read in ct_sip_parse_transport()\n\nct_sip_parse_transport() compares the value of the \"transport=\" header\nparameter against \"TCP\"/\"UDP\" with strncasecmp(..., 3), but it never\n",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143265"
-  },
-  {
-   "id": "CVE-2026-143263",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:09.523",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nat: zero newrange before filling it in\n\nnf_nat_masquerade_ipv4(), nf_nat_masquerade_ipv6(), netmap_tg4() and\nnetmap_tg6() each build a stack-local struct nf_nat_range2 from the\ncaller-supplied range,",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143263"
-  },
-  {
-   "id": "CVE-2026-143210",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:58.860",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: skbuff: uncharge trimmed zerocopy frags on error\n\n__zerocopy_sg_from_iter() accounts for the frags that it adds even when\nit returns an error: it adds the growth of skb->truesize to\nsk_wmem_queued and, unle",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143210"
-  },
-  {
-   "id": "CVE-2026-143161",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:51.243",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/rds: Do not unpin a page after a failed atomic pin\n\nrds_cmsg_atomic() assumes that a non-NULL output from rds_pin_pages()\nrepresents a pin that it owns. However, pin_user_pages_fast() can roll\nback a fast-GU",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143161"
-  },
-  {
    "id": "CVE-2026-143155",
    "keyword": "anthropic",
    "published": "2026-12-03T10:17:50.297",
@@ -203,176 +89,273 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143155"
   },
   {
-   "id": "CVE-2026-143153",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:49.973",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: free saved_syn after an RCU grace period\n\ntcp_reqsk_record_syn() allocates saved_syn separately from its request\nsocket. bpf_sock_ops_get_syn() can load that pointer while processing a\nretransmitted SYN und",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143153"
-  },
-  {
-   "id": "CVE-2026-143141",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:48.017",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ngtp: free the skb after handling an echo response\n\ngtp0_handle_echo_resp() and gtp1u_handle_echo_resp() return the result\nof genlmsg_multicast_netns() to gtp_encap_recv().  When the netlink\nnotification is deliv",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143141"
-  },
-  {
-   "id": "CVE-2026-143138",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:47.543",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: avoid parsing headers from shared fragments\n\nWhen an skb has an empty linear head, skb_gro_reset_offset() can expose\nthe first page fragment directly to GRO header parsers. For an\nSKBFL_SHARED_FRAG skb",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143138"
-  },
-  {
-   "id": "CVE-2026-143137",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:47.387",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: do not undo remote checksum offload on merged packets\n\nskb_gro_flush_final_remcsum() calls skb_gro_remcsum_cleanup() to undo\nthe checksum adjustment done by skb_gro_remcsum_process() when the\npacket wa",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143137"
-  },
-  {
-   "id": "CVE-2026-143136",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:47.240",
-   "severity": [
-    "HIGH",
-    8.1
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: invalidate frag0 after a pull\n\nSince commit bd56a29c7a4e (\"net: gro: change skb_gro_network_header()\"),\nskb_gro_header_slow() no longer invalidates NAPI_GRO_CB(skb)->frag0\nafter pskb_may_pull(). skb_gr",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143136"
-  },
-  {
-   "id": "CVE-2026-143087",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:39.557",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsched/uclamp: Reject clamp values above SCHED_CAPACITY_SCALE\n\nsched_setattr() accepts sched_util_min and sched_util_max values that do\nnot fit in uclamp_se::value. A single thread can do:\n\n  sched_setattr(max = ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143087"
-  },
-  {
-   "id": "CVE-2026-143086",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:39.380",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsched/core: Fix cpuset_mutex double unlock in __sched_setscheduler()\n\nA sched_setattr() with SCHED_FLAG_KEEP_POLICY on a SCHED_DEADLINE task\nunlocks cpuset_mutex twice if the task's policy changes concurrently:\n",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143086"
-  },
-  {
-   "id": "CVE-2026-143083",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:38.913",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: avoid requeueing pending control chunks\n\nThe T4 and RE-CONFIG timeout handlers take a reference to their cached\ncontrol chunk and submit it through SCTP_CMD_REPLY. A previous\ntransmission can still be on t",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143083"
-  },
-  {
-   "id": "CVE-2026-143073",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:37.453",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211_hwsim: ignore non-generic netlink releases\n\nClosing an unrelated netlink socket can remove mac80211_hwsim radios or\nclear the active wmediumd registration when its port ID matches a generic\nnetlin",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143073"
-  },
-  {
-   "id": "CVE-2026-143071",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:37.137",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: cfg80211: release rejected nontransmitted BSS reference\n\nRepeated MBSSID reports without an SSID can leak BSS entries outside the\nscan cache, where the BSS entry limit cannot account for them.\n\n__cfg80211_",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143071"
-  },
-  {
-   "id": "CVE-2026-143070",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.977",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: cfg80211: preserve mesh A-MSDU lengths when adding mesh headers\n\nA malformed mesh A-MSDU subframe with a declared payload length near\n65535 bytes can pass validation against a much shorter aggregate.\n\nieee",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143070"
-  },
-  {
-   "id": "CVE-2026-143068",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.690",
+   "id": "CVE-2026-128876",
+   "keyword": "model context protocol",
+   "published": "2026-12-03T03:18:43.560",
    "severity": [
     "HIGH",
     8.8
    ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: drain link readers before stopping removed links\n\nRemoving an MLO link can leave work queued on its link container after\nthe container is freed.\n\nieee80211_tear_down_links() stops each link befor",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143068"
+   "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interfac",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-128876"
   },
   {
-   "id": "CVE-2026-143067",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.520",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: recheck injected headers after removing FCS\n\nInjecting a short frame with IEEE80211_RADIOTAP_F_FCS on a monitor\ninterface can pass a truncated 802.11 header to transmit handlers.\n\nieee80211_monit",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143067"
+   "id": "CVE-2026-128867",
+   "keyword": "model context protocol",
+   "published": "2026-12-03T03:18:43.417",
+   "severity": [
+    "HIGH",
+    8.8
+   ],
+   "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow,",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867"
   },
   {
-   "id": "CVE-2026-143066",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.353",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: recheck the IBSS station limit before insertion\n\nFrames from successive unknown IBSS peers can make the deferred worker\ninstall more than 128 stations.\n\nThe receive path checks local->num_sta bef",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143066"
+   "id": "CVE-2026-120038",
+   "keyword": "openai",
+   "published": "2026-12-03T03:18:40.457",
+   "severity": [
+    "MEDIUM",
+    6.5
+   ],
+   "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an authenticated attacker to obtain provider credentials due to improper credential-to-endpoint binding in the unified model-instantiation path. A user can specify an attacker-controlled OpenAI base_url, causing the server to tran",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-120038"
   },
   {
-   "id": "CVE-2026-143065",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.207",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: recheck the OCB station limit before insertion\n\nFrames from successive unknown OCB peers can make the deferred worker\ninstall more than 128 stations.\n\nThe receive path checks local->num_sta befor",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143065"
+   "id": "CVE-2026-142491",
+   "keyword": "hugging face",
+   "published": "2026-12-02T18:19:01.047",
+   "severity": [
+    "HIGH",
+    8.5
+   ],
+   "summary": "eole through 0.6.8 contains an eval injection vulnerability in pydantic configuration validators that allows attackers to execute Python code by supplying a crafted model directory. Attackers can distribute a model or Hugging Face repository whose config.json contains malicious s",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142491"
   },
   {
-   "id": "CVE-2026-143064",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.060",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: reject invalid EHT guard intervals in airtime estimates\n\nAn invalid EHT guard interval can select the wrong airtime group and, at\n320 MHz, read beyond airtime_mcs_groups.\n\nGuard interval 3 advanc",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143064"
+   "id": "CVE-2026-142197",
+   "keyword": "llama",
+   "published": "2026-12-02T17:17:41.110",
+   "severity": [
+    "MEDIUM",
+    6.0
+   ],
+   "summary": "llama-index-tools-requests through 0.8.0 contains a URL parser differential vulnerability in RequestsToolSpec that allows attackers to redirect per-domain secret headers by embedding a backslash in URLs. Attackers can use prompt injection or user-supplied URLs so urlparse() match",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142197"
   },
   {
-   "id": "CVE-2026-143062",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:35.463",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: bound pending IBSS station allocations\n\nDelaying the IBSS station worker while frames arrive from new peers can\nretain an unbounded number of station allocations.\n\nThe receive-side limit counts i",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143062"
+   "id": "CVE-2026-142196",
+   "keyword": "pytorch",
+   "published": "2026-12-02T17:17:40.960",
+   "severity": [
+    "HIGH",
+    7.3
+   ],
+   "summary": "PyTorch Lightning through 2.6.6 contains an insecure deserialization vulnerability in FSDPStrategy.load_checkpoint that ignores weights_only=True when loading local single-file checkpoints. Attackers who supply a crafted checkpoint can embed a pickle payload that _LazyLoadingUnpi",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142196"
   },
   {
-   "id": "CVE-2026-143061",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:35.303",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: bound pending OCB station allocations\n\nDelaying the OCB station worker while frames arrive from new peers can\nretain an unbounded number of station allocations.\n\nThe receive-side limit counts ins",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143061"
+   "id": "CVE-2026-75519",
+   "keyword": "model context protocol",
+   "published": "2026-12-02T16:17:56.720",
+   "severity": [
+    "HIGH",
+    8.8
+   ],
+   "summary": "anymd is a Model Context Protocol server for reading PDF documents. Prior to version 2.4.1, the read_pdf tool accepted URL sources with no SSRF or scheme validation. The URL branch passed source.url directly to PDF.js, which could fetch internal HTTP endpoints (SSRF), follow redi",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-75519"
   },
   {
-   "id": "CVE-2026-142969",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:19.957",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nUSB: serial: upd78f0730: fix NULL-deref on hangup\n\nThe port tty pointer is cleared on hangup before deasserting the modem\ncontrol signals and should not be used in the dtr_rts() callback.\n\nFactor out a new upd78",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142969"
+   "id": "CVE-2026-127929",
+   "keyword": "openai",
+   "published": "2026-12-02T14:17:11.777",
+   "severity": [
+    "MEDIUM",
+    5.1
+   ],
+   "summary": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.\nThe admin changelist allows staff users with view permission on a registered model to enumerate model values via repeated lookup searches using crafted query strings that reference rever",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-127929"
   },
   {
-   "id": "CVE-2026-142951",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:14.637",
+   "id": "CVE-2026-141343",
+   "keyword": "pytorch",
+   "published": "2026-12-01T16:18:27.990",
+   "severity": [
+    "HIGH",
+    8.5
+   ],
+   "summary": "DLOmix 0.2.8 before 0.4.1 contains an unsafe deserialization vulnerability that allows attackers to execute code by supplying malicious PyTorch model files to InferencePipeline.load. Attackers can publish a crafted model.pt in a Hugging Face Hub repository loaded via from_pretrai",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141343"
+  },
+  {
+   "id": "CVE-2026-139989",
+   "keyword": "hugging face",
+   "published": "2026-11-30T19:17:58.953",
+   "severity": [
+    "HIGH",
+    8.5
+   ],
+   "summary": "Languagemodels 1.0.0 contains a template injection vulnerability in Config.use_hf_model that allows remote attackers to execute code by supplying a malicious Hugging Face model chat_template. Attackers who control a model repository can craft a chat_template in tokenizer_config.j",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-139989"
+  },
+  {
+   "id": "CVE-2026-139818",
+   "keyword": "vllm",
+   "published": "2026-11-30T19:17:57.997",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "A weakness has been identified in vllm-project vLLM up to 0.34.0. The impacted element is the function ProcessorInputs.get_mm_hashes of the file vllm/multimodal/processing/inputs.py of the component Multimodal Processing. This manipulation of the argument uuid causes insufficient",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-139818"
+  },
+  {
+   "id": "CVE-2026-137189",
+   "keyword": "model context protocol",
+   "published": "2026-11-30T19:17:56.423",
+   "severity": [
+    "CRITICAL",
+    9.3
+   ],
+   "summary": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 2.1.3, ManagementRouteSecurityMiddleware in jupyter_mcp_server/server.py checks request.url.hostname rather than the actual TCP peer before permitting access to /api/connect, /api/stop, and /api/healthz. ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-137189"
+  },
+  {
+   "id": "CVE-2026-137187",
+   "keyword": "model context protocol",
+   "published": "2026-11-30T19:17:56.117",
+   "severity": [
+    "MEDIUM",
+    5.4
+   ],
+   "summary": "@zereight/mcp-gitlab is a Model Context Protocol server for GitLab. From 2.2.5 until 2.3.7, assertProjectAllowlist for gitlab_api_request in tools/gitlab-api-request.ts returns without enforcing the configured allowedProjectIds check when readProjectIdFromApiRelativePath cannot e",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-137187"
+  },
+  {
+   "id": "CVE-2026-137186",
+   "keyword": "model context protocol",
+   "published": "2026-11-30T19:17:55.957",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "pluggedin-app is a self-hostable web interface for managing Model Context Protocol servers. Prior to 4.0.0, an authenticated user adding a STDIO MCP server can supply crafted args that PackageManager.transformCommand() extracts as a package name. validateCommandArgs does not reje",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-137186"
+  },
+  {
+   "id": "CVE-2026-137184",
+   "keyword": "model context protocol",
+   "published": "2026-11-30T19:17:55.640",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "PowerShell MCP is a Model Context Protocol server for headless Windows operations. Prior to 0.5.3, the winrm_exec tool places a script containing the caller-supplied WinRM username and plaintext password in the PowerShell child process's -Command argument when explicit credential",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-137184"
+  },
+  {
+   "id": "CVE-2026-102735",
+   "keyword": "model context protocol",
+   "published": "2026-11-30T18:18:29.373",
+   "severity": [
+    "HIGH",
+    7.5
+   ],
+   "summary": "mcp-server-kubernetes is a Model Context Protocol server for Kubernetes cluster management. Prior to version 4.0.8, the SSE transport of mcp-server-kubernetes does not validate the Host header of incoming requests, which makes it vulnerable to DNS rebinding. This issue has been p",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-102735"
+  },
+  {
+   "id": "CVE-2026-139401",
+   "keyword": "openai",
+   "published": "2026-11-30T14:19:08.390",
    "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: fix skb_over_panic when adding addresses with a pending delete of another family\n\nsctp_make_asconf_update_ip() accounts for a pending DEL_IP\nparameter by reusing the length of the address being added. The\n",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142951"
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet-auth: reject undersized AUTH_SEND payloads\n\nnvmet_execute_auth_send() allocates and copies the initiator-supplied\ntransfer length, then reads auth_type and auth_id through a common DHCHAP\nmessage pointer. ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-139401"
+  },
+  {
+   "id": "CVE-2026-139219",
+   "keyword": "anthropic",
+   "published": "2026-11-30T14:18:42.173",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: shrink the payload-only part of skb dataref to one bit\n\nskb_shinfo(skb)->dataref is split in two 16-bit halves: the lower\none counts all references, the upper one the payload-only (nohdr)\nreferences.\n\n__skb",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-139219"
+  },
+  {
+   "id": "CVE-2026-100019",
+   "keyword": "anthropic",
+   "published": "2026-11-30T14:17:17.107",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ncgroup: fix cgroup.kill for exited thread group leader\n\ncgroup.kill does not work in case a process' thread group leader is gone\nbut other threads are still running. This is because __cgroup_kill()\nonly walks th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-100019"
+  },
+  {
+   "id": "CVE-2026-138094",
+   "keyword": "llama",
+   "published": "2026-11-29T00:16:58.470",
+   "severity": [
+    "MEDIUM",
+    4.8
+   ],
+   "summary": "A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0. Impacted is the function ggml_acc_impl of the file ggml/src/ggml.c of the component ggml Handler. Such manipulation leads to numeric truncation error. The attack can only be performed from a local envir",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-138094"
+  },
+  {
+   "id": "CVE-2026-138092",
+   "keyword": "llama",
+   "published": "2026-11-29T00:16:57.940",
+   "severity": [
+    "MEDIUM",
+    4.8
+   ],
+   "summary": "A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0. This vulnerability affects the function ggml_roll of the file ggml/src/ggml.c of the component Ggml Tensor Library Roll Operation. The manipulation results in integer overflow. The attack needs to be approache",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-138092"
+  },
+  {
+   "id": "CVE-2026-138052",
+   "keyword": "openai",
+   "published": "2026-11-28T14:17:50.653",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.2.2. Impacted is the function amf_sbi::discover_smf of the file src/amf-app/amf_sbi.cpp of the component AMF. The manipulation results in denial of service. The attack can be executed remotely. The exploit is n",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-138052"
+  },
+  {
+   "id": "CVE-2026-138051",
+   "keyword": "openai",
+   "published": "2026-11-28T14:17:50.460",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-upf up to 2.2.2. This issue affects the function pfcp_user_id_ie::load_from of the file pfcp/3gpp_29.244.hpp of the component PFCP N4 User ID IE Type 141 Parser. The manipulation leads to heap-based buffer ov",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-138051"
+  },
+  {
+   "id": "CVE-2026-138050",
+   "keyword": "openai",
+   "published": "2026-11-28T14:17:49.773",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-udr up to 2.2.2. This vulnerability affects unknown code of the file src/udr_app/database/mysql_db.cpp of the component Nudr_DR. Executing a manipulation of the argument ueId can lead to sql injection. The attack may be ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-138050"
+  },
+  {
+   "id": "CVE-2026-138049",
+   "keyword": "openai",
+   "published": "2026-11-28T13:17:03.717",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A security flaw has been discovered in OpenAirInterface oai-cn5g-nrf up to 2.2.1. This affects the function notify_subscribed_event of the file src/nrf_app/nrf_client.cpp of the component NRF. Performing a manipulation results in null pointer dereference. The attack may be initia",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-138049"
   }
  ]
 }
