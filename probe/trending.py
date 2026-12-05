@@ -26,10 +26,9 @@ FEEDS = [
     ("Ars Technica", "https://arstechnica.com/ai/feed/", True),
     ("MIT Technology Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed", True),
     ("Wired", "https://www.wired.com/feed/tag/ai/latest/rss", True),
-    ("VentureBeat", "https://venturebeat.com/category/ai/feed/", True),
+    ("IEEE Spectrum", "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss", True),  # replaced VentureBeat (HTTP 429 to GitHub on every run, 5 Dec)
     ("The Register", "https://www.theregister.com/software/ai_ml/headlines.atom", True),
     ("ZDNET", "https://www.zdnet.com/topic/artificial-intelligence/rss.xml", True),
-    ("AI News", "https://www.artificialintelligence-news.com/feed/", True),
     ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", False),
     ("CNBC", "https://www.cnbc.com/id/19854910/device/rss/rss.html", False),
     ("Engadget", "https://www.engadget.com/rss.xml", False),
