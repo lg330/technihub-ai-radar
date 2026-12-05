@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:53:20+00:00",
+ "generated_at": "2026-12-05T06:47:13+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -24,7 +24,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "outlet": "TechCrunch",
@@ -69,7 +69,7 @@
   {
    "outlet": "AI News",
    "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 119"
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "outlet": "The New York Times",
@@ -87,7 +87,7 @@
    "items": 6
   }
  ],
- "headlines_24h": 53,
+ "headlines_24h": 54,
  "headlines_7d_sample": 131,
  "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
  "rising": [
@@ -95,7 +95,7 @@
    "term": "revenue",
    "count": 5,
    "prev": 0,
-   "lift": 12.4,
+   "lift": 12.1,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -118,7 +118,7 @@
    "term": "trump",
    "count": 5,
    "prev": 1,
-   "lift": 6.2,
+   "lift": 6.1,
    "examples": [
     {
      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
@@ -164,7 +164,7 @@
    "term": "data",
    "count": 3,
    "prev": 1,
-   "lift": 3.7,
+   "lift": 3.6,
    "examples": [
     {
      "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
@@ -187,7 +187,7 @@
    "term": "security",
    "count": 3,
    "prev": 3,
-   "lift": 1.9,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
