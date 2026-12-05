@@ -1,0 +1,225 @@
+"""TechniHub AI Radar - stand-alone pages for what people search (stdlib only). Runs every run, after changes.py.
+
+The main page is built in the browser, which search engines index poorly. This writes plain HTML pages, one per
+common question, from the same data files, with their own title, description, date and sources:
+  /is-ai-down/ and /is-<service>-down/ (ChatGPT, Claude, Gemini, Le Chat, DeepSeek), /new-ai-models/, /best-ai-models/,
+  /ai-court-cases/, /ai-harms/, /ai-rules/, /ai-agents/
+Also writes site/sitemap.xml and site/robots.txt. Nothing here adds facts: every line comes from a data file and keeps
+its source link and label. Usage: python3 probe/pages.py"""
+import datetime as dt, html, json, re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE, DATA = ROOT / "site", ROOT / "site" / "data"
+BASE = "https://radar.technihub.net/"
+APP = {"openai": ("ChatGPT", "OpenAI", "chatgpt"), "anthropic": ("Claude", "Anthropic", "claude"), "google": ("Gemini", "Google", "gemini"),
+       "mistral": ("Le Chat", "Mistral AI", "le-chat"), "deepseek": ("DeepSeek", "DeepSeek", "deepseek")}
+CONF = {"unconfirmed": "UNCONFIRMED: single source so far", "disputed": "DISPUTED: sources disagree"}
+HELP = ('<p class="help">Some items involve suicide. If you are struggling, you are not alone: find a free, confidential helpline in '
+        'your country at <a href="https://findahelpline.com">findahelpline.com</a>, or call your local emergency number if you are in danger now.</p>')
+
+e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
+
+def load(name, default=None):
+    p = DATA / name
+    try: return json.loads(p.read_text()) if p.exists() else default
+    except ValueError: return default
+
+def a(text, url):
+    return f'<a href="{e(url)}">{e(text)}</a>' if url and re.match(r"https?://", str(url)) else e(text)
+
+def fd(d):
+    try: return dt.date.fromisoformat(str(d)[:10]).strftime("%-d %b %Y")
+    except ValueError: return e(d)
+
+def ago(iso, now):
+    try: m = int((now - dt.datetime.fromisoformat(str(iso).replace("Z", "+00:00"))).total_seconds() // 60)
+    except ValueError: return ""
+    return "just now" if m < 1 else f"{m} min ago" if m < 120 else f"{m // 60} hours ago"
+
+NAV = [("is-ai-down", "Is AI down?"), ("new-ai-models", "New AI models and prices"), ("best-ai-models", "Best AI models"),
+       ("ai-court-cases", "AI court cases"), ("ai-harms", "AI harms"), ("ai-rules", "AI rules"), ("ai-agents", "AI agents on the web")]
+
+PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{base}og-image.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{base}vendor/fonts.css"><link rel="alternate" type="application/rss+xml" title="AI Radar by TechniHub" href="{base}feed.xml">
+<script type="application/ld+json">{ld}</script>
+<style>body{{margin:0;background:#141414;color:#dddcd7;font:16px/1.65 Inter,system-ui,"Segoe UI",Arial,sans-serif}}main{{max-width:820px;margin:0 auto;padding:22px 18px 60px}}
+h1{{font:600 30px/1.2 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:10px 0 6px}}h2{{font:600 20px/1.3 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:28px 0 6px}}
+a{{color:#7dd3fc}}.s{{color:#a3a3a3;font-size:14px}}.ans{{font-size:22px;color:#f5f5f2;margin:12px 0}}.ok{{color:#4ade80}}.warn{{color:#fbbf24}}.bad{{color:#f87171}}
+li{{margin:7px 0}}.lbl{{display:inline-block;font-size:12px;padding:0 7px;border:1px solid #444;border-radius:9px;color:#bbb;margin-left:4px}}.unc{{color:#fbbf24;border-color:#92400e}}
+table{{border-collapse:collapse;width:100%;font-size:15px}}td,th{{text-align:left;padding:6px 8px;border-bottom:1px solid #2a2a2a}}th{{color:#a3a3a3;font-weight:500}}
+nav a{{margin-right:12px;font-size:14px;white-space:nowrap}}.help{{background:#1e1b2e;border-left:3px solid #818cf8;padding:10px 12px;font-size:14px}}
+footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style></head>
+<body><main><nav><a href="{base}">← AI Radar (live page)</a>{nav}</nav>
+<h1>{h1}</h1><p class="s">Updated {updated} UTC · from AI Radar's data files, every item with its source</p>
+{body}
+<footer>AI Radar by TechniHub: a live, sourced view of AI. Rebuilt about every 15 minutes. Our own compilations are free to reuse under CC BY 4.0 with
+credit to "AI Radar by TechniHub" and a link; third-party data keeps its own licence. <a href="{base}about.html">About, method and corrections</a> ·
+<a href="{base}feed.xml">RSS</a> · <a href="{base}weekly/">AI this week</a></footer></main><!-- ANALYTICS --></body></html>
+"""
+
+def render(slug, title, h1, desc, body, now, ld_type="WebPage"):
+    url = BASE + slug + "/"
+    ld = json.dumps({"@context": "https://schema.org", "@type": ld_type, "name": title, "description": desc, "url": url,
+                     "dateModified": now.replace(microsecond=0).isoformat(), "isAccessibleForFree": True,
+                     "publisher": {"@type": "Organization", "name": "TechniHub FZE", "url": "https://technihub.net"},
+                     "license": "https://creativecommons.org/licenses/by/4.0/"}, ensure_ascii=False).replace("</", "<\\/")
+    nav = "".join(f'<a href="{BASE}{s}/">{e(t)}</a>' for s, t in NAV if s != slug)
+    out = SITE / slug / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(PAGE.format(title=e(title), desc=e(desc), url=url, base=BASE, ld=ld, nav=nav, h1=e(h1),
+                               updated=now.strftime("%-d %b %Y, %H:%M"), body=body))
+    return url
+
+# ---------- pages
+def down_pages(now):
+    L, T = load("latest.json", {}) or {}, load("trends.json", {}) or {}
+    av = T.get("availability_30d") or {}
+    rows, urls = [], []
+    for p in L.get("providers", []):
+        if p["id"] not in APP: continue
+        app, co, slug = APP[p["id"]]
+        st, sp, api = p.get("status"), p.get("status_page") or {}, p.get("api") or {}
+        inc = [i for i in sp.get("incidents", []) if i.get("status") not in ("resolved", "postmortem")]
+        if st == "down": ans, cls = f"Yes: {app} looks down right now.", "bad"
+        elif st == "degraded": ans, cls = f"Partly: {app} is working, but {co} reports a problem.", "warn"
+        elif st == "up": ans, cls = f"No: {app} is working.", "ok"
+        else: ans, cls = f"Not known yet: our last check of {app} gave no clear answer.", "warn"
+        a30 = av.get(p["id"]) or {}
+        body = (f'<p class="ans {cls}">{e(ans)}</p>'
+                f'<p>Our check: {co}\'s service {"answered" if api.get("state") == "ok" else "did not answer properly"}'
+                f'{" in " + str(api.get("latency_ms")) + " ms" if api.get("latency_ms") else ""}, checked {ago(L.get("generated_at"), now)} '
+                f'({e(L.get("vantage", "US cloud probe"))}). Basis: {e(p.get("basis"))}.</p>'
+                + (f'<h2>What {e(co)} reports</h2><ul>' + "".join(f'<li>{e(i.get("name"))} <span class="s">({e(i.get("impact"))}, {e(i.get("status"))}, updated {fd(i.get("updated"))})</span></li>' for i in inc) + "</ul>" if inc else
+                   f'<p>{e(co)}\'s status page reports no open problem{": " + e(sp.get("description")) if sp.get("description") else ""}.</p>' if sp else "")
+                + (f'<h2>Last 30 days</h2><p>{app} answered {a30["responded_pct"]:g}% of our {a30["checks"]} checks.</p>' if a30.get("checks") else "")
+                + '<p class="s">We check every 15 minutes. "Working" means the service answered our test request; it does not test every feature. '
+                  f'See all AI services at once on <a href="{BASE}is-ai-down/">Is AI down?</a></p>')
+        urls.append(render(f"is-{slug}-down", f"Is {app} down? Live status, checked every 15 minutes · AI Radar",
+                           f"Is {app} down right now?", f"Live check of {app} ({co}): working or not, the company's own status, and the last 30 days.", body, now))
+        rows.append(f'<tr><td><a href="{BASE}is-{slug}-down/">{e(app)}</a> <span class="s">{e(co)}</span></td><td class="{cls}">{e(ans.split(":")[0])}</td>'
+                    f'<td>{str(api.get("latency_ms")) + " ms" if api.get("latency_ms") else "—"}</td><td>{f"{a30['responded_pct']:g}%" if a30.get("checks") else "—"}</td></tr>')
+    CS = {"none": "working", "minor": "minor issue", "major": "major issue", "critical": "major outage", "maintenance": "maintenance"}
+    cloud = "".join(f'<li>{e(c["name"])}: {e(CS.get(c.get("status"), c.get("status")))}{"; " + "; ".join(e(i["name"]) for i in c.get("incidents", [])[:2]) if c.get("incidents") else ""}</li>'
+                    for c in (load("infra.json", {}) or {}).get("cloud", []))
+    body = ('<table><tr><th>AI service</th><th>Down?</th><th>Answer time</th><th>30 days</th></tr>' + "".join(rows) + "</table>"
+            + (f"<h2>Clouds AI runs on</h2><ul>{cloud}</ul>" if cloud else "")
+            + '<p class="s">"No" = the service answered our test request in the last check. "Partly" = it answers, but the company reports a problem.</p>')
+    urls.append(render("is-ai-down", "Is AI down? ChatGPT, Claude, Gemini, Le Chat, DeepSeek: live status · AI Radar", "Is AI down right now?",
+                       "Live status of ChatGPT, Claude, Gemini, Le Chat and DeepSeek, checked every 15 minutes, with each company's own status.", body, now))
+    return urls
+
+def models_page(now):
+    M = load("models_new.json", {}) or {}
+    if not M: return []
+    usd = lambda v: "free" if v == 0 else f"${v:g}"
+    new = [m for m in M.get("new", []) if not m.get("free")][:20]
+    body = (f'<p>{M.get("new_7d", 0)} new models were added in the last 7 days, out of {M.get("models_listed")} listed. Prices are US dollars for a million '
+            'tokens sent in / a million tokens of answer (a token is about 3/4 of a word).</p><h2>New this fortnight</h2><table><tr><th>Model</th><th>Maker</th><th>Added</th><th>Price in / out</th><th>Reads at once</th></tr>'
+            + "".join(f'<tr><td>{a(m["name"], m.get("url"))}{" <span class=lbl>open weights</span>" if m.get("open") else ""}</td><td>{e(m.get("maker"))}</td><td>{fd(m["added"])}</td>'
+                      f'<td>{usd(m["in"])} / {usd(m["out"])}</td><td>{str(round(m["context"] * 0.75 / 1000)) + "k words" if m.get("context") else "—"}</td></tr>' for m in new)
+            + '</table><h2>What AI costs: newest model from each big company</h2><table><tr><th>Company</th><th>Model</th><th>Price in / out</th></tr>'
+            + "".join(f'<tr><td>{e(m["company"])}</td><td>{a(m["name"], m.get("url"))}</td><td>{usd(m["in"])} / {usd(m["out"])}</td></tr>' for m in M.get("newest_by_company", []))
+            + f'</table><p>Typical price across all listed models: {usd(M.get("median_price_in") or 0)} in / {usd(M.get("median_price_out") or 0)} out. '
+              f'{M.get("free_models")} models can be tried free.</p><p class="s">{e(M.get("note"))} Source: {a("OpenRouter model list", M.get("source_url"))}.</p>')
+    return [render("new-ai-models", "New AI models this week, with prices · AI Radar", "New AI models this week, and what they cost",
+                   "Every new AI model added this week, with its price per million tokens, how much it can read at once, and the newest model from each big company.", body, now, "Dataset")]
+
+def best_page(now):
+    E, R = load("editorial.json", {}) or {}, load("arena.json", {}) or {}
+    L = E.get("leader") or {}
+    if not L.get("top"): return []
+    body = (f'<h2>Independent test: {e(L.get("index"))}</h2><p>{e(L.get("what"))}. Checked {fd(L.get("checked"))}.</p><table><tr><th>#</th><th>Model</th><th>Maker</th><th>Score</th></tr>'
+            + "".join(f'<tr><td>{i}</td><td>{e(t[0])}</td><td>{e(t[1])}</td><td>{e(t[2])}</td></tr>' for i, t in enumerate(L["top"][:10], 1)) + "</table>"
+            + (f'<p class="s">Source: {a(L.get("index"), L.get("src"))}.</p>' if L.get("src") else ""))
+    for b in R.get("boards", []):
+        body += (f'<h2>Public votes: {e(b["title"])}</h2><p>{e(b["what"])}. Published {fd(b.get("published"))}.</p><table><tr><th>#</th><th>Model</th><th>Maker</th><th>Score</th></tr>'
+                 + "".join(f'<tr><td>{r["rank"]}</td><td>{e(r["model"])}</td><td>{e(r["org"])}</td><td>{e(r["rating"])}</td></tr>' for r in b["rows"]) + "</table>")
+    if R: body += f'<p class="s">{e(R.get("note"))} Source: {a("LMArena leaderboard dataset", R.get("source_url"))}.</p>'
+    return [render("best-ai-models", "Best AI models right now: independent test and public-vote rankings · AI Radar", "Which AI model is best right now?",
+                   "The top 10 AI models in an independent test and in public-vote rankings for chat, coding, AI agents, images and video.", body, now)]
+
+def cases_page(now):
+    E = load("editorial.json", {}) or {}
+    cases = E.get("cases") or []
+    if not cases: return []
+    act = [c for c in cases if c.get("status") != "decided"]; dec = [c for c in cases if c.get("status") == "decided"]
+    def one(c):
+        nxt = f' <b>Next, {fd(c["next"])}:</b> {e(c.get("next_what"))}.' if c.get("next") else ""
+        srcs = " · ".join(a(n, c.get(k)) for k, n in (("src", "source"), ("src2", "second source"), ("src3", "third source")) if c.get(k))
+        return (f'<li><b>{e(c["name"])}</b>{" <span class=lbl>decided " + fd(c.get("decided")) + "</span>" if c.get("decided") else ""}<br>{e(c.get("about"))}<br>'
+                f'{e(c.get("latest"))}{nxt}<br><span class="s">{e(c.get("court"))} · {srcs}</span></li>')
+    body = ((HELP if any(c.get("sensitive") for c in cases) else "") + f"<h2>Active cases</h2><ul>{''.join(one(c) for c in act)}</ul>"
+            + (f"<h2>Decided or settled</h2><ul>{''.join(one(c) for c in dec)}</ul>" if dec else "")
+            + f'<p class="s">{e(E.get("cases_note"))} Checked {fd(E.get("cases_checked"))}.</p>')
+    return [render("ai-court-cases", "AI court cases: copyright, deaths and more, with next court dates · AI Radar", "AI court cases to watch",
+                   "The AI lawsuits most likely to change what AI companies may do: status, next court dates and sources.", body, now)]
+
+def harms_page(now):
+    H = load("harm.json", {}) or {}
+    items = H.get("items") or []
+    if not items: return []
+    body = ((HELP if any(i.get("sensitive") for i in items) else "")
+            + f'<p>{len(items)} AI harm incidents were first reported in the last 30 days in the AI Incident Database, {sum(1 for i in items if i.get("death_reported"))} of them mentioning a death. '
+              "A report does not establish that AI caused the harm, and most harms are never reported.</p><ul>"
+            + "".join(f'<li>{a(i["headline"], i.get("url"))} <span class="lbl">{e(i.get("label"))}</span><br><span class="s">{fd(i.get("date"))} · {e(i.get("category"))}'
+                      f'{" · " + a("news report", i.get("report_url")) if i.get("report_url") else ""}</span></li>' for i in items)
+            + '</ul><p class="s">Source: AI Incident Database (incidentdatabase.ai). Headlines that name a method of suicide or self-harm are replaced by a neutral line; the full report stays at the source.</p>')
+    return [render("ai-harms", "AI harms reported this month, with sources · AI Radar", "AI harms reported in the last 30 days",
+                   "Every AI harm incident first reported in the last 30 days, labelled: reported, death reported, or AI link confirmed by an official finding.", body, now)]
+
+def rules_page(now):
+    R = load("regulation.json", {}) or {}
+    today, rows, recent = now.date(), [], []
+    for j in R.get("jurisdictions", []):
+        for i in j.get("items", []):
+            d = i.get("date")
+            if not d or len(d) != 10: continue
+            n = (dt.date.fromisoformat(d) - today).days
+            row = f'<li><b>{fd(d)}</b>: {e(j["name"])}, {a(i["title"], i.get("src"))} <span class="lbl">{e(i.get("status"))}</span>{" <span class=\"lbl unc\">" + CONF[i["conf"]] + "</span>" if i.get("conf") in CONF else ""}<br><span class="s">{e(i.get("note"))}</span></li>'
+            if 0 <= n <= 400: rows.append((d, row))
+            elif -120 <= n < 0: recent.append((d, row))
+    if not rows and not recent: return []
+    body = (f"<h2>Coming up</h2><ul>{''.join(r for _, r in sorted(rows))}</ul>" if rows else "") + \
+           (f"<h2>Recently in force</h2><ul>{''.join(r for _, r in sorted(recent, reverse=True))}</ul>" if recent else "") + \
+           f'<p class="s">Checked {fd(R.get("checked"))}. Dates as set in law or by the regulator; they can move.</p>'
+    return [render("ai-rules", "AI laws and rules: what starts when, by country · AI Radar", "AI rules: what starts when",
+                   "Upcoming and recent dates for AI laws and rules (EU AI Act, US federal and state laws, China, UK and more), each with its source.", body, now)]
+
+def agents_page(now):
+    A = load("agent_insights.json", {}) or {}
+    B = A.get("blocks") or {}
+    if not B.get("operators"): return []
+    def tbl(rows, head):
+        return "<table><tr>" + "".join(f"<th>{h}</th>" for h in head) + "</tr>" + "".join(
+            "<tr><td>" + e(r[0]) + "</td><td>" + ("—" if r[1] is None else f"{r[1]:g}%") + "</td>" +
+            ("<td>" + ("new" if len(r) < 4 or r[3] is None else f"{r[3]:+g}") + "</td>" if len(head) > 2 else "") + "</tr>" for r in rows) + "</table>"
+    body = (f'<p>Who sends AI crawlers and agents across the web, {e(A.get("window"))}, from Cloudflare\'s network.</p>'
+            f'<h2>By company</h2>{tbl([r for r in B["operators"] if r[0] != "Other"], ["Company", "Share", "Change (points)"])}'
+            + (f'<h2>By crawler</h2>{tbl(B.get("agents", [])[:10], ["Crawler", "Share", "Change (points)"])}' if B.get("agents") else "")
+            + (f'<h2>What they crawl for</h2>{tbl(B.get("purpose", []), ["Purpose", "Share", "Change (points)"])}' if B.get("purpose") else "")
+            + f'<p class="s">{e(A.get("caveat"))} Source: {e(A.get("credit"))}, shown unedited.</p>')
+    return [render("ai-agents", "AI agents and crawlers on the web: who sends them and why · AI Radar", "AI agents on the web this week",
+                   "Which companies' AI crawlers and agents are most active on the web, what they crawl for, and how that changed week on week.", body, now, "Dataset")]
+
+def sitemap(urls, now):
+    extra = [BASE, BASE + "about.html", BASE + "weekly/"] + [BASE + "weekly/" + p.name for p in sorted((SITE / "weekly").glob("*-W*.html"))]
+    stamp = now.date().isoformat()
+    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{e(u)}</loc><lastmod>{stamp}</lastmod></url>\n" for u in extra + urls) + "</urlset>\n")
+    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
+
+def main(now=None):
+    now = now or dt.datetime.now(dt.timezone.utc)
+    urls = []
+    for f in (down_pages, models_page, best_page, cases_page, harms_page, rules_page, agents_page):
+        try: urls += f(now)
+        except Exception as ex: print(f"page {f.__name__} failed ({type(ex).__name__}: {ex}); previous page kept")
+    sitemap(urls, now)
+    print("pages ok:", len(urls))
+
+if __name__ == "__main__":
+    main()

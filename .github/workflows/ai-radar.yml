@@ -69,6 +69,7 @@ jobs:
         run: |
           python3 probe/changes.py
           python3 probe/feed.py || echo "feed failed; previous feed kept"
+          python3 probe/pages.py || echo "quick pages failed; previous pages kept"
       - name: Daily outlook (first run after 04:00 UTC; drafts only, never posted)
         run: |
           if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py daily site/data/trends.json 4; then
@@ -88,7 +89,7 @@ jobs:
       - name: Commit data
         run: |
           git config user.name "ai-radar-bot"; git config user.email "radar@technihub.net"
-          git add site/data site/feed.xml site/weekly reports_drafts 2>/dev/null || git add site/data site/feed.xml site/weekly
+          git add site reports_drafts 2>/dev/null || git add site
           git commit -m "radar data $(date -u +%FT%TZ)" || echo "no change"
           # code updates can land while a run is going: replay this data commit on top (this run's data wins on a clash), up to 3 tries
           for i in 1 2 3; do git push && break; git pull --rebase -X theirs || { git rebase --abort; exit 1; }; sleep 3; done
@@ -116,8 +117,9 @@ jobs:
           import json, os, pathlib
           tag = ('<script>window.RADAR_ANALYTICS=true</script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
                  "data-cf-beacon='" + json.dumps({"token": os.environ["CF_WA_TOKEN"]}) + "'></script>")
-          for f in ("site/index.html", "site/about.html", "site/embed.html"):
-              p = pathlib.Path(f); p.write_text(p.read_text().replace("<!-- ANALYTICS -->", tag, 1))
+          for p in pathlib.Path("site").rglob("*.html"):
+              t = p.read_text()
+              if "<!-- ANALYTICS -->" in t: p.write_text(t.replace("<!-- ANALYTICS -->", tag, 1))
           print("analytics on")
           PY
           else
