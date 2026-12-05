@@ -131,3 +131,14 @@ class XDayAndBuzz(unittest.TestCase):
         p = buzz.x_part({"x": {"ok": True, "mentions_24h": 480, "mentions_usual_day": 240}})
         self.assertEqual((p["ready"], p["ratio"]), (True, 2.0))
         self.assertFalse(buzz.x_part({})["ready"])
+
+    def test_talked_about_list(self):
+        from unittest import mock
+        loud, quiet = [10] * 144 + [20] * 24 + [3], [1] * 169
+        def fake(q, token, now): return loud if "Nvidia" in q and "outage" not in q else quiet
+        with mock.patch.object(so, "x_counts", side_effect=fake):
+            out = so.x_signals("t", None, 150, {"used": 0})
+        ta = out["talked_about"]
+        self.assertEqual(ta[0], {"name": so.label("nvidia"), "h24": 480, "usual": 240})
+        self.assertLessEqual(len(ta), 8)
+        self.assertTrue(all(a["h24"] >= b["h24"] for a, b in zip(ta, ta[1:])))

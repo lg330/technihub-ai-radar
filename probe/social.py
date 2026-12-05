@@ -341,18 +341,19 @@ def x_spike(hourly, min_now):
 
 def x_signals(token, now, budget, meter):
     """Up to 2 requests per company; meter["used"] counts every request sent, even if a later one fails."""
-    spikes, top, day_now, day_usual = {}, [], 0, 0.0
+    spikes, top, day_now, day_usual, talked = {}, [], 0, 0.0, []
     for k, q in X_TERMS.items():
         if meter["used"] + 2 > budget: break
         meter["used"] += 1; h = x_counts(q, token, now)
         meter["used"] += 1; t = x_counts(f"{q} {X_TROUBLE}", token, now)
         if h: top.append([label(k), h[-2] if len(h) > 1 else h[-1]])
-        if (d := x_day(h)): day_now += d[0]; day_usual += d[1]
+        if (d := x_day(h)): day_now += d[0]; day_usual += d[1]; talked.append({"name": label(k), "h24": d[0], "usual": round(d[1])})
         if (sp := x_spike(h, 50)): spikes[k] = sp
         if (sp := x_spike(t, 15)): spikes[f"{k}+trouble"] = sp
     top.sort(key=lambda x: -x[1])
     out = {"ok": True, "requests": meter["used"], "spikes": spikes, "most_mentioned": top[:6], "method": "X recent counts (numbers only, no posts read)"}
     if day_usual: out["mentions_24h"], out["mentions_usual_day"] = day_now, round(day_usual)
+    if talked: out["talked_about"] = sorted(talked, key=lambda r: -r["h24"])[:8]   # last 24 full hours vs the usual day, per company
     return out
 
 
