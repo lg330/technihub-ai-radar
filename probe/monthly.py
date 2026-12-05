@@ -28,6 +28,10 @@ def build(ym):
     ch = [c for c in (load("changes.json") or {}).get("events", []) if in_month(c.get("t"), ym)]
     shown, sens = harm, 0   # all reports are described (owner rule, 5 Dec 2026)
     month = dt.date.fromisoformat(ym + "-01").strftime("%B %Y")
+    rf = DATA / "reliability" / f"{ym}.json"
+    import reliability as _rl
+    rel_rank = _rl.rank(json.loads(rf.read_text())) if rf.exists() else []
+    bz = [d["score"] for d in (load("buzz.json") or {}).get("days", []) if str(d.get("d", "")).startswith(ym)]
     li = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>" if xs else "<p>None recorded.</p>"
     parts = [f"<h1>AI Radar monthly report: {month}</h1>",
              "<p><b>DRAFT for review. Not published.</b> Built from AI Radar data files; check every line against its source before approval.</p>",
@@ -36,8 +40,11 @@ def build(ym):
              f"<p>{sens} report(s) involving suicide or self-harm are counted but not described.</p>" if sens else "",
              f"<h2>Breakthroughs ({len(good)})</h2>",
              li([f'<a href="{e(i["src"])}">{e(i["title"])}</a> ({e(i["basis"])})' for i in good]),
-             "<h2>AI services: share of our test requests answered (last 30 days)</h2>",
-             li([f"{e(k)}: {v['responded_pct']}% of {v['checks']} checks" for k, v in av.items()]),
+             "<h2>Most reliable AI service this month (our own checks)</h2>",
+             li([f"{r['rank']}. {e(r['name'])}: answered {r['answered_pct']}% of {r['checks']} checks, typical answer {r.get('median_ms') or '-'} ms "
+                 f"(company reported a problem during {r['trouble_pct']}% of checks; not ranked)" for r in rel_rank]),
+             "<h2>AI buzz (100 = a normal day)</h2>",
+             f"<p>Average {round(sum(bz) / len(bz))} over {len(bz)} days; loudest day {max(bz)}.</p>" if bz else "<p>Not enough history yet.</p>",
              "<h2>AI rules with dates this month</h2>",
              li([f'{e(n)}: <a href="{e(i["src"])}">{e(i["title"])}</a> ({e(i["status"])})' for n, i in rules]),
              f"<h2>Changes logged ({len(ch)})</h2>",
