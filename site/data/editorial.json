@@ -195,14 +195,14 @@
     "Max"
    ],
    [
-    "GPT-6.2 Astra",
-    "OpenAI",
-    62,
-    "Max"
-   ],
-   [
     "Gemini 4 Neon",
     "Google",
+    62,
+    "Xhigh"
+   ],
+   [
+    "GPT-6.2 Astra",
+    "OpenAI",
     62,
     "Xhigh"
    ],
@@ -219,6 +219,12 @@
     "Max"
    ],
    [
+    "GPT-6 Astra",
+    "OpenAI",
+    57,
+    "Max"
+   ],
+   [
     "GPT-6.2 Sol",
     "OpenAI",
     57,
@@ -231,28 +237,23 @@
     "Max"
    ],
    [
+    "GPT-6.1 Sol",
+    "OpenAI",
+    55,
+    "Max"
+   ],
+   [
     "Gemini 4 Hydrogen",
     "Google",
     54,
     "Xhigh"
-   ],
-   [
-    "GPT-6.1 Terra",
-    "OpenAI",
-    51,
-    "Max"
-   ],
-   [
-    "Gemini 4 Argon",
-    "Google",
-    51,
-    "High"
    ]
   ],
-  "checked": "2026-12-03",
+  "checked": "2026-12-05",
   "src": "https://artificialanalysis.ai/leaderboards/models",
   "note": "Scores are for each model's highest effort setting (shown next to each name); the same model scores lower on cheaper settings. Ties keep the source's order. One index, not the final word: human-preference rankings such as LMArena can order models differently.",
-  "src2": "https://arena.ai/leaderboard/text"
+  "src2": "https://arena.ai/leaderboard/text",
+  "auto": true
  },
  "oecd": {
   "text": "For a larger, automatically collected count from world news, see the OECD AI Incidents and Hazards Monitor (over 18,000 incidents and hazards listed). It uses a wider definition, so its numbers are not comparable with ours.",
