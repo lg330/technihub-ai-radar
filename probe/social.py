@@ -316,7 +316,7 @@ def arxiv(now):
 X_COUNTS = "https://api.x.com/2/tweets/counts/recent"
 X_TERMS = {  # X search syntax; kept short and specific to avoid ordinary words
     "openai": '(OpenAI OR ChatGPT OR "GPT-5" OR Sora)', "anthropic": '(Anthropic OR "Claude AI" OR "Claude Code" OR "Claude Opus")',
-    "google": '("Google Gemini" OR DeepMind OR "Gemini app")', "meta": '("Meta AI" OR Llama)', "xai": '(xAI OR Grok)',
+    "google": '("Google Gemini" OR DeepMind OR "Gemini app")', "meta": '("Meta AI" OR Llama)', "xai": '(xAI OR Grok) -@grok',
     "microsoft": '(Copilot)', "mistral": '("Mistral AI" OR "Le Chat")', "deepseek": '(DeepSeek)', "qwen": '(Qwen)',
     "nvidia": '(Nvidia)', "perplexity": '("Perplexity AI")', "huggingface": '("Hugging Face")'}
 X_TROUBLE = '(outage OR "is down" OR "not working" OR leak OR leaked OR breach OR hacked OR jailbreak OR lawsuit OR sued OR banned)'
