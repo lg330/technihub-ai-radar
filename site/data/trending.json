@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:50:32+00:00",
+ "generated_at": "2026-12-05T03:47:56+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -74,7 +74,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 12
+   "items": 13
   },
   {
    "outlet": "CNBC",
@@ -87,7 +87,7 @@
    "items": 6
   }
  ],
- "headlines_24h": 52,
+ "headlines_24h": 53,
  "headlines_7d_sample": 131,
  "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
  "rising": [
@@ -95,7 +95,7 @@
    "term": "revenue",
    "count": 5,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 12.4,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -116,10 +116,15 @@
   },
   {
    "term": "trump",
-   "count": 4,
+   "count": 5,
    "prev": 1,
-   "lift": 5.0,
+   "lift": 6.2,
    "examples": [
+    {
+     "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+     "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
@@ -129,11 +134,6 @@
      "title": "Martin Rowson on Trump and AI – cartoon",
      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
      "domain": "The Guardian"
-    },
-    {
-     "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
-     "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-     "domain": "The Guardian"
     }
    ]
   },
@@ -141,7 +141,7 @@
    "term": "fears",
    "count": 4,
    "prev": 1,
-   "lift": 5.0,
+   "lift": 4.9,
    "examples": [
     {
      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -164,7 +164,7 @@
    "term": "data",
    "count": 3,
    "prev": 1,
-   "lift": 3.8,
+   "lift": 3.7,
    "examples": [
     {
      "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
@@ -226,6 +226,29 @@
      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
      "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
      "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "china",
+   "count": 3,
+   "prev": 5,
+   "lift": 1.2,
+   "examples": [
+    {
+     "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+     "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+     "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   }

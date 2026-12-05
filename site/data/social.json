@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-05T02:51:09+00:00",
+ "generated_at": "2026-12-05T03:48:31+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1140,
-   "stories_7d": 7467,
+   "stories_24h": 1123,
+   "stories_7d": 7486,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     25
+     26
     ],
     [
      "Nvidia",
-     21
+     20
     ],
     [
      "Anthropic / Claude",
@@ -25,27 +25,27 @@
     ],
     [
      "Qwen (Alibaba)",
-     4
+     3
     ],
     [
      "xAI / Grok",
      2
     ]
    ],
-   "as_of": "2026-12-05T02:51:09+00:00"
+   "as_of": "2026-12-05T03:48:31+00:00"
   },
   "bluesky": {
    "ok": true,
-   "baseline_ready": false,
-   "samples_in_baseline": 11,
+   "baseline_ready": true,
+   "samples_in_baseline": 12,
    "sample_seconds": 120,
-   "posts_sampled": 3668,
-   "ai_posts_per_hour": 630,
+   "posts_sampled": 3096,
+   "ai_posts_per_hour": 570,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     240
+     300
     ],
     [
      "OpenAI / ChatGPT",
@@ -54,21 +54,9 @@
     [
      "Anthropic / Claude",
      90
-    ],
-    [
-     "Google Gemini",
-     60
-    ],
-    [
-     "Microsoft Copilot",
-     30
-    ],
-    [
-     "xAI / Grok",
-     30
     ]
    ],
-   "as_of": "2026-12-05T02:51:09+00:00"
+   "as_of": "2026-12-05T03:48:31+00:00"
   }
  },
  "rising": [],
@@ -80,14 +68,14 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 7876,
+    "stars": 7943,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "mocasus/unprompted",
     "url": "https://github.com/mocasus/unprompted",
-    "stars": 652,
+    "stars": 653,
     "about": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate ",
     "created": "2026-11-29"
    },
@@ -101,35 +89,35 @@
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 379,
+    "stars": 385,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
-    "name": "matheusmongarde/zapflow",
-    "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 359,
-    "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
-    "created": "2026-12-02"
-   },
-   {
     "name": "rinbayconra1977/mit-institute-free-ai-api",
     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "stars": 340,
+    "stars": 380,
     "about": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. ",
     "created": "2026-12-04"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 340,
+    "stars": 375,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
    {
+    "name": "matheusmongarde/zapflow",
+    "url": "https://github.com/matheusmongarde/zapflow",
+    "stars": 361,
+    "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
+    "created": "2026-12-02"
+   },
+   {
     "name": "xintu1314/screenbench",
     "url": "https://github.com/xintu1314/screenbench",
-    "stars": 235,
+    "stars": 236,
     "about": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
     "created": "2026-11-30"
    }
@@ -140,9 +128,114 @@
   "papers_sampled": 1500,
   "rising": [
    {
+    "term": "learn",
+    "count": 4,
+    "lift": 6.1,
+    "examples": [
+     {
+      "title": "Learning to Learn Experiential Knowledge",
+      "url": "http://arxiv.org/abs/2612.06319v1"
+     },
+     {
+      "title": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules",
+      "url": "http://arxiv.org/abs/2612.05227v1"
+     }
+    ]
+   },
+   {
+    "term": "architectures",
+    "count": 4,
+    "lift": 6.1,
+    "examples": [
+     {
+      "title": "Trading Width for Depth: Exact and Approximate Serialization of Shallow Neural Networks into Deep Narrow Networks, with an Extension to Convolutional Architectu",
+      "url": "http://arxiv.org/abs/2612.05557v1"
+     },
+     {
+      "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
+      "url": "http://arxiv.org/abs/2612.05071v1"
+     }
+    ]
+   },
+   {
+    "term": "recursive",
+    "count": 4,
+    "lift": 4.0,
+    "examples": [
+     {
+      "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+      "url": "http://arxiv.org/abs/2612.06134v1"
+     },
+     {
+      "title": "SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design",
+      "url": "http://arxiv.org/abs/2612.05516v1"
+     }
+    ]
+   },
+   {
+    "term": "driving",
+    "count": 4,
+    "lift": 4.0,
+    "examples": [
+     {
+      "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2612.06007v1"
+     },
+     {
+      "title": "DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs",
+      "url": "http://arxiv.org/abs/2612.05634v1"
+     }
+    ]
+   },
+   {
+    "term": "real",
+    "count": 5,
+    "lift": 3.8,
+    "examples": [
+     {
+      "title": "Synthetic Corruptions Understate Class-Wise Conformal Failures under Real Shift",
+      "url": "http://arxiv.org/abs/2612.05740v1"
+     },
+     {
+      "title": "VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?",
+      "url": "http://arxiv.org/abs/2612.05271v1"
+     }
+    ]
+   },
+   {
+    "term": "global",
+    "count": 5,
+    "lift": 3.8,
+    "examples": [
+     {
+      "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+      "url": "http://arxiv.org/abs/2612.06251v1"
+     },
+     {
+      "title": "Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds",
+      "url": "http://arxiv.org/abs/2612.06100v1"
+     }
+    ]
+   },
+   {
+    "term": "preference",
+    "count": 6,
+    "lift": 3.6,
+    "examples": [
+     {
+      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+      "url": "http://arxiv.org/abs/2612.06254v1"
+     },
+     {
+      "title": "Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training",
+      "url": "http://arxiv.org/abs/2612.05670v1"
+     }
+    ]
+   },
+   {
     "term": "sequential",
-    "count": 7,
-    "lift": 7.5,
+    "count": 4,
+    "lift": 3.0,
     "examples": [
      {
       "title": "Biomedical Self-Supervised Learning using Sequential and Action-Conditioned Prediction: A Proof of Concept in Histopathology",
@@ -153,114 +246,9 @@
       "url": "http://arxiv.org/abs/2612.05442v1"
      }
     ]
-   },
-   {
-    "term": "forecasts",
-    "count": 6,
-    "lift": 6.4,
-    "examples": [
-     {
-      "title": "Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?",
-      "url": "http://arxiv.org/abs/2612.06081v1"
-     },
-     {
-      "title": "Enhancing global subseasonal forecasts with the multi-clock generative model Rescene-S2S",
-      "url": "http://arxiv.org/abs/2612.05767v1"
-     }
-    ]
-   },
-   {
-    "term": "self-improvement",
-    "count": 5,
-    "lift": 5.4,
-    "examples": [
-     {
-      "title": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
-      "url": "http://arxiv.org/abs/2612.06134v1"
-     },
-     {
-      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
-      "url": "http://arxiv.org/abs/2612.05815v1"
-     }
-    ]
-   },
-   {
-    "term": "trees",
-    "count": 4,
-    "lift": 4.3,
-    "examples": [
-     {
-      "title": "Using Decision Trees and Neural Networks to assess risk factors towards mediation of IP-related disputes",
-      "url": "http://arxiv.org/abs/2612.05852v1"
-     },
-     {
-      "title": "Insertable Tensor Representations for Trees in PyTorch",
-      "url": "http://arxiv.org/abs/2612.05561v1"
-     }
-    ]
-   },
-   {
-    "term": "rlvr",
-    "count": 4,
-    "lift": 4.3,
-    "examples": [
-     {
-      "title": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
-      "url": "http://arxiv.org/abs/2612.06002v1"
-     },
-     {
-      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
-      "url": "http://arxiv.org/abs/2612.04814v1"
-     }
-    ]
-   },
-   {
-    "term": "observations",
-    "count": 4,
-    "lift": 4.3,
-    "examples": [
-     {
-      "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
-      "url": "http://arxiv.org/abs/2612.04833v1"
-     },
-     {
-      "title": "Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations",
-      "url": "http://arxiv.org/abs/2612.04622v1"
-     }
-    ]
-   },
-   {
-    "term": "much",
-    "count": 4,
-    "lift": 4.3,
-    "examples": [
-     {
-      "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
-      "url": "http://arxiv.org/abs/2612.05890v1"
-     },
-     {
-      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-      "url": "http://arxiv.org/abs/2612.05657v1"
-     }
-    ]
-   },
-   {
-    "term": "era",
-    "count": 4,
-    "lift": 4.3,
-    "examples": [
-     {
-      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
-      "url": "http://arxiv.org/abs/2612.06157v1"
-     },
-     {
-      "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
-      "url": "http://arxiv.org/abs/2612.05644v1"
-     }
-    ]
    }
   ],
-  "fetched_at": "2026-12-04T07:06:38+00:00"
+  "fetched_at": "2026-12-05T03:48:31+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",

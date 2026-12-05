@@ -1,8 +1,24 @@
 {
- "generated_at": "2026-12-05T02:48:39+00:00",
+ "generated_at": "2026-12-05T03:45:58+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-143436",
+   "keyword": "llm",
+   "published": "2026-12-05T03:19:55.380",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: conntrack: fix unlikely UaF in gc worker\n\nWhen early-drop scan is enabled, gc_worker() reads tmp->ct_net, resolves\ncnet with nf_ct_pernet(), and reads cnet->count with RCU read lock held but\nbefore ac",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143436"
+  },
+  {
+   "id": "CVE-2026-143432",
+   "keyword": "llm",
+   "published": "2026-12-05T03:19:54.837",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\npppoe: drop discovery frames with no MAC header\n\nCommit 8540827ebac6 (\"pppoe: fix reception of frames with no mac\nheader\") drops PPPoE session frames with no MAC header to avoid reading\nuninitialized memory.\n\nAp",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143432"
+  },
   {
    "id": "CVE-2026-145358",
    "keyword": "llm",
@@ -357,28 +373,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: fix skb_over_panic when adding addresses with a pending delete of another family\n\nsctp_make_asconf_update_ip() accounts for a pending DEL_IP\nparameter by reusing the length of the address being added. The\n",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142951"
-  },
-  {
-   "id": "CVE-2026-128876",
-   "keyword": "model context protocol",
-   "published": "2026-12-03T03:18:43.560",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows as tools, with custom component code restricted to administrators when that control is enabled. When generating tool schemas during listing, the interfac",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-128876"
-  },
-  {
-   "id": "CVE-2026-128867",
-   "keyword": "model context protocol",
-   "published": "2026-12-03T03:18:43.417",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients run saved flows as tools, with custom component code restricted to administrators when that restriction is enabled. The interface built the stored flow,",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867"
   }
  ]
 }
