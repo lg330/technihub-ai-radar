@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-05T21:35:34+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-05T22:32:30+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
   "TechCrunch",
+  "The Verge",
   "Ars Technica",
   "MIT Technology Review",
   "Wired",
@@ -33,8 +34,8 @@
   },
   {
    "outlet": "The Verge",
-   "ok": false,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "items": 10
   },
   {
    "outlet": "Ars Technica",
@@ -82,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 34,
- "headlines_7d_sample": 178,
+ "headlines_24h": 31,
+ "headlines_7d_sample": 181,
  "baseline_note": null,
  "rising": [
   {
    "term": "investor",
    "count": 3,
    "prev": 0,
-   "lift": 15.7,
+   "lift": 17.5,
    "examples": [
     {
      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
@@ -113,7 +114,7 @@
    "term": "openai anthropic",
    "count": 4,
    "prev": 1,
-   "lift": 10.5,
+   "lift": 11.7,
    "examples": [
     {
      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
@@ -136,7 +137,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.9,
+   "lift": 8.8,
    "examples": [
     {
      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
@@ -156,33 +157,10 @@
    ]
   },
   {
-   "term": "revenue",
-   "count": 3,
-   "prev": 2,
-   "lift": 5.2,
-   "examples": [
-    {
-     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "YouTube is cutting off AI music from subscription revenue",
-     "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "huang",
-   "count": 8,
-   "prev": 23,
-   "lift": 1.7,
+   "count": 7,
+   "prev": 24,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
@@ -205,7 +183,7 @@
    "term": "encryption",
    "count": 4,
    "prev": 15,
-   "lift": 1.3,
+   "lift": 1.5,
    "examples": [
     {
      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
@@ -221,6 +199,29 @@
      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
      "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
      "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 7,
+   "prev": 29,
+   "lift": 1.4,
+   "examples": [
+    {
+     "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+     "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+     "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "domain": "TechCrunch"
     }
    ]
   }

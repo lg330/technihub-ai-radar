@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-05T21:36:31+00:00",
+ "generated_at": "2026-12-05T22:33:04+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 801,
-   "stories_7d": 7670,
+   "stories_24h": 792,
+   "stories_7d": 7679,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     23
+     19
     ],
     [
      "Nvidia",
-     19
+     18
     ],
     [
      "Anthropic / Claude",
@@ -24,47 +24,43 @@
      2
     ],
     [
-     "Mistral AI",
+     "Google Gemini",
      1
     ],
     [
-     "xAI / Grok",
+     "Mistral AI",
      1
     ]
    ],
-   "as_of": "2026-12-05T21:36:31+00:00"
+   "as_of": "2026-12-05T22:33:04+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 32,
-   "sample_seconds": 120,
-   "posts_sampled": 3991,
-   "ai_posts_per_hour": 480,
+   "samples_in_baseline": 33,
+   "sample_seconds": 121,
+   "posts_sampled": 3931,
+   "ai_posts_per_hour": 298,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     180
+     "Nvidia",
+     179
     ],
     [
      "OpenAI / ChatGPT",
-     150
+     60
     ],
     [
-     "Nvidia",
-     90
-    ],
-    [
-     "Perplexity",
+     "Microsoft Copilot",
      30
     ],
     [
-     "xAI / Grok",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-05T21:36:31+00:00"
+   "as_of": "2026-12-05T22:33:04+00:00"
   },
   "x": {
    "ok": true,
@@ -155,30 +151,37 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 9557,
+    "stars": 9632,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "rinbayconra1977/mit-institute-free-ai-api",
     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "stars": 876,
+    "stars": 910,
     "about": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. ",
     "created": "2026-12-04"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 859,
+    "stars": 893,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
    {
     "name": "mocasus/unprompted",
     "url": "https://github.com/mocasus/unprompted",
-    "stars": 677,
+    "stars": 678,
     "about": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check ",
     "created": "2026-11-29"
+   },
+   {
+    "name": "itsthecsguy/ratchet",
+    "url": "https://github.com/itsthecsguy/ratchet",
+    "stars": 437,
+    "about": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+    "created": "2026-11-28"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
@@ -188,23 +191,16 @@
     "created": "2026-12-01"
    },
    {
-    "name": "itsthecsguy/ratchet",
-    "url": "https://github.com/itsthecsguy/ratchet",
-    "stars": 434,
-    "about": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-    "created": "2026-11-28"
-   },
-   {
     "name": "matheusmongarde/zapflow",
     "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 379,
+    "stars": 383,
     "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
     "created": "2026-12-02"
    },
    {
     "name": "xintu1314/screenbench",
     "url": "https://github.com/xintu1314/screenbench",
-    "stars": 245,
+    "stars": 248,
     "about": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
     "created": "2026-11-30"
    }
