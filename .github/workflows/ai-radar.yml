@@ -109,6 +109,14 @@ jobs:
               printf '@font-face{font-family:"%s";font-style:normal;font-weight:%s;font-display:swap;src:url(fonts/%s) format("woff2")}\n' "$fam" "$wt" "$f" >> site/vendor/fonts.css
             else echo "font $f not downloaded; system font used"; fi
           done
+      - name: Brand images (render brand/*.html to PNG with the site's fonts, only when the sources changed; not deployed)
+        run: |
+          stamp=$(cat brand/*.html | sha256sum | cut -c1-16)
+          if [ -f brand/render.stamp ] && [ "$(cat brand/render.stamp)" = "$stamp" ]; then echo "brand images up to date"; else
+            bash brand/render.sh && echo "$stamp" > brand/render.stamp
+            git add brand/*.png brand/render.stamp && git commit -m "brand images $(date -u +%FT%TZ)" || echo "no change"
+            for i in 1 2 3; do git push && break; git pull --rebase -X theirs || { git rebase --abort; exit 1; }; sleep 3; done
+          fi
       - name: Visitor analytics (Cloudflare Web Analytics; no cookies; switched on only if the owner has added the token)
         env:
           # public site ID from Cloudflare Web Analytics (radar.technihub.net, added 5 Dec 2026); not a secret: it appears in every page
