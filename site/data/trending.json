@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:17:33+00:00",
+ "generated_at": "2026-12-05T14:14:43+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -87,15 +87,15 @@
    "items": 5
   }
  ],
- "headlines_24h": 47,
- "headlines_7d_sample": 146,
- "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
+ "headlines_24h": 43,
+ "headlines_7d_sample": 151,
+ "baseline_note": null,
  "rising": [
   {
    "term": "revenue",
    "count": 4,
    "prev": 1,
-   "lift": 6.2,
+   "lift": 7.0,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -118,16 +118,16 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 4.7,
+   "lift": 5.3,
    "examples": [
-    {
-     "title": "Why has MI6 chief issued warnings about Russian AI cyber-attacks?",
-     "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
-     "domain": "The Guardian"
-    },
     {
      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
      "domain": "The Guardian"
     },
     {
@@ -141,7 +141,7 @@
    "term": "trump",
    "count": 3,
    "prev": 3,
-   "lift": 2.3,
+   "lift": 2.6,
    "examples": [
     {
      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
@@ -161,33 +161,10 @@
    ]
   },
   {
-   "term": "world",
-   "count": 3,
-   "prev": 5,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/05/ai-slop-bbc-licence-fee-streamers-public-broadcaster",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-     "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "openai",
    "count": 4,
    "prev": 9,
-   "lift": 1.2,
+   "lift": 1.4,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -208,8 +185,8 @@
   },
   {
    "term": "nvidia",
-   "count": 10,
-   "prev": 25,
+   "count": 9,
+   "prev": 26,
    "lift": 1.2,
    "examples": [
     {
@@ -226,6 +203,29 @@
      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
      "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "jensen huang",
+   "count": 4,
+   "prev": 17,
+   "lift": 0.8,
+   "examples": [
+    {
+     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+     "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "domain": "TechCrunch"
     }
    ]
   }

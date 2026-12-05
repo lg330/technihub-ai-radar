@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-05T13:15:58+00:00",
+ "generated_at": "2026-12-05T14:13:10+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Increased latency and errors for Workflows in WNAM",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-05T14:08:36.591Z"
+    },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
