@@ -768,7 +768,7 @@ const STORIES = (() => {
     ['health', 'infra', 'rules'].forEach(k => { const t = TI.find(x => x.kind === k && x.score < 70); if (t) out.push({kind: k === 'rules' ? 'cd' : 'topic', tag: KIND[k] || k.toUpperCase(), title: t.text, link: t.link || '',
       why: WHY[k], meta: 'rAIdar · ' + fmtD(String(t.t || todayStr).slice(0, 10)), anchor: 'overview', lead: 'AI news:', src: t.link ? host(t.link) : 'rAIdar'}); });
   }
-  if (!document.getElementById('bento')) (ED.topics || []).filter(t => daysTo(t.updated) >= -3).slice(0, 1).forEach(t => out.push({kind: 'topic', tag: 'TRENDING TOPIC · ' + t.status.toUpperCase() + CONFT(t.confidence).toUpperCase(), title: t.title, link: '', why: t.summary,
+  (ED.topics || []).filter(t => t.updated && daysTo(t.updated) >= -2).sort((a, b) => String(b.updated).localeCompare(String(a.updated))).slice(0, 2).forEach(t => out.push({kind: 'topic', tag: 'TRENDING TOPIC · ' + t.status.toUpperCase() + CONFT(t.confidence).toUpperCase(), title: t.title, link: '', why: t.summary,
     meta: `Updated ${fmtD(t.updated)} · ${t.known.length + t.not_shown.length + t.claims.length} sourced points`, anchor: t.id, lead: 'Trending in AI:', src: 'rAIdar', d: t.updated}));
   if (LEAD && !document.getElementById('bento')) out.push({kind: 'model', tag: 'TOP MODEL', title: `${LEAD.top[0][0]} (${LEAD.top[0][1]}) leads the ${LEAD.index} with ${LEAD.top[0][2]}`, link: LEAD.src,
     why: 'Next: ' + LEAD.top.slice(1, 3).map(t => `${t[0]} (${t[1]}) ${t[2]}`).join(', ') + '. One independent test, not the final word.', meta: `Artificial Analysis · checked ${fmtD(LEAD.checked)}`, anchor: 's-models', lead: 'Top AI model today:', src: 'Artificial Analysis'});
@@ -776,8 +776,11 @@ const STORIES = (() => {
     .concat(rules.filter(r => r[2] && daysTo(r[2]) > 0).map(r => ({n: daysTo(r[2]), title: r[1] + ' takes effect (' + r[0].replace(/ \(.*\)$/, '') + ')', src: r[4], a: 's-rules'}))).sort((a, b) => a.n - b.n);
   if (dated[0] && !document.getElementById('bento2')) out.push({kind: 'cd', tag: 'COUNTDOWN', title: `${dated[0].n} days: ${dated[0].title}`, link: dated[0].src, why: dated.slice(1, 3).map(d => `${d.n} days: ${d.title}`).join(' · '), meta: 'Dates set by companies or in law · can move', anchor: dated[0].a, lead: 'Countdown:', src: host(dated[0].src)});
   // lead story: an alert if there is one, otherwise the newest dated news (harm or breakthrough)
-  if (!hot.length) { const news = out.filter(o => o.d).sort((a, b) => String(b.d).localeCompare(String(a.d))); if (news[0]) { out.splice(out.indexOf(news[0]), 1); out.unshift(news[0]); } }
-  return out.slice(0, 5);
+  // order (chief editor, 5 Dec 2026): an alert first, then news from the last 48 hours newest first, then the rest
+  const fresh = o => o.d && daysTo(String(o.d).slice(0, 10)) >= -2;
+  const head = hot.length ? [out.shift()] : [], rest = out;
+  const F = rest.filter(fresh).sort((a, b) => String(b.d).localeCompare(String(a.d))), O = rest.filter(o => !fresh(o));
+  return head.concat(F, O).slice(0, 5);
 })();
 document.getElementById('stories').innerHTML = STORIES.map((st, i) => {
   const post = postText(st.lead, st.title, st.src);
