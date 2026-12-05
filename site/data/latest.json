@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:05:02+00:00",
+ "generated_at": "2026-12-05T22:15:55+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -10,12 +10,18 @@
    "country": "US",
    "lat": 37.77,
    "lng": -122.42,
-   "status": "up",
-   "basis": "our measurement (API answered; no key used)",
+   "status": "degraded",
+   "basis": "provider statement",
    "status_page": {
-    "indicator": "none",
-    "description": "All Systems Operational",
+    "indicator": "minor",
+    "description": "Partial System Degradation",
     "incidents": [
+     {
+      "name": "Elevated errors in ChatGPT conversations",
+      "impact": "minor",
+      "status": "investigating",
+      "updated": "2026-12-05T22:08:45Z"
+     },
      {
       "name": "Intermittent errors starting and resuming Codex Cloud tasks",
       "impact": "none",
@@ -27,7 +33,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 109,
+    "latency_ms": 119,
     "error": null,
     "keyless": true
    }
@@ -49,7 +55,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 62,
+    "latency_ms": 107,
     "error": null,
     "keyless": true
    }
@@ -71,7 +77,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 140,
+    "latency_ms": 31,
     "error": null,
     "keyless": true
    }
@@ -89,7 +95,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 1002,
+    "latency_ms": 220,
     "error": null,
     "keyless": true
    }
@@ -107,7 +113,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 508,
+    "latency_ms": 414,
     "error": null,
     "keyless": true
    }
