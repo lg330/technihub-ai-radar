@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T04:01:01+00:00",
+ "generated_at": "2026-12-05T09:35:19+00:00",
  "files": [
   {
    "file": "csv/harm.csv",
    "rows": 31,
-   "what": "Reported AI harm incidents, last 30 days (suicide and self-harm reports left out)",
+   "what": "Reported AI harm incidents, last 30 days (all reports; method details left out of headlines)",
    "source": "AI Incident Database",
    "licence": "see incidentdatabase.ai"
   },
@@ -12,7 +12,7 @@
    "file": "csv/breakthroughs.csv",
    "rows": 6,
    "what": "AI breakthroughs chosen by our editors, with evidence level",
-   "source": "TechniHub AI Radar (links to each original)",
+   "source": "rAIdar by TechniHub (links to each original)",
    "licence": "CC BY 4.0 (TechniHub)"
   },
   {
@@ -33,14 +33,14 @@
    "file": "csv/ai_rules.csv",
    "rows": 36,
    "what": "AI laws, executive actions, guidance and bills worldwide (summary, not legal advice)",
-   "source": "TechniHub AI Radar (links per row)",
+   "source": "rAIdar by TechniHub (links per row)",
    "licence": "CC BY 4.0 (TechniHub)"
   },
   {
    "file": "csv/trends.csv",
    "rows": 3,
    "what": "Daily trend points",
-   "source": "TechniHub AI Radar",
+   "source": "rAIdar by TechniHub",
    "licence": "CC BY 4.0 (TechniHub)"
   }
  ],
@@ -58,5 +58,5 @@
   "arena.json",
   "harm_history.json"
  ],
- "licence_note": "Our own compilations are free to reuse under CC BY 4.0: share and adapt them, also commercially, crediting \"AI Radar by TechniHub\" with a link. Third-party data keeps its own licence (named in each file)."
+ "licence_note": "Our own compilations are free to reuse under CC BY 4.0: share and adapt them, also commercially, crediting \"rAIdar by TechniHub\" with a link. Third-party data keeps its own licence (named in each file)."
 }

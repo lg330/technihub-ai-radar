@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-05T08:48:08+00:00",
+ "generated_at": "2026-12-05T09:27:17+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1103,
-   "stories_7d": 7509,
+   "stories_24h": 1097,
+   "stories_7d": 7508,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,31 +32,68 @@
      2
     ]
    ],
-   "as_of": "2026-12-05T08:48:08+00:00"
+   "as_of": "2026-12-05T09:27:17+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 17,
+   "samples_in_baseline": 18,
    "sample_seconds": 120,
-   "posts_sampled": 1813,
-   "ai_posts_per_hour": 360,
+   "posts_sampled": 1864,
+   "ai_posts_per_hour": 240,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     210
+     150
     ],
     [
      "Anthropic / Claude",
-     120
+     60
     ],
     [
      "OpenAI / ChatGPT",
      30
     ]
    ],
-   "as_of": "2026-12-05T08:48:08+00:00"
+   "as_of": "2026-12-05T09:27:17+00:00"
+  },
+  "x": {
+   "ok": true,
+   "requests": 24,
+   "spikes": {},
+   "most_mentioned": [
+    [
+     "xAI / Grok",
+     7554
+    ],
+    [
+     "OpenAI / ChatGPT",
+     994
+    ],
+    [
+     "Nvidia",
+     772
+    ],
+    [
+     "Anthropic / Claude",
+     579
+    ],
+    [
+     "DeepSeek",
+     100
+    ],
+    [
+     "Qwen (Alibaba)",
+     80
+    ]
+   ],
+   "method": "X recent counts (numbers only, no posts read)",
+   "mentions_24h": 337261,
+   "mentions_usual_day": 321500,
+   "as_of": "2026-12-05T09:27:17+00:00",
+   "requests_today": 24,
+   "daily_cap": 150
   }
  },
  "rising": [],
@@ -68,35 +105,35 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 8283,
+    "stars": 8344,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "mocasus/unprompted",
     "url": "https://github.com/mocasus/unprompted",
-    "stars": 663,
+    "stars": 664,
     "about": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate ",
     "created": "2026-11-29"
    },
    {
     "name": "rinbayconra1977/mit-institute-free-ai-api",
     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "stars": 508,
+    "stars": 525,
     "about": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. ",
     "created": "2026-12-04"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 504,
+    "stars": 524,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 402,
+    "stars": 408,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },

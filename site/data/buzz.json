@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T08:50:39+00:00",
- "score": 103,
+ "generated_at": "2026-12-05T09:29:48+00:00",
+ "score": 104,
  "parts": {
   "news": {
    "ready": false,
@@ -9,27 +9,36 @@
   },
   "hn": {
    "ready": true,
-   "now": 1103,
+   "now": 1097,
    "usual": 1073,
-   "ratio": 1.03
+   "ratio": 1.02
   },
   "bluesky": {
    "ready": false,
-   "now": 5.76,
+   "now": 5.67,
    "note": "baseline building (3 of 24 samples)"
+  },
+  "x": {
+   "ready": true,
+   "now": 337261,
+   "usual": 321500,
+   "unit": "posts a day",
+   "ratio": 1.05
   }
  },
  "parts_ready": [
-  "hn"
+  "hn",
+  "x"
  ],
  "days": [
   {
    "d": "2026-12-05",
-   "score": 103,
+   "score": 104,
    "parts": {
-    "hn": 1.03
+    "hn": 1.02,
+    "x": 1.05
    }
   }
  ],
- "method": "100 = a normal day. Each part compares the last 24 hours of AI talk with its own recent average: AI headlines from news outlets, AI stories on Hacker News, and the share of sampled Bluesky posts naming an AI company or product. The score is the average of the parts with enough history. It counts talk, not importance or truth."
+ "method": "100 = a normal day. Each part compares the last 24 hours of AI talk with its own recent average: AI headlines from news outlets, AI stories on Hacker News, the share of sampled Bluesky posts naming an AI company or product, and the number of English X posts naming AI companies and products (counted, not read). The score is the average of the parts with enough history. It counts talk, not importance or truth."
 }
