@@ -529,7 +529,7 @@ function asofText(l) {
 }
 const dLabel = new Date(todayStr + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', timeZone: 'UTC'});
 const EN = {
-  today: `Today, ${dLabel}: ${checked ? (resp === checked ? `all ${checked} checked AI services working` : `${resp} of ${checked} checked AI services working`) : 'AI services not checked yet'} · ${good30.length} breakthroughs in 30 days · ${harm30.length} AI harms reported ${harmSince ? 'since ' + dShort(harmSince) : 'in 30 days'}.`,
+  today: `Today, ${dLabel}: ${checked ? (resp === checked ? `all ${checked} checked AI services answering` : `${resp} of ${checked} checked AI services answering`) + (watch.length ? ` · ${watch.map(p => p.name).join(', ')} report${watch.length > 1 ? '' : 's'} issues` : '') : 'AI services not checked yet'} · ${good30.length} breakthroughs in 30 days · ${harm30.length} AI harms reported ${harmSince ? 'since ' + dShort(harmSince) : 'in 30 days'}.`,
   asof: asofText('en')};
 const dLabelAr = new Date(todayStr + 'T12:00:00Z').toLocaleDateString('ar-AE', {day: 'numeric', month: 'long', timeZone: 'UTC'});
 const AR = {
