@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - early signals from social and developer platforms (stdlib only).
+"""rAIdar by TechniHub - early signals from social and developer platforms (stdlib only).
 
 Social media is used as an EARLY-WARNING SIGNAL, never as a source of facts:
   * we count how fast mentions of AI companies and models rise (alone, and together with words such as

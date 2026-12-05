@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - change log (stdlib only). Runs at the end of every workflow run.
+"""rAIdar by TechniHub - change log (stdlib only). Runs at the end of every workflow run.
 Compares the current data files with the snapshot from the previous run (site/data/state.json)
 and appends one event per real change to site/data/changes.json (kept 30 days, max 400).
 The first run only records a baseline, so the log never floods with "new" items.

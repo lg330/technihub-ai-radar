@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - daily outlook (stdlib only). Runs once a day at 04:00 UTC .
+"""rAIdar by TechniHub - daily outlook (stdlib only). Runs once a day at 04:00 UTC .
 Builds the "AI weather" (green / amber / red / grey) and a short summary from the radar data,
 plus draft posts in English and Arabic for X/LinkedIn. Drafts are NEVER posted automatically:
 each needs GM approval (DR-AG3). Writes site/data/outlook.json (today + 30-day archive).

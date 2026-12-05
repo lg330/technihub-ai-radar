@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - monthly report DRAFT (stdlib only).
+"""rAIdar by TechniHub - monthly report DRAFT (stdlib only).
 Builds a one-page HTML report for the previous calendar month from our own data files and saves it
 to reports_drafts/ (NOT published). A person reviews it; after GM approval it is moved by hand to
 site/reports/ and listed in site/reports/index.json, which the page shows. Nothing is published automatically.
@@ -33,8 +33,8 @@ def build(ym):
     rel_rank = _rl.rank(json.loads(rf.read_text())) if rf.exists() else []
     bz = [d["score"] for d in (load("buzz.json") or {}).get("days", []) if str(d.get("d", "")).startswith(ym)]
     li = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>" if xs else "<p>None recorded.</p>"
-    parts = [f"<h1>AI Radar monthly report: {month}</h1>",
-             "<p><b>DRAFT for review. Not published.</b> Built from AI Radar data files; check every line against its source before approval.</p>",
+    parts = [f"<h1>rAIdar monthly report: {month}</h1>",
+             "<p><b>DRAFT for review. Not published.</b> Built from rAIdar data files; check every line against its source before approval.</p>",
              f"<h2>Harm reported ({len(harm)})</h2><p>New incidents in the AI Incident Database feed this month. A report does not establish that AI caused the harm; most harms are never reported.</p>",
              li([f'<a href="{e(i["url"])}">{e(i["headline"])}</a> ({e(i["label"])}; {e(i.get("category") or "")})' for i in shown]),
              f"<p>{sens} report(s) involving suicide or self-harm are counted but not described.</p>" if sens else "",
@@ -50,8 +50,8 @@ def build(ym):
              f"<h2>Changes logged ({len(ch)})</h2>",
              li([e(c.get("text", "")) for c in ch[:40]]),
              f"<p>Trend points this month: {len(rows)} days.</p>",
-             "<p>Cite as: AI Radar by TechniHub, monthly report " + month + ".</p>"]
-    return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>AI Radar monthly report ' + month +
+             "<p>Cite as: rAIdar by TechniHub, monthly report " + month + ".</p>"]
+    return ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>rAIdar monthly report ' + month +
             '</title><style>body{font:16px/1.6 system-ui,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#111}h1{font-size:28px}h2{font-size:20px;margin-top:28px}</style></head><body>' +
             "".join(parts) + "</body></html>")
 

@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - AI buzz score (C4; stdlib only, no key). Runs hourly after trending.py and social.py.
+"""rAIdar by TechniHub - AI buzz score (C4; stdlib only, no key). Runs hourly after trending.py and social.py.
 
 How loud is AI talk today compared with a normal day? 100 = a normal day; 150 = half as much again.
 Each part compares the last 24 hours with its own recent average, from data the radar already collects:

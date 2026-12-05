@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - weekly digest page (stdlib only). Runs daily; rewrites the current week until it ends.
+"""rAIdar by TechniHub - weekly digest page (stdlib only). Runs daily; rewrites the current week until it ends.
 
 One static page per ISO week (Monday to Sunday, UTC) at site/weekly/<year>-W<nn>.html, plus site/weekly/index.html.
 Built only from the radar's own data files: nothing is added or reworded beyond short plain labels, every item links
@@ -80,12 +80,12 @@ def sections(today):
     return key, start, end, S
 
 PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title><meta name="description" content="{desc}"><link rel="alternate" type="application/rss+xml" title="AI Radar by TechniHub" href="{site}feed.xml">
+<title>{title}</title><meta name="description" content="{desc}"><link rel="alternate" type="application/rss+xml" title="rAIdar by TechniHub" href="{site}feed.xml">
 <style>body{{margin:0;background:#141414;color:#dddcd7;font:16px/1.7 Inter,system-ui,"Segoe UI",Arial,sans-serif}}main{{max-width:760px;margin:0 auto;padding:28px 20px 60px}}
 h1{{font:600 30px/1.2 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:0 0 6px}}h1 b{{color:#38d3f2}}h2{{font:600 20px/1.3 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:30px 0 6px}}
 a{{color:#7dd3fc}}.s{{color:#a3a3a3;font-size:14px}}li{{margin:6px 0}}nav a{{margin-right:14px;font-size:14px}}footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style></head>
-<body><main><nav><a href="{site}">← AI Radar</a><a href="{site}weekly/">All weeks</a><a href="{site}feed.xml">RSS feed</a></nav>{body}
-<footer>AI Radar by TechniHub. Built from the radar's own data; every item links to its source and keeps its label. Free to reuse under CC BY 4.0 with credit to "AI Radar by TechniHub" and a link. Third-party data keeps its own licence.</footer></main><!-- ANALYTICS --></body></html>
+<body><main><nav><a href="{site}">← rAIdar</a><a href="{site}weekly/">All weeks</a><a href="{site}feed.xml">RSS feed</a></nav>{body}
+<footer>rAIdar by TechniHub. Built from the radar's own data; every item links to its source and keeps its label. Free to reuse under CC BY 4.0 with credit to "rAIdar by TechniHub" and a link. Third-party data keeps its own licence.</footer></main><!-- ANALYTICS --></body></html>
 """
 
 def main(now=None):
@@ -97,7 +97,7 @@ def main(now=None):
     body = (f"<h1>AI this week <b>{span}</b></h1><p class=s>Week {key[-2:]} · {status} · "
             f"updated {now.strftime('%-d %b %Y, %H:%M')} UTC</p>" + "".join(f"<h2>{h}</h2>{b}" for h, b in S))
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"{key}.html").write_text(PAGE.format(title=f"AI this week, {start.strftime('%-d %b')}–{end.strftime('%-d %b %Y')} · AI Radar",
+    (OUT / f"{key}.html").write_text(PAGE.format(title=f"AI this week, {start.strftime('%-d %b')}–{end.strftime('%-d %b %Y')} · rAIdar",
                                                  desc="Weekly digest of AI outages, harms, breakthroughs, new models and rules, with sources.", site=SITE, body=body))
     weeks = sorted((p.stem for p in OUT.glob("*-W*.html")), reverse=True)
     def label(k):
@@ -105,7 +105,7 @@ def main(now=None):
         return f"{s.strftime('%-d %b')} – {(s + dt.timedelta(days=6)).strftime('%-d %b %Y')}"
     idx = "<h1>AI this week <b>archive</b></h1><p class=s>One page per week, built from the radar's own data.</p><ul>" + \
           "".join(f'<li><a href="{k}.html">{label(k)}</a>{" (this week, so far)" if k == key and status != "final" else ""}</li>' for k in weeks) + "</ul>"
-    (OUT / "index.html").write_text(PAGE.format(title="AI this week: archive · AI Radar", desc="Weekly AI digests by AI Radar.", site=SITE, body=idx))
+    (OUT / "index.html").write_text(PAGE.format(title="AI this week: archive · rAIdar", desc="Weekly AI digests by rAIdar.", site=SITE, body=idx))
     (DATA / "weekly.json").write_text(json.dumps({"latest": f"weekly/{key}.html", "weeks": weeks}, indent=1))
     print("digest ok:", key, len(S), "sections")
 

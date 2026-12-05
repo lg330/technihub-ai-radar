@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - security and infrastructure feeds (stdlib only).
+"""rAIdar by TechniHub - security and infrastructure feeds (stdlib only).
 security: recent CVEs from the NIST NVD API that mention common AI software (last 7 days).
 infra: current incidents from public cloud status feeds (Statuspage-format JSON and Google Cloud).
 Manual, sourced entries (e.g. undersea cable cuts) live in probe/infra_manual.json.

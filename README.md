@@ -1,4 +1,4 @@
-# AI Radar by TechniHub
+# rAIdar by TechniHub
 
 A public daily view of artificial intelligence worldwide: reported harms and breakthroughs side by side, whether major AI services are responding, top models, AI agents on the web, data-centre build-out, risk signals and AI rules around the world. Every item links to its source.
 
@@ -32,4 +32,4 @@ Scheduled runs are on when the repository variable `RADAR_LIVE` is `true`. Optio
 
 ## Licence
 
-Our own compilations and page text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit "AI Radar by TechniHub" with a link to radar.technihub.net. Third-party data keeps its own licence, named in each download.
+Our own compilations and page text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit "rAIdar by TechniHub" with a link to radar.technihub.net. Third-party data keeps its own licence, named in each download.

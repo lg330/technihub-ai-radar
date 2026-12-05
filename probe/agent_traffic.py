@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - AI agent activity hotspots and traces (third-party data: Cloudflare Radar).
+"""rAIdar by TechniHub - AI agent activity hotspots and traces (third-party data: Cloudflare Radar).
 Needs a free Cloudflare API token with Radar read access in env CLOUDFLARE_RADAR_TOKEN (GitHub secret);
 without it the script does nothing and the page keeps its last file.
 1) Hotspots: top countries where automated (bot) HTTP traffic seen by Cloudflare comes from (share of requests, 7 days).

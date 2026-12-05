@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - open data exports (stdlib only).
+"""rAIdar by TechniHub - open data exports (stdlib only).
 Writes spreadsheet-friendly CSV copies of the main data files to site/data/csv/ and an index
 (site/data/downloads.json) that the page lists under "Use our data".
 Third-party data keeps its own licence; each file names its source.
@@ -34,7 +34,7 @@ def main():
     if br:
         n = table("breakthroughs.csv", ["date", "area", "title", "evidence", "source_url", "also_raises"],
                   [[i.get("date"), i.get("area"), i.get("title"), i.get("basis"), i.get("src"), i.get("also")] for i in br.get("curated", [])])
-        files.append({"file": "csv/breakthroughs.csv", "rows": n, "what": "AI breakthroughs chosen by our editors, with evidence level", "source": "TechniHub AI Radar (links to each original)", "licence": "CC BY 4.0 (TechniHub)"})
+        files.append({"file": "csv/breakthroughs.csv", "rows": n, "what": "AI breakthroughs chosen by our editors, with evidence level", "source": "rAIdar by TechniHub (links to each original)", "licence": "CC BY 4.0 (TechniHub)"})
     dc = load("datacenters.json")
     if dc:
         n = table("datacenters_running.csv", ["name", "owner", "country", "power_mw_estimate"],
@@ -47,15 +47,15 @@ def main():
     if rg:
         n = table("ai_rules.csv", ["jurisdiction", "rule", "status", "date", "source_url"],
                   [[j["name"], i.get("title"), i.get("status"), i.get("date"), i.get("src")] for j in rg.get("jurisdictions", []) for i in j.get("items", [])])
-        files.append({"file": "csv/ai_rules.csv", "rows": n, "what": "AI laws, executive actions, guidance and bills worldwide (summary, not legal advice)", "source": "TechniHub AI Radar (links per row)", "licence": "CC BY 4.0 (TechniHub)"})
+        files.append({"file": "csv/ai_rules.csv", "rows": n, "what": "AI laws, executive actions, guidance and bills worldwide (summary, not legal advice)", "source": "rAIdar by TechniHub (links per row)", "licence": "CC BY 4.0 (TechniHub)"})
     tr = load("trends.json")
     if tr:
         cols = ["d", "harm_30d", "deaths_reported_30d", "breakthroughs_30d", "services_responding", "services_total", "agent_tool_servers", "dc_projects_mw", "alerts"]
         n = table("trends.csv", cols, [[r.get(c) for c in cols] for r in tr.get("rows", [])])
-        files.append({"file": "csv/trends.csv", "rows": n, "what": "Daily trend points", "source": "TechniHub AI Radar", "licence": "CC BY 4.0 (TechniHub)"})
+        files.append({"file": "csv/trends.csv", "rows": n, "what": "Daily trend points", "source": "rAIdar by TechniHub", "licence": "CC BY 4.0 (TechniHub)"})
     idx = {"generated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "files": files,
            "json": ["latest.json", "harm.json", "breakthroughs.json", "datacenters.json", "regulation.json", "trends.json", "changes.json", "graveyard.json", "agents.json", "models_new.json", "arena.json", "harm_history.json"],
-           "licence_note": "Our own compilations are free to reuse under CC BY 4.0: share and adapt them, also commercially, crediting \"AI Radar by TechniHub\" with a link. Third-party data keeps its own licence (named in each file)."}
+           "licence_note": "Our own compilations are free to reuse under CC BY 4.0: share and adapt them, also commercially, crediting \"rAIdar by TechniHub\" with a link. Third-party data keeps its own licence (named in each file)."}
     (DATA / "downloads.json").write_text(json.dumps(idx, indent=1))
     print("exports ok:", len(files), "files")
 

@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - agent-tools counter (stdlib only, no key).
+"""rAIdar by TechniHub - agent-tools counter (stdlib only, no key).
 Counts the servers listed in the official Model Context Protocol (MCP) registry, the public
 directory where AI agents find their tools. Runs once a day (about 600 page requests).
 

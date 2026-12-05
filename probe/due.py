@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - is a scheduled job due? (stdlib only)
+"""rAIdar by TechniHub - is a scheduled job due? (stdlib only)
 
 GitHub's timer does not fire at fixed minutes (runs drift through the hour), so jobs are run when their data is due,
 judged from the generated_at stamp of the file they produce, not from the clock's minute.

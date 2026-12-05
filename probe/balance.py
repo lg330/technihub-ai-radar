@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - harm and breakthrough layer (stdlib only, no keys). Runs hourly.
+"""rAIdar by TechniHub - harm and breakthrough layer (stdlib only, no keys). Runs hourly.
 
 HARM: the AI Incident Database (AIID) public RSS feed (checked 3 Dec 2026: RSS 2.0, latest
 100 *reports*; each report's description links to its parent incident as .../cite/<id>).

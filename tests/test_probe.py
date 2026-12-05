@@ -1,5 +1,5 @@
 import unittest
-"""Offline self-tests for the AI Radar probe (stdlib unittest; no network, no keys).
+"""Offline self-tests for the rAIdar probe (stdlib unittest; no network, no keys).
 Run: python3 -m unittest discover -s tests -v   (from products/ai_radar)"""
 import json, sys, tempfile, unittest
 from pathlib import Path

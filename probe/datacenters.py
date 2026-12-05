@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - AI data-centre layer (stdlib only, no key). Runs daily with the agents count.
+"""rAIdar by TechniHub - AI data-centre layer (stdlib only, no key). Runs daily with the agents count.
 OPERATING: Epoch AI's public AI data-centre dataset (CSV, CC BY 4.0; credit Epoch AI on the page).
   Header checked 3 Dec 2026: Name, Current H100 equivalents, Current power (MW), ..., Owner, Users,
   Selected Sources, ..., Country, Address. No coordinates, so positions come from probe/dc_locations.json.

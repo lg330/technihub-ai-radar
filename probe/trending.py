@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - rising terms in AI news (stdlib only).
+"""rAIdar by TechniHub - rising terms in AI news (stdlib only).
 Compares words and two-word phrases in AI news headlines from the last 24 hours with the 7 days before.
 
 Source: the public RSS/Atom headline feeds of about a dozen news outlets (no key, made for sharing headlines with links).

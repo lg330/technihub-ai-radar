@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - analysis of AI agent and bot activity on the web (third-party data: Cloudflare Radar).
+"""rAIdar by TechniHub - analysis of AI agent and bot activity on the web (third-party data: Cloudflare Radar).
 Needs CLOUDFLARE_RADAR_TOKEN (Radar read). Without it, nothing changes.
 
 Compares the last 7 days with the 7 days before, for:

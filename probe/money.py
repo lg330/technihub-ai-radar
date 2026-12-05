@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - money moves in AI (stdlib only, no key). Runs hourly after trending.py.
+"""rAIdar by TechniHub - money moves in AI (stdlib only, no key). Runs hourly after trending.py.
 
 Finds funding rounds, valuations, acquisitions, sales and stock-market listings in the AI headlines the radar
 already collects from news outlets (site/data/news_history.json). Automatic and company-level only: each item is

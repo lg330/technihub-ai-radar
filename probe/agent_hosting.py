@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - where AI-agent tools are hosted (stdlib only, no key). Runs daily after probe/agents.py.
+"""rAIdar by TechniHub - where AI-agent tools are hosted (stdlib only, no key). Runs daily after probe/agents.py.
 Takes the host names of remote MCP servers in the official registry (cache/mcp_hosts.json, written by agents.py),
 resolves a sample to IPv4 addresses, and places each by country and network using DB-IP Lite
 (CC BY 4.0, attribution "IP Geolocation by DB-IP", https://db-ip.com) via the ip-location-db packages on jsDelivr.

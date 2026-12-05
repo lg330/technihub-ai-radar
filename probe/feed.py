@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - RSS feed (stdlib only). Runs after changes.py on every run.
+"""rAIdar by TechniHub - RSS feed (stdlib only). Runs after changes.py on every run.
 
 Feed items: the 'Latest' strip (site/data/ticker.json, already ranked, labelled and with vulnerability codes
 folded into plain words) plus notable change-log events (not routine security codes). Each item keeps the
@@ -58,9 +58,9 @@ def rss(items, now):
         rows.append(f"<item><title>{escape(title)}</title><link>{escape(link_of(i))}</link>"
                     f"<guid isPermaLink=\"false\">radar-{i['guid']}</guid><pubDate>{when}</pubDate>"
                     f"<category>{escape(KIND.get(i['kind'], i['kind']))}</category>"
-                    f"<description>{escape(i['text'] + ' · More on AI Radar: ' + SITE)}</description></item>")
+                    f"<description>{escape(i['text'] + ' · More on rAIdar: ' + SITE)}</description></item>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
-            f"<title>AI Radar by TechniHub</title><link>{SITE}</link>"
+            f"<title>rAIdar by TechniHub</title><link>{SITE}</link>"
             f'<atom:link href="{SITE}feed.xml" rel="self" type="application/rss+xml"/>'
             "<description>Live, sourced view of AI: outages, harms, breakthroughs, new models, rules. Every item links to its source "
             "and keeps its label (reported, unconfirmed, disputed, company claim). Free to reuse under CC BY 4.0 with credit.</description>"

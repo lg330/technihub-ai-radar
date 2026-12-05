@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - LMArena leaderboards (stdlib only, no key). Runs daily.
+"""rAIdar by TechniHub - LMArena leaderboards (stdlib only, no key). Runs daily.
 
 Source: LMArena's own published leaderboard dataset on Hugging Face (lmarena-ai/leaderboard-dataset, split "latest"),
 read through Hugging Face's public dataset viewer API. LMArena ranks models by blind head-to-head votes from the public:

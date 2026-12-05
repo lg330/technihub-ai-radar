@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - AI reliability ranking (C2; stdlib only, no key). Runs every run, after probe.py.
+"""rAIdar by TechniHub - AI reliability ranking (C2; stdlib only, no key). Runs every run, after probe.py.
 
 Our own measurement: every 15 minutes we send each AI service a test request (probe.py; history.jsonl keeps 7 days).
 This keeps a durable daily summary per service in site/data/reliability/<YYYY-MM>.json, rebuilt from the recent checks
@@ -79,7 +79,7 @@ def main(now=None):
     last = f"{(now.date().replace(day=1) - dt.timedelta(days=1)):%Y-%m}"
     load = lambda m: json.loads((folder / f"{m}.json").read_text()) if (folder / f"{m}.json").exists() else {}
     cur, prev = load(this), load(last)
-    out = {"generated_at": now.replace(microsecond=0).isoformat(), "source": "AI Radar's own checks every 15 minutes (one US cloud data centre)",
+    out = {"generated_at": now.replace(microsecond=0).isoformat(), "source": "rAIdar's own checks every 15 minutes (one US cloud data centre)",
            "method": "Every 15 minutes we send each service a small test request from one US cloud data centre. Answered: the share of those checks the service answered. Typical answer: the middle answer time, network distance included. Company reported a problem: the share of checks made while the company's own status page showed a problem of any size. Checks with no reading are left out. The ranking uses only what we measure (answered share, then speed); company-reported problems are shown but not ranked, because companies differ in how openly they report small issues. This tests whether a service is available, not how good its answers are.",
            "this_month": {"month": this, "partial": True, "from": min(cur) if cur else None, "to": max(cur) if cur else None, "ranking": rank(cur)},
            "last_month": {"month": last, "partial": False, "from": min(prev) if prev else None, "to": max(prev) if prev else None, "ranking": rank(prev)} if prev else None}

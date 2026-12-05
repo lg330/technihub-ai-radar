@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - long-run harm history (stdlib only, no keys). Runs daily (the source updates weekly).
+"""rAIdar by TechniHub - long-run harm history (stdlib only, no keys). Runs daily (the source updates weekly).
 
 Source: the AI Incident Database's weekly Excel export of all numbered incidents, linked from
 https://incidentdatabase.ai/research/snapshots/ . We count incidents per calendar month by the incident's

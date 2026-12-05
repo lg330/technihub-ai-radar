@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - stand-alone pages for what people search (stdlib only). Runs every run, after changes.py.
+"""rAIdar by TechniHub - stand-alone pages for what people search (stdlib only). Runs every run, after changes.py.
 
 The main page is built in the browser, which search engines index poorly. This writes plain HTML pages, one per
 common question, from the same data files, with their own title, description, date and sources:
@@ -44,7 +44,7 @@ PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{base}og-image.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="{base}vendor/fonts.css"><link rel="alternate" type="application/rss+xml" title="AI Radar by TechniHub" href="{base}feed.xml">
+<link rel="stylesheet" href="{base}vendor/fonts.css"><link rel="alternate" type="application/rss+xml" title="rAIdar by TechniHub" href="{base}feed.xml">
 <script type="application/ld+json">{ld}</script>
 <style>body{{margin:0;background:#141414;color:#dddcd7;font:16px/1.65 Inter,system-ui,"Segoe UI",Arial,sans-serif}}main{{max-width:820px;margin:0 auto;padding:22px 18px 60px}}
 h1{{font:600 30px/1.2 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:10px 0 6px}}h2{{font:600 20px/1.3 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:28px 0 6px}}
@@ -53,11 +53,11 @@ li{{margin:7px 0}}.lbl{{display:inline-block;font-size:12px;padding:0 7px;border
 table{{border-collapse:collapse;width:100%;font-size:15px}}td,th{{text-align:left;padding:6px 8px;border-bottom:1px solid #2a2a2a}}th{{color:#a3a3a3;font-weight:500}}
 nav{{display:flex;flex-wrap:wrap;gap:2px 14px}}nav a{{font-size:14px;white-space:nowrap}}.tw{{overflow-x:auto}}.help{{background:#1e1b2e;border-left:3px solid #818cf8;padding:10px 12px;font-size:14px}}
 footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style></head>
-<body><main><nav><a href="{base}">← AI Radar (live page)</a>{nav}</nav>
-<h1>{h1}</h1><p class="s">Updated {updated} UTC · from AI Radar's data files, every item with its source</p>
+<body><main><nav><a href="{base}">← rAIdar (live page)</a>{nav}</nav>
+<h1>{h1}</h1><p class="s">Updated {updated} UTC · from rAIdar's data files, every item with its source</p>
 {body}
-<footer>AI Radar by TechniHub: a live, sourced view of AI. Rebuilt about every 15 minutes. Our own compilations are free to reuse under CC BY 4.0 with
-credit to "AI Radar by TechniHub" and a link; third-party data keeps its own licence. <a href="{base}about.html">About, method and corrections</a> ·
+<footer>rAIdar by TechniHub: a live, sourced view of AI. Rebuilt about every 15 minutes. Our own compilations are free to reuse under CC BY 4.0 with
+credit to "rAIdar by TechniHub" and a link; third-party data keeps its own licence. <a href="{base}about.html">About, method and corrections</a> ·
 <a href="{base}feed.xml">RSS</a> · <a href="{base}weekly/">AI this week</a></footer></main><!-- ANALYTICS --></body></html>
 """
 
@@ -101,7 +101,7 @@ def down_pages(now):
                    f'<a href="{BASE}ai-reliability/">reliability ranking</a>.</p>' if a30.get("checks") else "")
                 + '<p class="s">We check every 15 minutes. "Working" means the service answered our test request; it does not test every feature. '
                   f'See all AI services at once on <a href="{BASE}is-ai-down/">Is AI down?</a></p>')
-        urls.append(render(f"is-{slug}-down", f"Is {app} down? Live status, checked every 15 minutes · AI Radar",
+        urls.append(render(f"is-{slug}-down", f"Is {app} down? Live status, checked every 15 minutes · rAIdar",
                            f"Is {app} down right now?", f"Live check of {app} ({co}): working or not, the company's own status, and the last 30 days.", body, now))
         rows.append(f'<tr><td><a href="{BASE}is-{slug}-down/">{e(app)}</a> <span class="s">{e(co)}</span></td><td class="{cls}">{e(ans.split(":")[0])}</td>'
                     f'<td>{str(api.get("latency_ms")) + " ms" if api.get("latency_ms") else "—"}</td><td>{f"{a30['answered_pct']:g}%" if a30.get("checks") else "—"}</td></tr>')
@@ -111,7 +111,7 @@ def down_pages(now):
     body = ('<div class="tw"><table><tr><th>AI service</th><th>Down?</th><th>Answer time</th><th>This month</th></tr>' + "".join(rows) + "</table></div>"
             + (f"<h2>Clouds AI runs on</h2><ul>{cloud}</ul>" if cloud else "")
             + '<p class="s">"No" = the service answered our test request in the last check. "Partly" = it answers, but the company reports a problem.</p>')
-    urls.append(render("is-ai-down", "Is AI down? ChatGPT, Claude, Gemini, Le Chat, DeepSeek: live status · AI Radar", "Is AI down right now?",
+    urls.append(render("is-ai-down", "Is AI down? ChatGPT, Claude, Gemini, Le Chat, DeepSeek: live status · rAIdar", "Is AI down right now?",
                        "Live status of ChatGPT, Claude, Gemini, Le Chat and DeepSeek, checked every 15 minutes, with each company's own status.", body, now))
     return urls
 
@@ -127,7 +127,7 @@ def reliability_page(now):
             + (f'<h2>Last month ({fd(lm.get("from"))} to {fd(lm.get("to"))})</h2>{table(lm)}' if lm and lm.get("ranking") else "")
             + f'<h2>How we measure</h2><p>{e(R.get("method"))}</p><p class="s">Source: {e(R.get("source"))}. Daily figures: '
               f'<a href="{BASE}data/reliability/{e(tm.get("month"))}.json">data/reliability/{e(tm.get("month"))}.json</a> (free to reuse, CC BY 4.0).</p>')
-    return [render("ai-reliability", "Most reliable AI service this month: ChatGPT, Claude, Gemini, Le Chat, DeepSeek · AI Radar", "Which AI service is most reliable?",
+    return [render("ai-reliability", "Most reliable AI service this month: ChatGPT, Claude, Gemini, Le Chat, DeepSeek · rAIdar", "Which AI service is most reliable?",
                    "Independent monthly ranking of ChatGPT, Claude, Gemini, Le Chat and DeepSeek from our own test requests every 15 minutes: share answered and speed.", body, now, "Dataset")]
 
 def models_page(now):
@@ -143,7 +143,7 @@ def models_page(now):
             + "".join(f'<tr><td>{e(m["company"])}</td><td>{a(m["name"], m.get("url"))}</td><td>{usd(m["in"])} / {usd(m["out"])}</td></tr>' for m in M.get("newest_by_company", []))
             + f'</table></div><p>Typical price across all listed models: {usd(M.get("median_price_in") or 0)} in / {usd(M.get("median_price_out") or 0)} out. '
               f'{M.get("free_models")} models can be tried free.</p><p class="s">{e(M.get("note"))} Source: {a("OpenRouter model list", M.get("source_url"))}.</p>')
-    return [render("new-ai-models", "New AI models this week, with prices · AI Radar", "New AI models this week, and what they cost",
+    return [render("new-ai-models", "New AI models this week, with prices · rAIdar", "New AI models this week, and what they cost",
                    "Every new AI model added this week, with its price per million tokens, how much it can read at once, and the newest model from each big company.", body, now, "Dataset")]
 
 def best_page(now):
@@ -157,7 +157,7 @@ def best_page(now):
         body += (f'<h2>Public votes: {e(b["title"])}</h2><p>{e(b["what"])}. Published {fd(b.get("published"))}.</p><div class="tw"><table><tr><th>#</th><th>Model</th><th>Maker</th><th>Score</th></tr>'
                  + "".join(f'<tr><td>{r["rank"]}</td><td>{e(r["model"])}</td><td>{e(r["org"])}</td><td>{e(r["rating"])}</td></tr>' for r in b["rows"]) + "</table></div>")
     if R: body += f'<p class="s">{e(R.get("note"))} Source: {a("LMArena leaderboard dataset", R.get("source_url"))}.</p>'
-    return [render("best-ai-models", "Best AI models right now: independent test and public-vote rankings · AI Radar", "Which AI model is best right now?",
+    return [render("best-ai-models", "Best AI models right now: independent test and public-vote rankings · rAIdar", "Which AI model is best right now?",
                    "The top 10 AI models in an independent test and in public-vote rankings for chat, coding, AI agents, images and video.", body, now)]
 
 def cases_page(now):
@@ -173,7 +173,7 @@ def cases_page(now):
     body = ((HELP if any(c.get("sensitive") for c in cases) else "") + f"<h2>Active cases</h2><ul>{''.join(one(c) for c in act)}</ul>"
             + (f"<h2>Decided or settled</h2><ul>{''.join(one(c) for c in dec)}</ul>" if dec else "")
             + f'<p class="s">{e(E.get("cases_note"))} Checked {fd(E.get("cases_checked"))}.</p>')
-    return [render("ai-court-cases", "AI court cases: copyright, deaths and more, with next court dates · AI Radar", "AI court cases to watch",
+    return [render("ai-court-cases", "AI court cases: copyright, deaths and more, with next court dates · rAIdar", "AI court cases to watch",
                    "The AI lawsuits most likely to change what AI companies may do: status, next court dates and sources.", body, now)]
 
 def harms_page(now):
@@ -186,7 +186,7 @@ def harms_page(now):
             + "".join(f'<li>{a(i["headline"], i.get("url"))} <span class="lbl">{e(i.get("label"))}</span><br><span class="s">{fd(i.get("date"))} · {e(i.get("category"))}'
                       f'{" · " + a("news report", i.get("report_url")) if i.get("report_url") else ""}</span></li>' for i in items)
             + '</ul><p class="s">Source: AI Incident Database (incidentdatabase.ai). Headlines that name a method of suicide or self-harm are replaced by a neutral line; the full report stays at the source.</p>')
-    return [render("ai-harms", "AI harms reported this month, with sources · AI Radar", "AI harms reported in the last 30 days",
+    return [render("ai-harms", "AI harms reported this month, with sources · rAIdar", "AI harms reported in the last 30 days",
                    "Every AI harm incident first reported in the last 30 days, labelled: reported, death reported, or AI link confirmed by an official finding.", body, now)]
 
 def rules_page(now):
@@ -204,7 +204,7 @@ def rules_page(now):
     body = (f"<h2>Coming up</h2><ul>{''.join(r for _, r in sorted(rows))}</ul>" if rows else "") + \
            (f"<h2>Recently in force</h2><ul>{''.join(r for _, r in sorted(recent, reverse=True))}</ul>" if recent else "") + \
            f'<p class="s">Checked {fd(R.get("checked"))}. Dates as set in law or by the regulator; they can move.</p>'
-    return [render("ai-rules", "AI laws and rules: what starts when, by country · AI Radar", "AI rules: what starts when",
+    return [render("ai-rules", "AI laws and rules: what starts when, by country · rAIdar", "AI rules: what starts when",
                    "Upcoming and recent dates for AI laws and rules (EU AI Act, US federal and state laws, China, UK and more), each with its source.", body, now)]
 
 def agents_page(now):
@@ -220,7 +220,7 @@ def agents_page(now):
             + (f'<h2>By crawler</h2>{tbl(B.get("agents", [])[:10], ["Crawler", "Share", "Change (points)"])}' if B.get("agents") else "")
             + (f'<h2>What they crawl for</h2>{tbl(B.get("purpose", []), ["Purpose", "Share", "Change (points)"])}' if B.get("purpose") else "")
             + f'<p class="s">{e(A.get("caveat"))} Source: {e(A.get("credit"))}, shown unedited.</p>')
-    return [render("ai-agents", "AI agents and crawlers on the web: who sends them and why · AI Radar", "AI agents on the web this week",
+    return [render("ai-agents", "AI agents and crawlers on the web: who sends them and why · rAIdar", "AI agents on the web this week",
                    "Which companies' AI crawlers and agents are most active on the web, what they crawl for, and how that changed week on week.", body, now, "Dataset")]
 
 def sitemap(urls, now):

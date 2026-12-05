@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - daily trend points (stdlib only).
+"""rAIdar by TechniHub - daily trend points (stdlib only).
 Adds (or replaces) today's row in site/data/trends.json so the page can draw 90-day trend lines,
 and computes 30-day service availability per provider from site/data/history.jsonl.
 Numbers are counts from our own data files; nothing is estimated.

@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - Step 1 probe worker (stdlib only, no installs).
+"""rAIdar by TechniHub - Step 1 probe worker (stdlib only, no installs).
 Checks each provider's public status page and, when an API key is set in the environment,
 times a cheap 'list models' call (no tokens spent). Without a key it calls the same
 address unauthenticated: a quick 401/403 refusal proves the service is answering. Writes site/data/latest.json and appends

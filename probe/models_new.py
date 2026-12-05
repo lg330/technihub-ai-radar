@@ -1,4 +1,4 @@
-"""TechniHub AI Radar - new AI models and their prices (stdlib only, no key). Runs hourly.
+"""rAIdar by TechniHub - new AI models and their prices (stdlib only, no key). Runs hourly.
 
 Source: OpenRouter's public model list (https://openrouter.ai/api/v1/models), a marketplace that resells access to
 most commercial and open models and lists each one's price and the date it was added. "Added to OpenRouter" is
