@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:22:41+00:00",
+ "generated_at": "2026-12-05T17:17:42+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -69,7 +69,7 @@
   {
    "outlet": "AI News",
    "ok": false,
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "error": "ParseError: not well-formed (invalid token): line 1, column 119"
   },
   {
    "outlet": "The New York Times",
@@ -87,15 +87,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 45,
- "headlines_7d_sample": 154,
+ "headlines_24h": 42,
+ "headlines_7d_sample": 158,
  "baseline_note": null,
  "rising": [
   {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 5.1,
+   "lift": 5.6,
    "examples": [
     {
      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
@@ -118,7 +118,7 @@
    "term": "revenue",
    "count": 3,
    "prev": 2,
-   "lift": 3.4,
+   "lift": 3.8,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -140,9 +140,14 @@
   {
    "term": "huang",
    "count": 9,
-   "prev": 20,
+   "prev": 21,
    "lift": 1.5,
    "examples": [
+    {
+     "title": "Jensen Huang does not recall",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
      "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
@@ -152,11 +157,6 @@
      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
      "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-     "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-     "domain": "CNBC"
     }
    ]
   },
@@ -164,7 +164,7 @@
    "term": "encryption",
    "count": 3,
    "prev": 14,
-   "lift": 0.7,
+   "lift": 0.8,
    "examples": [
     {
      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
