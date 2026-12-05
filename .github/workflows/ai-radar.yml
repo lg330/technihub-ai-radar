@@ -56,13 +56,16 @@ jobs:
           else
             echo "feeds skipped this run"
           fi
-      - name: Agent-tools count, MCP registry (daily, first run after 03:00 UTC)
+      - name: Agent-tools count, MCP registry, model rankings (daily, first run after 03:00 UTC)
+        env:
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}   # optional, free; Artificial Analysis Intelligence Index (attribution shown on the page)
         run: |
           if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py daily site/data/agents.json 3; then
             python3 probe/agents.py || echo "agents count failed; previous agents.json kept"
             python3 probe/datacenters.py || echo "data-centre update failed; previous file kept"
             python3 probe/agent_hosting.py || echo "agent hosting failed; previous file kept"
             python3 probe/arena.py || echo "vote leaderboards failed; previous file kept"
+            python3 probe/aa_index.py
           else
             echo "agents count skipped this run"
           fi
