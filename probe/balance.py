@@ -122,8 +122,8 @@ def parse_aiid(xml_bytes, now, confirmed=None):
     return {"generated_at": now.replace(microsecond=0).isoformat(), "window_days": WINDOW_DAYS,
             "feed_from": oldest.date().isoformat() if oldest else None,
             "source": "AI Incident Database (third-party, public reports)", "source_url": "https://incidentdatabase.ai/",
-            "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. A reported death means a "
-                      "report mentions a death; it does not establish that AI caused it. "
+            "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means "
+                      "a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. "
                       "Reported incidents only: most harms are never reported, so real numbers are higher.",
             "counts": {"located": sum(1 for i in items if i["where"]), "incidents": len(items), "death_reported": sum(i["death_reported"] for i in items),
                        "confirmed": sum(1 for i in items if i["confirmed_source"]), "by_category": by_cat},
@@ -135,6 +135,8 @@ def merge_history(new, prev, now):
     cutoff = (now - dt.timedelta(days=WINDOW_DAYS)).date().isoformat()
     ids = {i["id"] for i in new["items"]}
     kept = [i for i in (prev or {}).get("items", []) if i["id"] not in ids and (i.get("date") or "") >= cutoff]
+    for i in kept:  # plain labels (chief editor, 6 Dec 2026): older stored items keep no hedge wording
+        if not i.get("confirmed_source"): i["label"] = "Death reported" if i.get("death_reported") else "Reported"
     items = sorted(new["items"] + kept, key=lambda i: (i["date"] or "", i["id"]), reverse=True)
     starts = [d for d in ((prev or {}).get("coverage_from"), new.get("feed_from")) if d]
     cov = max(min(starts), cutoff) if starts else cutoff

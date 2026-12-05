@@ -4,7 +4,7 @@
  "feed_from": "2026-11-28",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
- "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. A reported death means a report mentions a death; it does not establish that AI caused it. Reported incidents only: most harms are never reported, so real numbers are higher.",
+ "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. \"Death reported\" means a report mentions a death; \"Confirmed\" appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
   "located": 13,
   "incidents": 32,
@@ -235,7 +235,7 @@
    "date": "2026-11-28",
    "category": "Other",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": null
@@ -249,7 +249,7 @@
    "date": "2026-11-28",
    "category": "Security and outages",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": {
@@ -403,7 +403,7 @@
    "date": "2026-11-25",
    "category": "Privacy and surveillance",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": null
@@ -417,7 +417,7 @@
    "date": "2026-11-23",
    "category": "Security and outages",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": null
@@ -431,7 +431,7 @@
    "date": "2026-11-21",
    "category": "Security and outages",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": {
@@ -452,7 +452,7 @@
    "date": "2026-11-21",
    "category": "Autonomous vehicles and robots",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": {
@@ -473,7 +473,7 @@
    "date": "2026-11-18",
    "category": "Security and outages",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": {
@@ -494,7 +494,7 @@
    "date": "2026-11-18",
    "category": "Privacy and surveillance",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": null
@@ -508,7 +508,7 @@
    "date": "2026-11-18",
    "category": "Courts and legal",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": null
@@ -522,7 +522,7 @@
    "date": "2026-11-16",
    "category": "Autonomous vehicles and robots",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": null
@@ -536,7 +536,7 @@
    "date": "2026-11-16",
    "category": "Deepfakes, scams and fraud",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": null
@@ -550,7 +550,7 @@
    "date": "2026-11-16",
    "category": "Misinformation and errors",
    "death_reported": false,
-   "label": "Reported - AI's role not established",
+   "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
    "where": {

@@ -35,7 +35,7 @@ def build(ym):
     li = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>" if xs else "<p>None recorded.</p>"
     parts = [f"<h1>rAIdar monthly report: {month}</h1>",
              "<p><b>DRAFT for review. Not published.</b> Built from rAIdar data files; check every line against its source before approval.</p>",
-             f"<h2>Harm reported ({len(harm)})</h2><p>New incidents in the AI Incident Database feed this month. A report does not establish that AI caused the harm; most harms are never reported.</p>",
+             f"<h2>Harm reported ({len(harm)})</h2><p>New incidents in the AI Incident Database feed this month. Most harms are never reported, so real numbers are higher.</p>",
              li([f'<a href="{e(i["url"])}">{e(i["headline"])}</a> ({e(i["label"])}; {e(i.get("category") or "")})' for i in shown]),
              f"<p>{sens} report(s) involving suicide or self-harm are counted but not described.</p>" if sens else "",
              f"<h2>Breakthroughs ({len(good)})</h2>",
