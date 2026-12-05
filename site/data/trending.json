@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:17:52+00:00",
+ "generated_at": "2026-12-05T13:17:33+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -79,23 +79,23 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 6
+   "items": 5
   }
  ],
- "headlines_24h": 48,
- "headlines_7d_sample": 142,
+ "headlines_24h": 47,
+ "headlines_7d_sample": 146,
  "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
  "rising": [
   {
    "term": "revenue",
    "count": 4,
    "prev": 1,
-   "lift": 5.9,
+   "lift": 6.2,
    "examples": [
     {
      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -115,10 +115,33 @@
    ]
   },
   {
+   "term": "chief",
+   "count": 3,
+   "prev": 1,
+   "lift": 4.7,
+   "examples": [
+    {
+     "title": "Why has MI6 chief issued warnings about Russian AI cyber-attacks?",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+     "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
    "term": "trump",
-   "count": 4,
-   "prev": 2,
-   "lift": 3.9,
+   "count": 3,
+   "prev": 3,
+   "lift": 2.3,
    "examples": [
     {
      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
@@ -138,33 +161,10 @@
    ]
   },
   {
-   "term": "huang",
-   "count": 10,
-   "prev": 17,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-     "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "world",
    "count": 3,
    "prev": 5,
-   "lift": 1.5,
+   "lift": 1.6,
    "examples": [
     {
      "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
@@ -203,6 +203,29 @@
      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 10,
+   "prev": 25,
+   "lift": 1.2,
+   "examples": [
+    {
+     "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+     "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+     "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+     "domain": "The New York Times"
     }
    ]
   }
