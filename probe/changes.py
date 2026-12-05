@@ -184,7 +184,7 @@ def ticker(now):
             add(48, "topic", f"{tp['title']} ({tp.get('status')}){conf_note(tp)}", None)
     bz = load("buzz.json") or {}
     if (bz.get("score") or 0) >= 150:   # AI talk unusually loud today
-        add(46, "topic", f"AI talk is unusually loud today: buzz score {bz['score']} (100 = a normal day), across news, Hacker News and Bluesky", "#buzz")
+        add(46, "topic", f"AI talk is unusually loud today: buzz score {bz['score']} (100 = a normal day), across news, Hacker News, Bluesky and X", "#buzz")
     for c in ed.get("cases", []):   # a court date in the next 7 days
         if c.get("next") and len(c["next"]) == 10:
             d = (dt.date.fromisoformat(c["next"]) - today).days

@@ -857,7 +857,7 @@ document.body.addEventListener('click', async e => {
     bs.ok ? `Bluesky: ${fN(bs.posts_sampled)} posts sampled` + (bs.baseline_ready ? '' : ` (learning the usual level: ${bs.samples_in_baseline} of 12 samples)`) : (bs.as_of ? 'Bluesky: not reached this hour' : ''),
     src.x ? (src.x.ok ? 'X: post counts for 12 AI companies' : 'X: paused') : ''].filter(Boolean).join(' · ');
   const gh = (S.github || {}).repos || [], ax = (S.arxiv || {}).rising || [];
-  const BZ = BZJ && BZJ.score != null ? BZJ : null, PN2 = {news: 'news headlines', hn: 'Hacker News', bluesky: 'Bluesky'};
+  const BZ = BZJ && BZJ.score != null ? BZJ : null, PN2 = {news: 'news headlines', hn: 'Hacker News', bluesky: 'Bluesky', x: 'X'};
   const bzWord = s => s >= 150 ? 'much louder than usual' : s >= 120 ? 'louder than usual' : s > 85 ? 'about normal' : 'quieter than usual';
   const bzDays = BZ ? (BZ.days || []).slice(-14) : [], bzMax = Math.max(150, ...bzDays.map(d => d.score));
   const buzzHtml = BZ ? `<div class="buzz" id="buzz"><div class="row"><div><div class="tk-h">AI buzz today <span class="small">(100 = a normal day)</span></div><div><b class="big num">${BZ.score}</b> <span>${bzWord(BZ.score)}</span></div></div>${bzDays.length > 1 ? `<svg class="bzs" viewBox="0 0 ${bzDays.length * 10} 40" role="img" aria-label="${esc(bzDays.map(d => d.d + ': ' + d.score).join(', '))}">${bzDays.map((d, i) => `<rect x="${i * 10 + 1}" y="${40 - d.score / bzMax * 40}" width="8" height="${d.score / bzMax * 40}"></rect>`).join('')}</svg>` : ''}</div>

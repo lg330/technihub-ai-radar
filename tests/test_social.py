@@ -112,10 +112,22 @@ class XCounts(unittest.TestCase):
             again, _ = so.x_run(NOW + dt.timedelta(minutes=30), hist, b)
             self.assertIs(again, b)                            # not due yet: no new requests
             self.assertEqual(len(calls), 10)
-            later, _ = so.x_run(NOW + dt.timedelta(hours=3), hist, b)
+            later, _ = so.x_run(NOW + dt.timedelta(hours=5), hist, b)
             self.assertFalse(later["ok"])                      # today's cap used up
         boom = mock.Mock(side_effect=[[10] * 162, OSError("x down")])
         hist2 = {}
         with mock.patch.dict(so.os.environ, {"X_BEARER_TOKEN": "t"}), mock.patch.object(so, "x_counts", boom):
             with self.assertRaises(OSError): so.x_run(NOW, hist2, None)
         self.assertEqual(hist2["x_requests"][NOW.date().isoformat()], 2)   # both requests counted
+
+
+class XDayAndBuzz(unittest.TestCase):
+    def test_x_day_and_buzz_part(self):
+        self.assertIsNone(so.x_day([5] * 50))                          # under 3 days of history
+        h = [10] * 144 + [20] * 24 + [3]                               # 6 usual days, a loud last day, partial hour
+        now_n, usual = so.x_day(h)
+        self.assertEqual((now_n, round(usual)), (480, 240))
+        import buzz
+        p = buzz.x_part({"x": {"ok": True, "mentions_24h": 480, "mentions_usual_day": 240}})
+        self.assertEqual((p["ready"], p["ratio"]), (True, 2.0))
+        self.assertFalse(buzz.x_part({})["ready"])

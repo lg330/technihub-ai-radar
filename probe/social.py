@@ -14,10 +14,11 @@ Free sources, no keys needed (GitHub uses the workflow's own GITHUB_TOKEN when p
                  compared with the rate stored in site/data/social_history.json (baseline builds over the first day).
   GitHub       - new repositories with AI topics, created in the last 7 days, by stars.
   arXiv        - words rising in the titles of new AI papers (cs.AI, cs.CL, cs.LG); refreshed every 20 hours.
-  X (optional) - OFF unless the secret X_BEARER_TOKEN exists (paid, needs GM budget approval). Uses only X's
-                 "recent counts" request: hourly NUMBERS of matching posts for the last 7 days, no post is read,
-                 so today and the usual level come from one request. Every 2 hours, 2 requests per company
-                 (mentions, and mentions with problem words); hard daily cap X_MAX_REQUESTS_PER_DAY (default 300).
+  X (optional) - OFF unless the secret X_BEARER_TOKEN exists (paid: $0.005 per request; budget approved by Layla 5 Dec 2026,
+                 spend cap $50/month set in the X console). Uses only X's "recent counts" request: hourly NUMBERS of
+                 matching posts for the last 7 days, no post is read, so today and the usual level come from one request.
+                 Every 4 hours, 2 requests per company (mentions, and mentions with problem words); hard daily cap
+                 X_MAX_REQUESTS_PER_DAY (default 150 = at most about $22 a month).
 Each source is optional: if one fails, the others still publish and the failed one keeps its previous data.
 Writes site/data/social.json and site/data/social_history.json.
 Usage: python3 probe/social.py"""
@@ -319,7 +320,7 @@ X_TERMS = {  # X search syntax; kept short and specific to avoid ordinary words
     "microsoft": '(Copilot)', "mistral": '("Mistral AI" OR "Le Chat")', "deepseek": '(DeepSeek)', "qwen": '(Qwen)',
     "nvidia": '(Nvidia)', "perplexity": '("Perplexity AI")', "huggingface": '("Hugging Face")'}
 X_TROUBLE = '(outage OR "is down" OR "not working" OR leak OR leaked OR breach OR hacked OR jailbreak OR lawsuit OR sued OR banned)'
-X_EVERY = dt.timedelta(minutes=110)
+X_EVERY = dt.timedelta(minutes=230)
 
 
 def x_counts(query, token, now):
@@ -340,23 +341,33 @@ def x_spike(hourly, min_now):
 
 def x_signals(token, now, budget, meter):
     """Up to 2 requests per company; meter["used"] counts every request sent, even if a later one fails."""
-    spikes, top = {}, []
+    spikes, top, day_now, day_usual = {}, [], 0, 0.0
     for k, q in X_TERMS.items():
         if meter["used"] + 2 > budget: break
         meter["used"] += 1; h = x_counts(q, token, now)
         meter["used"] += 1; t = x_counts(f"{q} {X_TROUBLE}", token, now)
         if h: top.append([label(k), h[-2] if len(h) > 1 else h[-1]])
+        if (d := x_day(h)): day_now += d[0]; day_usual += d[1]
         if (sp := x_spike(h, 50)): spikes[k] = sp
         if (sp := x_spike(t, 15)): spikes[f"{k}+trouble"] = sp
     top.sort(key=lambda x: -x[1])
-    return {"ok": True, "requests": meter["used"], "spikes": spikes, "most_mentioned": top[:6], "method": "X recent counts (numbers only, no posts read)"}
+    out = {"ok": True, "requests": meter["used"], "spikes": spikes, "most_mentioned": top[:6], "method": "X recent counts (numbers only, no posts read)"}
+    if day_usual: out["mentions_24h"], out["mentions_usual_day"] = day_now, round(day_usual)
+    return out
+
+
+def x_day(hourly):
+    """(posts in the last 24 full hours, usual posts per day before that), or None with under 3 days of history."""
+    if len(hourly) < 25 + 72: return None
+    earlier = hourly[:-25]
+    return sum(hourly[-25:-1]), sum(earlier) / (len(earlier) / 24)
 
 
 def x_run(now, hist, prev_x):
-    """Runs X only if a token exists, 110 minutes have passed and today's request budget is not used up."""
+    """Runs X only if a token exists, 230 minutes have passed and today's request budget is not used up."""
     token = os.environ.get("X_BEARER_TOKEN")
     if not token: return None, None
-    cap = int(os.environ.get("X_MAX_REQUESTS_PER_DAY", "300"))
+    cap = int(os.environ.get("X_MAX_REQUESTS_PER_DAY", "150"))
     day = now.date().isoformat()
     spent = hist.setdefault("x_requests", {}).get(day, 0)
     last = (prev_x or {}).get("as_of")

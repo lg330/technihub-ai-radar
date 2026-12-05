@@ -5,6 +5,7 @@ Each part compares the last 24 hours with its own recent average, from data the 
   news      AI headlines from news outlets in the last 24 h (news_history.json) vs the daily average of earlier full days
   hn        AI stories on Hacker News in the last 24 h vs the 7-day daily average (social.json)
   bluesky   share of sampled English Bluesky posts naming an AI company or product, last 24 h vs earlier samples (social_history.json)
+  x         English X posts naming AI companies and products (counts only, no posts read), last 24 h vs the usual day of the 6 days before (social.json)
 A part counts only once it has enough history (shown as "baseline building"). The score is the average of the ready parts.
 Writes site/data/buzz.json: now (score and parts) and days (one row per day, the latest reading of that day).
 Counts of talk, not importance or truth. Usage: python3 probe/buzz.py"""
@@ -57,6 +58,12 @@ def bsky_part(samples, now):
     return {"ready": True, "now": round(cur, 2), "usual": round(usual, 2), "unit": "AI mentions per 1,000 posts",
             "ratio": round(cur / usual, 2) if usual else None}
 
+def x_part(src):
+    x = (src or {}).get("x") or {}
+    if not x.get("ok") or not x.get("mentions_usual_day"): return {"ready": False, "note": "no data"}
+    return {"ready": True, "now": x["mentions_24h"], "usual": x["mentions_usual_day"], "unit": "posts a day",
+            "ratio": round(x["mentions_24h"] / x["mentions_usual_day"], 2)}
+
 def score(parts):
     r = [p["ratio"] for p in parts.values() if p.get("ready") and p.get("ratio") is not None]
     return round(100 * statistics.mean(r)) if r else None
@@ -65,7 +72,8 @@ def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     parts = {"news": news_part((load("news_history.json", {}) or {}).get("headlines") or {}, now),
              "hn": hn_part((load("social.json", {}) or {}).get("sources")),
-             "bluesky": bsky_part((load("social_history.json", {}) or {}).get("samples") or [], now)}
+             "bluesky": bsky_part((load("social_history.json", {}) or {}).get("samples") or [], now),
+             "x": x_part((load("social.json", {}) or {}).get("sources"))}
     s = score(parts)
     prev = load("buzz.json", {}) or {}
     today = now.date().isoformat()
@@ -74,7 +82,8 @@ def main(now=None):
     out = {"generated_at": now.replace(microsecond=0).isoformat(), "score": s, "parts": parts,
            "parts_ready": [k for k, p in parts.items() if p.get("ready")], "days": sorted(days, key=lambda d: d["d"]),
            "method": "100 = a normal day. Each part compares the last 24 hours of AI talk with its own recent average: AI headlines from news "
-                     "outlets, AI stories on Hacker News, and the share of sampled Bluesky posts naming an AI company or product. The score "
+                     "outlets, AI stories on Hacker News, the share of sampled Bluesky posts naming an AI company or product, and the number of "
+                     "English X posts naming AI companies and products (counted, not read). The score "
                      "is the average of the parts with enough history. It counts talk, not importance or truth."}
     (DATA / "buzz.json").write_text(json.dumps(out, indent=1))
     print("buzz ok:", s, "parts ready:", out["parts_ready"])
