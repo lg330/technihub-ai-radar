@@ -737,7 +737,7 @@ fill(...sec('s-method'), [
   '<div class="ev"><b>Map:</b> service pins show company headquarters; squares show data-centre sites; agent layers show traffic shares and server locations, not agents. Positions approximate; boundaries not authoritative.</div>',
   '<div class="ev"><b>Spotted an error?</b> Every correction is logged in "Since yesterday" with the date.</div>',
   '<div class="ev"><b>Coming next:</b> frontier-lab safety levels (labelled "company self-assessment") next to government AI security institute tests; how exposed jobs are to AI (exposure, not job losses).</div>',
-  '<div class="ev"><b>Privacy:</b> no accounts and no cookies. ' + (window.RADAR_ANALYTICS ? 'We count visits with Cloudflare Web Analytics, which uses no cookies and does not follow individuals. ' : '') + 'Fonts and the map library are served from our own site, so loading the page contacts no one else.</div>'], 5);
+  '<div class="ev"><b>Privacy:</b> no accounts and no cookies. ' + (window.RADAR_ANALYTICS ? 'We count visits with Cloudflare Web Analytics, which uses no cookies and does not follow individuals. ' : '') + (window.RADAR_ANALYTICS ? 'Apart from that visit counter, fonts' : 'Fonts') + ' and the map library are served from our own site, so loading the page contacts no one else.</div>'], 5);
 
 // ---------- Today in AI: stories ranked for visitors, each with a ready-made post; key numbers with copy-with-source
 const fmtD = iso => { try { return new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'}); } catch (e) { return iso; } };

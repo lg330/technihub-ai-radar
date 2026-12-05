@@ -108,7 +108,8 @@ jobs:
           done
       - name: Visitor analytics (Cloudflare Web Analytics; no cookies; switched on only if the owner has added the token)
         env:
-          CF_WA_TOKEN: ${{ secrets.CF_WEB_ANALYTICS_TOKEN }}
+          # public site ID from Cloudflare Web Analytics (radar.technihub.net, added 5 Dec 2026); not a secret: it appears in every page
+          CF_WA_TOKEN: ${{ secrets.CF_WEB_ANALYTICS_TOKEN || '9103321d455a44318882651dcd96f25f' }}
         run: |
           if [ -n "$CF_WA_TOKEN" ]; then
             python3 - <<'PY'
