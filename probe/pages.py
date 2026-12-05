@@ -37,7 +37,7 @@ def ago(iso, now):
     except ValueError: return ""
     return "just now" if m < 1 else f"{m} min ago" if m < 120 else f"{m // 60} hours ago"
 
-NAV = [("is-ai-down", "Is AI down?"), ("new-ai-models", "New AI models and prices"), ("best-ai-models", "Best AI models"),
+NAV = [("is-ai-down", "Is AI down?"), ("ai-reliability", "Most reliable AI"), ("new-ai-models", "New AI models and prices"), ("best-ai-models", "Best AI models"),
        ("ai-court-cases", "AI court cases"), ("ai-harms", "AI harms"), ("ai-rules", "AI rules"), ("ai-agents", "AI agents on the web")]
 
 PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -76,8 +76,9 @@ def render(slug, title, h1, desc, body, now, ld_type="WebPage"):
 
 # ---------- pages
 def down_pages(now):
-    L, T = load("latest.json", {}) or {}, load("trends.json", {}) or {}
-    av = T.get("availability_30d") or {}
+    L = load("latest.json", {}) or {}
+    RM = ((load("reliability.json", {}) or {}).get("this_month") or {})
+    av = {r["id"]: r for r in RM.get("ranking", [])}
     rows, urls = [], []
     for p in L.get("providers", []):
         if p["id"] not in APP: continue
@@ -95,22 +96,39 @@ def down_pages(now):
                 f'({e(L.get("vantage", "US cloud probe"))}). Basis: {e(p.get("basis"))}.</p>'
                 + (f'<h2>What {e(co)} reports</h2><ul>' + "".join(f'<li>{e(i.get("name"))} <span class="s">({e(i.get("impact"))}, {e(i.get("status"))}, updated {fd(i.get("updated"))})</span></li>' for i in inc) + "</ul>" if inc else
                    f'<p>{e(co)}\'s status page reports no open problem{": " + e(sp.get("description")) if sp.get("description") else ""}.</p>' if sp else "")
-                + (f'<h2>Last 30 days</h2><p>{app} answered {a30["responded_pct"]:g}% of our {a30["checks"]} checks.</p>' if a30.get("checks") else "")
+                + (f'<h2>This month so far</h2><p>{app} answered {a30["answered_pct"]:g}% of our {a30["checks"]} checks since {fd(RM.get("from"))}'
+                   f'{", typical answer " + str(a30["median_ms"]) + " ms" if a30.get("median_ms") else ""}. Rank {a30["rank"]} of {len(av)} in our '
+                   f'<a href="{BASE}ai-reliability/">reliability ranking</a>.</p>' if a30.get("checks") else "")
                 + '<p class="s">We check every 15 minutes. "Working" means the service answered our test request; it does not test every feature. '
                   f'See all AI services at once on <a href="{BASE}is-ai-down/">Is AI down?</a></p>')
         urls.append(render(f"is-{slug}-down", f"Is {app} down? Live status, checked every 15 minutes · AI Radar",
                            f"Is {app} down right now?", f"Live check of {app} ({co}): working or not, the company's own status, and the last 30 days.", body, now))
         rows.append(f'<tr><td><a href="{BASE}is-{slug}-down/">{e(app)}</a> <span class="s">{e(co)}</span></td><td class="{cls}">{e(ans.split(":")[0])}</td>'
-                    f'<td>{str(api.get("latency_ms")) + " ms" if api.get("latency_ms") else "—"}</td><td>{f"{a30['responded_pct']:g}%" if a30.get("checks") else "—"}</td></tr>')
+                    f'<td>{str(api.get("latency_ms")) + " ms" if api.get("latency_ms") else "—"}</td><td>{f"{a30['answered_pct']:g}%" if a30.get("checks") else "—"}</td></tr>')
     CS = {"none": "working", "minor": "minor issue", "major": "major issue", "critical": "major outage", "maintenance": "maintenance"}
     cloud = "".join(f'<li>{e(c["name"])}: {e(CS.get(c.get("status"), c.get("status")))}{"; " + "; ".join(e(i["name"]) for i in c.get("incidents", [])[:2]) if c.get("incidents") else ""}</li>'
                     for c in (load("infra.json", {}) or {}).get("cloud", []))
-    body = ('<div class="tw"><table><tr><th>AI service</th><th>Down?</th><th>Answer time</th><th>30 days</th></tr>' + "".join(rows) + "</table></div>"
+    body = ('<div class="tw"><table><tr><th>AI service</th><th>Down?</th><th>Answer time</th><th>This month</th></tr>' + "".join(rows) + "</table></div>"
             + (f"<h2>Clouds AI runs on</h2><ul>{cloud}</ul>" if cloud else "")
             + '<p class="s">"No" = the service answered our test request in the last check. "Partly" = it answers, but the company reports a problem.</p>')
     urls.append(render("is-ai-down", "Is AI down? ChatGPT, Claude, Gemini, Le Chat, DeepSeek: live status · AI Radar", "Is AI down right now?",
                        "Live status of ChatGPT, Claude, Gemini, Le Chat and DeepSeek, checked every 15 minutes, with each company's own status.", body, now))
     return urls
+
+def reliability_page(now):
+    R = load("reliability.json", {}) or {}
+    def table(m):
+        return ('<div class="tw"><table><tr><th>#</th><th>AI service</th><th>Answered</th><th>Checks</th><th>Typical answer</th><th>Not answering</th><th>Company reported a problem</th></tr>'
+                + "".join(f'<tr><td>{r["rank"]}</td><td>{e(r["name"])}</td><td>{r["answered_pct"]:g}%</td><td>{r["checks"]}</td><td>{str(r["median_ms"]) + " ms" if r.get("median_ms") is not None else "—"}</td>'
+                          f'<td>{r["down_checks"]}</td><td>{r["trouble_pct"]:g}% of checks</td></tr>' for r in m["ranking"]) + "</table></div>")
+    tm, lm = R.get("this_month") or {}, R.get("last_month")
+    if not tm.get("ranking"): return []
+    body = (f'<h2>This month so far ({fd(tm.get("from"))} to {fd(tm.get("to"))})</h2>{table(tm)}'
+            + (f'<h2>Last month ({fd(lm.get("from"))} to {fd(lm.get("to"))})</h2>{table(lm)}' if lm and lm.get("ranking") else "")
+            + f'<h2>How we measure</h2><p>{e(R.get("method"))}</p><p class="s">Source: {e(R.get("source"))}. Daily figures: '
+              f'<a href="{BASE}data/reliability/{e(tm.get("month"))}.json">data/reliability/{e(tm.get("month"))}.json</a> (free to reuse, CC BY 4.0).</p>')
+    return [render("ai-reliability", "Most reliable AI service this month: ChatGPT, Claude, Gemini, Le Chat, DeepSeek · AI Radar", "Which AI service is most reliable?",
+                   "Independent monthly ranking of ChatGPT, Claude, Gemini, Le Chat and DeepSeek from our own test requests every 15 minutes: share answered and speed.", body, now, "Dataset")]
 
 def models_page(now):
     M = load("models_new.json", {}) or {}
@@ -215,7 +233,7 @@ def sitemap(urls, now):
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     urls = []
-    for f in (down_pages, models_page, best_page, cases_page, harms_page, rules_page, agents_page):
+    for f in (down_pages, reliability_page, models_page, best_page, cases_page, harms_page, rules_page, agents_page):
         try: urls += f(now)
         except Exception as ex: print(f"page {f.__name__} failed ({type(ex).__name__}: {ex}); previous page kept")
     sitemap(urls, now)

@@ -69,6 +69,7 @@ jobs:
         run: |
           python3 probe/changes.py
           python3 probe/feed.py || echo "feed failed; previous feed kept"
+          python3 probe/reliability.py || echo "reliability ranking failed; previous file kept"
           python3 probe/pages.py || echo "quick pages failed; previous pages kept"
       - name: Daily outlook (first run after 04:00 UTC; drafts only, never posted)
         run: |
