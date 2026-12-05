@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:32:30+00:00",
+ "generated_at": "2026-12-05T23:32:37+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 31,
- "headlines_7d_sample": 181,
+ "headlines_24h": 30,
+ "headlines_7d_sample": 182,
  "baseline_note": null,
  "rising": [
   {
    "term": "investor",
    "count": 3,
    "prev": 0,
-   "lift": 17.5,
+   "lift": 18.2,
    "examples": [
     {
      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
@@ -114,7 +114,7 @@
    "term": "openai anthropic",
    "count": 4,
    "prev": 1,
-   "lift": 11.7,
+   "lift": 12.1,
    "examples": [
     {
      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
@@ -137,7 +137,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 8.8,
+   "lift": 9.1,
    "examples": [
     {
      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
@@ -152,29 +152,6 @@
     {
      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "huang",
-   "count": 7,
-   "prev": 24,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-     "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Jensen Huang does not recall",
-     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-     "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
      "domain": "CNBC"
     }
    ]
@@ -203,10 +180,33 @@
    ]
   },
   {
-   "term": "nvidia",
-   "count": 7,
-   "prev": 29,
+   "term": "huang",
+   "count": 6,
+   "prev": 25,
    "lift": 1.4,
+   "examples": [
+    {
+     "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+     "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Jensen Huang does not recall",
+     "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+     "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 6,
+   "prev": 30,
+   "lift": 1.2,
    "examples": [
     {
      "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
