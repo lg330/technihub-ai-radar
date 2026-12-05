@@ -51,7 +51,7 @@ h1{{font:600 30px/1.2 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:10px
 a{{color:#7dd3fc}}.s{{color:#a3a3a3;font-size:14px}}.ans{{font-size:22px;color:#f5f5f2;margin:12px 0}}.ok{{color:#4ade80}}.warn{{color:#fbbf24}}.bad{{color:#f87171}}
 li{{margin:7px 0}}.lbl{{display:inline-block;font-size:12px;padding:0 7px;border:1px solid #444;border-radius:9px;color:#bbb;margin-left:4px}}.unc{{color:#fbbf24;border-color:#92400e}}
 table{{border-collapse:collapse;width:100%;font-size:15px}}td,th{{text-align:left;padding:6px 8px;border-bottom:1px solid #2a2a2a}}th{{color:#a3a3a3;font-weight:500}}
-nav a{{margin-right:12px;font-size:14px;white-space:nowrap}}.help{{background:#1e1b2e;border-left:3px solid #818cf8;padding:10px 12px;font-size:14px}}
+nav{{display:flex;flex-wrap:wrap;gap:2px 14px}}nav a{{font-size:14px;white-space:nowrap}}.tw{{overflow-x:auto}}.help{{background:#1e1b2e;border-left:3px solid #818cf8;padding:10px 12px;font-size:14px}}
 footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style></head>
 <body><main><nav><a href="{base}">← AI Radar (live page)</a>{nav}</nav>
 <h1>{h1}</h1><p class="s">Updated {updated} UTC · from AI Radar's data files, every item with its source</p>
@@ -105,7 +105,7 @@ def down_pages(now):
     CS = {"none": "working", "minor": "minor issue", "major": "major issue", "critical": "major outage", "maintenance": "maintenance"}
     cloud = "".join(f'<li>{e(c["name"])}: {e(CS.get(c.get("status"), c.get("status")))}{"; " + "; ".join(e(i["name"]) for i in c.get("incidents", [])[:2]) if c.get("incidents") else ""}</li>'
                     for c in (load("infra.json", {}) or {}).get("cloud", []))
-    body = ('<table><tr><th>AI service</th><th>Down?</th><th>Answer time</th><th>30 days</th></tr>' + "".join(rows) + "</table>"
+    body = ('<div class="tw"><table><tr><th>AI service</th><th>Down?</th><th>Answer time</th><th>30 days</th></tr>' + "".join(rows) + "</table></div>"
             + (f"<h2>Clouds AI runs on</h2><ul>{cloud}</ul>" if cloud else "")
             + '<p class="s">"No" = the service answered our test request in the last check. "Partly" = it answers, but the company reports a problem.</p>')
     urls.append(render("is-ai-down", "Is AI down? ChatGPT, Claude, Gemini, Le Chat, DeepSeek: live status · AI Radar", "Is AI down right now?",
@@ -118,12 +118,12 @@ def models_page(now):
     usd = lambda v: "free" if v == 0 else f"${v:g}"
     new = [m for m in M.get("new", []) if not m.get("free")][:20]
     body = (f'<p>{M.get("new_7d", 0)} new models were added in the last 7 days, out of {M.get("models_listed")} listed. Prices are US dollars for a million '
-            'tokens sent in / a million tokens of answer (a token is about 3/4 of a word).</p><h2>New this fortnight</h2><table><tr><th>Model</th><th>Maker</th><th>Added</th><th>Price in / out</th><th>Reads at once</th></tr>'
+            'tokens sent in / a million tokens of answer (a token is about 3/4 of a word).</p><h2>New this fortnight</h2><div class="tw"><table><tr><th>Model</th><th>Maker</th><th>Added</th><th>Price in / out</th><th>Reads at once</th></tr>'
             + "".join(f'<tr><td>{a(m["name"], m.get("url"))}{" <span class=lbl>open weights</span>" if m.get("open") else ""}</td><td>{e(m.get("maker"))}</td><td>{fd(m["added"])}</td>'
                       f'<td>{usd(m["in"])} / {usd(m["out"])}</td><td>{str(round(m["context"] * 0.75 / 1000)) + "k words" if m.get("context") else "—"}</td></tr>' for m in new)
-            + '</table><h2>What AI costs: newest model from each big company</h2><table><tr><th>Company</th><th>Model</th><th>Price in / out</th></tr>'
+            + '</table></div><h2>What AI costs: newest model from each big company</h2><div class="tw"><table><tr><th>Company</th><th>Model</th><th>Price in / out</th></tr>'
             + "".join(f'<tr><td>{e(m["company"])}</td><td>{a(m["name"], m.get("url"))}</td><td>{usd(m["in"])} / {usd(m["out"])}</td></tr>' for m in M.get("newest_by_company", []))
-            + f'</table><p>Typical price across all listed models: {usd(M.get("median_price_in") or 0)} in / {usd(M.get("median_price_out") or 0)} out. '
+            + f'</table></div><p>Typical price across all listed models: {usd(M.get("median_price_in") or 0)} in / {usd(M.get("median_price_out") or 0)} out. '
               f'{M.get("free_models")} models can be tried free.</p><p class="s">{e(M.get("note"))} Source: {a("OpenRouter model list", M.get("source_url"))}.</p>')
     return [render("new-ai-models", "New AI models this week, with prices · AI Radar", "New AI models this week, and what they cost",
                    "Every new AI model added this week, with its price per million tokens, how much it can read at once, and the newest model from each big company.", body, now, "Dataset")]
@@ -132,12 +132,12 @@ def best_page(now):
     E, R = load("editorial.json", {}) or {}, load("arena.json", {}) or {}
     L = E.get("leader") or {}
     if not L.get("top"): return []
-    body = (f'<h2>Independent test: {e(L.get("index"))}</h2><p>{e(L.get("what"))}. Checked {fd(L.get("checked"))}.</p><table><tr><th>#</th><th>Model</th><th>Maker</th><th>Score</th></tr>'
-            + "".join(f'<tr><td>{i}</td><td>{e(t[0])}</td><td>{e(t[1])}</td><td>{e(t[2])}</td></tr>' for i, t in enumerate(L["top"][:10], 1)) + "</table>"
+    body = (f'<h2>Independent test: {e(L.get("index"))}</h2><p>{e(L.get("what"))}. Checked {fd(L.get("checked"))}.</p><div class="tw"><table><tr><th>#</th><th>Model</th><th>Maker</th><th>Score</th></tr>'
+            + "".join(f'<tr><td>{i}</td><td>{e(t[0])}</td><td>{e(t[1])}</td><td>{e(t[2])}</td></tr>' for i, t in enumerate(L["top"][:10], 1)) + "</table></div>"
             + (f'<p class="s">Source: {a(L.get("index"), L.get("src"))}.</p>' if L.get("src") else ""))
     for b in R.get("boards", []):
-        body += (f'<h2>Public votes: {e(b["title"])}</h2><p>{e(b["what"])}. Published {fd(b.get("published"))}.</p><table><tr><th>#</th><th>Model</th><th>Maker</th><th>Score</th></tr>'
-                 + "".join(f'<tr><td>{r["rank"]}</td><td>{e(r["model"])}</td><td>{e(r["org"])}</td><td>{e(r["rating"])}</td></tr>' for r in b["rows"]) + "</table>")
+        body += (f'<h2>Public votes: {e(b["title"])}</h2><p>{e(b["what"])}. Published {fd(b.get("published"))}.</p><div class="tw"><table><tr><th>#</th><th>Model</th><th>Maker</th><th>Score</th></tr>'
+                 + "".join(f'<tr><td>{r["rank"]}</td><td>{e(r["model"])}</td><td>{e(r["org"])}</td><td>{e(r["rating"])}</td></tr>' for r in b["rows"]) + "</table></div>")
     if R: body += f'<p class="s">{e(R.get("note"))} Source: {a("LMArena leaderboard dataset", R.get("source_url"))}.</p>'
     return [render("best-ai-models", "Best AI models right now: independent test and public-vote rankings · AI Radar", "Which AI model is best right now?",
                    "The top 10 AI models in an independent test and in public-vote rankings for chat, coding, AI agents, images and video.", body, now)]
@@ -194,9 +194,9 @@ def agents_page(now):
     B = A.get("blocks") or {}
     if not B.get("operators"): return []
     def tbl(rows, head):
-        return "<table><tr>" + "".join(f"<th>{h}</th>" for h in head) + "</tr>" + "".join(
+        return "<div class='tw'><table><tr>" + "".join(f"<th>{h}</th>" for h in head) + "</tr>" + "".join(
             "<tr><td>" + e(r[0]) + "</td><td>" + ("—" if r[1] is None else f"{r[1]:g}%") + "</td>" +
-            ("<td>" + ("new" if len(r) < 4 or r[3] is None else f"{r[3]:+g}") + "</td>" if len(head) > 2 else "") + "</tr>" for r in rows) + "</table>"
+            ("<td>" + ("new" if len(r) < 4 or r[3] is None else f"{r[3]:+g}") + "</td>" if len(head) > 2 else "") + "</tr>" for r in rows) + "</table></div>"
     body = (f'<p>Who sends AI crawlers and agents across the web, {e(A.get("window"))}, from Cloudflare\'s network.</p>'
             f'<h2>By company</h2>{tbl([r for r in B["operators"] if r[0] != "Other"], ["Company", "Share", "Change (points)"])}'
             + (f'<h2>By crawler</h2>{tbl(B.get("agents", [])[:10], ["Crawler", "Share", "Change (points)"])}' if B.get("agents") else "")
