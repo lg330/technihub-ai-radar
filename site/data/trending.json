@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:47:52+00:00",
+ "generated_at": "2026-12-05T00:47:31+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -74,7 +74,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 11
+   "items": 12
   },
   {
    "outlet": "CNBC",
@@ -87,16 +87,21 @@
    "items": 6
   }
  ],
- "headlines_24h": 54,
- "headlines_7d_sample": 126,
+ "headlines_24h": 53,
+ "headlines_7d_sample": 129,
  "baseline_note": "The 7-day comparison is still building up, so the list may be less precise for a few days.",
  "rising": [
   {
    "term": "revenue",
-   "count": 4,
+   "count": 5,
    "prev": 0,
-   "lift": 9.3,
+   "lift": 12.2,
    "examples": [
+    {
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "YouTube is cutting off AI music from subscription revenue",
      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
@@ -106,11 +111,6 @@
      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
-     "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-     "domain": "CNBC"
     }
    ]
   },
@@ -118,7 +118,7 @@
    "term": "trump",
    "count": 4,
    "prev": 1,
-   "lift": 4.7,
+   "lift": 4.9,
    "examples": [
     {
      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -141,7 +141,7 @@
    "term": "fears",
    "count": 4,
    "prev": 1,
-   "lift": 4.7,
+   "lift": 4.9,
    "examples": [
     {
      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -164,7 +164,7 @@
    "term": "data",
    "count": 3,
    "prev": 1,
-   "lift": 3.5,
+   "lift": 3.7,
    "examples": [
     {
      "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
@@ -184,10 +184,10 @@
    ]
   },
   {
-   "term": "huang",
-   "count": 12,
-   "prev": 13,
-   "lift": 2.0,
+   "term": "security",
+   "count": 3,
+   "prev": 3,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
@@ -195,36 +195,13 @@
      "domain": "CNBC"
     },
     {
-     "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
-     "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
-     "domain": "The Guardian"
+     "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+     "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+     "domain": "Engadget"
     },
     {
-     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-     "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "openai",
-   "count": 5,
-   "prev": 7,
-   "lift": 1.5,
-   "examples": [
-    {
-     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-     "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-     "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+     "title": "AI, quantum computing and encryption security explained",
+     "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
      "domain": "CNBC"
     }
    ]
@@ -233,7 +210,7 @@
    "term": "world",
    "count": 3,
    "prev": 4,
-   "lift": 1.4,
+   "lift": 1.5,
    "examples": [
     {
      "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
