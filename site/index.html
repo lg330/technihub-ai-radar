@@ -336,6 +336,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
 .gloss.fold>div:nth-child(n+7){display:none}
 }
 .grp{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:56px 0 -8px;padding-top:18px;border-top:1px solid var(--line);font:600 22px/1.2 "Space Grotesk",Inter,sans-serif;color:var(--hi)}.grp .small{font:400 13.5px/1.4 Inter,sans-serif;color:var(--mute)}main>.grp:first-child{margin-top:24px}#s-models .body{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}.topic .tmore-body{display:none}.topic.open .tmore-body{display:block}.topic .tshow{display:inline-flex}.rh{gap:4px 10px;flex-wrap:wrap}.agx{margin-top:16px}.agx:empty{display:none}.srcline{font-size:12px;color:var(--mute);margin:-2px 0 10px}.srcline .late{color:#fbbf24;font-weight:600}@media(max-width:1100px){#s-models .body{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:800px){#s-models .body{grid-template-columns:1fr}.grp{font-size:19px;margin-top:40px}}
+.nowrow{display:flex;align-items:stretch;gap:8px}.nowrow .statusbar{flex:1;min-width:0}.nowbuzz{display:flex;align-items:center;gap:8px;margin:10px 0 2px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-decoration:none;color:var(--txt);white-space:nowrap;font-size:13px}.nowbuzz b{font:700 18px "Space Grotesk",Inter,sans-serif;color:var(--acc)}.nowbuzz.hot b{color:#fbbf24}.nowbuzz .small{color:var(--mute)}.top4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"st st st" "rank harm next";gap:14px;margin:16px 0 8px;align-items:stretch}.top4 .topst{grid-area:st}.top4 .t-rank{grid-area:rank}.top4 .t-harm{grid-area:harm;--tc:#fb7185;text-decoration:none}.top4 .t-next{grid-area:next}.top4 .tile{aspect-ratio:auto;min-height:0}.top4 .stories{grid-template-columns:repeat(2,minmax(0,1fr))}.morest{color:var(--acc)!important;font-weight:600}.stories.cut>:nth-child(n+4){display:none}.morest{margin-top:8px}.hb-n{font:700 44px/1 "Space Grotesk",Inter,sans-serif;color:var(--hi)}.hb-l{color:var(--mute);font-size:13px;margin:4px 0 10px}.hb-x{font-size:13px;line-height:1.45;margin-top:auto}.glance-more{margin:14px 0 26px}.glance-more>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:10px 0;border-top:1px solid var(--line);font:600 16px "Space Grotesk",Inter,sans-serif;color:var(--hi)}.glance-more>summary::-webkit-details-marker{display:none}.glance-more>summary::after{content:"▾";color:var(--mute);margin-inline-start:auto}.glance-more:not([open])>summary::after{content:"▸"}.glance-more .bento{grid-template-columns:repeat(3,minmax(0,1fr));margin:8px 0 14px}.glance-more .keys{margin-top:4px}@media(max-width:1000px){.top4{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"st st" "rank harm" "rank next"}}@media(max-width:760px){.top4 .stories{grid-template-columns:1fr}.nowrow{flex-direction:column;gap:0}.nowbuzz{margin:6px 0 0}.top4{display:flex;flex-direction:column}.top4 .tile{min-height:0}.glance-more .bento{display:flex}}
 </style>
 </head>
 <body>
@@ -359,25 +360,28 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
 <nav class="snav" aria-label="Sections"><a href="#overview">Today</a><a href="#s-health">Is it down?</a><a href="#s-changes">What changed</a><a href="#g-talk">Trending</a><a href="#g-models">Models &amp; money</a><a href="#g-safety">Harms &amp; risk</a><a href="#s-map">Map</a><a href="#g-infra">Agents &amp; data centres</a><a href="#g-rules">AI rules</a><a href="#s-trends">Trends</a><a href="#s-data">Use our data</a><a href="#s-faq">Quick answers</a><a href="about.html">About</a></nav>
 
 <div class="hero" id="overview">
-  <div class="statusbar" id="statusbar" aria-label="Is it down? Live status of AI services and clouds"></div>
+  <div class="nowrow"><div class="statusbar" id="statusbar" aria-label="Is it down? Live status of AI services and clouds"></div><a class="nowbuzz" id="nowbuzz" href="#buzz" hidden></a></div>
   <div class="todayrow"><p class="today" id="today"></p><div class="asof" id="asof"></div></div>
-  <div class="bento" id="bento" aria-label="First look">
-    <article class="tile t-trend" aria-labelledby="bt-trend"><div class="th"><h2 id="bt-trend">Trending now</h2><a class="tmore" href="#s-topics">All topics →</a></div><div class="tb" id="b-trend"></div></article>
+  <div class="top4">
+    <section class="topst" aria-labelledby="tt-today"><h2 class="eyebrow" id="tt-today"><span>Today in AI</span><span class="small">most important first · every item sourced · ready to post</span></h2><div class="stories cut" id="stories"></div><button type="button" class="lnk morest" id="morest" hidden>Show all of today's items</button></section>
     <article class="tile t-rank" id="s-rank" aria-labelledby="bt-rank"><div class="th"><h2 id="bt-rank">Top AI models</h2><div class="rtabs" role="tablist" aria-label="Model ranking"><button type="button" role="tab" id="rt-all" aria-selected="true" aria-controls="rp-all">All</button><button type="button" role="tab" id="rt-open" aria-selected="false" aria-controls="rp-open">Open</button><button type="button" role="tab" id="rt-vote" aria-selected="false" aria-controls="rp-vote">Votes</button></div></div><div class="tb" id="rank"></div></article>
-    <button type="button" class="tile t-map" id="mthumb" aria-label="Open the live world map in a larger view"><span class="th"><span class="h2">AI agents worldwide, live</span><span class="tmore">Map ⤢</span></span><span id="mmini" aria-hidden="true"><span class="ph">Loading map…</span></span><span class="mcount small" id="mtc"></span></button>
-    <article class="tile t-risk" aria-labelledby="bt-risk"><div class="th"><h2 id="bt-risk">Future risks</h2><a class="tmore" href="#s-long">Details →</a></div><div class="tb" id="b-risk"></div></article>
-  </div>
-  <div class="bento b2" id="bento2" aria-label="More at a glance">
-    <a class="tile t-bots" href="#s-agents" aria-labelledby="bt-bots"><span class="th"><span class="h2" id="bt-bots">AI bots on the web</span><span class="tmore">This week →</span></span><span class="tb" id="b-bots"></span></a>
-    <a class="tile t-why" href="#s-agents" aria-labelledby="bt-why"><span class="th"><span class="h2" id="bt-why">What AI bots want</span><span class="tmore">Details →</span></span><span class="tb" id="b-why"></span></a>
-    <figure class="tile t-scope glance" aria-labelledby="bt-scope"><span class="th"><span class="h2" id="bt-scope">This month on the radar</span><a class="tmore" href="#s-map">Map →</a></span><svg id="scope" viewBox="0 0 320 320" role="img" aria-label="Radar scope: this month's sourced items by topic and age"></svg>
-      <figcaption class="small" data-i18n="scopecap">Each dot is one sourced item · centre = today, edge = 30 days ago · tap a dot</figcaption></figure>
+    <a class="tile t-harm" href="#s-harm" aria-labelledby="bt-harm"><span class="th"><span class="h2" id="bt-harm">Harms this month</span><span class="tmore">Details →</span></span><span class="tb" id="b-harm"></span></a>
     <a class="tile t-next" href="#s-cd" aria-labelledby="bt-next"><span class="th"><span class="h2" id="bt-next">Coming up</span><span class="tmore">All dates →</span></span><span class="tb" id="b-next"></span></a>
   </div>
-  <div class="hero-grid">
-    <div><h2 class="eyebrow"><span>Today in AI</span><span class="small">most important first · every item sourced · ready to post</span></h2><div class="stories" id="stories"></div></div>
+  <details class="glance-more" id="glance" open><summary><span>More at a glance</span><span class="small">trending, map, future risks, AI bots, key numbers</span></summary>
+    <div class="bento" id="bento" aria-label="First look">
+      <article class="tile t-trend" aria-labelledby="bt-trend"><div class="th"><h2 id="bt-trend">Trending now</h2><a class="tmore" href="#s-topics">All topics →</a></div><div class="tb" id="b-trend"></div></article>
+      <button type="button" class="tile t-map" id="mthumb" aria-label="Open the live world map in a larger view"><span class="th"><span class="h2">AI agents worldwide, live</span><span class="tmore">Map ⤢</span></span><span id="mmini" aria-hidden="true"><span class="ph">Loading map…</span></span><span class="mcount small" id="mtc"></span></button>
+      <article class="tile t-risk" aria-labelledby="bt-risk"><div class="th"><h2 id="bt-risk">Future risks</h2><a class="tmore" href="#s-long">Details →</a></div><div class="tb" id="b-risk"></div></article>
+    </div>
+    <div class="bento b2" id="bento2" aria-label="More at a glance">
+      <a class="tile t-bots" href="#s-agents" aria-labelledby="bt-bots"><span class="th"><span class="h2" id="bt-bots">AI bots on the web</span><span class="tmore">This week →</span></span><span class="tb" id="b-bots"></span></a>
+      <a class="tile t-why" href="#s-agents" aria-labelledby="bt-why"><span class="th"><span class="h2" id="bt-why">What AI bots want</span><span class="tmore">Details →</span></span><span class="tb" id="b-why"></span></a>
+      <figure class="tile t-scope glance" aria-labelledby="bt-scope"><span class="th"><span class="h2" id="bt-scope">This month on the radar</span><a class="tmore" href="#s-map">Map →</a></span><svg id="scope" viewBox="0 0 320 320" role="img" aria-label="Radar scope: this month's sourced items by topic and age"></svg>
+      <figcaption class="small" data-i18n="scopecap">Each dot is one sourced item · centre = today, edge = 30 days ago · tap a dot</figcaption></figure>
+    </div>
     <aside class="keys" aria-label="Key numbers"><h2 class="eyebrow"><span>Key numbers</span><span class="small">click to copy with source</span></h2><div id="keys"></div><div class="svc" id="svc"></div></aside>
-  </div>
+  </details>
 </div>
 
 <dialog id="cardDlg" class="dlg" aria-label="Today's share card"><div class="dlg-h"><b>Today's share card</b><button type="button" id="dlgx" class="mini" aria-label="Close">Close</button></div>
@@ -1204,6 +1208,31 @@ const thumb = document.getElementById('mthumb');
 thumb.addEventListener('pointerenter', startMini, {once: true});
 if ('requestIdleCallback' in window) requestIdleCallback(startMini, {timeout: 3000}); else setTimeout(startMini, 1500);
 // pop-up: the full map moves into the dialog while it is open and back afterwards
+// ---------- first screen: buzz chip next to the status strip, "Harms this month" tile, short story list, folded extras on phones
+(() => {
+  const nb = document.getElementById('nowbuzz');
+  if (nb && BZJ && typeof BZJ.score === 'number') {
+    nb.hidden = false; nb.classList.toggle('hot', BZJ.score >= 150);
+    nb.innerHTML = `<span class="small">AI buzz</span><b>${Math.round(BZJ.score)}</b><span class="small">${BZJ.score >= 150 ? 'very busy' : BZJ.score >= 120 ? 'busier than usual' : BZJ.score <= 80 ? 'quieter than usual' : 'a normal day = 100'}</span>`;
+  }
+  const hb = document.getElementById('b-harm');
+  if (hb && HJ && HJ.counts) {
+    const c = HJ.counts, cats = Object.entries(c.by_category || {}).sort((a, b) => b[1] - a[1]);
+    const last = (HJ.items || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)))[0];
+    hb.innerHTML = `<span class="hb-n">${c.incidents ?? 0}</span><span class="hb-l">AI harm reports in the last ${HJ.window_days || 30} days${c.death_reported ? ` · <b style="color:#ff6b6b">${c.death_reported} with a death reported</b>` : ''}</span>`
+      + (cats[0] ? `<span class="small">Most reported: ${esc(cats[0][0])} (${cats[0][1]})</span>` : '')
+      + (last ? `<span class="hb-x">Latest: ${esc(last.headline)} <span class="small">· ${esc(hd(last.date))}</span></span>` : '')
+      + `<span class="small" style="margin-top:6px">A report does not prove AI caused the harm.</span>`;
+  }
+  const st = document.getElementById('stories'), mb = document.getElementById('morest');
+  if (st && mb) {
+    const limit = 3;
+    if (st.children.length > limit) { mb.hidden = false; mb.textContent = `Show all ${st.children.length} of today's items`; }
+    mb.addEventListener('click', () => { const cut = st.classList.toggle('cut'); mb.textContent = cut ? `Show all ${st.children.length} of today's items` : 'Show fewer'; });
+  }
+  const gl = document.getElementById('glance');
+  if (gl && innerWidth <= 760) gl.removeAttribute('open');
+})();
 // ---------- every section says where its data comes from and when it was last refreshed (late = older than 3 refresh cycles)
 (() => {
   const ts = j => j && (j.generated_at || j.updated || j.as_of) || null;
