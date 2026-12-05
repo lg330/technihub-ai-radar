@@ -309,21 +309,19 @@ html.big .hero,html.big main>section,html.big main>.grid2,html.big main>.grid3,h
 .bento.b2{margin-top:-8px}
 .t-scope{--tc:#2fd0f0;margin:0;align-items:center;justify-content:flex-start;gap:4px}.t-scope .th{width:100%}.t-scope #scope{max-width:200px;width:100%;margin:0 auto}.t-scope figcaption{text-align:center;font-size:11px;line-height:1.35}
 @media(max-width:640px){.t-scope #scope{max-width:230px}}
-/* language menu */
-.langsel{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);border-radius:10px;padding:0 4px 0 12px;min-height:40px;color:var(--mute);transition:border-color .15s}.langsel:hover,.langsel:focus-within{border-color:var(--acc);color:var(--acc)}.langsel select{background:transparent;color:var(--txt);border:0;font:500 13.5px Inter,sans-serif;cursor:pointer;padding:8px 6px;width:100px;outline:none;text-overflow:ellipsis}.langsel select option,.langsel select optgroup{background:#1c1c1c;color:#dddcd7}
 /* ---------- compact top: brand, actions, section links and today's line in three slim rows ---------- */
 header{padding-top:8px;padding-bottom:6px;gap:8px 14px;flex-wrap:wrap}@media(min-width:1150px){header{flex-wrap:nowrap}.brand{min-width:0}.subt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .brand{gap:8px}.brand>div{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
 h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
 .hdr-r{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .hdr-r .btn{min-height:30px;padding:3px 10px;font-size:12.5px;border-radius:8px}
-.langsel{min-height:30px;padding-inline-start:8px;border-radius:8px;font-size:12.5px}.langsel select{font-size:12.5px}
+
 .snav{padding-top:1px;padding-bottom:1px}.snav a{font-size:12.5px;padding:5px 9px}
 .hero{padding-top:12px;padding-bottom:14px}
 .todayrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px}
 .hero .today{font-size:16px;line-height:1.4;margin:0;max-width:none;text-wrap:pretty}.hero .asof{font-size:12px;margin:0}
 .bento{margin:12px 0 22px}
-@media(max-width:800px){.hdr-r{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}.hdr-r::-webkit-scrollbar{display:none}.hdr-r>*{flex:none}.hdr-r .btn,.langsel{min-height:34px}.subt{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand{width:100%;min-width:0}.brand>div{flex-wrap:nowrap;flex-direction:column;gap:0;min-width:0;flex:1}.subt{max-width:100%}.hero .today{font-size:15px}.hero .asof{font-size:11.5px}.tile{min-height:300px}}
+@media(max-width:800px){.hdr-r{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}.hdr-r::-webkit-scrollbar{display:none}.hdr-r>*{flex:none}.hdr-r .btn{min-height:34px}.subt{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand{width:100%;min-width:0}.brand>div{flex-wrap:nowrap;flex-direction:column;gap:0;min-width:0;flex:1}.subt{max-width:100%}.hero .today{font-size:15px}.hero .asof{font-size:11.5px}.tile{min-height:300px}}
 .byth{border:1px solid #1f3a46;background:#0b1822;border-radius:12px;padding:12px 16px;color:var(--txt)}
 /* ---------- phone fixes ---------- */
 .topic .tshow,.gshow{display:none}
@@ -354,7 +352,6 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
       <a class="btn" id="shli" href="#" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" id="shx" href="#" target="_blank" rel="noopener">X</a></div></details>
     <button class="btn" type="button" id="bigtext" aria-pressed="false" title="Larger text">A+</button>
-    <label class="langsel" title="Other languages are machine-translated by Google; the English page is the reference"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 3 2.8 16 0 19M12 2.5c-2.8 3-2.8 16 0 19"/></svg><select id="langsel" aria-label="Language"><option value="en" selected>English</option><optgroup label="Machine translation by Google (whole page)"><option value="ar" lang="ar">العربية · Arabic</option><option value="zh-CN" lang="zh-CN">中文 · Chinese</option><option value="hi" lang="hi">हिन्दी · Hindi</option><option value="es" lang="es">Español · Spanish</option><option value="fr" lang="fr">Français · French</option><option value="pt" lang="pt">Português · Portuguese</option><option value="ru" lang="ru">Русский · Russian</option><option value="ur" lang="ur">اردو · Urdu</option><option value="bn" lang="bn">বাংলা · Bengali</option><option value="id" lang="id">Bahasa Indonesia</option><option value="de" lang="de">Deutsch · German</option><option value="ja" lang="ja">日本語 · Japanese</option><option value="ko" lang="ko">한국어 · Korean</option><option value="tr" lang="tr">Türkçe · Turkish</option><option value="fa" lang="fa">فارسی · Persian</option><option value="it" lang="it">Italiano · Italian</option><option value="tl" lang="tl">Filipino</option><option value="ml" lang="ml">മലയാളം · Malayalam</option><option value="ta" lang="ta">தமிழ் · Tamil</option><option value="sw" lang="sw">Kiswahili · Swahili</option><option value="vi" lang="vi">Tiếng Việt · Vietnamese</option><option value="th" lang="th">ไทย · Thai</option><option value="pl" lang="pl">Polski · Polish</option><option value="nl" lang="nl">Nederlands · Dutch</option><option value="uk" lang="uk">Українська · Ukrainian</option></optgroup><option value="more">All other languages…</option></select></label>
   </div>
 </header>
 <nav class="snav" aria-label="Sections"><a href="#overview">Today</a><a href="#s-health">Is it down?</a><a href="#s-changes">What changed</a><a href="#g-talk">Trending</a><a href="#g-models">Models &amp; money</a><a href="#g-safety">Harms &amp; risk</a><a href="#s-map">Map</a><a href="#g-infra">Agents &amp; data centres</a><a href="#g-rules">AI rules</a><a href="#s-trends">Trends</a><a href="#s-data">Use our data</a><a href="#s-faq">Quick answers</a><a href="about.html">About</a></nav>
@@ -456,7 +453,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
   <div><b>Quick pages:</b> <a href="is-ai-down/">Is AI down?</a> · <a href="ai-reliability/">Most reliable AI</a> · <a href="is-chatgpt-down/">Is ChatGPT down?</a> · <a href="is-claude-down/">Is Claude down?</a> · <a href="is-gemini-down/">Is Gemini down?</a> · <a href="new-ai-models/">New AI models and prices</a> · <a href="best-ai-models/">Best AI models</a> · <a href="ai-court-cases/">AI court cases</a> · <a href="ai-harms/">AI harms</a> · <a href="ai-rules/">AI rules</a> · <a href="ai-agents/">AI agents on the web</a></div>
   <div><b>Follow:</b> <a href="feed.xml">RSS feed</a> (new items as they appear) · <a href="weekly/">AI this week</a> (weekly digest, with sources)</div>
   <div><b>Cite as:</b> rAIdar by TechniHub, <span id="citedate"></span>, radar.technihub.net · Data credits: Epoch AI, AI Incident Database, Cloudflare Radar, DB-IP, news outlets' headline feeds, Hacker News, Bluesky, GitHub, arXiv, IEA, METR and the sources linked on each item.</div>
-  <div><b>Languages:</b> the page is written in English. Other languages in the menu at the top are machine-translated by Google and may contain errors; the English page is the reference.</div>
+  <div><b>Languages:</b> the page is written in English. Most browsers can translate it for you; machine translation may contain errors, and the English page is the reference.</div>
   <div><b>Corrections and right of reply:</b> <a href="https://technihub.net/contact">use our contact form</a> and include a link to the item. We fix mistakes and log every correction with its date.</div>
   <div><a href="about.html">About rAIdar, who runs it and how to correct us</a></div>
   <div>Built by TechniHub FZE, which designs control rooms and live data displays. <a href="https://technihub.net">technihub.net</a> · <a href="https://technihub.net/operations-radar/">Operations Radar for your control room</a> · <a href="https://technihub.net/contact/">Contact</a></div>
@@ -1080,10 +1077,6 @@ const ARI = {title:'حالة الذكاء الاصطناعي مباشرة', subt
   'h-harm':'الأضرار المبلغ عنها', 'h-good':'الإنجازات', 'h-changes':'منذ الأمس', 'h-risk':'مؤشرات المخاطر', 'h-long':'كيف يرى الخبراء المخاطر طويلة المدى', 'h-dc':'مراكز بيانات الذكاء الاصطناعي',
   'h-models':'نماذج تتوقف وأدوات الوكلاء', 'h-rules':'قواعد الذكاء الاصطناعي حول العالم', 'h-method':'المنهجية والتصحيحات'};
 const ENI = {}; document.querySelectorAll('[data-i18n]').forEach(el => { ENI[el.dataset.i18n] = el.textContent; });
-// language menu: English is the reference; other languages open the whole page in Google Translate (Google is contacted only if a visitor picks one)
-document.getElementById('langsel').onchange = e => { const v = e.target.value; if (v === 'en') return;
-  window.location.href = v === 'more' ? 'https://translate.google.com/?sl=en&op=websites'
-    : 'https://translate.google.com/translate?sl=en&tl=' + encodeURIComponent(v) + '&u=' + encodeURIComponent(pageUrl); };
 
 // ---------- map
 const LAYERS = [['AI services', '#2ecc71', 'circle', providers.length], ['Harm reports', '#fb7185', 'circle', harm.filter(h => h.place).length],
