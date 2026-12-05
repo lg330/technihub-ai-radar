@@ -61,6 +61,8 @@ def sections(today):
         f"<b>{len(harm)}</b> AI harm incidents first reported ({sum(1 for h in harm if h.get('death_reported'))} mention a death; AI's role not established)",
         f"<b>{len(br)}</b> breakthrough{'' if len(br) == 1 else 's'} chosen by our editors",
         f"<b>{len(newm)}</b> new paid AI models listed on OpenRouter",
+        (lambda bz: f"AI buzz score this week: average <b>{round(sum(bz) / len(bz))}</b> (100 = a normal day; high {max(bz)})" if bz else "AI buzz score: not enough history yet")(
+            [d["score"] for d in (load("buzz.json", {}) or {}).get("days", []) if in_week(d.get("d"), start, end)]),
         ("AI services: " + ", ".join(f"{e(names.get(k, k))} not responding in {n} of our 15-minute checks" for k, n in trouble.items())) if trouble
         else "AI services: no confirmed outage in our checks"]) + "</ul>"))
     if big: S.append(("New models from the big AI companies", "<ul>" + "".join(

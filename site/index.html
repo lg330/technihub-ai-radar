@@ -43,7 +43,7 @@ a:hover{color:#7fe4f8}
 .tk.alert{background:linear-gradient(90deg,#2a0d14,#160a10 30%,#0d0a10);border-bottom-color:#4c1d2a}
 .tk.alert b{background:#3a0f1a;color:#fecdd3;border-color:#4c1d2a}.tk.alert b::before{background:#fb7185;box-shadow:0 0 0 0 #fb718588}
 .tkv{flex:1;overflow:hidden;white-space:nowrap;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 40px),transparent)}
-.tkt{display:inline-block;flex:none;width:max-content;white-space:nowrap;animation:tk 60s linear infinite;color:#dddcd7}
+.buzz{margin-bottom:12px}.buzz .big{font-size:34px;line-height:1.1;margin-right:6px}.bzs{width:140px;height:40px}.bzs rect{fill:var(--acc);opacity:.8}.tkt{display:inline-block;flex:none;width:max-content;white-space:nowrap;animation:tk 60s linear infinite;color:#dddcd7}
 .tkv:hover .tkt,.tkv:focus-within .tkt{animation-play-state:paused}
 .tkt span{margin:0 28px 0 12px}.tkt span::after{content:"◆";color:#2a4258;font-size:9px;margin-inline-start:28px;vertical-align:middle}
 .tkt a{color:inherit;text-decoration:none}.tkt a:hover{text-decoration:underline}
@@ -473,9 +473,9 @@ const PILL = {up:['p-up','✓ Responding'], degraded:['p-deg','! Under watch'], 
 
 // ---------- data: every file is optional; a missing file leaves its section saying "not yet available"
 const getJSON = async f => { try { const r = await fetch('data/' + f, {cache: 'no-store'}); return r.ok ? await r.json() : null; } catch { return null; } };
-const [LT, HJ, BJ, GY, RG, DCJ, AGJ, ATJ, AHJ, CHJ, TKJ, EDJ, INC, OLJ, TRJ, DLJ, RPJ, TND, AIJ, SOJ, INFJ, HHJ, MNJ, ARJ, MOJ, RLJ] = await Promise.all(['latest.json', 'harm.json', 'breakthroughs.json', 'graveyard.json', 'regulation.json',
+const [LT, HJ, BJ, GY, RG, DCJ, AGJ, ATJ, AHJ, CHJ, TKJ, EDJ, INC, OLJ, TRJ, DLJ, RPJ, TND, AIJ, SOJ, INFJ, HHJ, MNJ, ARJ, MOJ, RLJ, BZJ] = await Promise.all(['latest.json', 'harm.json', 'breakthroughs.json', 'graveyard.json', 'regulation.json',
   'datacenters.json', 'agents.json', 'agent_traffic.json', 'agent_hosting.json', 'changes.json', 'ticker.json', 'editorial.json', 'incident.json', 'outlook.json',
-  'trends.json', 'downloads.json', 'reports.json', 'trending.json', 'agent_insights.json', 'social.json', 'infra.json', 'harm_history.json', 'models_new.json', 'arena.json', 'money.json', 'reliability.json'].map(getJSON));
+  'trends.json', 'downloads.json', 'reports.json', 'trending.json', 'agent_insights.json', 'social.json', 'infra.json', 'harm_history.json', 'models_new.json', 'arena.json', 'money.json', 'reliability.json', 'buzz.json'].map(getJSON));
 const ED = EDJ || {countdowns: [], risk: [], long_term: [], harm_advice: {}, helpline: ''};
 const KNOWN = {openai: 'OpenAI (ChatGPT)', anthropic: 'Anthropic (Claude)', google: 'Google Gemini', mistral: 'Mistral AI (Le Chat)', deepseek: 'DeepSeek'};
 const providers = (LT && LT.providers || []).map(p => ({name: KNOWN[p.id] || p.name, city: p.city, ll: [p.lng, p.lat], st: p.status, ms: p.api && p.api.latency_ms,
@@ -857,7 +857,12 @@ document.body.addEventListener('click', async e => {
     bs.ok ? `Bluesky: ${fN(bs.posts_sampled)} posts sampled` + (bs.baseline_ready ? '' : ` (learning the usual level: ${bs.samples_in_baseline} of 12 samples)`) : (bs.as_of ? 'Bluesky: not reached this hour' : ''),
     src.x ? (src.x.ok ? 'X: post counts for 12 AI companies' : 'X: paused') : ''].filter(Boolean).join(' · ');
   const gh = (S.github || {}).repos || [], ax = (S.arxiv || {}).rising || [];
-  cbox.innerHTML = `<div class="chat"><div class="tk-h">Rising chatter on social media <span class="small">(early signal, not confirmed)</span></div>
+  const BZ = BZJ && BZJ.score != null ? BZJ : null, PN2 = {news: 'news headlines', hn: 'Hacker News', bluesky: 'Bluesky'};
+  const bzWord = s => s >= 150 ? 'much louder than usual' : s >= 120 ? 'louder than usual' : s > 85 ? 'about normal' : 'quieter than usual';
+  const bzDays = BZ ? (BZ.days || []).slice(-14) : [], bzMax = Math.max(150, ...bzDays.map(d => d.score));
+  const buzzHtml = BZ ? `<div class="buzz" id="buzz"><div class="row"><div><div class="tk-h">AI buzz today <span class="small">(100 = a normal day)</span></div><div><b class="big num">${BZ.score}</b> <span>${bzWord(BZ.score)}</span></div></div>${bzDays.length > 1 ? `<svg class="bzs" viewBox="0 0 ${bzDays.length * 10} 40" role="img" aria-label="${esc(bzDays.map(d => d.d + ': ' + d.score).join(', '))}">${bzDays.map((d, i) => `<rect x="${i * 10 + 1}" y="${40 - d.score / bzMax * 40}" width="8" height="${d.score / bzMax * 40}"></rect>`).join('')}</svg>` : ''}</div>
+    <p class="small">${Object.entries(BZ.parts).map(([k, p]) => `${PN2[k]}: ${p.ready ? Math.round(p.ratio * 100) : esc(p.note || 'not ready')}`).join(' · ')}. ${esc(BZ.method)}</p></div>` : '';
+  cbox.innerHTML = buzzHtml + `<div class="chat"><div class="tk-h">Rising chatter on social media <span class="small">(early signal, not confirmed)</span></div>
     ${items || '<p class="small">Nothing unusual right now: mentions of AI companies and models are at their usual level.</p>'}
     <p class="small">We count how fast mentions of AI companies and models rise on Hacker News${src.x ? ', Bluesky and X' : ' and Bluesky'}, alone and with words like outage, leak or lawsuit, compared with the usual level. We do not republish anyone's posts. A spike is only a reason to look: it becomes news on the radar after an official or reputable source confirms it. ${esc(status)}. Updated ${esc(hd(String(S.generated_at || '').slice(0, 10)))}.</p>
     <div class="cols"><div><div class="tk-h">New AI projects drawing attention <span class="small">(GitHub, last 7 days)</span></div>${gh.length ? gh.slice(0, 5).map(r => `<div class="pl" style="padding:3px 0"><a href="${esc(safeUrl(r.url))}">${esc(r.name)}</a> · ★ ${fN(r.stars)}${r.about ? ' · ' + esc(r.about) : ''}</div>`).join('') + '<p class="small">Stars show attention, not quality or safety.</p>' : '<p class="small">Appears after the first live run.</p>'}</div>

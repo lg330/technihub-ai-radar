@@ -52,6 +52,7 @@ jobs:
             python3 probe/agent_insights.py || echo "agent insights failed; previous file kept"
             python3 probe/social.py || echo "early signals failed; previous file kept"
             python3 probe/models_new.py || echo "new models failed; previous file kept"
+            python3 probe/buzz.py || echo "buzz score failed; previous file kept"
           else
             echo "feeds skipped this run"
           fi

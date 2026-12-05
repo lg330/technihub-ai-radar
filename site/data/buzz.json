@@ -1,0 +1,35 @@
+{
+ "generated_at": "2026-12-05T08:19:50+00:00",
+ "score": 104,
+ "parts": {
+  "news": {
+   "ready": false,
+   "now": 52,
+   "note": "baseline building (2 of 5 days)"
+  },
+  "hn": {
+   "ready": true,
+   "now": 1114,
+   "usual": 1071,
+   "ratio": 1.04
+  },
+  "bluesky": {
+   "ready": false,
+   "now": 5.7,
+   "note": "baseline building (3 of 24 samples)"
+  }
+ },
+ "parts_ready": [
+  "hn"
+ ],
+ "days": [
+  {
+   "d": "2026-12-05",
+   "score": 104,
+   "parts": {
+    "hn": 1.04
+   }
+  }
+ ],
+ "method": "100 = a normal day. Each part compares the last 24 hours of AI talk with its own recent average: AI headlines from news outlets, AI stories on Hacker News, and the share of sampled Bluesky posts naming an AI company or product. The score is the average of the parts with enough history. It counts talk, not importance or truth."
+}
