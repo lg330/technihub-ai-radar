@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ED = ROOT / "site" / "data" / "editorial.json"
-API = "https://artificialanalysis.ai/api/v2/language/models"
+API = "https://artificialanalysis.ai/api/v2/data/llms/models"   # free tier (the newer /api/v2/language/models list needs Pro)
 TOP = 10
 SETTING = re.compile(r"\s*\(([^()]*)\)\s*$")
 
@@ -22,7 +22,7 @@ SETTING = re.compile(r"\s*\(([^()]*)\)\s*$")
 def fetch(key, max_pages=5):
     out = []
     for page in range(1, max_pages + 1):
-        req = urllib.request.Request(f"{API}?page={page}", headers={"x-api-key": key, "User-Agent": "TechniHub-rAIdar/1.0 (+https://radar.technihub.net)"})
+        req = urllib.request.Request(f"{API}?page={page}" if page > 1 else API, headers={"x-api-key": key, "User-Agent": "TechniHub-rAIdar/1.0 (+https://radar.technihub.net)"})
         with urllib.request.urlopen(req, timeout=60) as r:
             body = json.loads(r.read(30_000_000))
         out += body.get("data") or []
@@ -73,6 +73,8 @@ def main():
     if not key:
         print("aa_index: no AA_API_KEY; skipped (editor keeps the list)"); return
     models = fetch(key)
+    if os.environ.get("AA_DEBUG") and models:   # field names of one item, no values
+        print("aa_index fields:", sorted(models[0].keys()), "| evaluations:", sorted((models[0].get("evaluations") or {}).keys())[:12], "| count:", len(models))
     ed = json.loads(ED.read_text())
     apply(ed, models, dt.datetime.now(dt.timezone.utc).date().isoformat())
     ED.write_text(json.dumps(ed, indent=1, ensure_ascii=False) + "\n")

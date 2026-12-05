@@ -10,6 +10,7 @@ jobs:
       - name: Fetch rankings (result printed, nothing saved)
         env:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
+          AA_DEBUG: '1'
         run: |
           python3 probe/aa_index.py
           git diff --stat
