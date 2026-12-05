@@ -157,7 +157,7 @@ def ticker(now):
         if sev in ("CRITICAL", "HIGH") and days_ago(v.get("published")) <= 7:
             add(75 if sev == "CRITICAL" else 55, "security", f"{sev} AI-software vulnerability {v['id']} ({v['keyword']})", v["src"], v.get("published"))
     for h in (load("harm.json") or {}).get("items", []):
-        if h.get("sensitive") or days_ago(h.get("date")) > 7: continue   # never suicide-related items
+        if days_ago(h.get("date")) > 7: continue   # all reports, suicide-related included (owner rule, 5 Dec 2026)
         if h["death_reported"]: add(70, "harm", f"{h['headline']} - {h['label']}", h["url"], h.get("date"))
         else: add(40, "harm", f"{h['headline']} ({h['label'].replace('Reported - ', '')})", h["url"], h.get("date"))
     for b in (load("breakthroughs.json") or {}).get("curated", []):

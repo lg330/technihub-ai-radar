@@ -26,8 +26,7 @@ def build(ym):
     rows = [r for r in tr.get("rows", []) if in_month(r.get("d"), ym)]
     av = tr.get("availability_30d") or {}
     ch = [c for c in (load("changes.json") or {}).get("events", []) if in_month(c.get("t"), ym)]
-    shown = [i for i in harm if not i.get("sensitive")]
-    sens = len(harm) - len(shown)
+    shown, sens = harm, 0   # all reports are described (owner rule, 5 Dec 2026)
     month = dt.date.fromisoformat(ym + "-01").strftime("%B %Y")
     li = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>" if xs else "<p>None recorded.</p>"
     parts = [f"<h1>AI Radar monthly report: {month}</h1>",

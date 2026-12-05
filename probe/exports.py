@@ -26,10 +26,10 @@ def main():
     files = []
     harm = load("harm.json")
     if harm:
-        items = [i for i in harm.get("items", []) if not i.get("sensitive")]
+        items = list(harm.get("items", []))
         n = table("harm.csv", ["incident_id", "date", "headline", "category", "label", "death_reported", "aiid_url", "report_url"],
                   [[i["id"], i.get("date"), i.get("headline"), i.get("category"), i.get("label"), i.get("death_reported"), i.get("url"), i.get("report_url")] for i in items])
-        files.append({"file": "csv/harm.csv", "rows": n, "what": "Reported AI harm incidents, last 30 days (suicide and self-harm reports left out)", "source": "AI Incident Database", "licence": "see incidentdatabase.ai"})
+        files.append({"file": "csv/harm.csv", "rows": n, "what": "Reported AI harm incidents, last 30 days (all reports; method details left out of headlines)", "source": "AI Incident Database", "licence": "see incidentdatabase.ai"})
     br = load("breakthroughs.json")
     if br:
         n = table("breakthroughs.csv", ["date", "area", "title", "evidence", "source_url", "also_raises"],

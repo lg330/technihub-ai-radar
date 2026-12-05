@@ -34,7 +34,7 @@ def fd(d): return dt.date.fromisoformat(str(d)[:10]).strftime("%-d %b %Y")
 
 def sections(today):
     key, start, end = week_of(today)
-    harm = [h for h in (load("harm.json", {}) or {}).get("items", []) if not h.get("sensitive") and in_week(h.get("date"), start, end)]
+    harm = [h for h in (load("harm.json", {}) or {}).get("items", []) if in_week(h.get("date"), start, end)]
     br = [b for b in (load("breakthroughs.json", {}) or {}).get("curated", []) if in_week(b.get("date"), start, end)]
     mn = load("models_new.json", {}) or {}
     newm = [m for m in mn.get("new", []) if in_week(m.get("added"), start, end) and not m.get("free")]

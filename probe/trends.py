@@ -45,9 +45,9 @@ def point(today):
     dc = load("datacenters.json") or {}
     tk = (load("ticker.json") or {}).get("items", [])
     return {"d": today.isoformat(),
-            # same counting as the page: suicide/self-harm reports are counted separately, never in the headline numbers
-            "harm_30d": sum(1 for i in harm if not i.get("sensitive") and within(i.get("date"), today, 30)),
-            "deaths_reported_30d": sum(1 for i in harm if not i.get("sensitive") and i.get("death_reported") and within(i.get("date"), today, 30)),
+            # all reports count, suicide-related included (owner rule, 5 Dec 2026); sensitive_reports_30d is a breakdown
+            "harm_30d": sum(1 for i in harm if within(i.get("date"), today, 30)),
+            "deaths_reported_30d": sum(1 for i in harm if i.get("death_reported") and within(i.get("date"), today, 30)),
             "sensitive_reports_30d": sum(1 for i in harm if i.get("sensitive") and within(i.get("date"), today, 30)),
             "breakthroughs_30d": sum(1 for i in br if within(i.get("date"), today, 30)),
             "services_responding": sum(1 for p in lat if p.get("status") in ("up", "degraded")),

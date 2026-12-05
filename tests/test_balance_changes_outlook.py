@@ -81,7 +81,7 @@ if __name__ == "__main__":
     unittest.main()
 
 class SafeMessaging(unittest.TestCase):
-    def test_suicide_reports_are_sensitive_unplaced_and_not_in_ticker(self):
+    def test_suicide_reports_are_shown_without_method_or_pin(self):
         rss = (b'<rss><channel><item><title>Teen died by suicide after chatbot use, family says</title><link>https://x/a</link>'
                b'<description>Report from Texas. https://incidentdatabase.ai/cite/2001</description><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>')
         h = balance.parse_aiid(rss, NOW)
@@ -91,7 +91,8 @@ class SafeMessaging(unittest.TestCase):
         tmp = Path(tempfile.mkdtemp()); changes.DATA = tmp
         try:
             (tmp / "harm.json").write_text(json.dumps(h)); (tmp / "incident.json").write_text("{}")
-            self.assertEqual(changes.ticker(NOW)["items"], [])
+            t = changes.ticker(NOW)["items"]   # owner rule, 5 Dec 2026: never hidden
+            self.assertEqual(len(t), 1); self.assertIn("Teen died by suicide after chatbot use", t[0]["text"])
         finally:
             shutil.rmtree(tmp)
 
@@ -117,7 +118,7 @@ class Extras(unittest.TestCase):
         finally:
             shutil.rmtree(tmp)
 
-    def test_latest_strip_always_has_news_but_never_sensitive(self):
+    def test_latest_strip_always_has_news_including_sensitive(self):
         tmp = Path(tempfile.mkdtemp()); changes.DATA = tmp
         try:
             (tmp / "harm.json").write_text(json.dumps({"items": [
@@ -128,10 +129,10 @@ class Extras(unittest.TestCase):
             items = changes.ticker(NOW)["items"]
             texts = " | ".join(i["text"] for i in items)
             self.assertIn("Deepfake (AI's role not established)", texts)
-            self.assertNotIn("Private", texts)
+            self.assertIn("Private - Death reported", texts)
             self.assertTrue(any(i["kind"] == "countdown" for i in items))
             self.assertEqual(items[-1]["kind"], "models")
-            self.assertTrue(all(i["score"] < 70 for i in items))   # news, not alerts
+            self.assertTrue(all(i["score"] < 70 for i in items if i["kind"] != "harm"))   # news; a reported death ranks like any other death
         finally:
             shutil.rmtree(tmp)
 
@@ -162,3 +163,10 @@ class TickerReadable(unittest.TestCase):
         self.assertLess(sec[0]["score"], 70)                       # not a red alert
         self.assertIn("6 serious flaws", sec[1]["text"]); self.assertIn("and others", sec[1]["text"])
         self.assertEqual(sum(1 for i in out if i["kind"] == "topic"), 2)
+
+class MethodScrub(unittest.TestCase):
+    def test_method_details_left_out_of_headline(self):
+        rss = (b'<rss><channel><item><title>Man jumped from bridge after chatbot urged suicide</title><link>https://x/a</link>'
+               b'<description>https://incidentdatabase.ai/cite/2002</description><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>')
+        it = balance.parse_aiid(rss, NOW)["items"][0]
+        self.assertTrue(it["sensitive"]); self.assertNotIn("bridge", it["headline"]); self.assertIn("method details left out", it["headline"])

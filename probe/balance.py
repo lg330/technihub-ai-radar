@@ -23,6 +23,8 @@ HF_TRENDING = "https://huggingface.co/api/models?sort=trendingScore&limit=40"
 MAX_BYTES = 5_000_000
 WINDOW_DAYS = 30
 
+METHOD = re.compile(r"\b(hang\w*|noose|overdos\w*|pills?|tablets?|gun|shot (?:him|her|them)sel\w+|firearm|jump\w*|bridge|poison\w*|"
+                    r"carbon monoxide|drown\w*|wrists?|cutting|knife|stab\w*|train|rail\w*|cliff|ligature|asphyx\w*|suffocat\w*)\b", re.I)
 DEATH = re.compile(r"\b(died|dies|death|deaths|dead|killed|kills|fatal|fatality|fatalities|suicide|manslaughter|homicide)\b", re.I)
 CATEGORIES = [  # first match wins; keyword tags are our own rough classification, shown as such
     ("Deepfakes, scams and fraud", r"deepfake|scam|fraud|impersonat|voice clon|sextortion|non-?consensual|ai-generated (videos?|images?|audio|photos?)|synthetic media"),
@@ -93,8 +95,12 @@ def parse_aiid(xml_bytes, now, confirmed=None):
     for inc in incidents.values():
         if inc["first_seen"] and inc["first_seen"] < cutoff: continue
         death = bool(DEATH.search(inc["text"]))
-        # Safe-messaging: suicide/self-harm reports are marked sensitive: no alerts, no map pin, no method details
+        # Suicide/self-harm reports are shown like every other report (owner rule, 5 Dec 2026: never hide them).
+        # Safe-reporting care only: a headline that names a method is replaced by a neutral line (the source keeps the full text),
+        # and the page shows a helpline next to these items. No map pin (the place of a death is the family's, not the story).
         sensitive = bool(re.search(r"suicid|self-harm|self harm", inc["text"], re.I))
+        if sensitive and METHOD.search(inc["headline"]):
+            inc["headline"] = "Report of a death or self-harm involving an AI chatbot (method details left out; full report at the source)"
         conf = confirmed.get(str(inc["id"]))
         if conf:
             label, basis = "AI link confirmed by an official finding", conf

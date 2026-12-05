@@ -26,26 +26,26 @@ class Trends(unittest.TestCase):
             j = json.loads((d / "trends.json").read_text())
             self.assertEqual(len(j["rows"]), 1)
             r = j["rows"][0]
-            self.assertEqual((r["harm_30d"], r["deaths_reported_30d"], r["sensitive_reports_30d"], r["breakthroughs_30d"]), (1, 0, 1, 1))
+            self.assertEqual((r["harm_30d"], r["deaths_reported_30d"], r["sensitive_reports_30d"], r["breakthroughs_30d"]), (2, 1, 1, 1))   # all reports count
             self.assertEqual((r["services_responding"], r["services_total"], r["agent_tool_servers"]), (2, 3, 100))
             self.assertEqual(j["availability_30d"]["a"], {"checks": 2, "responded_pct": 100.0})   # old check left out
             self.assertEqual(j["availability_30d"]["b"], {"checks": 1, "responded_pct": 0.0})     # unknown not counted
 
 class ExportsAndMonthly(unittest.TestCase):
-    def test_csv_leaves_out_sensitive_and_monthly_is_a_draft(self):
+    def test_csv_includes_all_reports_and_monthly_is_a_draft(self):
         with tempfile.TemporaryDirectory() as t:
             d = Path(t) / "site" / "data"; d.mkdir(parents=True); seed(d)
             exports.DATA, exports.OUT = d, d / "csv"; exports.main()
             harm_csv = (d / "csv" / "harm.csv").read_text()
-            self.assertIn("A", harm_csv); self.assertNotIn(",S,", harm_csv)
+            self.assertIn("A", harm_csv); self.assertIn(",S,", harm_csv)
             idx = json.loads((d / "downloads.json").read_text())
-            self.assertTrue(any(f["file"] == "csv/harm.csv" and f["rows"] == 2 for f in idx["files"]))
+            self.assertTrue(any(f["file"] == "csv/harm.csv" and f["rows"] == 3 for f in idx["files"]))
             monthly.DATA, monthly.DRAFTS = d, Path(t) / "reports_drafts"
             monthly.main(["monthly.py", "2026-11"])
             html = (Path(t) / "reports_drafts" / "2026-11.html").read_text()
             self.assertIn("DRAFT for review", html)
-            self.assertIn("1 report(s) involving suicide or self-harm are counted but not described", html)
-            self.assertNotIn(">S<", html)
+            self.assertIn(">S<", html)   # every report is described (owner rule, 5 Dec 2026)
+            self.assertNotIn("counted but not described", html)
 
 if __name__ == "__main__":
     unittest.main()
