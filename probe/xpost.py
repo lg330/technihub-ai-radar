@@ -93,6 +93,12 @@ def main(now=None):
         state = {"started": now.isoformat(), "posted": {i["guid"]: "baseline" for i in items}, "days": {}}
     todo, digest = plan(items, state, now)
     day = now.date().isoformat()
+    # editor's queue (state/x_queue.json, list of {"id", "text"}): posted first, inside the same per-run and daily caps
+    qp = ROOT / "state" / "x_queue.json"
+    queue = [q for q in (json.loads(qp.read_text()) if qp.exists() else []) if q.get("id") not in state["posted"]]
+    room = max(0, min(PER_RUN, PER_DAY - state["days"].get(day, 0)))
+    qnow = queue[:room]
+    todo = [{"guid": q["id"], "text": q["text"]} for q in qnow] + todo[: max(0, room - len(qnow))]
     token = None
     if (todo or (digest and items)) and not dry:
         try:
@@ -100,7 +106,7 @@ def main(now=None):
         except Exception as e:
             print("x sign-in failed (reconnect with the x-connect workflow):", type(e).__name__, str(e)[:200]); todo, digest = [], False
     for i in todo:
-        text = post_text(i["title"])
+        text = clip(i["text"]) if "text" in i else post_text(i["title"])
         if dry: print("would post:", text); continue
         try:
             send(text, token)
