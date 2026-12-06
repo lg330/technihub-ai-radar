@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T21:18:11+00:00",
+ "generated_at": "2026-12-06T22:18:08+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 800,
-   "stories_7d": 7741,
+   "stories_24h": 790,
+   "stories_7d": 7753,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,35 +32,31 @@
      1
     ]
    ],
-   "as_of": "2026-12-06T21:18:11+00:00"
+   "as_of": "2026-12-06T22:18:08+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 56,
+   "samples_in_baseline": 57,
    "sample_seconds": 120,
-   "posts_sampled": 4072,
-   "ai_posts_per_hour": 540,
+   "posts_sampled": 3822,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     270
-    ],
-    [
      "Nvidia",
-     180
+     150
     ],
     [
      "OpenAI / ChatGPT",
-     60
+     120
     ],
     [
-     "Google Gemini",
-     30
+     "Anthropic / Claude",
+     90
     ]
    ],
-   "as_of": "2026-12-06T21:18:11+00:00"
+   "as_of": "2026-12-06T22:18:08+00:00"
   },
   "x": {
    "ok": true,
@@ -68,77 +64,77 @@
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     1443
+     "xAI / Grok",
+     1387
     ],
     [
-     "xAI / Grok",
-     1406
+     "OpenAI / ChatGPT",
+     1162
     ],
     [
      "Nvidia",
-     1185
+     954
     ],
     [
      "Anthropic / Claude",
-     919
+     725
     ],
     [
      "DeepSeek",
-     104
+     68
     ],
     [
      "Qwen (Alibaba)",
-     98
+     68
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 103206,
-   "mentions_usual_day": 123314,
+   "mentions_24h": 99584,
+   "mentions_usual_day": 124473,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 29453,
-     "usual": 30751
+     "h24": 27676,
+     "usual": 31372
     },
     {
      "name": "xAI / Grok",
-     "h24": 26787,
-     "usual": 29167
-    },
-    {
-     "name": "Anthropic / Claude",
-     "h24": 19991,
-     "usual": 22957
+     "h24": 26681,
+     "usual": 29150
     },
     {
      "name": "Nvidia",
-     "h24": 19140,
-     "usual": 31390
+     "h24": 19244,
+     "usual": 31600
+    },
+    {
+     "name": "Anthropic / Claude",
+     "h24": 18153,
+     "usual": 23285
     },
     {
      "name": "DeepSeek",
-     "h24": 2235,
-     "usual": 2612
+     "h24": 2281,
+     "usual": 2605
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1674,
-     "usual": 1703
+     "h24": 1663,
+     "usual": 1722
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1479,
-     "usual": 1644
+     "h24": 1485,
+     "usual": 1661
     },
     {
      "name": "Google Gemini",
-     "h24": 1162,
-     "usual": 1268
+     "h24": 1123,
+     "usual": 1260
     }
    ],
-   "as_of": "2026-12-06T18:23:18+00:00",
-   "requests_today": 120,
+   "as_of": "2026-12-06T22:18:08+00:00",
+   "requests_today": 144,
    "daily_cap": 150
   }
  },
@@ -151,14 +147,14 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 11085,
+    "stars": 11126,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1577,
+    "stars": 1574,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
@@ -172,7 +168,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 528,
+    "stars": 569,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -186,7 +182,7 @@
    {
     "name": "matheusmongarde/zapflow",
     "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 399,
+    "stars": 401,
     "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
     "created": "2026-12-02"
    },
