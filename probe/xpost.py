@@ -81,7 +81,9 @@ def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     dry = os.environ.get("X_POST_DRY") == "1"
     ready = os.environ.get("X_CLIENT_ID") and os.environ.get("X_CLIENT_SECRET") and xauth.TOKEN_FILE.exists()
-    if not dry and (os.environ.get("X_POST_ENABLED") != "true" or not ready):
+    switch = ROOT / "state" / "x_post_enabled"   # file switch: "true" turns posting on (or the repository variable)
+    enabled = os.environ.get("X_POST_ENABLED") == "true" or (switch.exists() and switch.read_text().strip() == "true")
+    if not dry and (not enabled or not ready):
         print("x posts: off (variable X_POST_ENABLED, client secrets or the @rAIdar_live connection missing)"); return
     feed = ROOT / "site" / "feed.xml"
     items = feed_items(feed.read_text()) if feed.exists() else []
