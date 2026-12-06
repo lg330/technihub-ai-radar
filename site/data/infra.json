@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-06T18:21:16+00:00",
+ "generated_at": "2026-12-06T19:15:57+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Elevated R2 errors in Tel Aviv region",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-06T19:09:16.918Z"
+    },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
