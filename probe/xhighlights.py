@@ -2,7 +2,7 @@
 
 Chief editor (Layla, 6 Dec 2026 19:49): "for posts we need to mix from these top details not only the news.
 we should include harms, breakthroughs, most active models etc." So besides the feed items, @rAIdar_live posts
-one highlight at a time, in rotation: top AI models, AI harms, the newest breakthrough, AI bot activity,
+one highlight at a time, in rotation: top AI models, AI harms, trending open models, the newest breakthrough, models being retired (Layla 19:59), AI bot activity,
 most talked-about AI companies on X, rAIdar's world-risk forecast and the AI buzz score.
 
 Rules: text only (no link, cheapest post type); at most HL_PER_DAY a day, at least HL_GAP_H hours apart, only
@@ -13,7 +13,7 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "site" / "data"
 HL_PER_DAY, HL_GAP_H, HL_FROM_UTC, HL_TO_UTC = 5, 2, 5, 19
-ORDER = ["model", "harms", "breakthrough", "risks", "bots", "xtalk", "buzz"]
+ORDER = ["model", "harms", "openmodels", "breakthrough", "risks", "retiring", "bots", "xtalk", "buzz"]
 SIGN = "\n— rAIdar"
 
 
@@ -61,6 +61,26 @@ def breakthrough():
     return f"AI breakthrough ({g.get('area')}, {_d(g['date'])}): {g.get('title')}. Basis: {g.get('basis')}."
 
 
+def openmodels():
+    om = (_j("breakthroughs.json") or {}).get("open_models") or []
+    if len(om) < 3: return None
+    top = sorted(om, key=lambda m: -(m.get("likes") or 0))[:3]
+    return ("Trending open AI models (free to download) on Hugging Face: "
+            + "; ".join(f"{m['id'].split('/')[-1]} by {m['id'].split('/')[0]} ({_k(m.get('downloads') or 0)} downloads)" for m in top)
+            + ". (Hugging Face)")
+
+
+def retiring(today=None):
+    g = (_j("graveyard.json") or {}).get("models") or []
+    today = today or dt.date.today().isoformat()
+    up = sorted((m for m in g if m.get("retires") and m["retires"] >= today), key=lambda m: m["retires"])[:3]
+    if not up: return None
+    def days(m): return (dt.date.fromisoformat(m["retires"]) - dt.date.fromisoformat(today)).days
+    return ("AI models being retired soon: " + "; ".join(
+        f"{m['provider']} {m['model'].split(' (')[0]} in {days(m)} days ({_d(m['retires'])})" + (f", replaced by {m['replacement']}" if m.get("replacement") and m["replacement"] != "not stated" else "")
+        for m in up) + ". (Provider announcements)")
+
+
 def risks():
     F = _j("forecasts.json") or {}
     if F.get("status") != "published": return None
@@ -105,7 +125,7 @@ def buzz():
     return f"AI buzz today: {s} (100 = a normal day){mood}.{tail}"
 
 
-MAKERS = {"model": model, "harms": harms, "breakthrough": breakthrough, "risks": risks, "bots": bots, "xtalk": xtalk, "buzz": buzz}
+MAKERS = {"model": model, "harms": harms, "openmodels": openmodels, "retiring": retiring, "breakthrough": breakthrough, "risks": risks, "bots": bots, "xtalk": xtalk, "buzz": buzz}
 
 
 def pick(state, now, room):
