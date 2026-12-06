@@ -525,7 +525,7 @@ const probes = [['Cloud probe, US East (live)', [-77.5, 39.0], true], ['Cloud pr
 const AIID = id => 'https://incidentdatabase.ai/cite/' + id;
 const allHarm = (HJ && HJ.items || []).map(h => { const adv = ED.harm_advice[h.category] || ED.harm_advice.Other || ['', ''];
   return {id: 'h' + h.id, d: h.date, t: h.headline, cat: h.category, death: h.death_reported, sensitive: !!h.sensitive, label: h.label,
-    place: h.where ? [h.where.name, h.where.ll] : null, src: h.url || AIID(h.id), why: adv[0], act: adv[1], rep: h.reports || 0, rsrc: h.report_url || ''}; });
+    place: h.where ? [h.where.name, h.where.ll] : null, src: h.url || AIID(h.id), why: adv[0], act: adv[1], rep: h.reports || 0, rsrc: h.report_url || '', orig: h.headline_orig || ''}; });
 const harm = allHarm, sensitiveHarm = allHarm.filter(h => h.sensitive);   // every report is shown; suicide-related ones carry a helpline
 // items published before full confirmation (standing editorial rule, 5 Dec 2026): visible label everywhere they appear
 const CONFTXT = {unconfirmed: 'Unconfirmed: single source so far', disputed: 'Disputed: sources disagree'};
@@ -1320,7 +1320,7 @@ if ('requestIdleCallback' in window) requestIdleCallback(startMini, {timeout: 30
     const li = (d, t, u, tag, cls) => `<li class="${cls || ''}"><span class="wd">${esc(d)}</span><span>${u ? `<a href="${esc(safeUrl(u))}" rel="noopener">${esc(t)}</a>` : esc(t)}<span class="wt">${tag}</span></span></li>`;
     wb.innerHTML = `<div class="wnums"><a class="wn" href="#s-harm"><b>${fmt(harm30.length)}</b><small>AI harms reported ${harmSince ? 'since ' + dShort(harmSince) : 'in 30 days'}</small></a><a class="wn${deaths30 ? ' red' : ''}" href="#s-harm"><b>${fmt(deaths30)}</b><small>with a death reported</small></a><a class="wn" href="#s-harm"><b>${fmt(conf30)}</b><small>AI link confirmed officially</small></a></div>`
       + (al1.length || se1.length ? `<div class="wsub">Alerts</div><ul class="wl">${al1.map(t => li(fmtD(String(t.t || todayStr).slice(0, 10)).replace(/ \d{4}$/, ''), t.text, t.link, esc(KIND[t.kind] || t.kind))).join('')}${se1.map(t => li(fmtD(String(t.t || todayStr).slice(0, 10)).replace(/ \d{4}$/, ''), t.text, t.link, 'Security · critical flaw, update now', 'wsec')).join('')}</ul>` : '')
-      + `<div class="wsub">Latest harms reported</div><ul class="wl">${shown.map(h => li(fmtD(h.d).replace(/ \d{4}$/, ''), h.t, h.rsrc || h.src, `${h.death ? '<span class="wdeath">Death reported</span> · ' : ''}${/confirmed/i.test(h.label || '') ? 'AI link confirmed · ' : ''}${esc(h.cat === 'Other' ? 'AI harm' : h.cat)}${h.rep > 1 ? ` · ${h.rep} reports` : ''}`)).join('')}</ul>`
+      + `<div class="wsub">Latest harms reported</div><ul class="wl">${shown.map(h => li(fmtD(h.d).replace(/ \d{4}$/, ''), h.t, h.rsrc || h.src, `${h.death ? '<span class="wdeath">Death reported</span> · ' : ''}${/confirmed/i.test(h.label || '') ? 'AI link confirmed · ' : ''}${esc(h.cat === 'Other' ? 'AI harm' : h.cat)}${h.rep > 1 ? ` · ${h.rep} reports` : ''}${h.orig ? ' · translated to English' : ''}`)).join('')}</ul>`
       + (shown.some(h => h.sensitive) ? `<div class="whelp">If you are struggling, you are not alone: <a href="https://findahelpline.com" rel="noopener">find a free, confidential helpline</a>.</div>` : '')
       + `<div class="wfoot">${cats.length ? `Most reported: ${cats.slice(0, 2).map(c => `${esc(c[0])} (${c[1]})`).join(', ')}. ` : ''}Sources: AI Incident Database, NVD. Most harms are never reported.</div>`;
   }

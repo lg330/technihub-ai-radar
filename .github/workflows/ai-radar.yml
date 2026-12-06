@@ -71,7 +71,9 @@ jobs:
           fi
       - name: Change log (every run)
         run: |
+          python3 probe/translate.py apply || echo "translations not applied"   # English headlines (chief editor, 6 Dec 2026)
           python3 probe/changes.py
+          python3 probe/translate.py apply || echo "translations not applied"
           python3 probe/feed.py || echo "feed failed; previous feed kept"
           python3 probe/reliability.py || echo "reliability ranking failed; previous file kept"
           python3 probe/pages.py || echo "quick pages failed; previous pages kept"
@@ -156,3 +158,25 @@ jobs:
       - id: deploy_retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
+      - name: Also publish to Netlify for the rAIdar sensor (stream B request, GM "best judgement" 6 Dec). Skipped until the NETLIFY_AUTH_TOKEN secret and the site (netlify-setup) exist; GitHub Pages keeps serving until the DNS moves
+        if: always()
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ vars.NETLIFY_SITE_ID }}
+          TC_EDGE_DEPLOY_KEY: ${{ secrets.TC_EDGE_DEPLOY_KEY }}
+          TC_EDGE_SRC: ${{ vars.TC_EDGE_SRC }}
+        run: |
+          [ -n "$NETLIFY_SITE_ID" ] || NETLIFY_SITE_ID=$(python3 -c "import json;print(json.load(open('state/netlify_site.json'))['site_id'])" 2>/dev/null || true)
+          if [ -z "$NETLIFY_AUTH_TOKEN" ] || [ -z "$NETLIFY_SITE_ID" ]; then echo "Netlify not set up yet; skipped"; exit 0; fi
+          rm -rf /tmp/nl && mkdir -p /tmp/nl && cp -r site /tmp/nl/publish && rm -f /tmp/nl/publish/CNAME
+          if [ -n "$TC_EDGE_DEPLOY_KEY" ] && [ -n "$TC_EDGE_SRC" ]; then
+            # TC_EDGE_SRC = "owner/repo:path/to/edge-functions" from stream B; the private sensor code is fetched here and never committed to this public repo
+            repo="${TC_EDGE_SRC%%:*}"; path="${TC_EDGE_SRC#*:}"
+            install -m 600 /dev/null /tmp/tc_edge_key && printf '%s\n' "$TC_EDGE_DEPLOY_KEY" > /tmp/tc_edge_key
+            GIT_SSH_COMMAND="ssh -i /tmp/tc_edge_key -o StrictHostKeyChecking=accept-new" git clone -q --depth 1 "git@github.com:${repo}.git" /tmp/edge-src \
+              && mkdir -p /tmp/nl/netlify/edge-functions && cp -r "/tmp/edge-src/${path}/." /tmp/nl/netlify/edge-functions/ \
+              || echo "sensor code not fetched; publishing the site without it"
+            rm -rf /tmp/edge-src /tmp/tc_edge_key
+          fi
+          cd /tmp/nl && npx --yes netlify-cli@17 deploy --prod --dir publish --site "$NETLIFY_SITE_ID" --message "rAIdar ${GITHUB_SHA::7}" > /tmp/nl.log 2>&1 \
+            && echo "Netlify deploy OK" || { tail -20 /tmp/nl.log; echo "Netlify deploy failed; the GitHub Pages copy is unaffected"; }

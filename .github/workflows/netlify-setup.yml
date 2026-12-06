@@ -1,0 +1,29 @@
+# One-off: create the Netlify site for radar.technihub.net (so the rAIdar sensor can run on it).
+# Needs one repository secret, NETLIFY_AUTH_TOKEN (a Netlify personal access token, pasted by the owner).
+# Records the site id (not a secret) in state/netlify_site.json; the main workflow then also publishes there.
+# The DNS change (radar CNAME -> <name>.netlify.app) is done separately by the Core Business chat.
+name: netlify-setup
+on: workflow_dispatch
+permissions: {contents: write}
+concurrency: {group: radar, cancel-in-progress: false}
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the site once (name raidar-technihub, custom domain radar.technihub.net)
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: |
+          [ -n "$NETLIFY_AUTH_TOKEN" ] || { echo "Add the repository secret NETLIFY_AUTH_TOKEN first"; exit 1; }
+          if [ -f state/netlify_site.json ]; then echo "Site already recorded:"; cat state/netlify_site.json; exit 0; fi
+          for name in raidar-technihub raidar-live raidar-technihub-fze; do
+            if npx --yes netlify-cli@17 api createSite --data "{\"body\":{\"name\":\"$name\",\"custom_domain\":\"radar.technihub.net\"}}" > /tmp/site.json 2>/tmp/err.txt; then break; fi
+            echo "name $name not available"; rm -f /tmp/site.json
+          done
+          [ -s /tmp/site.json ] || { cat /tmp/err.txt; exit 1; }
+          mkdir -p state
+          python3 -c "import json;s=json.load(open('/tmp/site.json'));json.dump({'site_id':s['id'],'name':s['name'],'netlify_address':s.get('default_domain') or s['name']+'.netlify.app','custom_domain':s.get('custom_domain')},open('state/netlify_site.json','w'),indent=1)"
+          cat state/netlify_site.json
+          git config user.name "AI Radar editor"; git config user.email "lg@technihub.net"
+          git add state/netlify_site.json && git commit -qm "Netlify site for radar.technihub.net recorded (netlify-setup)" && git pull -q --rebase && git push -q

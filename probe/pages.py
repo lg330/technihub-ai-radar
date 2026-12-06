@@ -184,7 +184,7 @@ def harms_page(now):
     body = ((HELP if any(i.get("sensitive") for i in items) else "")
             + f'<p>{len(items)} AI harm incidents were first reported in the last 30 days in the AI Incident Database, {sum(1 for i in items if i.get("death_reported"))} of them mentioning a death. '
               "Most harms are never reported, so real numbers are higher.</p><ul>"
-            + "".join(f'<li>{a(i["headline"], i.get("url"))} <span class="lbl">{e(i.get("label"))}</span><br><span class="s">{fd(i.get("date"))} · {e(i.get("category"))}'
+            + "".join(f'<li>{a(i["headline"], i.get("url"))} <span class="lbl">{e(i.get("label"))}</span><br><span class="s">{fd(i.get("date"))} · {e(i.get("category"))}{" · translated to English; original: " + e(i["headline_orig"]) if i.get("headline_orig") else ""}'
                       f'{" · " + a("news report", i.get("report_url")) if i.get("report_url") else ""}</span></li>' for i in items)
             + '</ul><p class="s">Source: AI Incident Database (incidentdatabase.ai). Headlines that name a method of suicide or self-harm are replaced by a neutral line; the full report stays at the source.</p>')
     return [render("ai-harms", "AI harms reported this month, with sources · rAIdar", "AI harms reported in the last 30 days",
