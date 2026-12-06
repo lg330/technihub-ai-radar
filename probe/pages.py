@@ -3,7 +3,7 @@
 The main page is built in the browser, which search engines index poorly. This writes plain HTML pages, one per
 common question, from the same data files, with their own title, description, date and sources:
   /is-ai-down/ and /is-<service>-down/ (ChatGPT, Claude, Gemini, Le Chat, DeepSeek), /new-ai-models/, /best-ai-models/,
-  /ai-court-cases/, /ai-harms/, /ai-rules/, /ai-agents/
+  /ai-court-cases/, /ai-harms/, /ai-rules/, /ai-agents/, /ai-forecasts/ (only once forecasts.json is approved: "status": "published")
 Also writes site/sitemap.xml and site/robots.txt. Nothing here adds facts: every line comes from a data file and keeps
 its source link and label. Usage: python3 probe/pages.py"""
 import datetime as dt, html, json, re
@@ -38,7 +38,7 @@ def ago(iso, now):
     return "just now" if m < 1 else f"{m} min ago" if m < 120 else f"{m // 60} hours ago"
 
 NAV = [("is-ai-down", "Is AI down?"), ("ai-reliability", "Most reliable AI"), ("new-ai-models", "New AI models and prices"), ("best-ai-models", "Best AI models"),
-       ("ai-court-cases", "AI court cases"), ("ai-harms", "AI harms"), ("ai-rules", "AI rules"), ("ai-agents", "AI agents on the web")]
+       ("ai-court-cases", "AI court cases"), ("ai-harms", "AI harms"), ("ai-rules", "AI rules"), ("ai-agents", "AI agents on the web"), ("ai-forecasts", "Future of AI: forecasts")]
 
 PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
@@ -67,7 +67,8 @@ def render(slug, title, h1, desc, body, now, ld_type="WebPage"):
                      "dateModified": now.replace(microsecond=0).isoformat(), "isAccessibleForFree": True,
                      "publisher": {"@type": "Organization", "name": "TechniHub FZE", "url": "https://technihub.net"},
                      "license": "https://creativecommons.org/licenses/by/4.0/"}, ensure_ascii=False).replace("</", "<\\/")
-    nav = "".join(f'<a href="{BASE}{s}/">{e(t)}</a>' for s, t in NAV if s != slug)
+    live = (load("forecasts.json", {}) or {}).get("status") == "published"
+    nav = "".join(f'<a href="{BASE}{s}/">{e(t)}</a>' for s, t in NAV if s != slug and (live or s != "ai-forecasts"))
     out = SITE / slug / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(PAGE.format(title=e(title), desc=e(desc), url=url, base=BASE, ld=ld, nav=nav, h1=e(h1),
@@ -223,6 +224,60 @@ def agents_page(now):
     return [render("ai-agents", "AI agents and crawlers on the web: who sends them and why · rAIdar", "AI agents on the web this week",
                    "Which companies' AI crawlers and agents are most active on the web, what they crawl for, and how that changed week on week.", body, now, "Dataset")]
 
+FC_CSS = ('<style>.fc{border:1px solid #2a2a2a;border-radius:14px;padding:14px 16px;margin:18px 0;background:#181818}.fc.top{border-color:#7f1d1d;background:#1d1414}'
+          '.fc h2{margin:0 0 4px}.q{color:#bdbdb8;margin:0 0 10px}.lk{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.lk span{border:1px solid #444;border-radius:10px;padding:6px 10px;font-size:14px}'
+          '.lk b{display:block;font:700 22px/1.1 "Space Grotesk",Inter,sans-serif;color:#fca5a5}.kind{font-size:12px;color:#fbbf24}.tl{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:14.5px}'
+          '.tl th{color:#a3a3a3;font-weight:600;text-align:left;padding:4px 8px}.tl td{vertical-align:top;padding:8px;border:0;background:#202020;border-radius:8px}'
+          '.tl .rh{width:7.5em;font-weight:600}.r-opt .rh{color:#4ade80}.r-exp .rh{color:#7dd3fc}.r-pes .rh{color:#f87171}.pc{display:block;color:#a3a3a3;font-size:12.5px;margin-top:3px}'
+          '.pub li{font-size:14.5px}.pub b{color:#f5f5f2}details.w{margin:6px 0;font-size:14.5px}details.w summary{cursor:pointer;color:#7dd3fc}.team{columns:2;font-size:14.5px}'
+          '.mt{list-style:none;padding:0;margin:8px 0 0;border-left:2px solid #334155}.mt li{position:relative;padding:4px 0 8px 18px;margin:0}.mt li:before{content:"";position:absolute;left:-6px;top:11px;width:10px;height:10px;border-radius:50%;background:#7dd3fc}'
+          '.mt .d{display:inline-block;min-width:6.5em;font-weight:700;color:#f5f5f2}'
+          '.jump{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px}.draft{background:#3b2f0b;border:1px solid #a16207;padding:10px 12px;border-radius:10px;color:#fde68a}'
+          '@media(max-width:640px){.team{columns:1}.tl thead{display:none}.tl tr{display:block;margin-bottom:8px}.tl td{display:block;margin-bottom:4px}'
+          '.tl td[data-y]:before{content:attr(data-y)" ";color:#a3a3a3;font-weight:600}}</style>')
+ROWS = (("opt", "Optimistic"), ("exp", "Expected"), ("pes", "Pessimistic"))
+
+def forecasts_page(now, preview=False):
+    F = load("forecasts.json", {}) or {}
+    if not F.get("fields") or (F.get("status") != "published" and not preview): return []
+    years = ["2027", "2030", "2035"]
+    def card(f):
+        out = [f'<section class="fc{" top" if f.get("top") else ""}" id="f-{e(f["id"])}"><h2>{e(f["title"])}</h2><p class="q">{e(f.get("question"))}</p>']
+        if f.get("likelihood"):
+            kind = "rAIdar forecast (superforecasting method)" if f.get("lk_kind") == "rAIdar" else "published forecasts combined by rAIdar"
+            out.append('<div class="lk">' + "".join(f'<span><b>{e(f["likelihood"].get(y, "–"))}</b>by {y}</span>' for y in years)
+                       + f'</div><div class="kind">Chance it has happened by each year · {e(kind)}</div>')
+            if f.get("working"): out.append(f'<details class="w"><summary>How rAIdar got this number</summary><p>{e(f["working"])}</p></details>')
+        if f.get("published"):
+            out.append('<h3>What forecasters have published</h3><ul class="pub">' + "".join(
+                f'<li>{e(p[0])}: <b>{e(p[1])}</b> <span class="s">· {a(p[2], p[3])}</span></li>' for p in f["published"]) + '</ul>')
+        sc = f.get("scen") or {}
+        out.append('<div class="tw"><table class="tl"><thead><tr><th></th>' + "".join(f'<th>{y}</th>' for y in years) + '</tr></thead><tbody>'
+                   + "".join(f'<tr class="r-{k}"><td class="rh">{n}</td>' + "".join(
+                       f'<td data-y="{y}">{e((sc.get(y) or {}).get(k, ["–", 0])[0])}<span class="pc">rAIdar: about {e((sc.get(y) or {}).get(k, ["", 0])[1])}% chance</span></td>' for y in years) + '</tr>'
+                             for k, n in ROWS) + '</tbody></table></div>')
+        if f.get("watch"): out.append(f'<p class="s"><b>Signs to watch:</b> {e(f["watch"])}</p>')
+        out.append('</section>')
+        return "".join(out)
+    risks = [f for f in F["fields"] if f.get("group") == "risk"]; fields = [f for f in F["fields"] if f.get("group") != "risk"]
+    team = "".join(f'<li>{a(t["name"], t.get("src"))}: {e(t["what"])} <span class="s">({e(t["method"])})</span></li>' for t in F.get("team", []))
+    extra = ", ".join(a(x["name"], x.get("src")) for x in F.get("extra_sources", []))
+    led = "".join(f'<tr><td>{e(l["by"])}</td><td>{a(l["claim"], l.get("src"))}</td><td>{e(l["due"])}</td><td>{e(l["made"])}</td><td>{e(l["status"])}</td></tr>' for l in F.get("ledger", []))
+    body = (FC_CSS + ('<p class="draft">DRAFT for the chief editor\'s review. Not published.</p>' if F.get("status") != "published" else "")
+            + f'<p>{e(F.get("intro"))}</p><p class="s">Edition {e(F.get("edition"))} · checked {fd(F.get("checked"))} · updated every week</p>'
+            + '<nav class="jump">' + "".join(f'<a href="#f-{e(f["id"])}">{e(f["title"])}</a>' for f in risks + fields) + '</nav>'
+            + ('<h2>Timeline: what forecasters expect, and when</h2><ul class="mt">' + "".join(
+                f'<li><span class="d">{e(m[0])}</span> {e(m[1])} <span class="s">· {a(m[2], m[3])}</span></li>' for m in F["milestones"]) + '</ul>' if F.get("milestones") else '')
+            + '<h2>World risks</h2>' + "".join(card(f) for f in risks)
+            + '<h2>Developments by field</h2>' + "".join(card(f) for f in fields)
+            + f'<h2>How these forecasts are made</h2><p>{e(F.get("method"))}</p><h3>The ten forecasters we follow</h3><ul class="team">{team}</ul>'
+            + f'<p class="s">Also used for the risks: {extra}.</p>'
+            + '<h2>Scorecard</h2><p>Every forecast is kept with the date it was made. When its date arrives, we mark it right or wrong here.</p>'
+            + f'<div class="tw"><table><tr><th>Forecaster</th><th>Forecast</th><th>Due</th><th>Made</th><th>Result</th></tr>{led}</table></div>')
+    return [render("ai-forecasts", "The future of AI: forecasts for 2027, 2030 and 2035 · rAIdar", F.get("title") or "The future of AI",
+                   "Expected, optimistic and pessimistic scenarios for AI and the world's biggest risks, from ten leading forecasters plus rAIdar's own superforecasting estimates, every number sourced.",
+                   body, now)]
+
 def sitemap(urls, now):
     extra = [BASE, BASE + "about.html", BASE + "weekly/"] + [BASE + "weekly/" + p.name for p in sorted((SITE / "weekly").glob("*-W*.html"))]
     stamp = now.date().isoformat()
@@ -233,7 +288,7 @@ def sitemap(urls, now):
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     urls = []
-    for f in (down_pages, reliability_page, models_page, best_page, cases_page, harms_page, rules_page, agents_page):
+    for f in (down_pages, reliability_page, models_page, best_page, cases_page, harms_page, rules_page, agents_page, forecasts_page):
         try: urls += f(now)
         except Exception as ex: print(f"page {f.__name__} failed ({type(ex).__name__}: {ex}); previous page kept")
     sitemap(urls, now)

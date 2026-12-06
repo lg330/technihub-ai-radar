@@ -1008,6 +1008,14 @@ document.body.addEventListener('click', async e => {
   if (l2 && l2.values.length > 2) rows.push([l2.values[0][0] + ' / ' + l2.values[2][0], 'Extremely bad outcome: AI researchers vs superforecasters', l2.id]);
   if (l3) rows.push([l3.big + ' s', 'Doomsday Clock, seconds to midnight', l3.id]);
   document.getElementById('b-risk').innerHTML = rows.map(r => `<a class="rv" href="#${esc(r[2])}"><b class="num">${esc(r[0])}</b><span>${esc(r[1])}</span></a>`).join('') + '<div class="rnote">Forecasts and expert opinion, not measurements.</div>';
+  getJSON('forecasts.json').then(FC => {   // approved forecasts (chief editor) replace this tile with the forecast desk's world risks
+    const RB = document.getElementById('b-risk'), fs = ((FC && FC.status === 'published' && FC.fields) || []).filter(f => f.group === 'risk');
+    if (!RB || !fs.length) return;
+    const h = document.getElementById('bt-risk'), more = RB.parentElement.querySelector('.tmore');
+    if (h) h.textContent = 'Forecasts: world risks'; if (more) { more.href = 'ai-forecasts/'; more.textContent = 'All forecasts →'; }
+    RB.innerHTML = fs.slice(0, 6).map(f => `<a class="rv" href="ai-forecasts/#f-${esc(f.id)}"><b class="num">${esc((f.likelihood || {})['2030'] || '')}</b><span>${esc(f.title)}, by 2030${f.top ? ' · top concern' : ''}</span></a>`).join('')
+      + '<div class="rnote">Chance it has happened by 2030. rAIdar forecasts with published sources; 2027 and 2035 on the forecasts page.</div>';
+  });
   { // second row of tiles: AI bots, what they want, latest breakthrough, coming up
     const B = (AIJ && AIJ.blocks) || {}, ops = (B.operators || []).filter(r => r[0] !== 'Other' && r[1] != null).slice(0, 5), mx = Math.max(1, ...ops.map(r => r[1]));
     const anth = '';
