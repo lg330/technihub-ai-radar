@@ -2,8 +2,8 @@
  "providers": {
   "openai": [
    "OpenAI",
-   "degraded",
-   "provider statement"
+   "up",
+   "our measurement (API answered; no key used)"
   ],
   "anthropic": [
    "Anthropic",
@@ -27,7 +27,6 @@
   ]
  },
  "p_incidents": [
-  "OpenAI: Delayed sign-in verification in ChatGPT",
   "OpenAI: Intermittent errors starting and resuming Codex Cloud tasks"
  ],
  "cloud": {
@@ -350,8 +349,8 @@
   "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
  ],
  "agents": [
-  "2026-12-05",
-  83483
+  "2026-12-06",
+  83758
  ],
  "retired": [
   "Anthropic claude-opus-4-1-20250805",
