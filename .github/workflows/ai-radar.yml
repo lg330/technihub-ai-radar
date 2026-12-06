@@ -77,6 +77,7 @@ jobs:
           python3 probe/feed.py || echo "feed failed; previous feed kept"
           python3 probe/reliability.py || echo "reliability ranking failed; previous file kept"
           python3 probe/pages.py || echo "quick pages failed; previous pages kept"
+          python3 probe/i18n.py || echo "language pages failed; previous ones kept"
       - name: Daily outlook (first run after 04:00 UTC; drafts only, never posted)
         run: |
           if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py daily site/data/trends.json 4; then
