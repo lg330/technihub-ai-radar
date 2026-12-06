@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:32:30+00:00",
+ "generated_at": "2026-12-06T11:32:41+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,15 +84,20 @@
   }
  ],
  "headlines_24h": 26,
- "headlines_7d_sample": 190,
+ "headlines_7d_sample": 191,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai anthropic",
-   "count": 4,
+   "count": 5,
    "prev": 1,
-   "lift": 14.6,
+   "lift": 18.4,
    "examples": [
+    {
+     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+     "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+     "domain": "CNBC"
+    },
     {
      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
@@ -102,11 +107,6 @@
      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "domain": "The Verge"
     }
    ]
   },
