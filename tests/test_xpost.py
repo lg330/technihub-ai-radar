@@ -3,7 +3,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "probe"))
 import xpost
 
-NOW = dt.datetime(2026, 12, 6, 9, 0, tzinfo=dt.timezone.utc)
+NOW = dt.datetime(2026, 12, 6, 12, 30, tzinfo=dt.timezone.utc)
 
 
 def item(g, title, hours_ago):
@@ -12,9 +12,9 @@ def item(g, title, hours_ago):
 
 class XPost(unittest.TestCase):
     def test_labels_move_to_front_and_text_is_clipped(self):
-        self.assertEqual(xpost.post_text("Trending: Big claim - UNCONFIRMED, single source so far"), "Unconfirmed: Trending: Big claim")
-        self.assertEqual(xpost.post_text("Trending: X - DISPUTED, sources disagree"), "Disputed: Trending: X")
-        self.assertLessEqual(len(xpost.post_text("New model: " + "word " * 100)), xpost.MAX_CHARS)
+        self.assertEqual(xpost.post_text("Trending: Big claim - UNCONFIRMED, single source so far"), "🗞️ Unconfirmed: Big claim")
+        self.assertEqual(xpost.post_text("Trending: X - DISPUTED, sources disagree"), "🗞️ Disputed: X")
+        self.assertLessEqual(xpost.wlen(xpost.post_text("New model: " + "word " * 100)), 280)
 
     def test_plan_limits_and_freshness(self):
         items = [item("a", "A", 1), item("b", "B", 2), item("c", "C", 3), item("old", "Old", 30)]
@@ -29,8 +29,9 @@ class XPost(unittest.TestCase):
     def test_digest_has_link_and_fits(self):
         items = [item(str(n), "Kind: " + "long text " * 20, n) for n in range(5)]
         t = xpost.digest_text(items, NOW)
-        self.assertIn("https://radar.technihub.net", t)
-        self.assertLessEqual(len(t), xpost.MAX_CHARS)
+        self.assertIn("👇", t)                                  # the link goes in the first reply (6 Dec 20:07)
+        self.assertLessEqual(xpost.wlen(t), 280)
+        self.assertIsNone(xpost.digest_text([], NOW))
 
     def test_feed_parsing(self):
         xml = ('<rss><channel><item><title>AI services: OpenAI &amp; co</title><guid isPermaLink="false">radar-1</guid>'

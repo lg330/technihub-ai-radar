@@ -1,27 +1,29 @@
-"""rAIdar by TechniHub - automatic posts on X (@rAIdar_live) from the site's own feed (stdlib only).
+"""rAIdar by TechniHub - automatic posts on X (@rAIdar_live) (stdlib; Pillow only for highlight images).
 
-Chief editor decision (Layla, 6 Dec 2026): everything rAIdar publishes goes to X, with its label kept
-("UNCONFIRMED, single source so far", "DISPUTED"). Source: site/feed.xml, built earlier in the same run
-(the 'Latest' strip plus notable change-log events; suicide/self-harm reports never appear there).
+Chief editor decisions (Layla, 6 Dec 2026): everything rAIdar publishes goes to X, labels kept ("Unconfirmed:",
+"Disputed:" in front); 19:49 mix the site's key numbers (highlights) with the news; 20:07 approved the growth list:
+fast outage alerts with a "fixed" reply, posting hours for Europe and the US, images on highlights, hook-first
+wording with one emoji per kind, forecast polls, a Friday "AI this week" thread, the daily link in a reply,
+and a weekly look at what works.
 
-Cost control (X API is pay per post): text posts only (no link, about $0.015 each); one daily digest at the
-first run after 05:00 UTC carries the link (about $0.20). At most 2 posts per run and 12 per day.
-Only items first seen in the last 6 hours are posted, so a restart never floods old items.
-Switched on only when the repository variable X_POST_ENABLED is "true", the secrets X_CLIENT_ID and X_CLIENT_SECRET
-exist and @rAIdar_live has been connected once (probe/xauth.py, OAuth 2.0; X apps made after 1 Dec 2026 have no OAuth 1.0a).
-State: site/data/xposted.json (feed ids already posted, counts per day; no post text, no keys).
-Usage: python3 probe/xpost.py   (X_POST_DRY=1 prints what would be posted)"""
-import datetime as dt, email.utils, json, os, re, urllib.request
+Each run, in this order: outage alerts / "fixed" replies (any hour, up to 8 a day) → Friday thread (13:00 UTC) →
+forecast poll (every 2 days, 15:00 UTC) → editor's queue (state/x_queue.json) → new site-feed items → one highlight
+(with image when X allows media) → daily digest (12:00 UTC, link in the first reply) → Monday metrics.
+Caps: queue + feed + highlights + digest at most 2 per run and 12 per day; outages, thread and polls have their own.
+Cost (X pay per use): a text post $0.015, a post with a link $0.20 (one a day for the digest, one a week for the thread).
+Switch: file state/x_post_enabled = true (or repository variable X_POST_ENABLED); needs the x-connect sign-in.
+State: site/data/xposted.json (ids posted, counts, rotation; no post text, no keys). X_POST_DRY=1 prints instead."""
+import base64, datetime as dt, email.utils, json, os, re, urllib.error, urllib.request
 from pathlib import Path
 from xml.sax.saxutils import unescape
-import xauth, xhighlights
+import xauth, xhighlights, xextra
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
-API = "https://api.x.com/2/tweets"
+API = "https://api.x.com/2"
 SITE = "radar.technihub.net"
-PER_RUN, PER_DAY, FRESH_H, DIGEST_HOUR_UTC = 2, 12, 6, 5
-MAX_CHARS = 275
+PER_RUN, PER_DAY, FRESH_H, DIGEST_HOUR_UTC = 2, 12, 6, 12
+MAX_W = 278
 
 
 def feed_items(xml):
@@ -35,17 +37,33 @@ def feed_items(xml):
     return out
 
 
-def clip(text, n=MAX_CHARS):
-    return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0] + "…"
+def wlen(text):
+    """X's weighted length: most Latin characters count 1, emoji and wide characters 2, links 23."""
+    text = re.sub(r"https?://\S+", "x" * 23, text)
+    light = ((0, 4351), (8192, 8205), (8208, 8223), (8242, 8247))   # X's own weight table (twitter-text v3)
+    return sum(1 if any(a <= ord(c) <= b for a, b in light) else 2 for c in text)
+
+
+def clip(text, n=MAX_W):
+    if wlen(text) <= n: return text
+    sign = xhighlights.SIGN if text.endswith(xhighlights.SIGN) else ""
+    body = text[: -len(sign)] if sign else text
+    while wlen(body + "…" + sign) > n and " " in body: body = body.rsplit(" ", 1)[0]
+    return body.rstrip(" ,;:") + "…" + sign
 
 
 def post_text(title):
-    # feed titles look like "Kind: text - UNCONFIRMED, single source so far"; move the label to the front on X
+    # feed titles look like "Kind: text - UNCONFIRMED, single source so far"; the label goes to the front on X
     m = re.search(r" - (UNCONFIRMED|DISPUTED)[^-]*$", title)
+    label = ""
     if m:
         label = "Unconfirmed: " if m.group(1) == "UNCONFIRMED" else "Disputed: "
-        title = label + title[: m.start()]
-    return clip(title)
+        title = title[: m.start()]
+    t = xextra.feed_text(title)
+    if label:   # keep the emoji first, then the label
+        e = re.match(r"^(\S+ )", t)
+        t = (e.group(1) + label + t[len(e.group(1)):]) if e and not e.group(1)[0].isalnum() else label + t
+    return clip(t)
 
 
 def plan(items, state, now):
@@ -53,84 +71,171 @@ def plan(items, state, now):
     day = now.date().isoformat()
     used = state.get("days", {}).get(day, 0)
     room = max(0, min(PER_RUN, PER_DAY - used))
-    fresh = [i for i in items if i["guid"] not in state.get("posted", {}) and now - i["when"] <= dt.timedelta(hours=FRESH_H)]
+    fresh = [i for i in items if i["guid"] not in state.get("posted", {}) and now - i["when"] <= dt.timedelta(hours=FRESH_H)
+             and not xextra.feed_skip(i["title"])]
     fresh.sort(key=lambda i: i["when"])
     digest = now.hour >= DIGEST_HOUR_UTC and state.get("digest_day") != day and PER_DAY - used - min(room, len(fresh)) >= 1
     return fresh[-room:] if room else [], digest
 
 
 def digest_text(items, now):
-    recent = [i for i in items if now - i["when"] <= dt.timedelta(hours=24)][:3]
-    lines = [f"AI today, {now.day} {now.strftime('%b')}:"] + [f"• {clip(post_text(i['title']), 78)}" for i in recent]
-    lines.append(f"Every item sourced: https://{SITE}/?d={now:%m%d}")   # dated link: X fetches a fresh preview card each day
+    recent = [i for i in items if now - i["when"] <= dt.timedelta(hours=24) and not xextra.feed_skip(i["title"])][:3]
+    if not recent: return None
+    lines = [f"📰 AI today, {now.day} {now.strftime('%b')}:"] + [f"• {clip(post_text(i['title']), 80)}" for i in recent] + ["Sources and live numbers 👇"]
     text = "\n".join(lines)
-    while len(text) > MAX_CHARS and len(lines) > 2:
+    while wlen(text) > MAX_W and len(lines) > 3:
         lines.pop(-2); text = "\n".join(lines)
     return text
 
 
-def send(text, token):
-    body = json.dumps({"text": text}).encode()
-    req = urllib.request.Request(API, data=body, method="POST", headers={
-        "Authorization": "Bearer " + token, "Content-Type": "application/json", "User-Agent": "rAIdar-bot/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read() or b"{}").get("data", {}).get("id")
+def _call(method, path, token, body=None, ctype="application/json"):
+    data = body if isinstance(body, (bytes, type(None))) else json.dumps(body).encode()
+    req = urllib.request.Request(API + path, data=data, method=method, headers={
+        "Authorization": "Bearer " + token, "Content-Type": ctype, "User-Agent": "rAIdar-bot/1.1"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read() or b"{}")
+
+
+def send(text, token, media=None, poll=None, reply_to=None):
+    body = {"text": text}
+    if media: body["media"] = {"media_ids": [media]}
+    if poll: body["poll"] = {"options": poll, "duration_minutes": 1440}
+    if reply_to: body["reply"] = {"in_reply_to_tweet_id": reply_to}
+    return _call("POST", "/tweets", token, body).get("data", {}).get("id")
+
+
+def upload(png, token):
+    r = _call("POST", "/media/upload", token, {"media": base64.b64encode(png).decode(), "media_category": "tweet_image"})
+    return (r.get("data") or {}).get("id")
+
+
+def card_media(card, token, state, now):
+    """Upload the highlight's image; None (text only) if Pillow or the media.write permission is missing."""
+    if not card or state.get("no_media_until", "") > now.isoformat(): return None
+    try:
+        import xcard
+        return upload(xcard.render(card, now), token)
+    except urllib.error.HTTPError as e:
+        print("x image upload refused:", e.code, e.read().decode("utf-8", "replace")[:160])
+        if e.code in (401, 403): state["no_media_until"] = (now + dt.timedelta(days=1)).isoformat()   # reconnect with media.write
+    except Exception as e:
+        print("x image skipped:", type(e).__name__, str(e)[:120])
+    return None
 
 
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     dry = os.environ.get("X_POST_DRY") == "1"
     ready = os.environ.get("X_CLIENT_ID") and os.environ.get("X_CLIENT_SECRET") and xauth.TOKEN_FILE.exists()
-    switch = ROOT / "state" / "x_post_enabled"   # file switch: "true" turns posting on (or the repository variable)
+    switch = ROOT / "state" / "x_post_enabled"
     enabled = os.environ.get("X_POST_ENABLED") == "true" or (switch.exists() and switch.read_text().strip() == "true")
     if not dry and (not enabled or not ready):
-        print("x posts: off (variable X_POST_ENABLED, client secrets or the @rAIdar_live connection missing)"); return
+        print("x posts: off (switch, client secrets or the @rAIdar_live connection missing)"); return
     feed = ROOT / "site" / "feed.xml"
     items = feed_items(feed.read_text()) if feed.exists() else []
     sp = DATA / "xposted.json"
     state = json.loads(sp.read_text()) if sp.exists() else {}
     if not state.get("started"):   # first switch-on: older items count as already seen, nothing floods out
         state = {"started": now.isoformat(), "posted": {i["guid"]: "baseline" for i in items}, "days": {}}
-    todo, digest = plan(items, state, now)
     day = now.date().isoformat()
-    # editor's queue (state/x_queue.json, list of {"id", "text"}): posted first, inside the same per-run and daily caps
+    state.setdefault("days", {}); state.setdefault("log", {}); state.setdefault("out_days", {})
+    tok = {"t": None, "failed": False}
+
+    def token():
+        if tok["t"] is None and not tok["failed"] and not dry:
+            try: tok["t"] = xauth.access_token()   # one refresh per run; the rotated refresh token is saved encrypted
+            except Exception as e:
+                tok["failed"] = True; print("x sign-in failed (reconnect with the x-connect workflow):", type(e).__name__, str(e)[:200])
+        return tok["t"]
+
+    def post(text, kind, media_card=None, poll=None, reply_to=None):
+        text = clip(text)
+        if dry:
+            print(f"would post [{kind}]{' +image' if media_card else ''}{' +poll' if poll else ''}{' (reply)' if reply_to else ''}:\n{text}\n"); return "dry"
+        t = token()
+        if not t: return None
+        try:
+            media = card_media(media_card, t, state, now) if media_card else None
+            pid = send(text, t, media=media, poll=poll, reply_to=reply_to)
+            if pid: state["log"][pid] = kind
+            return pid
+        except urllib.error.HTTPError as e:
+            print(f"x post failed [{kind}]:", e.code, e.read().decode("utf-8", "replace")[:200])
+        except Exception as e:
+            print(f"x post failed [{kind}]:", type(e).__name__, str(e)[:200])
+        return None
+
+    # 1. outage alerts and "fixed" replies (any hour)
+    new, closed = xextra.outages(state, now)
+    for k, v in new:
+        pid = post(xextra.outage_text(v, now), "outage")
+        if pid:
+            state["out"][k] = {"v": list(v), "at": now.isoformat(), "id": None if pid == "dry" else pid}
+            state["out_days"][day] = state["out_days"].get(day, 0) + 1
+    for k, rec in closed:
+        if rec.get("id") and now - dt.datetime.fromisoformat(rec["at"]) < dt.timedelta(hours=48):
+            if not post(xextra.fixed_text(rec["v"], rec["at"], now), "fixed", reply_to=rec["id"]): continue
+        state["out"].pop(k, None)
+
+    # 2. Friday thread
+    th = xextra.thread_due(state, now)
+    if th:
+        prev = post(th[0], "thread")
+        for t in th[1:]:
+            if not prev: break
+            prev = post(t, "thread", reply_to=None if prev == "dry" else prev)
+        if prev: state["thread_day"] = day
+
+    # 3. forecast poll
+    pl = xextra.poll_due(state, now)
+    if pl and post(pl[1], "poll", poll=xextra.POLL_OPTS):
+        state["poll_at"] = now.isoformat(); state["poll_n"] = state.get("poll_n", 0) + 1
+
+    # 4. queue, feed items, one highlight
+    todo, digest = plan(items, state, now)
     qp = ROOT / "state" / "x_queue.json"
     queue = [q for q in (json.loads(qp.read_text()) if qp.exists() else []) if q.get("id") not in state["posted"]]
     room = max(0, min(PER_RUN, PER_DAY - state["days"].get(day, 0)))
     qnow = queue[:room]
-    todo = [{"guid": q["id"], "text": q["text"]} for q in qnow] + todo[: max(0, room - len(qnow))]
-    # highlights (chief editor 6 Dec 19:49): mix the site's key numbers in with the news, one per run when there is room
-    hl = xhighlights.pick(state, now, min(room - len(todo), PER_DAY - state["days"].get(day, 0) - len(todo) - (1 if digest else 0)))
-    if hl: todo.append({"guid": None, "text": hl[2], "hl": hl})
-    token = None
-    if (todo or (digest and items)) and not dry:
-        try:
-            token = xauth.access_token()   # one refresh per run; the rotated refresh token is saved encrypted
-        except Exception as e:
-            print("x sign-in failed (reconnect with the x-connect workflow):", type(e).__name__, str(e)[:200]); todo, digest = [], False
+    todo = [{"guid": q["id"], "text": q["text"], "kind": "queue"} for q in qnow] + todo[: max(0, room - len(qnow))]
+    hl = None if th else xhighlights.pick(state, now, min(room - len(todo), PER_DAY - state["days"].get(day, 0) - len(todo) - (1 if digest else 0)))
+    if hl: todo.append({"guid": None, "text": hl[2], "hl": hl, "kind": "hl-" + hl[0]})
     for i in todo:
-        text = clip(i["text"]) if "text" in i else post_text(i["title"])
-        if dry: print("would post:", text); continue
+        text = i["text"] if "text" in i else post_text(i["title"])
+        pid = post(text, i.get("kind") or "news", media_card=i["hl"][3] if i.get("hl") else None)
+        if not pid: break   # retried next run
+        if i.get("hl"): xhighlights.done(state, i["hl"][0], i["hl"][1], now)
+        else: state["posted"][i["guid"]] = now.isoformat()
+        state["days"][day] = state["days"].get(day, 0) + 1
+
+    # 5. daily digest, link in the first reply
+    dtext = digest_text(items, now) if digest and items else None
+    if dtext:
+        pid = post(dtext, "digest")
+        if pid:
+            state["digest_day"] = day; state["days"][day] = state["days"].get(day, 0) + 1
+            post(f"Every item sourced, live numbers updated every 15 minutes: https://{SITE}/?d={now:%m%d}", "digest-link",
+                 reply_to=None if pid == "dry" else pid)
+
+    # 6. Monday metrics: views and likes per post type
+    if xextra.metrics_due(state, now) and not dry and token():
         try:
-            send(text, token)
-            if i.get("hl"): xhighlights.done(state, i["hl"][0], i["hl"][1], now)
-            else: state["posted"][i["guid"]] = now.isoformat()
-            state["days"][day] = state["days"].get(day, 0) + 1
-        except Exception as e:   # one failure must not stop the site update; the item is retried next run
-            print("x post failed:", type(e).__name__, str(e)[:200]); break
-    if digest and items:
-        text = digest_text(items, now)
-        if dry: print("would post digest:", text)
-        else:
-            try:
-                send(text, token); state["digest_day"] = day; state["days"][day] = state["days"].get(day, 0) + 1
-            except Exception as e:
-                print("x digest failed:", type(e).__name__, str(e)[:200])
+            me = state.get("me") or _call("GET", "/users/me", token())["data"]["id"]; state["me"] = me
+            r = _call("GET", f"/users/{me}/tweets?max_results=100&tweet.fields=public_metrics,created_at", token())
+            m = {"checked": now.isoformat(), "by_type": xextra.summarise(r.get("data") or [], state["log"])}
+            (ROOT / "state" / "x_metrics.json").write_text(json.dumps(m, indent=1))
+            state["metrics_day"] = day; print("x metrics:", json.dumps(m["by_type"])[:300])
+        except Exception as e:
+            print("x metrics failed:", type(e).__name__, str(e)[:200])
+
     cutoff = (now - dt.timedelta(days=30)).isoformat()
     state["posted"] = {g: t for g, t in state["posted"].items() if t == "baseline" or t >= cutoff}
-    state["days"] = {d: n for d, n in state["days"].items() if d >= (now - dt.timedelta(days=40)).date().isoformat()}
+    keep = (now - dt.timedelta(days=40)).date().isoformat()
+    state["days"] = {d: n for d, n in state["days"].items() if d >= keep}
+    state["out_days"] = {d: n for d, n in state["out_days"].items() if d >= keep}
+    state["log"] = dict(list(state["log"].items())[-400:])
     if not dry: sp.write_text(json.dumps(state, indent=0))
-    print(f"x posts: {state['days'].get(day, 0)} today (cap {PER_DAY})")
+    print(f"x posts: {state['days'].get(day, 0)} today (cap {PER_DAY}); outage alerts {state['out_days'].get(day, 0)}")
 
 
 if __name__ == "__main__":

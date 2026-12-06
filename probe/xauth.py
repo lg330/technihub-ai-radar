@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 TOKEN_FILE = ROOT / "state" / "x_token.enc"
 AUTH_URL, TOKEN_URL = "https://x.com/i/oauth2/authorize", "https://api.x.com/2/oauth2/token"
 REDIRECT = "https://radar.technihub.net/x-callback/"
-SCOPES = "tweet.read tweet.write users.read offline.access"
+SCOPES = "tweet.read tweet.write users.read media.write offline.access"   # media.write: highlight images (6 Dec 20:07)
 
 
 def _cid():

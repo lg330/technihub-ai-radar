@@ -98,7 +98,9 @@ jobs:
           X_POST_ENABLED: ${{ vars.X_POST_ENABLED }}
           X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
           X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
-        run: python3 probe/xpost.py || echo "x posts failed; site update continues"
+        run: |
+          python3 -m pip install --quiet --disable-pip-version-check pillow 2>/dev/null || echo "pillow missing: highlights go out as text"
+          python3 probe/xpost.py || echo "x posts failed; site update continues"
       - name: Commit data
         run: |
           git config user.name "ai-radar-bot"; git config user.email "radar@technihub.net"
