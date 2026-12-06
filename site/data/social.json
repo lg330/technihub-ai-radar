@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-06T16:25:23+00:00",
+ "generated_at": "2026-12-06T17:18:22+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 774,
-   "stories_7d": 7738,
+   "stories_24h": 772,
+   "stories_7d": 7729,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     18
+     17
     ],
     [
      "OpenAI / ChatGPT",
@@ -20,11 +20,11 @@
      6
     ],
     [
-     "Qwen (Alibaba)",
-     3
+     "Google Gemini",
+     4
     ],
     [
-     "Google Gemini",
+     "Qwen (Alibaba)",
      3
     ],
     [
@@ -32,27 +32,47 @@
      1
     ]
    ],
-   "as_of": "2026-12-06T16:25:23+00:00"
+   "as_of": "2026-12-06T17:18:22+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 51,
-   "sample_seconds": 120,
-   "posts_sampled": 3985,
-   "ai_posts_per_hour": 390,
-   "spikes": {},
+   "samples_in_baseline": 52,
+   "sample_seconds": 121,
+   "posts_sampled": 4542,
+   "ai_posts_per_hour": 625,
+   "spikes": {
+    "nvidia+legal": {
+     "now": 89,
+     "usual": 0,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "Nvidia",
-     330
+     417
     ],
     [
-     "Qwen (Alibaba)",
+     "OpenAI / ChatGPT",
+     89
+    ],
+    [
+     "Anthropic / Claude",
      60
+    ],
+    [
+     "Google Gemini",
+     30
+    ],
+    [
+     "Microsoft Copilot",
+     30
     ]
    ],
-   "as_of": "2026-12-06T16:25:23+00:00"
+   "as_of": "2026-12-06T17:18:22+00:00"
   },
   "x": {
    "ok": true,
@@ -134,7 +154,26 @@
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "nvidia+legal",
+   "label": "Nvidia · legal action",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 89,
+     "usual": 0,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 3.0,
+   "serious": true,
+   "urgent": false,
+   "score": 3.9
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -143,21 +182,21 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 10885,
+    "stars": 10935,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "rinbayconra1977/mit-institute-free-ai-api",
     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "stars": 1503,
+    "stars": 1532,
     "about": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. ",
     "created": "2026-12-04"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1468,
+    "stars": 1498,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
@@ -178,9 +217,16 @@
    {
     "name": "matheusmongarde/zapflow",
     "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 395,
+    "stars": 397,
     "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
     "created": "2026-12-02"
+   },
+   {
+    "name": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "stars": 319,
+    "about": "Game-Anything: Play Games. Learn Anything",
+    "created": "2026-12-06"
    },
    {
     "name": "xintu1314/screenbench",
@@ -188,13 +234,6 @@
     "stars": 266,
     "about": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
     "created": "2026-11-30"
-   },
-   {
-    "name": "HKUDS/Game-Anything",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 259,
-    "about": "Game-Anything: Play Games. Learn Anything",
-    "created": "2026-12-06"
    }
   ]
  },
