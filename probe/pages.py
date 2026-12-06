@@ -226,7 +226,7 @@ def agents_page(now):
 
 FC_CSS = ('<style>.fc{border:1px solid #2a2a2a;border-radius:14px;padding:14px 16px;margin:18px 0;background:#181818}.fc.top{border-color:#7f1d1d;background:#1d1414}'
           '.fc h2{margin:0 0 4px}.q{color:#bdbdb8;margin:0 0 10px}.lk{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.lk span{border:1px solid #444;border-radius:10px;padding:6px 10px;font-size:14px}'
-          '.lk b{display:block;font:700 22px/1.1 "Space Grotesk",Inter,sans-serif;color:#fca5a5}.kind{font-size:12px;color:#fbbf24}.tl{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:14.5px}'
+          '.lk small{display:block;color:#a3a3a3;font-size:12px}.lk b{display:block;font:700 22px/1.1 "Space Grotesk",Inter,sans-serif;color:#fca5a5}.kind{font-size:12px;color:#fbbf24}.tl{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:14.5px}'
           '.tl th{color:#a3a3a3;font-weight:600;text-align:left;padding:4px 8px}.tl td{vertical-align:top;padding:8px;border:0;background:#202020;border-radius:8px}'
           '.tl .rh{width:7.5em;font-weight:600}.r-opt .rh{color:#4ade80}.r-exp .rh{color:#7dd3fc}.r-pes .rh{color:#f87171}.pc{display:block;color:#a3a3a3;font-size:12.5px;margin-top:3px}'
           '.pub li{font-size:14.5px}.pub b{color:#f5f5f2}details.w{margin:6px 0;font-size:14.5px}details.w summary{cursor:pointer;color:#7dd3fc}.team{columns:2;font-size:14.5px}'
@@ -235,7 +235,7 @@ FC_CSS = ('<style>.fc{border:1px solid #2a2a2a;border-radius:14px;padding:14px 1
           '.jump{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px}.draft{background:#3b2f0b;border:1px solid #a16207;padding:10px 12px;border-radius:10px;color:#fde68a}'
           '@media(max-width:640px){.team{columns:1}.tl thead{display:none}.tl tr{display:block;margin-bottom:8px}.tl td{display:block;margin-bottom:4px}'
           '.tl td[data-y]:before{content:attr(data-y)" ";color:#a3a3a3;font-weight:600}}</style>')
-ROWS = (("opt", "Optimistic"), ("exp", "Expected"), ("pes", "Pessimistic"))
+ROWS = (("pes", "Pessimistic"), ("exp", "Expected"), ("opt", "Optimistic"))   # pessimistic first (chief editor, 6 Dec 2026)
 
 def forecasts_page(now, preview=False):
     F = load("forecasts.json", {}) or {}
@@ -245,9 +245,11 @@ def forecasts_page(now, preview=False):
         out = [f'<section class="fc{" top" if f.get("top") else ""}" id="f-{e(f["id"])}"><h2>{e(f["title"])}</h2><p class="q">{e(f.get("question"))}</p>']
         if f.get("likelihood"):
             kind = "rAIdar forecast (superforecasting method)" if f.get("lk_kind") == "rAIdar" else "published forecasts combined by rAIdar"
-            out.append('<div class="lk">' + "".join(f'<span><b>{e(f["likelihood"].get(y, "–"))}</b>by {y}</span>' for y in years)
-                       + f'</div><div class="kind">Chance it has happened by each year · {e(kind)}</div>')
-            if f.get("working"): out.append(f'<details class="w"><summary>How rAIdar got this number</summary><p>{e(f["working"])}</p></details>')
+            mid = f.get("likelihood_mid") or {}
+            out.append('<div class="lk">' + "".join(f'<span><b>{e(f["likelihood"].get(y, "–"))}</b>by {y}{f"<small>middle estimate {e(mid[y])}</small>" if mid.get(y) else ""}</span>' for y in years)
+                       + f'</div><div class="kind">Chance it has happened by each year · {"pessimistic view · " if mid else ""}{e(kind)}</div>')
+            if f.get("working"): out.append(f'<details class="w"><summary>How rAIdar got this number</summary><p>{e(f["working"])}</p>'
+                                            + (f'<p><b>Middle estimate:</b> {e(f["working_mid"])}</p>' if f.get("working_mid") else "") + '</details>')
         if f.get("published"):
             out.append('<h3>What forecasters have published</h3><ul class="pub">' + "".join(
                 f'<li>{e(p[0])}: <b>{e(p[1])}</b> <span class="s">· {a(p[2], p[3])}</span></li>' for p in f["published"]) + '</ul>')
