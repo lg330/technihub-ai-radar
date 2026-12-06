@@ -62,7 +62,7 @@ def plan(items, state, now):
 def digest_text(items, now):
     recent = [i for i in items if now - i["when"] <= dt.timedelta(hours=24)][:3]
     lines = [f"AI today, {now.day} {now.strftime('%b')}:"] + [f"• {clip(post_text(i['title']), 78)}" for i in recent]
-    lines.append(f"Every item sourced: https://{SITE}")
+    lines.append(f"Every item sourced: https://{SITE}/?d={now:%m%d}")   # dated link: X fetches a fresh preview card each day
     text = "\n".join(lines)
     while len(text) > MAX_CHARS and len(lines) > 2:
         lines.pop(-2); text = "\n".join(lines)
