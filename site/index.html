@@ -234,6 +234,7 @@ h2.eyebrow{margin:0 0 10px}
 .t-risk .rnote{margin-top:auto;font-size:11px;color:var(--faint)}
 @media(max-width:1180px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{aspect-ratio:auto;min-height:320px}}
 @media(max-width:640px){.bento{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding:0 16px 6px;scrollbar-width:none}.bento::-webkit-scrollbar{display:none}.tile{flex:0 0 86%;scroll-snap-align:center;min-height:330px}}
+.arbeta{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--acc);border-radius:12px;padding:14px 16px;margin:12px 0 16px;background:var(--panel)}.arbeta h3{margin:0 0 4px;font-size:16px;color:var(--hi)}.arbeta p{margin:0;font-size:14px;color:var(--txt);max-width:60ch}
 .agw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.agw .card{margin:0;display:flex;flex-direction:column;gap:6px}.agw h3{margin:0;font-size:15px;color:var(--hi)}
 .agw .rr{--rc:#94a3b833}.agw .ev2{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:13px;line-height:1.45}.agw .ev2:first-of-type{border-top:0}
 .agw .ev2 b{font:700 17px/1.2 Inter,sans-serif;color:#fda4af}.agw .kv{display:flex;justify-content:space-between;gap:8px;font-size:13.5px;padding:4px 0;border-bottom:1px solid var(--line)}.agw .kv b{color:var(--hi)}
@@ -433,6 +434,7 @@ h1{font-size:17px;line-height:1.2}.subt{font-size:12px;margin:0}
   <h2 class="grp" id="g-infra"><span>AI agents and data centres</span><span class="small">who browses the web for AI, and where AI runs</span></h2>
   <section id="s-agents"><h2><span>AI agents on the web</span> <span class="small">who browses, where, and who ignores the rules</span></h2>
     <div class="sub">AI agents are programs that visit websites and act for a person: searching, comparing, filling forms. Figures come from security companies that watch their own customers' websites, so they are samples, not the whole internet.</div>
+    <aside class="arbeta" id="agent-radar-beta" aria-labelledby="arb-h"><div><h3 id="arb-h">Is AI visiting your website?</h3><p>rAIdar Agent Radar shows which AI agents and bots visit your site, which AI model drives them, and whether they took your content. Free beta for a limited number of sites.</p></div><a class="btn pri" href="mailto:radar@technihub.net?subject=Agent%20Radar%20beta">Join: radar@technihub.net</a></aside>
     <div class="agw" id="agw"></div><div class="grid3 agx" id="agx"></div></section>
   <section id="s-dc"><h2><span data-i18n="h-dc">AI data centres</span> <span class="small">power in megawatts (MW)</span></h2>
     <div class="sub">Running: Epoch AI's independent estimate of current power (CC BY 4.0). Being built: planned capacity as stated by each source. One scale for both lists. Plans can change or be cancelled.</div>
