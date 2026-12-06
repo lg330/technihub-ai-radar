@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T04:33:23+00:00",
+ "generated_at": "2026-12-06T05:33:05+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 783,
-   "stories_7d": 7702,
+   "stories_24h": 786,
+   "stories_7d": 7707,
    "spikes": {},
    "most_mentioned": [
     [
@@ -17,7 +17,7 @@
     ],
     [
      "Nvidia",
-     7
+     8
     ],
     [
      "Google Gemini",
@@ -32,39 +32,31 @@
      1
     ]
    ],
-   "as_of": "2026-12-06T04:33:23+00:00"
+   "as_of": "2026-12-06T05:33:05+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 39,
+   "samples_in_baseline": 40,
    "sample_seconds": 120,
-   "posts_sampled": 2450,
-   "ai_posts_per_hour": 480,
+   "posts_sampled": 2159,
+   "ai_posts_per_hour": 210,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     180
-    ],
-    [
-     "Nvidia",
-     150
+     90
     ],
     [
      "Anthropic / Claude",
      90
     ],
     [
-     "xAI / Grok",
-     30
-    ],
-    [
-     "Microsoft Copilot",
+     "Nvidia",
      30
     ]
    ],
-   "as_of": "2026-12-06T04:33:23+00:00"
+   "as_of": "2026-12-06T05:33:05+00:00"
   },
   "x": {
    "ok": true,
@@ -72,77 +64,77 @@
    "spikes": {},
    "most_mentioned": [
     [
-     "xAI / Grok",
-     1112
+     "OpenAI / ChatGPT",
+     1031
     ],
     [
-     "OpenAI / ChatGPT",
-     968
+     "xAI / Grok",
+     991
     ],
     [
      "Nvidia",
-     863
+     678
     ],
     [
      "Anthropic / Claude",
-     652
-    ],
-    [
-     "Qwen (Alibaba)",
-     80
+     632
     ],
     [
      "DeepSeek",
-     77
+     86
+    ],
+    [
+     "Qwen (Alibaba)",
+     56
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 110541,
-   "mentions_usual_day": 120250,
+   "mentions_24h": 107800,
+   "mentions_usual_day": 121311,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 30706,
-     "usual": 29667
+     "h24": 30507,
+     "usual": 29910
     },
     {
      "name": "xAI / Grok",
-     "h24": 27726,
-     "usual": 29079
+     "h24": 27354,
+     "usual": 29203
     },
     {
      "name": "Nvidia",
-     "h24": 23929,
-     "usual": 29768
+     "h24": 21795,
+     "usual": 30392
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 19972,
-     "usual": 22811
+     "h24": 20102,
+     "usual": 22822
     },
     {
      "name": "DeepSeek",
-     "h24": 2128,
-     "usual": 2640
+     "h24": 2134,
+     "usual": 2643
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1986,
-     "usual": 1589
+     "h24": 1903,
+     "usual": 1624
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1553,
-     "usual": 1574
+     "h24": 1496,
+     "usual": 1591
     },
     {
      "name": "Google Gemini",
-     "h24": 1150,
-     "usual": 1297
+     "h24": 1148,
+     "usual": 1300
     }
    ],
-   "as_of": "2026-12-06T01:33:06+00:00",
-   "requests_today": 24,
+   "as_of": "2026-12-06T05:33:05+00:00",
+   "requests_today": 48,
    "daily_cap": 150
   }
  },
@@ -155,21 +147,21 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 10067,
+    "stars": 10143,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "rinbayconra1977/mit-institute-free-ai-api",
     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-    "stars": 1146,
+    "stars": 1179,
     "about": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. ",
     "created": "2026-12-04"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1129,
+    "stars": 1164,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
@@ -183,7 +175,7 @@
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 440,
+    "stars": 444,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
@@ -197,16 +189,16 @@
    {
     "name": "xintu1314/screenbench",
     "url": "https://github.com/xintu1314/screenbench",
-    "stars": 253,
+    "stars": 254,
     "about": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
     "created": "2026-11-30"
    },
    {
-    "name": "ForceCarpenterHearth/freellmapi-hub",
-    "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
-    "stars": 213,
-    "about": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged ",
-    "created": "2026-12-04"
+    "name": "nazribenla/jastxmarket",
+    "url": "https://github.com/nazribenla/jastxmarket",
+    "stars": 214,
+    "about": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.j",
+    "created": "2026-12-05"
    }
   ]
  },
