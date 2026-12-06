@@ -247,7 +247,7 @@ def forecasts_page(now, preview=False):
             kind = "rAIdar forecast (superforecasting method)" if f.get("lk_kind") == "rAIdar" else "published forecasts combined by rAIdar"
             mid = f.get("likelihood_mid") or {}
             out.append('<div class="lk">' + "".join(f'<span><b>{e(f["likelihood"].get(y, "–"))}</b>by {y}{f"<small>middle estimate {e(mid[y])}</small>" if mid.get(y) else ""}</span>' for y in years)
-                       + f'</div><div class="kind">Chance it has happened by each year · {"pessimistic view · " if mid else ""}{e(kind)}</div>')
+                       + f'</div><div class="kind">Chance it has happened by each year · {e(kind)}</div>')
             if f.get("working"): out.append(f'<details class="w"><summary>How rAIdar got this number</summary><p>{e(f["working"])}</p>'
                                             + (f'<p><b>Middle estimate:</b> {e(f["working_mid"])}</p>' if f.get("working_mid") else "") + '</details>')
         if f.get("published"):

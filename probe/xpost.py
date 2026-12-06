@@ -14,7 +14,7 @@ Usage: python3 probe/xpost.py   (X_POST_DRY=1 prints what would be posted)"""
 import datetime as dt, email.utils, json, os, re, urllib.request
 from pathlib import Path
 from xml.sax.saxutils import unescape
-import xauth
+import xauth, xhighlights
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
@@ -99,6 +99,9 @@ def main(now=None):
     room = max(0, min(PER_RUN, PER_DAY - state["days"].get(day, 0)))
     qnow = queue[:room]
     todo = [{"guid": q["id"], "text": q["text"]} for q in qnow] + todo[: max(0, room - len(qnow))]
+    # highlights (chief editor 6 Dec 19:49): mix the site's key numbers in with the news, one per run when there is room
+    hl = xhighlights.pick(state, now, min(room - len(todo), PER_DAY - state["days"].get(day, 0) - len(todo) - (1 if digest else 0)))
+    if hl: todo.append({"guid": None, "text": hl[2], "hl": hl})
     token = None
     if (todo or (digest and items)) and not dry:
         try:
@@ -110,7 +113,9 @@ def main(now=None):
         if dry: print("would post:", text); continue
         try:
             send(text, token)
-            state["posted"][i["guid"]] = now.isoformat(); state["days"][day] = state["days"].get(day, 0) + 1
+            if i.get("hl"): xhighlights.done(state, i["hl"][0], i["hl"][1], now)
+            else: state["posted"][i["guid"]] = now.isoformat()
+            state["days"][day] = state["days"].get(day, 0) + 1
         except Exception as e:   # one failure must not stop the site update; the item is retried next run
             print("x post failed:", type(e).__name__, str(e)[:200]); break
     if digest and items:

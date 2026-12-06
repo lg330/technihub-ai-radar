@@ -840,7 +840,7 @@ document.getElementById('stories').innerHTML = STORIES.map((st, i) => {
   const site = 'https://radar.technihub.net/', deaths = harm30.filter(h => h.death).length;
   const cards = [];
   if (harm30.length) cards.push({cls: 'red', k: 'AI harms', big: fmt(harm30.length), l: `AI harms reported ${harmSince ? 'since ' + dShort(harmSince) : 'in the last 30 days'}${deaths ? `, ${deaths} with a death reported` : ''}`, s: 'Source: AI Incident Database', href: '#s-warn'});
-  cards.push({id: 'hc-fc', cls: 'red', k: 'Top concern', big: '…', l: 'Chance humanity loses control of AI by 2030', s: 'rAIdar forecast, pessimistic view', href: 'ai-forecasts/#f-control'});
+  cards.push({id: 'hc-fc', cls: 'red', k: 'Top concern', big: '…', l: 'Chance humanity loses control of AI by 2030', s: 'rAIdar forecast', href: 'ai-forecasts/#f-control'});
   if (BZJ && typeof BZJ.score === 'number') cards.push({cls: 'amber', k: 'AI buzz today', big: String(BZJ.score), l: `How much the world talks about AI today (100 = a normal day)${BZJ.score >= 130 ? ': unusually loud' : BZJ.score <= 85 ? ': quieter than usual' : ''}`, s: 'Hacker News, Bluesky and X counts', href: '#buzz'});
   const top = ED.leader && ED.leader.top && ED.leader.top[0];
   if (top) cards.push({k: 'Smartest AI model', big: String(top[2]), l: `${top[0]} (${top[1]}) leads the independent intelligence index`, s: 'Artificial Analysis Intelligence Index', href: '#s-rank'});
@@ -1060,7 +1060,7 @@ document.body.addEventListener('click', async e => {
     if (h) h.textContent = 'Forecasts: world risks'; if (more) { more.href = 'ai-forecasts/'; more.textContent = 'All forecasts →'; }
     const L = f => f.likelihood || {};
     RB.innerHTML = `<div class="fyh"><span></span><span>2027</span><span>2030</span><span>2035</span></div>` + fs.slice(0, 6).map(f => `<a class="fyr" href="ai-forecasts/#f-${esc(f.id)}"><span>${esc(f.title)}${f.top ? ' <em>top concern</em>' : ''}</span><b>${esc(L(f)['2027'] || '–')}</b><b>${esc(L(f)['2030'] || '–')}</b><b>${esc(L(f)['2035'] || '–')}</b></a>`).join('')
-      + `<div class="rnote">Chance it has happened by each year${FC.view === 'pessimistic' ? ', pessimistic view (middle estimates on the forecasts page)' : ''}. rAIdar forecasts with published sources.</div>`;
+      + `<div class="rnote">Chance it has happened by each year${FC.view === 'pessimistic' ? ', rAIdar\'s view (middle estimates on the forecasts page)' : ''}. rAIdar forecasts with published sources.</div>`;
   });
   { // second row of tiles: AI bots, what they want, latest breakthrough, coming up
     const B = (AIJ && AIJ.blocks) || {}, ops = (B.operators || []).filter(r => r[0] !== 'Other' && r[1] != null).slice(0, 5), mx = Math.max(1, ...ops.map(r => r[1]));
