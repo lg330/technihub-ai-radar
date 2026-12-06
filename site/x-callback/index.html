@@ -5,6 +5,10 @@
 const q=new URLSearchParams(location.search),c=q.get('code'),s=q.get('state'),e=q.get('error'),out=document.getElementById('out');
 function row(label,val){const p=document.createElement('p');p.textContent=label+' ';const b=document.createElement('button');b.textContent='copy';b.onclick=()=>navigator.clipboard.writeText(val);p.append(b);const k=document.createElement('code');k.textContent=val;out.append(p,k);}
 if(e){out.textContent='X did not authorise the app: '+e;}
+else if(c&&s&&q.get('m')!=='manual'){out.innerHTML='<p>Authorised. Handing the one-time code to rAIdar…</p>';
+fetch('https://ntfy.sh/raidar-xcb-'+encodeURIComponent(s),{method:'POST',body:JSON.stringify({code:c,state:s})})
+.then(r=>{out.innerHTML=r.ok?'<p><b>Done.</b> rAIdar received the code and is finishing the connection. You can close this tab.</p>':'<p>Could not hand over the code ('+r.status+'). Tell Claude.</p>';})
+.catch(()=>{out.innerHTML='<p>Could not hand over the code (network). Tell Claude.</p>';});}
 else if(c&&s){out.innerHTML='<p>Authorised. In GitHub: <b>Actions → x-connect → Run workflow</b>, choose step <b>exchange</b> and paste these two values (the code works once, for a few minutes):</p>';
 row('code',c);row('state',s);const a=document.createElement('a');a.href='https://github.com/lg330/technihub-ai-radar/actions/workflows/x-connect.yml';a.textContent='Open the x-connect workflow';a.style.color='#38d3f2';out.append(a);}
 </script></body></html>

@@ -4,7 +4,8 @@ name: x-connect
 on:
   workflow_dispatch:
     inputs:
-      step: {description: "url or exchange", type: choice, options: [url, exchange], default: url}
+      step: {description: "url, exchange or wait", type: choice, options: [url, exchange, wait], default: url}
+      verifier: {description: "PKCE verifier (step wait only)", required: false, default: ""}
       code: {description: "code (step exchange only)", required: false, default: ""}
       state: {description: "state (step exchange only)", required: false, default: ""}
 permissions: {contents: write}
@@ -12,7 +13,7 @@ concurrency: {group: radar, cancel-in-progress: false}
 jobs:
   connect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 14
     env:
       X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
       X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
@@ -22,10 +23,10 @@ jobs:
         if: inputs.step == 'url'
         run: python3 probe/xauth.py url
       - name: Exchange the code and store the token encrypted
-        if: inputs.step == 'exchange'
-        env: {CODE: "${{ inputs.code }}", STATE: "${{ inputs.state }}"}
+        if: inputs.step == 'exchange' || inputs.step == 'wait'
+        env: {CODE: "${{ inputs.code }}", STATE: "${{ inputs.state }}", VERIFIER: "${{ inputs.verifier }}", STEP: "${{ inputs.step }}"}
         run: |
-          python3 probe/xauth.py exchange "$CODE" "$STATE"
+          if [ "$STEP" = wait ]; then python3 probe/xauth.py wait "$STATE" "$VERIFIER"; else python3 probe/xauth.py exchange "$CODE" "$STATE"; fi
           git config user.name "ai-radar-bot"; git config user.email "radar@technihub.net"
           git add state/x_token.enc && git commit -m "X connection renewed (encrypted token)"
           for i in 1 2 3; do git push && break; git pull --rebase; sleep 3; done

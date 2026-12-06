@@ -10,7 +10,7 @@ One-time connection (workflow "x-connect"):
      which shows the one-time code and state to paste back
   3. step=exchange  swaps the code for tokens and writes state/x_token.enc
 Then probe/xpost.py calls access_token() whenever it posts."""
-import base64, hashlib, hmac, json, os, secrets, subprocess, sys, urllib.parse, urllib.request
+import base64, hashlib, hmac, json, os, secrets, subprocess, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,8 +53,35 @@ def _token_request(form, client_id, client_secret):
     basic = base64.b64encode(f"{client_id}:{client_secret}".encode()).decode()
     req = urllib.request.Request(TOKEN_URL, data=urllib.parse.urlencode(form).encode(), method="POST", headers={
         "Authorization": "Basic " + basic, "Content-Type": "application/x-www-form-urlencoded"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:300]
+        print("X refused:", e.code, body.replace(client_secret, "***").replace(client_id, "***"))
+        raise
+
+
+def wait_and_exchange(state, code_verifier, minutes=10):
+    """X codes expire after ~30 s, so the callback page hands the code over at once through a one-off
+    ntfy.sh topic named after the random state; this job is already waiting there. The code alone is useless
+    without X_CLIENT_SECRET (confidential client)."""
+    import time
+    topic = "https://ntfy.sh/raidar-xcb-" + state + "/json?poll=1&since=15m"
+    end = time.time() + minutes * 60
+    while time.time() < end:
+        try:
+            with urllib.request.urlopen(topic, timeout=15) as r:
+                for line in r.read().decode().splitlines():
+                    m = json.loads(line)
+                    if m.get("event") != "message": continue
+                    d = json.loads(m.get("message") or "{}")
+                    if d.get("state") == state and d.get("code"):
+                        exchange(d["code"], state, code_verifier); return
+        except urllib.error.URLError as e:
+            print("waiting (poll error:", e, ")")
+        time.sleep(2)
+    sys.exit("no code arrived within %d minutes" % minutes)
 
 
 def save(tok, client_secret):
@@ -62,10 +89,10 @@ def save(tok, client_secret):
     TOKEN_FILE.write_bytes(_crypt(json.dumps({"refresh_token": tok["refresh_token"]}).encode(), client_secret))
 
 
-def exchange(code, state):
+def exchange(code, state, code_verifier=None):
     cid, sec = _cid()
     tok = _token_request({"grant_type": "authorization_code", "code": code, "redirect_uri": REDIRECT,
-                          "code_verifier": verifier(state, sec), "client_id": cid}, cid, sec)
+                          "code_verifier": code_verifier or verifier(state, sec), "client_id": cid}, cid, sec)
     save(tok, sec)
     print("connected: refresh token stored encrypted in state/x_token.enc; scopes:", tok.get("scope"))
 
@@ -84,5 +111,7 @@ if __name__ == "__main__":
     if step == "url":
         cid, sec = _cid(); st = secrets.token_urlsafe(16)
         print("Open this link while signed in to X as @rAIdar_live, then click Authorize app:\n" + auth_link(st, cid, sec))
+    elif step == "wait":
+        wait_and_exchange(sys.argv[2].strip(), sys.argv[3].strip())
     elif step == "exchange":
         exchange(sys.argv[2].strip(), sys.argv[3].strip())
