@@ -44,6 +44,11 @@
   ]
  },
  "cves": {
+  "CVE-2026-145808": [
+   "transformers",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-145808"
+  ],
   "CVE-2026-145672": [
    "llm",
    "CRITICAL",
@@ -346,7 +351,7 @@
   "Amazon-FMR/Ergo",
   "baidu/Unlimited-SVG",
   "thinkingmachines/Inkling-2-Mini",
-  "ibm-granite/granite-docling-v2-2b"
+  "google/cellgemma-e4b"
  ],
  "agents": [
   "2026-12-06",

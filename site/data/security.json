@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-06T19:15:57+00:00",
+ "generated_at": "2026-12-06T20:15:59+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-145808",
+   "keyword": "transformers",
+   "published": "2026-12-06T19:16:56.627",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808"
+  },
   {
    "id": "CVE-2026-145672",
    "keyword": "llm",
@@ -368,14 +379,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: bound pending OCB station allocations\n\nDelaying the OCB station worker while frames arrive from new peers can\nretain an unbounded number of station allocations.\n\nThe receive-side limit counts ins",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143061"
-  },
-  {
-   "id": "CVE-2026-142969",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:19.957",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nUSB: serial: upd78f0730: fix NULL-deref on hangup\n\nThe port tty pointer is cleared on hangup before deasserting the modem\ncontrol signals and should not be used in the dtr_rts() callback.\n\nFactor out a new upd78",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142969"
   }
  ]
 }
