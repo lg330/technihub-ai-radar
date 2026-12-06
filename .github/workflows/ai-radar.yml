@@ -166,6 +166,11 @@ jobs:
           TC_EDGE_DEPLOY_KEY: ${{ secrets.TC_EDGE_DEPLOY_KEY }}
           TC_EDGE_SRC: ${{ vars.TC_EDGE_SRC }}
         run: |
+          # PAUSED 6 Dec 19:50 Dubai (stream B, emergency, GM informed): every Netlify production deploy costs 15
+          # credits and this runs every 15 minutes; the shared Free plan (300 credits/month, also serving
+          # technihub.net) was nearly exhausted, which switches off ALL sites. Re-enable only with a plan that fits,
+          # by setting repository variable NETLIFY_PUBLISH=true.
+          if [ "${{ vars.NETLIFY_PUBLISH }}" != "true" ]; then echo "Netlify publishing paused (credits)"; exit 0; fi
           [ -n "$NETLIFY_SITE_ID" ] || NETLIFY_SITE_ID=$(python3 -c "import json;print(json.load(open('state/netlify_site.json'))['site_id'])" 2>/dev/null || true)
           if [ -z "$NETLIFY_AUTH_TOKEN" ] || [ -z "$NETLIFY_SITE_ID" ]; then echo "Netlify not set up yet; skipped"; exit 0; fi
           rm -rf /tmp/nl && mkdir -p /tmp/nl && cp -r site /tmp/nl/publish && rm -f /tmp/nl/publish/CNAME
