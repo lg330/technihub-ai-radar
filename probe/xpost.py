@@ -138,7 +138,13 @@ def main(now=None):
     if not state.get("started"):   # first switch-on: older items count as already seen, nothing floods out
         state = {"started": now.isoformat(), "posted": {i["guid"]: "baseline" for i in items}, "days": {}}
     day = now.date().isoformat()
-    state.setdefault("days", {}); state.setdefault("log", {}); state.setdefault("out_days", {})
+    state.setdefault("days", {}); state.setdefault("log", {}); state.setdefault("out_days", {}); state.setdefault("link_days", {})
+
+    def link_reply(text, parent, kind):
+        """A reply with a site link under one of our posts, inside the daily link budget (6 Dec 20:47)."""
+        if not text or not parent or state["link_days"].get(day, 0) >= xextra.LINK_PER_DAY: return
+        if post(text, kind, reply_to=None if parent == "dry" else parent):
+            state["link_days"][day] = state["link_days"].get(day, 0) + 1
     tok = {"t": None, "failed": False}
 
     def token():
@@ -169,6 +175,7 @@ def main(now=None):
     new, closed = xextra.outages(state, now)
     for k, v in new:
         pid = post(xextra.outage_text(v, now), "outage")
+        if pid: link_reply(xextra.outage_link(v), pid, "outage-link")
         if pid:
             state["out"][k] = {"v": list(v), "at": now.isoformat(), "id": None if pid == "dry" else pid}
             state["out_days"][day] = state["out_days"].get(day, 0) + 1
@@ -204,7 +211,11 @@ def main(now=None):
         text = i["text"] if "text" in i else post_text(i["title"])
         pid = post(text, i.get("kind") or "news", media_card=i["hl"][3] if i.get("hl") else None)
         if not pid: break   # retried next run
-        if i.get("hl"): xhighlights.done(state, i["hl"][0], i["hl"][1], now)
+        if i.get("hl"):
+            first = state.get("hl_link_day") != day
+            xhighlights.done(state, i["hl"][0], i["hl"][1], now)
+            if first and state["link_days"].get(day, 0) < xextra.LINK_PER_DAY:   # the day's first highlight gets a link reply
+                link_reply(xextra.highlight_link(i["hl"][0], now), pid, "hl-link"); state["hl_link_day"] = day
         else: state["posted"][i["guid"]] = now.isoformat()
         state["days"][day] = state["days"].get(day, 0) + 1
 
@@ -233,6 +244,7 @@ def main(now=None):
     keep = (now - dt.timedelta(days=40)).date().isoformat()
     state["days"] = {d: n for d, n in state["days"].items() if d >= keep}
     state["out_days"] = {d: n for d, n in state["out_days"].items() if d >= keep}
+    state["link_days"] = {d: n for d, n in state["link_days"].items() if d >= keep}
     state["log"] = dict(list(state["log"].items())[-400:])
     if not dry: sp.write_text(json.dumps(state, indent=0))
     print(f"x posts: {state['days'].get(day, 0)} today (cap {PER_DAY}); outage alerts {state['out_days'].get(day, 0)}")

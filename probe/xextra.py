@@ -16,6 +16,26 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
 APP = {"openai": ("ChatGPT", "OpenAI"), "anthropic": ("Claude", "Anthropic"), "google": ("Gemini", "Google"),
        "mistral": ("Le Chat", "Mistral AI"), "deepseek": ("DeepSeek", "DeepSeek")}
+SLUG = {"openai": "chatgpt", "anthropic": "claude", "google": "gemini", "mistral": "le-chat", "deepseek": "deepseek"}
+# link replies (chief editor 6 Dec 20:47): under outage alerts and under the day's first highlight, at most 3 a day ($0.20 each)
+LINK_PER_DAY = 3
+HL_LINK = {"harms": ("ai-harms/", "Every reported AI harm, with sources"), "model": ("best-ai-models/", "Full AI model rankings"),
+           "risks": ("ai-forecasts/", "All of rAIdar's forecasts and how they were made"), "retiring": ("#s-models", "Every model being retired, with dates"),
+           "openmodels": ("new-ai-models/", "New and trending AI models"), "breakthrough": ("#s-good", "More AI breakthroughs, with sources"),
+           "bots": ("ai-agents/", "What AI bots do on the web"), "xtalk": ("#s-trends", "What the AI world is talking about"),
+           "buzz": ("#s-trends", "The AI buzz score, live")}
+
+
+def outage_link(v):
+    slug = SLUG.get(v[0])
+    return f"Live status of {v[1]}, checked every 15 minutes: https://radar.technihub.net/is-{slug}-down/" if slug else None
+
+
+def highlight_link(kind, now):
+    page, what = HL_LINK.get(kind, ("", "Live numbers"))
+    return f"{what}: https://radar.technihub.net/{page}" if page else None
+
+
 OUT_PER_DAY, POLL_EVERY_D, POLL_HOUR_UTC, THREAD_DOW, THREAD_HOUR_UTC = 8, 2, 15, 4, 13
 
 
