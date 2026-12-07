@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:17:32+00:00",
+ "generated_at": "2026-12-07T10:17:36+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,12 +70,12 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 19
+   "items": 18
   },
   {
    "outlet": "Engadget",
@@ -83,7 +83,7 @@
    "items": 2
   }
  ],
- "headlines_24h": 17,
+ "headlines_24h": 18,
  "headlines_7d_sample": 214,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "music",
    "count": 3,
    "prev": 1,
-   "lift": 18.9,
+   "lift": 17.8,
    "examples": [
     {
      "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
@@ -107,6 +107,29 @@
      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
      "domain": "Wired"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 3,
+   "prev": 36,
+   "lift": 1.0,
+   "examples": [
+    {
+     "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+     "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+     "domain": "CNBC"
     }
    ]
   }
