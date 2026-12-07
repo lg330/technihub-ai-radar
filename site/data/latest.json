@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:01:03+00:00",
+ "generated_at": "2026-12-07T08:16:09+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -33,7 +33,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 73,
+    "latency_ms": 66,
     "error": null,
     "keyless": true
    }
@@ -54,15 +54,15 @@
      {
       "name": "Elevated errors for multiple models",
       "impact": "critical",
-      "status": "investigating",
-      "updated": "2026-12-07T07:30:16.265Z"
+      "status": "identified",
+      "updated": "2026-12-07T08:03:20.476Z"
      }
     ]
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 34,
+    "latency_ms": 89,
     "error": null,
     "keyless": true
    }
@@ -84,7 +84,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 18,
+    "latency_ms": 42,
     "error": null,
     "keyless": true
    }
@@ -102,7 +102,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 122,
+    "latency_ms": 193,
     "error": null,
     "keyless": true
    }
@@ -120,7 +120,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 312,
+    "latency_ms": 262,
     "error": null,
     "keyless": true
    }
