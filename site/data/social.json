@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T16:39:10+00:00",
+ "generated_at": "2026-12-07T17:33:11+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1052,
-   "stories_7d": 7776,
+   "stories_24h": 1087,
+   "stories_7d": 7772,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,18 +13,18 @@
     ],
     [
      "Nvidia",
-     12
+     15
     ],
     [
      "OpenAI / ChatGPT",
-     4
+     5
     ],
     [
      "Hugging Face",
      1
     ],
     [
-     "Google Gemini",
+     "Microsoft Copilot",
      1
     ],
     [
@@ -32,35 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-07T16:39:10+00:00"
+   "as_of": "2026-12-07T17:33:11+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 76,
+   "samples_in_baseline": 77,
    "sample_seconds": 120,
-   "posts_sampled": 4242,
-   "ai_posts_per_hour": 450,
+   "posts_sampled": 4355,
+   "ai_posts_per_hour": 1080,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     240
-    ],
-    [
-     "OpenAI / ChatGPT",
-     150
+     690
     ],
     [
      "Anthropic / Claude",
-     30
+     210
+    ],
+    [
+     "OpenAI / ChatGPT",
+     120
     ],
     [
      "xAI / Grok",
      30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-07T16:39:10+00:00"
+   "as_of": "2026-12-07T17:33:11+00:00"
   },
   "x": {
    "ok": true,
@@ -151,21 +155,21 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 12414,
+    "stars": 12465,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2004,
+    "stars": 2057,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1583,
+    "stars": 1584,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
@@ -179,7 +183,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 577,
+    "stars": 591,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -193,14 +197,14 @@
    {
     "name": "matheusmongarde/zapflow",
     "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 419,
+    "stars": 420,
     "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
     "created": "2026-12-02"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 349,
+    "stars": 363,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    }
@@ -210,7 +214,7 @@
   "ok": true,
   "papers_sampled": 1500,
   "rising": [],
-  "fetched_at": "2026-12-06T21:18:11+00:00"
+  "fetched_at": "2026-12-07T17:33:11+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",

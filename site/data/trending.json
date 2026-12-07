@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:38:37+00:00",
+ "generated_at": "2026-12-07T17:32:38+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,7 +83,7 @@
    "items": 1
   }
  ],
- "headlines_24h": 27,
+ "headlines_24h": 29,
  "headlines_7d_sample": 218,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "security",
    "count": 3,
    "prev": 6,
-   "lift": 3.5,
+   "lift": 3.2,
    "examples": [
     {
      "title": "AI is raising concerns over digital security: tell us how you are responding",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "nvidia",
+   "count": 6,
+   "prev": 36,
+   "lift": 1.2,
+   "examples": [
+    {
+     "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+     "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
    "term": "openai",
    "count": 3,
    "prev": 19,
-   "lift": 1.2,
+   "lift": 1.1,
    "examples": [
     {
      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
@@ -130,29 +153,6 @@
      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
-    }
-   ]
-  },
-  {
-   "term": "nvidia",
-   "count": 5,
-   "prev": 36,
-   "lift": 1.1,
-   "examples": [
-    {
-     "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
-     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-     "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
-     "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-     "domain": "CNBC"
     }
    ]
   }
