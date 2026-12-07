@@ -1,24 +1,392 @@
 {
- "_note": "Model graveyard: retired and retiring AI models, copied from each provider's official deprecation page (provider statements). Dates are the provider's own; partner clouds (Bedrock, Vertex, Azure) can differ. Re-check every week in the improvement session; add Google, Mistral and DeepSeek next. 'retires' null = date not yet announced.",
- "checked": "2026-12-03",
+ "_note": "Model graveyard: retired and retiring AI models, copied from each provider's official deprecation page (provider statements). Dates are the provider's own; partner clouds (Bedrock, Vertex, Azure) can differ. Re-check every week in the improvement session; Mistral, Google, xAI and Cohere added 7 Dec 2026 ('history' = already retired, kept for notice statistics; Google and Cohere publish no announcement dates). DeepSeek next. 'retires' null = date not yet announced.",
+ "checked": "2026-12-07",
  "sources": {
   "Anthropic": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-  "OpenAI": "https://developers.openai.com/api/docs/deprecations"
+  "OpenAI": "https://developers.openai.com/api/docs/deprecations",
+  "Mistral AI": "https://docs.mistral.ai/getting-started/models/",
+  "Google": "https://aistudio.google.com/docs/deprecations",
+  "xAI": "https://docs.x.ai/developers/migration/may-15-retirement",
+  "xAI (image)": "https://docs.x.ai/developers/migration/imagine-image-quality-nov-2",
+  "Cohere": "https://docs.cohere.com/docs/deprecations"
  },
  "models": [
-  {"provider": "Anthropic", "model": "claude-opus-4-1-20250805", "announced": "2026-06-05", "retires": "2026-08-05", "replacement": "claude-opus-4-8"},
-  {"provider": "OpenAI", "model": "gpt-5.4-cyber", "announced": "2026-09-11", "retires": "2026-10-01", "replacement": "most capable cyber model available"},
-  {"provider": "Anthropic", "model": "claude-sonnet-4-5-20250929", "announced": "2026-09-30", "retires": "2026-11-30", "replacement": "claude-sonnet-5-5"},
-  {"provider": "OpenAI", "model": "tts-1", "announced": "2026-10-01", "retires": "2027-01-06", "replacement": "gpt-realtime-2.1-mini"},
-  {"provider": "OpenAI", "model": "GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20)", "announced": "2026-10-14", "retires": "2027-01-14", "replacement": "gpt-6-luna"},
-  {"provider": "OpenAI", "model": "GPT-4o mini (gpt-4o-mini-2024-07-18)", "announced": "2026-10-14", "retires": "2027-01-14", "replacement": "gpt-6-luna"},
-  {"provider": "OpenAI", "model": "GPT-4.1 and GPT-4.1 mini (2025-04-14)", "announced": "2026-10-14", "retires": "2027-01-14", "replacement": "gpt-6-luna"},
-  {"provider": "Anthropic", "model": "claude-opus-4-5-20251101", "announced": "2026-11-23", "retires": "2027-01-22", "replacement": "claude-opus-5-5"},
-  {"provider": "OpenAI", "model": "gpt-image-2", "announced": "2026-11-10", "retires": "2027-02-10", "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare"},
-  {"provider": "OpenAI", "model": "whisper-1", "announced": "2026-08-26", "retires": "2027-02-26", "replacement": "gpt-live-transcribe or gpt-transcribe"},
-  {"provider": "OpenAI", "model": "gpt-5.1", "announced": "2026-10-01", "retires": "2027-04-01", "replacement": "gpt-6.2-sol"},
-  {"provider": "OpenAI", "model": "gpt-5.3-codex", "announced": "2026-10-01", "retires": "2027-04-01", "replacement": "gpt-6.2-sol"},
-  {"provider": "OpenAI", "model": "gpt-realtime-2 and gpt-live-1", "announced": "2026-12-01", "retires": "2027-06-01", "replacement": "gpt-realtime-2.1 / gpt-live-1.1"},
-  {"provider": "Anthropic", "model": "claude-mythos-preview", "announced": "2026-06-09", "retires": null, "replacement": "not stated"}
+  {
+   "provider": "Anthropic",
+   "model": "claude-opus-4-1-20250805",
+   "announced": "2026-06-05",
+   "retires": "2026-08-05",
+   "replacement": "claude-opus-4-8"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-5.4-cyber",
+   "announced": "2026-09-11",
+   "retires": "2026-10-01",
+   "replacement": "most capable cyber model available"
+  },
+  {
+   "provider": "Anthropic",
+   "model": "claude-sonnet-4-5-20250929",
+   "announced": "2026-09-30",
+   "retires": "2026-11-30",
+   "replacement": "claude-sonnet-5-5"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "tts-1",
+   "announced": "2026-10-01",
+   "retires": "2027-01-06",
+   "replacement": "gpt-realtime-2.1-mini"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20)",
+   "announced": "2026-10-14",
+   "retires": "2027-01-14",
+   "replacement": "gpt-6-luna"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "GPT-4o mini (gpt-4o-mini-2024-07-18)",
+   "announced": "2026-10-14",
+   "retires": "2027-01-14",
+   "replacement": "gpt-6-luna"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "GPT-4.1 and GPT-4.1 mini (2025-04-14)",
+   "announced": "2026-10-14",
+   "retires": "2027-01-14",
+   "replacement": "gpt-6-luna"
+  },
+  {
+   "provider": "Anthropic",
+   "model": "claude-opus-4-5-20251101",
+   "announced": "2026-11-23",
+   "retires": "2027-01-22",
+   "replacement": "claude-opus-5-5"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-image-2",
+   "announced": "2026-11-10",
+   "retires": "2027-02-10",
+   "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "whisper-1",
+   "announced": "2026-08-26",
+   "retires": "2027-02-26",
+   "replacement": "gpt-live-transcribe or gpt-transcribe"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-5.1",
+   "announced": "2026-10-01",
+   "retires": "2027-04-01",
+   "replacement": "gpt-6.2-sol"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-5.3-codex",
+   "announced": "2026-10-01",
+   "retires": "2027-04-01",
+   "replacement": "gpt-6.2-sol"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-realtime-2 and gpt-live-1",
+   "announced": "2026-12-01",
+   "retires": "2027-06-01",
+   "replacement": "gpt-realtime-2.1 / gpt-live-1.1"
+  },
+  {
+   "provider": "Anthropic",
+   "model": "claude-mythos-preview",
+   "announced": "2026-06-09",
+   "retires": null,
+   "replacement": "not stated"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Codestral",
+   "announced": "2026-11-30",
+   "retires": "2026-12-31",
+   "replacement": null
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral Large 3",
+   "announced": "2026-10-31",
+   "retires": "2027-04-30",
+   "replacement": "Mistral Large 4"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Voxtral Mini Transcribe 2",
+   "announced": "2026-10-31",
+   "retires": "2027-04-30",
+   "replacement": "Voxtral Mini Transcribe 3"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Voxtral Mini Transcribe Realtime",
+   "announced": "2026-10-31",
+   "retires": "2027-04-30",
+   "replacement": "Voxtral Mini Transcribe Realtime 3"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Voxtral TTS",
+   "announced": "2026-10-31",
+   "retires": "2027-04-30",
+   "replacement": "Voxtral Mini TTS 3"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral Medium 3.5",
+   "announced": "2026-10-31",
+   "retires": "2027-04-30",
+   "replacement": "Mistral Large 4"
+  },
+  {
+   "provider": "Google",
+   "model": "gemini-3.1-flash-lite",
+   "announced": null,
+   "retires": "2027-05-07",
+   "replacement": "gemini-3.5-flash-lite",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
+  },
+  {
+   "provider": "Google",
+   "model": "gemini-2.5-flash-image",
+   "announced": null,
+   "retires": "2027-03-15",
+   "replacement": "gemini-3.1-flash-lite-image",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
+  }
+ ],
+ "history": [
+  {
+   "provider": "Mistral AI",
+   "model": "Devstral Small 2",
+   "announced": "2026-02-27",
+   "retires": "2026-03-31",
+   "replacement": "Mistral Medium 3.5"
+  },
+  {
+   "provider": "Cohere",
+   "model": "embed v2.0 models, c4ai-aya-expanse-8b, c4ai-aya-vision-8b",
+   "announced": null,
+   "retires": "2026-04-04",
+   "replacement": "embed v3/v4, command-a, command-r7b",
+   "note": "Cohere gives only the retirement date"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral Small Creative",
+   "announced": "2026-03-31",
+   "retires": "2026-04-30",
+   "replacement": "Ministral 3 (8B)"
+  },
+  {
+   "provider": "xAI",
+   "model": "8 Grok API models incl. grok-4-1-fast-reasoning, grok-4-0709, grok-3, grok-code-fast-1",
+   "announced": "2026-05-06",
+   "retires": "2026-05-15",
+   "replacement": "grok-4.3 (old names redirect)",
+   "note": "retirement date from xAI docs; announcement date (customer email, about 6 May) from developer reports"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Pixtral Large",
+   "announced": "2026-02-27",
+   "retires": "2026-05-31",
+   "replacement": "Mistral Medium 3.5"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral Large 2.1",
+   "announced": "2026-02-27",
+   "retires": "2026-05-31",
+   "replacement": "Mistral Medium 3.5"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "OCR 2",
+   "announced": "2026-02-27",
+   "retires": "2026-05-31",
+   "replacement": "OCR 4.1"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Devstral Medium 1.0",
+   "announced": "2026-02-27",
+   "retires": "2026-05-31",
+   "replacement": "Mistral Medium 3.5"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Devstral Small 1.1",
+   "announced": "2026-02-27",
+   "retires": "2026-05-31",
+   "replacement": "Mistral Small 4"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Voxtral Mini",
+   "announced": "2026-02-27",
+   "retires": "2026-05-31",
+   "replacement": "Voxtral Mini Transcribe 2"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Voxtral Mini Transcribe",
+   "announced": "2026-02-27",
+   "retires": "2026-05-31",
+   "replacement": "Voxtral Mini Transcribe 2"
+  },
+  {
+   "provider": "Google",
+   "model": "gemini-2.0-flash",
+   "announced": null,
+   "retires": "2026-06-01",
+   "replacement": "gemini-3.5-flash",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
+  },
+  {
+   "provider": "Google",
+   "model": "gemini-2.0-flash-lite",
+   "announced": null,
+   "retires": "2026-06-01",
+   "replacement": "gemini-3.1-flash-lite",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Leanstral",
+   "announced": "2026-05-22",
+   "retires": "2026-06-30",
+   "replacement": "Leanstral 1.5"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral Moderation",
+   "announced": "2026-03-31",
+   "retires": "2026-06-30",
+   "replacement": "Mistral Moderation 2"
+  },
+  {
+   "provider": "Google",
+   "model": "gemini-embedding-001",
+   "announced": null,
+   "retires": "2026-07-14",
+   "replacement": "gemini-embedding-2",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral NeMo",
+   "announced": "2026-05-22",
+   "retires": "2026-07-31",
+   "replacement": "Ministral 3 (8B)"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Magistral Medium 1.2",
+   "announced": "2026-05-22",
+   "retires": "2026-07-31",
+   "replacement": "Mistral Medium 3.5"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Devstral 2",
+   "announced": "2026-05-22",
+   "retires": "2026-07-31",
+   "replacement": "Mistral Medium 3.5"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral Small 3.2",
+   "announced": "2026-04-30",
+   "retires": "2026-07-31",
+   "replacement": "Mistral Small 4"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Magistral Small 1.2",
+   "announced": "2026-04-30",
+   "retires": "2026-07-31",
+   "replacement": "Mistral Small 4"
+  },
+  {
+   "provider": "Google",
+   "model": "imagen-4.0-generate-001",
+   "announced": null,
+   "retires": "2026-08-17",
+   "replacement": "gemini-nano-banana-2.1",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral Medium 3",
+   "announced": "2026-05-22",
+   "retires": "2026-08-31",
+   "replacement": "Mistral Medium 3.5"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Mistral Medium 3.1",
+   "announced": "2026-05-22",
+   "retires": "2026-08-31",
+   "replacement": "Mistral Medium 3.5"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "OCR 4.0",
+   "announced": "2026-09-29",
+   "retires": "2026-09-30",
+   "replacement": "OCR 4.1"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "Leanstral 1.5",
+   "announced": "2026-09-29",
+   "retires": "2026-09-30",
+   "replacement": null
+  },
+  {
+   "provider": "Google",
+   "model": "veo-3.1-generate-preview",
+   "announced": null,
+   "retires": "2026-10-22",
+   "replacement": "gemini-omni-1.1-flash",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
+  },
+  {
+   "provider": "Mistral AI",
+   "model": "GLM 5.2",
+   "announced": "2026-09-29",
+   "retires": "2026-10-31",
+   "replacement": "GLM 5.3"
+  },
+  {
+   "provider": "xAI",
+   "model": "grok-imagine-image-quality",
+   "announced": "2026-09-02",
+   "retires": "2026-11-02",
+   "replacement": "newer Grok Imagine models",
+   "note": "60-day notice stated by xAI"
+  },
+  {
+   "provider": "Google",
+   "model": "gemini-3.1-flash-tts-preview",
+   "announced": null,
+   "retires": "2026-11-17",
+   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
+  }
  ]
 }

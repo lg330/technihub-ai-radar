@@ -79,7 +79,7 @@ def reported(items, now, days):
 def retirements(now):
     G = load(DATA / "graveyard.json", {}) or {}
     by = {}
-    for m in G.get("models", []):
+    for m in G.get("models", []) + G.get("history", []):   # history = already retired, kept for notice statistics
         prov = (m.get("provider") or "").lower()
         pid = next((v for k, v in GY_MAP.items() if k in prov), None)
         a, r = pdt(m.get("announced")), pdt(m.get("retires"))
