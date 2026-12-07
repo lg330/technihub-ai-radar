@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:36:59+00:00",
+ "generated_at": "2026-12-07T16:48:27+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -26,7 +26,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 135
+    "latency_ms": 103
    }
   },
   {
@@ -40,7 +40,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 57
+    "latency_ms": 116
    }
   },
   {
@@ -54,7 +54,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 33
+    "latency_ms": 41
    }
   },
   {
@@ -68,7 +68,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 143
+    "latency_ms": 210
    }
   },
   {
@@ -82,7 +82,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 372
+    "latency_ms": 323
    }
   },
   {
@@ -96,7 +96,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 80
+    "latency_ms": 147
    }
   },
   {
@@ -117,7 +117,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 91
+    "latency_ms": 145
    }
   },
   {
@@ -131,7 +131,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 146
+    "latency_ms": 136
    }
   },
   {
@@ -145,7 +145,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 442
+    "latency_ms": 277
    }
   },
   {
@@ -159,7 +159,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 469
+    "latency_ms": 227
    }
   },
   {
@@ -173,7 +173,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 1140
+    "latency_ms": 950
    }
   },
   {
@@ -187,7 +187,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 697
+    "latency_ms": 423
    }
   },
   {
@@ -201,7 +201,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 163
+    "latency_ms": 187
    }
   },
   {
@@ -215,7 +215,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 61
+    "latency_ms": 158
    }
   },
   {
@@ -229,7 +229,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 145
+    "latency_ms": 130
    }
   },
   {
@@ -243,7 +243,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 136
+    "latency_ms": 128
    }
   },
   {
@@ -257,7 +257,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 51
+    "latency_ms": 54
    }
   },
   {
@@ -271,7 +271,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 75
+    "latency_ms": 144
    }
   },
   {
@@ -285,7 +285,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 127
+    "latency_ms": 207
    }
   },
   {
@@ -299,7 +299,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 78
+    "latency_ms": 102
    }
   },
   {
@@ -313,7 +313,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 164
+    "latency_ms": 171
    }
   },
   {
@@ -327,7 +327,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 2678
+    "latency_ms": 96
    }
   },
   {
@@ -341,7 +341,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 501
+    "latency_ms": 379
    }
   },
   {
@@ -395,7 +395,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 310
+    "latency_ms": 405
    }
   },
   {
@@ -409,7 +409,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 87
+    "latency_ms": 238
    }
   },
   {
@@ -423,7 +423,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 292
+    "latency_ms": 115
    }
   },
   {
@@ -554,7 +554,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 175
+    "latency_ms": 322
    }
   },
   {
@@ -571,16 +571,10 @@
    "id": "cursor",
    "name": "Cursor",
    "cat": "code",
-   "status": "degraded",
+   "status": "up",
    "basis": "provider statement",
-   "company": "minor",
+   "company": "none",
    "incidents": [
-    {
-     "name": "Bugbot reviews delayed or not completing",
-     "impact": "major",
-     "status": "investigating",
-     "updated": "2026-12-07T16:31:02.000Z"
-    },
     {
      "name": "Gmail connector errors in Grok Bot",
      "impact": "none",
