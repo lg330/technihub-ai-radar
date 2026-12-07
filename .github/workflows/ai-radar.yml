@@ -37,6 +37,12 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: python3 probe/probe.py
+      - name: Watch all AI services (49 status pages and API front doors, no keys) and their incident history (hourly)
+        run: |
+          python3 probe/watch.py || echo "watch failed; previous files kept"
+          if [ "${{ inputs.full }}" = "true" ] || python3 probe/due.py hourly site/data/incidents/openai.json; then
+            python3 probe/incidents.py || echo "incident history failed; previous files kept"
+          fi
       - name: Security, infrastructure, harm, breakthrough, agent-traffic and early-signal feeds (hourly, when due)
         env:
           CLOUDFLARE_RADAR_TOKEN: ${{ secrets.CLOUDFLARE_RADAR_TOKEN }}
@@ -76,6 +82,7 @@ jobs:
           python3 probe/translate.py apply || echo "translations not applied"
           python3 probe/feed.py || echo "feed failed; previous feed kept"
           python3 probe/reliability.py || echo "reliability ranking failed; previous file kept"
+          python3 probe/ai_reliability.py || echo "reliability analysis failed; previous file kept"
           python3 probe/pages.py || echo "quick pages failed; previous pages kept"
           python3 probe/i18n.py || echo "language pages failed; previous ones kept"
       - name: Daily outlook (first run after 04:00 UTC; drafts only, never posted)
@@ -86,6 +93,9 @@ jobs:
             python3 probe/harm_history.py || echo "harm history failed; previous file kept"
             python3 probe/digest.py || echo "weekly digest failed; previous page kept"
             python3 probe/exports.py || echo "exports failed; previous files kept"
+            python3 probe/harm_trends.py || echo "harm trends failed; previous file kept"
+            python3 -m pip install --quiet --disable-pip-version-check reportlab matplotlib 2>/dev/null || echo "report libraries missing"
+            python3 probe/report_pdf.py || echo "report failed; previous PDF kept"
           else
             echo "outlook skipped this run"
           fi

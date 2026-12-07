@@ -1,5 +1,6 @@
 # rAIdar interface translations, batch 3, plus data labels that come from data files (harm fields, breakthrough areas).
 T = {
+"Reliability report": ("تقرير الموثوقية", "Informe de fiabilidad", "Rapport de fiabilité"),
 "Where they go": ("إلى أين يذهبون", "Adónde van", "Où ils vont"),
 "Where we check from:": ("من أين نفحص:", "Desde dónde comprobamos:", "D'où nous vérifions :"),
 "Which AI is best right now?": ("أي ذكاء اصطناعي هو الأفضل الآن؟", "¿Qué IA es la mejor ahora mismo?", "Quelle IA est la meilleure en ce moment ?"),

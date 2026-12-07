@@ -37,8 +37,8 @@ def ago(iso, now):
     except ValueError: return ""
     return "just now" if m < 1 else f"{m} min ago" if m < 120 else f"{m // 60} hours ago"
 
-NAV = [("is-ai-down", "Is AI down?"), ("ai-reliability", "Most reliable AI"), ("new-ai-models", "New AI models and prices"), ("best-ai-models", "Best AI models"),
-       ("ai-court-cases", "AI court cases"), ("ai-harms", "AI harms"), ("ai-rules", "AI rules"), ("ai-agents", "AI agents on the web"), ("ai-forecasts", "Future of AI: forecasts")]
+NAV = [("is-ai-down", "Is AI down?"), ("ai-reliability", "AI reliability report"), ("new-ai-models", "New AI models and prices"), ("best-ai-models", "Best AI models"),
+       ("ai-court-cases", "AI court cases"), ("ai-harms", "AI harms"), ("ai-harm-trends", "AI harm trends"), ("ai-rules", "AI rules"), ("ai-agents", "AI agents on the web"), ("ai-forecasts", "Future of AI: forecasts")]
 
 PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
@@ -52,6 +52,7 @@ a{{color:#7dd3fc}}.s{{color:#a3a3a3;font-size:14px}}.ans{{font-size:22px;color:#
 li{{margin:7px 0}}.lbl{{display:inline-block;font-size:12px;padding:0 7px;border:1px solid #444;border-radius:9px;color:#bbb;margin-left:4px}}.unc{{color:#fbbf24;border-color:#92400e}}
 table{{border-collapse:collapse;width:100%;font-size:15px}}td,th{{text-align:left;padding:6px 8px;border-bottom:1px solid #2a2a2a}}th{{color:#a3a3a3;font-weight:500}}
 nav{{display:flex;flex-wrap:wrap;gap:2px 14px}}nav a{{font-size:14px;white-space:nowrap}}.tw{{overflow-x:auto}}.help{{background:#1e1b2e;border-left:3px solid #818cf8;padding:10px 12px;font-size:14px}}
+.dl{{background:#0e2a33;border:1px solid #155e75;border-radius:10px;padding:10px 14px;margin:14px 0}}.chart{{width:100%;height:auto;margin:6px 0}}.lgs{{font-size:12.5px;color:#bbb}}.lg{{display:inline-flex;align-items:center;gap:5px;margin-right:12px}}.lg i{{width:10px;height:10px;border-radius:2px;display:inline-block}}
 footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style><script src="https://observatory.technihub.net/tc/v1/tag.js?s=t_0bad31d1354ebef1" data-site="t_0bad31d1354ebef1" defer></script></head>
 <body><main><nav><a href="{base}">← rAIdar (live page)</a>{nav}</nav>
 <h1>{h1}</h1><p class="s">Updated {updated} UTC · from rAIdar's data files, every item with its source</p>
@@ -116,20 +117,123 @@ def down_pages(now):
                        "Live status of ChatGPT, Claude, Gemini, Le Chat and DeepSeek, checked every 15 minutes, with each company's own status.", body, now))
     return urls
 
+REPORT_BOX = ('<div class="dl"><b>Free report (PDF):</b> <a href="{base}reports/raidar-ai-monitor-latest.pdf">AI Reliability &amp; Harms Monitor, {month}</a>'
+              ' · data: <a href="{base}data/csv/ai_reliability.csv">reliability CSV</a> · <a href="{base}data/csv/harm_trends_monthly.csv">harm trends CSV</a>'
+              ' · <a href="{base}data/csv/harm_trends_who.csv">who is named CSV</a> · <a href="{base}data/ai_reliability.json">JSON</a>'
+              '<br><span class="s">Free to use and share with credit to "rAIdar by TechniHub" (CC BY 4.0). Updated daily.</span></div>')
+
+def report_box(now):
+    if not (SITE / "reports" / "raidar-ai-monitor-latest.pdf").exists(): return ""
+    return REPORT_BOX.format(base=BASE, month=now.strftime("%B %Y"))
+
+def svg_bars(rows, unit="", w=760, color="#22d3ee", second=None):
+    """Horizontal bars: rows = [(label, value, value2_or_None)]. Plain SVG, no script."""
+    if not rows: return ""
+    mx = max(v for _, v, _ in rows) or 1
+    h, lw = 22 * len(rows) + 8, 190
+    out = [f'<svg class="chart" viewBox="0 0 {w} {h}" role="img" aria-label="bar chart" xmlns="http://www.w3.org/2000/svg">']
+    for k, (lab, v, v2) in enumerate(rows):
+        y, bw = 4 + 22 * k, (w - lw - 70) * v / mx
+        out.append(f'<text x="{lw - 8}" y="{y + 14}" text-anchor="end" fill="#dddcd7" font-size="12">{e(lab)}</text>'
+                   f'<rect x="{lw}" y="{y + 3}" width="{bw:.1f}" height="14" rx="3" fill="{color}"/>')
+        if v2: out.append(f'<rect x="{lw}" y="{y + 3}" width="{(w - lw - 70) * v2 / mx:.1f}" height="14" rx="3" fill="{second}"/>')
+        out.append(f'<text x="{lw + bw + 6:.1f}" y="{y + 14}" fill="#a3a3a3" font-size="12">{v:g}{unit}</text>')
+    return "".join(out) + "</svg>"
+
+def fmt_min(m):
+    if m is None: return "—"
+    return f"{m} min" if m < 90 else f"{m / 60:.1f} h" if m < 2880 else f"{m / 1440:.1f} days"
+
 def reliability_page(now):
     R = load("reliability.json", {}) or {}
+    A = load("ai_reliability.json", {}) or {}
+    W = json.loads((ROOT / "probe" / "watch.json").read_text())
     def table(m):
         return ('<div class="tw"><table><tr><th>#</th><th>AI service</th><th>Answered</th><th>Checks</th><th>Typical answer</th><th>Not answering</th><th>Company reported a problem</th></tr>'
                 + "".join(f'<tr><td>{r["rank"]}</td><td>{e(r["name"])}</td><td>{r["answered_pct"]:g}%</td><td>{r["checks"]}</td><td>{str(r["median_ms"]) + " ms" if r.get("median_ms") is not None else "—"}</td>'
                           f'<td>{r["down_checks"]}</td><td>{r["trouble_pct"]:g}% of checks</td></tr>' for r in m["ranking"]) + "</table></div>")
     tm, lm = R.get("this_month") or {}, R.get("last_month")
-    if not tm.get("ranking"): return []
-    body = (f'<h2>This month so far ({fd(tm.get("from"))} to {fd(tm.get("to"))})</h2>{table(tm)}'
-            + (f'<h2>Last month ({fd(lm.get("from"))} to {fd(lm.get("to"))})</h2>{table(lm)}' if lm and lm.get("ranking") else "")
-            + f'<h2>How we measure</h2><p>{e(R.get("method"))}</p><p class="s">Source: {e(R.get("source"))}. Daily figures: '
-              f'<a href="{BASE}data/reliability/{e(tm.get("month"))}.json">data/reliability/{e(tm.get("month"))}.json</a> (free to reuse, CC BY 4.0).</p>')
-    return [render("ai-reliability", "Most reliable AI service this month: ChatGPT, Claude, Gemini, Le Chat, DeepSeek · rAIdar", "Which AI service is most reliable?",
-                   "Independent monthly ranking of ChatGPT, Claude, Gemini, Le Chat and DeepSeek from our own test requests every 15 minutes: share answered and speed.", body, now, "Dataset")]
+    svc = A.get("services") or []
+    if not svc and not tm.get("ranking"): return []
+    ST = {"up": ('<span class="ok">up</span>'), "degraded": '<span class="warn">issue</span>', "down": '<span class="bad">DOWN</span>'}
+    body = report_box(now)
+    if svc:
+        inc90 = sum(s["reported_90d"]["incidents"] for s in svc); maj = sum(s["reported_90d"]["major"] for s in svc)
+        body += (f'<p class="ans">{len(svc)} AI services watched every 15 minutes · {inc90} incidents reported by the companies in 90 days, {maj} major or critical.</p>'
+                 + ("<h2>Key findings</h2><ul>" + "".join(f"<li>{e(h)}</li>" for h in A.get("highlights", [])) + "</ul>" if A.get("highlights") else ""))
+        rate = sorted([s for s in svc if s["reported_90d"]["incidents"]], key=lambda s: -(s["reported_90d"]["per_30d"] or 0))[:15]
+        if rate:
+            body += ('<h2>Incidents reported per month</h2>'
+                     + svg_bars([(s["name"], s["reported_90d"]["per_30d"], round(s["reported_90d"]["major"] / s["reported_90d"]["incidents"] * s["reported_90d"]["per_30d"], 1)) for s in rate],
+                                "", color="#0e7490", second="#ef4444")
+                     + '<p class="s">Blue: incidents per month on the company\'s own status page (last 90 days, or since the oldest one listed). Red: the part that was major or critical. '
+                       'A company that reports small problems openly can look worse than one that reports less, so this is not a ranking.</p>')
+        for cat, cname in W["categories"].items():
+            rs = [x for x in svc if x["cat"] == cat]
+            if not rs: continue
+            body += (f'<h2>{e(cname)}</h2><div class="tw"><table><tr><th>Service</th><th>Now</th><th>Answered (30 d)</th><th>Typical answer</th>'
+                     '<th>Incidents 30 d</th><th>90 d (major)</th><th>Per month</th><th>Typical fix</th><th>Longest (90 d)</th><th>Retirement notice</th></tr>')
+            for x in rs:
+                m, b, a3, n = x.get("measured") or {}, x["reported_90d"], x["reported_30d"], x.get("retirement_notice") or {}
+                body += (f'<tr><td>{a(x["name"], x.get("status_page"))}</td><td>{ST.get((x.get("now") or {}).get("status"), "—")}</td>'
+                         f'<td>{(format(m["answered_pct"], "g") + "%") if m.get("answered_pct") is not None else "—"}</td><td>{(str(m["median_ms"]) + " ms") if m.get("median_ms") else "—"}</td>'
+                         f'<td>{a3["incidents"] if x.get("feed") else "—"}</td>'
+                         f'<td>{(str(b["incidents"]) + " (" + str(b["major"]) + ")" + ("<br><span class=s>since " + fd(b["since"]) + "</span>" if b.get("since") else "")) if x.get("feed") else "no public feed"}</td>'
+                         f'<td>{b["per_30d"] if b.get("per_30d") is not None else "—"}</td><td>{fmt_min(b.get("median_fix_min"))}</td>'
+                         f'<td>{a(fmt_min(b["longest"]["minutes"]), b["longest"].get("url")) if b.get("longest") else "—"}</td>'
+                         f'<td>{(str(n["median_notice_days"]) + " days (" + str(n["models"]) + " models)") if n else "—"}</td></tr>')
+            body += "</table></div>"
+        body += (f'<h2>How we measure</h2><p>{e(A.get("method"))}</p><p class="s">{e(A.get("measured_note"))} Company incident history kept by rAIdar, one file per service, e.g. '
+                 f'<a href="{BASE}data/incidents/openai.json">data/incidents/openai.json</a>.</p>')
+    if tm.get("ranking"):
+        body += (f'<h2>Headline services: our ranking this month ({fd(tm.get("from"))} to {fd(tm.get("to"))})</h2>{table(tm)}'
+                 + (f'<h2>Last month ({fd(lm.get("from"))} to {fd(lm.get("to"))})</h2>{table(lm)}' if lm and lm.get("ranking") else "")
+                 + f'<p class="s">{e(R.get("method"))} Daily figures: <a href="{BASE}data/reliability/{e(tm.get("month"))}.json">data/reliability/{e(tm.get("month"))}.json</a>.</p>')
+    n = len(svc) or 5
+    return [render("ai-reliability", f"AI reliability report: {n} AI services compared, outages and time to fix · rAIdar", "How reliable is the AI your business depends on?",
+                   f"Independent reliability monitor of {n} AI services (ChatGPT, Claude, Gemini, Grok, Mistral, DeepSeek, Groq, Cursor, ElevenLabs and more): "
+                   "our own checks every 15 minutes, each company's reported incidents, time to fix, and a free PDF report.", body, now, "Dataset")]
+
+def mon(ym):
+    try: return dt.date.fromisoformat(ym + "-01").strftime("%b %Y")
+    except ValueError: return e(ym)
+
+def harm_trends_page(now):
+    T = load("harm_trends.json", {}) or {}
+    if not T.get("months"): return []
+    l12 = T.get("last12") or {}
+    cats = [c for c in T["categories"] if sum(m[c] for m in T["months"]) > 0]
+    pal = ["#fb7185", "#22d3ee", "#a78bfa", "#fbbf24", "#4ade80", "#60a5fa", "#f472b6", "#9ca3af", "#fde68a", "#64748b"]
+    W, Hh = 760, 260
+    mx = max(sum(m[c] for c in cats) for m in T["months"]) or 1
+    bw = (W - 40) / len(T["months"])
+    svg = [f'<svg class="chart" viewBox="0 0 {W} {Hh + 40}" role="img" aria-label="AI harm incidents per month by type" xmlns="http://www.w3.org/2000/svg">']
+    for k, m in enumerate(T["months"]):
+        y = Hh
+        for j, c in enumerate(cats):
+            hgt = (Hh - 10) * m[c] / mx
+            if hgt: svg.append(f'<rect x="{30 + k * bw:.1f}" y="{y - hgt:.1f}" width="{bw * .78:.1f}" height="{hgt:.1f}" fill="{pal[j % len(pal)]}"><title>{e(m["m"])}: {e(c)} {m[c]}</title></rect>')
+            y -= hgt
+        if k % 3 == 0: svg.append(f'<text x="{30 + k * bw:.1f}" y="{Hh + 16}" fill="#a3a3a3" font-size="11">{e(m["m"])}</text>')
+    svg.append("</svg>")
+    legend = " ".join(f'<span class="lg"><i style="background:{pal[j % len(pal)]}"></i>{e(c)}</span>' for j, c in enumerate(cats))
+    rw = T.get("rising_window") or {}
+    rising = "".join(f'<li><b>{e(r["cat"])}</b>: {r["recent"]} incidents in {mon(rw.get("recent", ["2000-01"])[0])} to {mon(rw.get("recent", ["2000-01"])[-1])}, '
+                     + (f'{r["ratio"]:g} times the same months a year earlier ({r["year_ago"]})' if r.get("ratio") else "none in the same months a year earlier") + "</li>"
+                     for r in T.get("rising", []))
+    who = lambda k, t: (f"<h2>{t}</h2>" + svg_bars([(x["name"], x["n"], None) for x in l12.get(k, [])[:10]], "", color="#a78bfa")) if l12.get(k) else ""
+    body = (report_box(now)
+            + f'<p class="ans">{l12.get("incidents", 0)} AI harm incidents in the last 12 months in the AI Incident Database ({T.get("incidents_in_export")} since records began).</p>'
+            + (f"<h2>Early warning: harm types rising fastest</h2><ul>{rising}</ul>" if rising else "<h2>Early warning</h2><p>No harm type grew 1.5 times or more against a year earlier.</p>")
+            + f'<h2>Incidents per month, by type</h2>{"".join(svg)}<p class="lgs">{legend}</p>'
+            + who("developers", "AI developers named most often (12 months)") + who("deployers", "Who used the AI (deployers, 12 months)")
+            + who("sectors", "Sectors (12 months)") + who("countries", "Countries (12 months)")
+            + '<p class="s">Being named in an incident report is not a finding of fault; widely used AI is named more often. '
+              f'See this month\'s individual reports on <a href="{BASE}ai-harms/">AI harms reported in the last 30 days</a>.</p>'
+            + f'<h2>How we count</h2><p>{e(T.get("method"))}</p><p class="s">Source: {a(T.get("source"), T.get("source_url"))}, export {e(T.get("export"))}.</p>')
+    return [render("ai-harm-trends", "AI harm trends: which AI harms are rising, by type, company, sector and country · rAIdar", "Which AI harms are rising?",
+                   "Early warning on AI harms: 24 months of reported AI incidents by type, the fastest-rising harm types, and the AI developers, sectors and countries named most often.",
+                   body, now, "Dataset")]
 
 def models_page(now):
     M = load("models_new.json", {}) or {}
@@ -183,7 +287,7 @@ def harms_page(now):
     if not items: return []
     body = ((HELP if any(i.get("sensitive") for i in items) else "")
             + f'<p>{len(items)} AI harm incidents were first reported in the last 30 days in the AI Incident Database, {sum(1 for i in items if i.get("death_reported"))} of them mentioning a death. '
-              "Most harms are never reported, so real numbers are higher.</p><ul>"
+              f"Most harms are never reported, so real numbers are higher. Long-run trends and early warnings: <a href=\"{BASE}ai-harm-trends/\">AI harm trends</a>.</p><ul>"
             + "".join(f'<li>{a(i["headline"], i.get("url"))} <span class="lbl">{e(i.get("label"))}</span><br><span class="s">{fd(i.get("date"))} · {e(i.get("category"))}{" · translated to English; original: " + e(i["headline_orig"]) if i.get("headline_orig") else ""}'
                       f'{" · " + a("news report", i.get("report_url")) if i.get("report_url") else ""}</span></li>' for i in items)
             + '</ul><p class="s">Source: AI Incident Database (incidentdatabase.ai). Headlines that name a method of suicide or self-harm are replaced by a neutral line; the full report stays at the source.</p>')
@@ -290,7 +394,7 @@ def sitemap(urls, now):
 def main(now=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     urls = []
-    for f in (down_pages, reliability_page, models_page, best_page, cases_page, harms_page, rules_page, agents_page, forecasts_page):
+    for f in (down_pages, reliability_page, harm_trends_page, models_page, best_page, cases_page, harms_page, rules_page, agents_page, forecasts_page):
         try: urls += f(now)
         except Exception as ex: print(f"page {f.__name__} failed ({type(ex).__name__}: {ex}); previous page kept")
     sitemap(urls, now)
