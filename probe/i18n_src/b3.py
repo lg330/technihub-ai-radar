@@ -1,5 +1,6 @@
 # rAIdar interface translations, batch 3, plus data labels that come from data files (harm fields, breakthrough areas).
 T = {
+"All 48 AI services →": ("كل خدمات الذكاء الاصطناعي الـ48 ←", "Los 48 servicios de IA →", "Les 48 services d'IA →"),
 "Reliability report": ("تقرير الموثوقية", "Informe de fiabilidad", "Rapport de fiabilité"),
 "Where they go": ("إلى أين يذهبون", "Adónde van", "Où ils vont"),
 "Where we check from:": ("من أين نفحص:", "Desde dónde comprobamos:", "D'où nous vérifions :"),

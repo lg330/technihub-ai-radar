@@ -288,7 +288,7 @@ html.big .hero,html.big main>section,html.big main>.grid2,html.big main>.grid3,h
 .statusbar .sp.down{border-color:#ff4d4f88}.statusbar .sp.down span{color:#fca5a5}.statusbar .sp.deg span{color:#fde68a}
 .statusbar .sp.ok span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .statusbar .sq b{font-size:12px;letter-spacing:.4px}.statusbar .sq .yes{color:#4ade80}.statusbar .sq .no{color:#ff6b6b}.statusbar .sq .maybe{color:#fbbf24}
-.statusbar .sdiv{width:1px;height:18px;background:var(--line2);margin:0 4px}.statusbar .sage{margin-inline-start:auto}.statusbar .sun{opacity:.8}
+.statusbar .sp.more{border-style:dashed;color:var(--acc,#2fd0f0)}.statusbar .sdiv{width:1px;height:18px;background:var(--line2);margin:0 4px}.statusbar .sage{margin-inline-start:auto}.statusbar .sun{opacity:.8}
 @media(max-width:640px){.statusbar{margin-top:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;border-radius:0;border-inline:0;padding:8px 16px}.statusbar::-webkit-scrollbar{display:none}.statusbar>*{flex:none}.statusbar .sage{margin-inline-start:6px}}
 .sharemenu{position:relative}.sharemenu>summary{list-style:none;cursor:pointer}.sharemenu>summary::-webkit-details-marker{display:none}
 .sharemenu .smenu{position:absolute;right:0;top:calc(100% + 6px);z-index:30;display:flex;flex-direction:column;gap:6px;padding:8px;min-width:190px;background:var(--panel2);border:1px solid var(--line2);border-radius:12px;box-shadow:0 12px 30px #0008}
@@ -617,6 +617,7 @@ renderTop('en');
   const allOk = chk.length && chk.every(p => p.status === 'up'), cOk = (INFJ && INFJ.cloud || []).every(c => c.status === 'none');
   bar.innerHTML = `<span class="sq">Is it down?${chk.length ? (allOk ? ' <b class="yes">No</b>' : chk.some(p => p.status === 'down') ? ' <b class="no">Yes, see below</b>' : ' <b class="maybe">Issues reported</b>') : ''}</span>${chk.map(p => pill(APP[p.id] || p.name, WORD[p.status] || WORD.unknown, (p.status_page && p.status_page.description) || p.basis || '')).join('')}`
     + (unk.length ? `<span class="small sun" title="${esc(unk.map(p => APP[p.id] || p.name).join(', '))}: not checked yet (needs an API key)">+${unk.length} not checked yet</span>` : '')
+    + `<a class="sp more" href="is-ai-down/" title="Live status of 48 AI services"><b>All 48 AI services →</b></a>`
     + (clouds.length ? `<span class="sdiv" aria-hidden="true"></span><span class="sq">Clouds${cOk ? ' <b class="yes">OK</b>' : ''}</span>${clouds.join('')}` : '')
     + `<a class="small sage" href="#s-health">${age == null ? 'no reading yet' : age < 1 ? 'checked just now' : `${age} min ago`}</a>`;
 })();
