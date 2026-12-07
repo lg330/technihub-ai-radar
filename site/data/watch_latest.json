@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:36:35+00:00",
+ "generated_at": "2026-12-07T18:46:01+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,8 +13,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 64
-   }
+    "latency_ms": 105
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "anthropic",
@@ -27,8 +29,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 56
-   }
+    "latency_ms": 164
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "google",
@@ -41,8 +45,10 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 28
-   }
+    "latency_ms": 52
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "mistral",
@@ -55,8 +61,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 137
-   }
+    "latency_ms": 229
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "deepseek",
@@ -69,8 +77,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 434
-   }
+    "latency_ms": 325
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "xai",
@@ -83,8 +93,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 67
-   }
+    "latency_ms": 151
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "perplexity",
@@ -104,8 +116,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 114
-   }
+    "latency_ms": 148
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "cohere",
@@ -118,8 +132,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 96
-   }
+    "latency_ms": 120
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "moonshot",
@@ -132,8 +148,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 348
-   }
+    "latency_ms": 410
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "minimax",
@@ -146,8 +164,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 162
-   }
+    "latency_ms": 186
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "qwen",
@@ -160,8 +180,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 1011
-   }
+    "latency_ms": 982
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "zai",
@@ -174,8 +196,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 634
-   }
+    "latency_ms": 446
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "ai21",
@@ -188,8 +212,10 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 144
-   }
+    "latency_ms": 166
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "nvidia",
@@ -202,8 +228,10 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 99
-   }
+    "latency_ms": 139
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "groq",
@@ -216,8 +244,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 144
-   }
+    "latency_ms": 186
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "together",
@@ -230,8 +260,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 139
-   }
+    "latency_ms": 112
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "fireworks",
@@ -244,8 +276,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 74
-   }
+    "latency_ms": 186
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "replicate",
@@ -258,8 +292,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 88
-   }
+    "latency_ms": 157
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "huggingface",
@@ -272,8 +308,10 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 118
-   }
+    "latency_ms": 130
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "openrouter",
@@ -286,8 +324,10 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 62
-   }
+    "latency_ms": 119
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "cerebras",
@@ -300,8 +340,10 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 109
-   }
+    "latency_ms": 125
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "sambanova",
@@ -314,8 +356,10 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 278
-   }
+    "latency_ms": 105
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "deepinfra",
@@ -328,8 +372,10 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 550
-   }
+    "latency_ms": 368
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "baseten",
@@ -339,7 +385,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "modal",
@@ -349,7 +397,9 @@
    "basis": "no live feed (incident history only)",
    "company": null,
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "anyscale",
@@ -359,7 +409,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "elevenlabs",
@@ -369,7 +421,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "deepgram",
@@ -382,8 +436,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 254
-   }
+    "latency_ms": 369
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "assemblyai",
@@ -396,8 +452,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 96
-   }
+    "latency_ms": 193
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "stability",
@@ -410,8 +468,10 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 219
-   }
+    "latency_ms": 139
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "runway",
@@ -421,7 +481,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "luma",
@@ -431,7 +493,9 @@
    "basis": "no live feed (incident history only)",
    "company": null,
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "ideogram",
@@ -441,7 +505,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "heygen",
@@ -451,7 +517,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "synthesia",
@@ -461,7 +529,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "descript",
@@ -471,7 +541,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "jasper",
@@ -481,7 +553,9 @@
    "basis": "no live feed (incident history only)",
    "company": null,
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "grammarly",
@@ -491,7 +565,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "otter",
@@ -508,7 +584,9 @@
      "updated": "2026-12-07T15:24:41Z"
     }
    ],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "notion",
@@ -518,7 +596,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "poe",
@@ -528,7 +608,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "copilot_ms",
@@ -541,8 +623,10 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 126
-   }
+    "latency_ms": 214
+   },
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "github_copilot",
@@ -552,7 +636,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "cursor",
@@ -569,7 +655,9 @@
      "updated": "2026-12-07T14:47:43.000Z"
     }
    ],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "windsurf",
@@ -579,7 +667,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "replit",
@@ -589,7 +679,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "lovable",
@@ -599,7 +691,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   },
   {
    "id": "pinecone",
@@ -609,7 +703,9 @@
    "basis": "provider statement",
    "company": "none",
    "incidents": [],
-   "api": null
+   "api": null,
+   "check": null,
+   "model": null
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:41:11+00:00",
+ "generated_at": "2026-12-07T18:46:03+00:00",
  "services_watched": 48,
  "measured_from": "2026-12-07",
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
@@ -57,9 +57,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 94,
+    "median_ms": 103,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -127,7 +127,7 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
     "median_ms": 56,
     "down_min": 0,
@@ -197,9 +197,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 32,
+    "median_ms": 33,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -251,9 +251,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 144,
+    "median_ms": 147,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -301,7 +301,11 @@
    },
    "history_items": 50,
    "history_from": "2026-02-18T17:54:57+00:00",
-   "retirement_notice": null
+   "retirement_notice": {
+    "models": 27,
+    "median_notice_days": 93,
+    "shortest_notice_days": 1
+   }
   },
   {
    "id": "deepseek",
@@ -317,9 +321,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 390,
+    "median_ms": 391,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -371,9 +375,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 89,
+    "median_ms": 102,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -403,7 +407,11 @@
    "last_incident": null,
    "history_items": 0,
    "history_from": null,
-   "retirement_notice": null
+   "retirement_notice": {
+    "models": 2,
+    "median_notice_days": 35,
+    "shortest_notice_days": 9
+   }
   },
   {
    "id": "perplexity",
@@ -419,9 +427,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 62,
+    "median_ms": 63,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -485,9 +493,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 124,
+    "median_ms": 120,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -539,9 +547,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 364,
+    "median_ms": 376,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -605,9 +613,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 208,
+    "median_ms": 204,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -659,9 +667,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 1080,
+    "median_ms": 1074,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -707,9 +715,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 426,
+    "median_ms": 430,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -755,9 +763,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 153,
+    "median_ms": 156,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -803,9 +811,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 82,
+    "median_ms": 87,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -851,9 +859,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 103,
+    "median_ms": 104,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -911,9 +919,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 141,
+    "median_ms": 139,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -959,9 +967,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 68,
+    "median_ms": 74,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1025,9 +1033,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 60,
+    "median_ms": 68,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1073,9 +1081,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 152,
+    "median_ms": 150,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1139,9 +1147,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 64,
+    "median_ms": 66,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1205,9 +1213,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 153,
+    "median_ms": 152,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1271,9 +1279,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 254,
+    "median_ms": 229,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1325,9 +1333,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 426,
+    "median_ms": 425,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1625,9 +1633,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 281,
+    "median_ms": 284,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1691,9 +1699,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 262,
+    "median_ms": 249,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1757,9 +1765,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 224,
+    "median_ms": 219,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -2495,9 +2503,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 10,
+    "checks": 11,
     "answered_pct": 100.0,
-    "median_ms": 150,
+    "median_ms": 164,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -2614,7 +2622,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 10.0
+    "company_trouble_pct": 9.1
    },
    "reported_30d": {
     "incidents": 14,
