@@ -261,6 +261,108 @@
  },
  "topics": [
   {
+   "id": "t-slotkin-ai-pause",
+   "title": "Senator Elissa Slotkin calls for pauses on advanced AI development, new AI data centers and AI chip sales to China, and a new AI Safety Agency",
+   "updated": "2026-12-07",
+   "status": "Senator's plan (TIME interview, video); not a bill, no vote",
+   "editor": "TechniHub editor",
+   "summary": "US Senator Elissa Slotkin called for a temporary pause on developing frontier AI models, including AI that improves itself, a halt to building new AI data centers and a stop to exporting the most powerful US AI chips to China, TIME and the Detroit Free Press reported on 7 Dec 2026. She also proposed an independent AI Safety Agency to test models before release and a tax of up to 10% of AI companies' revenue to help workers who lose their jobs to AI.",
+   "known": [
+    [
+     "Slotkin wants a pause on frontier AI development, including recursive self-improvement, until safeguards are in place, and a halt to new data centers until states set their own safeguards.",
+     "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    ],
+    [
+     "She proposes a joint House-Senate committee on AI, modelled on the 1946 Joint Committee on Atomic Energy, with full legislative powers.",
+     "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    ],
+    [
+     "Her plan includes an AI rights law: notice when AI is used in decisions such as medical care or loans, a right to challenge them, and protection from AI-driven price and wage discrimination.",
+     "https://www.yahoo.com/news/politics/articles/slotkin-calls-ai-pause-agency-110602721.html"
+    ],
+    [
+     "She would make AI companies liable when their products cause harm, and fund a \"Workforce America\" programme for displaced workers with taxes of up to 10% of their revenue.",
+     "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The plan is not a bill; TIME reports it is not the Democratic consensus and the committee idea may face resistance in Congress.",
+     "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    ],
+    [
+     "Responses from Nvidia or AI companies were not reported.",
+     "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    ]
+   ],
+   "claims": [
+    [
+     "Slotkin on AI: \"This is a new technology, just like it was with nuclear power.\"",
+     "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    ],
+    [
+     "Slotkin rejects the argument that a pause would give China an opening; some Democrats worry strict rules could slow US innovation, TIME reports.",
+     "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    ],
+    [
+     "Senator Chris Van Hollen endorsed the joint committee idea, TIME reports.",
+     "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/"
+    ]
+   ],
+   "act": "Watch whether parts of the plan become bills when the new Congress meets from 3 Jan 2027."
+  },
+  {
+   "id": "t-openai-stopping-point",
+   "title": "OpenAI chief scientist Jakub Pachocki: \"We must establish a stopping point\" for AI, warning of an \"arms race on AI\"",
+   "updated": "2026-12-07",
+   "status": "Interview with MIT Technology Review; a company proposal, no agreement between labs",
+   "editor": "TechniHub editor",
+   "summary": "OpenAI's chief scientist Jakub Pachocki told MIT Technology Review, in an interview published on 7 Dec 2026, that \"We must establish a stopping point\": a limit on how capable AI models should be allowed to become. He warned that without coordination \"we will enter an arms race on AI\", and that AI helping to build future AI could create \"a species of machine that we just cannot compete with\".",
+   "known": [
+    [
+     "On 22 Nov 2026 Pachocki proposed on OpenAI's site that labs use perplexity, a measure of how well a model predicts the next word, as a shared yardstick and commit not to pass a set threshold until AI behaviour can be understood and monitored.",
+     "https://techcrunch.com/?p=3191164"
+    ],
+    [
+     "He called agreeing on such a limit \"a hard coordination problem\" for the industry and, more importantly, internationally.",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ],
+    [
+     "He said the aim is to \"not train things that we cannot control\".",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ],
+    [
+     "A companion essay by Sam Altman and Greg Brockman says OpenAI paused training and evaluation of its most capable models in September for safety work, MIT Technology Review reports.",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The interview does not give OpenAI's perplexity values or a proposed threshold figure.",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ],
+    [
+     "No agreement between AI labs on a shared limit has been reported.",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ]
+   ],
+   "claims": [
+    [
+     "Pachocki warned that a company slowing down alone risks \"handing off control\" to firms that do not, which could concentrate power or move it overseas.",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ],
+    [
+     "Anthropic, which published its own perplexity scores on 4 Dec, argues through co-founder Jared Kaplan that perplexity tracks real capabilities poorly, can be gamed, and could push labs to riskier post-training, MIT Technology Review reports.",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ],
+    [
+     "Pachocki said he expects \"breakthroughs\" possibly over the next months, especially in pretraining.",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ]
+   ],
+   "act": "A proposal by one company; watch whether other labs or governments agree on a shared limit."
+  },
+  {
    "id": "t-ai-music-unlabelled",
    "title": "AI-made music with millions of plays streamed unlabelled on Spotify, YouTube, Apple Music, Deezer and Tidal, leaked record-company report seen by the Guardian finds",
    "updated": "2026-12-07",
