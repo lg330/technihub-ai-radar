@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:46:38+00:00",
+ "generated_at": "2026-12-07T19:47:33+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 115,
+    "latency_ms": 140,
     "ai_failed": null,
     "ai_note": null
    },
@@ -43,18 +43,18 @@
    "name": "Google (Gemini)",
    "cat": "model",
    "status": "up",
-   "basis": "our measurement (API answered; no key used)",
+   "basis": "our measurement",
    "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
-    "http": 403,
-    "latency_ms": 43,
-    "ai_failed": "probe_issue",
-    "ai_note": "HTTP 404"
+    "http": 200,
+    "latency_ms": 2819,
+    "ai_failed": null,
+    "ai_note": null
    },
-   "check": "front door (no key)",
-   "model": null
+   "check": "AI reply (real request)",
+   "model": "gemini-3.1-flash-lite"
   },
   {
    "id": "mistral",
@@ -67,9 +67,9 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 190,
-    "ai_failed": "fail",
-    "ai_note": "HTTP 402"
+    "latency_ms": 134,
+    "ai_failed": "probe_issue",
+    "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
    "check": "front door (no key)",
    "model": null
@@ -85,7 +85,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 369,
+    "latency_ms": 447,
     "ai_failed": null,
     "ai_note": null
    },
@@ -103,7 +103,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 124,
+    "latency_ms": 85,
     "ai_failed": null,
     "ai_note": null
    },
@@ -128,7 +128,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 209,
+    "latency_ms": 65,
     "ai_failed": null,
     "ai_note": null
    },
@@ -146,7 +146,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 258,
+    "latency_ms": 282,
     "ai_failed": null,
     "ai_note": null
    },
@@ -164,7 +164,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 339,
+    "latency_ms": 408,
     "ai_failed": null,
     "ai_note": null
    },
@@ -182,7 +182,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 237,
+    "latency_ms": 336,
     "ai_failed": null,
     "ai_note": null
    },
@@ -200,7 +200,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 855,
+    "latency_ms": 1144,
     "ai_failed": null,
     "ai_note": null
    },
@@ -218,7 +218,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 448,
+    "latency_ms": 529,
     "ai_failed": null,
     "ai_note": null
    },
@@ -236,7 +236,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 246,
+    "latency_ms": 100,
     "ai_failed": null,
     "ai_note": null
    },
@@ -254,9 +254,9 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 1247,
-    "ai_failed": null,
-    "ai_note": null
+    "latency_ms": 37,
+    "ai_failed": "probe_issue",
+    "ai_note": "HTTP 404"
    },
    "check": "front door (no key)",
    "model": null
@@ -272,7 +272,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 177,
+    "latency_ms": 147,
     "ai_failed": null,
     "ai_note": null
    },
@@ -290,7 +290,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 171,
+    "latency_ms": 152,
     "ai_failed": null,
     "ai_note": null
    },
@@ -308,7 +308,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 107,
+    "latency_ms": 45,
     "ai_failed": null,
     "ai_note": null
    },
@@ -326,7 +326,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 160,
+    "latency_ms": 47,
     "ai_failed": null,
     "ai_note": null
    },
@@ -344,7 +344,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 172,
+    "latency_ms": 87,
     "ai_failed": null,
     "ai_note": null
    },
@@ -356,18 +356,18 @@
    "name": "OpenRouter",
    "cat": "cloud",
    "status": "up",
-   "basis": "our measurement",
+   "basis": "our measurement (API answered; no key used)",
    "company": null,
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 243,
-    "ai_failed": null,
-    "ai_note": null
+    "latency_ms": 59,
+    "ai_failed": "probe_issue",
+    "ai_note": "HTTP 429: rate limit or quota"
    },
-   "check": "AI reply (real request)",
-   "model": "liquid/lfm-3-1.7b:free"
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "cerebras",
@@ -380,7 +380,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 124,
+    "latency_ms": 212,
     "ai_failed": null,
     "ai_note": null
    },
@@ -398,7 +398,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 235,
+    "latency_ms": 189,
     "ai_failed": null,
     "ai_note": null
    },
@@ -416,7 +416,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 329,
+    "latency_ms": 355,
     "ai_failed": null,
     "ai_note": null
    },
@@ -482,7 +482,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 376,
+    "latency_ms": 273,
     "ai_failed": null,
     "ai_note": null
    },
@@ -500,7 +500,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 273,
+    "latency_ms": 137,
     "ai_failed": null,
     "ai_note": null
    },
@@ -518,7 +518,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 348,
+    "latency_ms": 182,
     "ai_failed": null,
     "ai_note": null
    },
@@ -675,7 +675,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 149,
+    "latency_ms": 143,
     "ai_failed": null,
     "ai_note": null
    },
@@ -701,14 +701,7 @@
    "status": "up",
    "basis": "provider statement",
    "company": "none",
-   "incidents": [
-    {
-     "name": "Gmail connector errors in Grok Bot",
-     "impact": "none",
-     "status": "investigating",
-     "updated": "2026-12-07T14:47:43.000Z"
-    }
-   ],
+   "incidents": [],
    "api": null,
    "check": null,
    "model": null

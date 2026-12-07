@@ -3,13 +3,24 @@
   "day": "2026-12-07",
   "model": "north-mini-code-1.0"
  },
+ "google": {
+  "bad": [
+   "gemini-2.5-flash-lite"
+  ],
+  "day": "2026-12-07",
+  "model": "gemini-3.1-flash-lite"
+ },
  "mistral": {
   "day": "2026-12-07",
   "model": "ministral-3b-2512"
  },
  "nvidia": {
-  "day": "2026-12-07",
-  "model": "z-ai/glm-5.3-flash"
+  "bad": [
+   "z-ai/glm-5.3-flash",
+   "minimaxai/minimax-m3.1-flash",
+   "nvidia/nvclip"
+  ],
+  "day": "2026-12-07"
  },
  "openrouter": {
   "day": "2026-12-07",
