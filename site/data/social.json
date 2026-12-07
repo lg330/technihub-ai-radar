@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T18:33:20+00:00",
+ "generated_at": "2026-12-07T18:38:38+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1133,
-   "stories_7d": 7753,
+   "stories_24h": 1136,
+   "stories_7d": 7751,
    "spikes": {
     "nvidia+security": {
      "now": 3,
@@ -15,12 +15,12 @@
       {
        "title": "Hackers Exploit Nvidia GPU Driver Vulnerability to Breach NHN Cloud Data Center",
        "url": "https://news.ycombinator.com/item?id=50798510",
-       "points": 3
+       "points": 4
       },
       {
        "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
        "url": "https://news.ycombinator.com/item?id=50797010",
-       "points": 2
+       "points": 3
       },
       {
        "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
@@ -56,40 +56,52 @@
      1
     ]
    ],
-   "as_of": "2026-12-07T18:33:20+00:00"
+   "as_of": "2026-12-07T18:38:38+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 78,
-   "sample_seconds": 120,
-   "posts_sampled": 4282,
-   "ai_posts_per_hour": 690,
-   "spikes": {},
+   "sample_seconds": 121,
+   "posts_sampled": 4435,
+   "ai_posts_per_hour": 595,
+   "spikes": {
+    "nvidia+legal": {
+     "now": 119,
+     "usual": 0,
+     "lift": 4.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "Nvidia",
-     540
+     446
     ],
     [
      "OpenAI / ChatGPT",
-     120
+     60
     ],
     [
      "Anthropic / Claude",
+     60
+    ],
+    [
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-07T18:33:20+00:00"
+   "as_of": "2026-12-07T18:38:38+00:00"
   },
   "x": {
    "ok": true,
    "requests": 24,
    "spikes": {
     "microsoft": {
-     "now": 217,
+     "now": 218,
      "usual": 62,
-     "lift": 3.4,
+     "lift": 3.5,
      "unit": "posts in the last hour",
      "examples": []
     }
@@ -97,80 +109,98 @@
    "most_mentioned": [
     [
      "Nvidia",
-     1896
+     1899
     ],
     [
      "OpenAI / ChatGPT",
-     1841
+     1846
     ],
     [
      "xAI / Grok",
-     1747
+     1758
     ],
     [
      "Anthropic / Claude",
-     1153
+     1158
     ],
     [
      "Microsoft Copilot",
-     217
+     218
     ],
     [
      "DeepSeek",
-     153
+     156
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 112989,
-   "mentions_usual_day": 123731,
+   "mentions_24h": 113263,
+   "mentions_usual_day": 123912,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 30361,
-     "usual": 31523
+     "h24": 30411,
+     "usual": 31562
     },
     {
      "name": "xAI / Grok",
-     "h24": 28424,
-     "usual": 28980
+     "h24": 28486,
+     "usual": 29014
     },
     {
      "name": "Nvidia",
-     "h24": 24026,
-     "usual": 31664
+     "h24": 24080,
+     "usual": 31710
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21030,
-     "usual": 22645
+     "h24": 21106,
+     "usual": 22693
     },
     {
      "name": "DeepSeek",
-     "h24": 2753,
-     "usual": 2559
+     "h24": 2767,
+     "usual": 2560
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1982,
-     "usual": 1612
+     "h24": 1984,
+     "usual": 1615
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1805,
-     "usual": 1735
+     "h24": 1808,
+     "usual": 1738
     },
     {
      "name": "Google Gemini",
-     "h24": 1049,
-     "usual": 1242
+     "h24": 1055,
+     "usual": 1250
     }
    ],
-   "as_of": "2026-12-07T18:33:20+00:00",
+   "as_of": "2026-12-07T18:38:38+00:00",
    "requests_today": 120,
    "daily_cap": 150
   }
  },
  "rising": [
+  {
+   "key": "nvidia+legal",
+   "label": "Nvidia · legal action",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 119,
+     "usual": 0,
+     "lift": 4.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 4.0,
+   "serious": true,
+   "urgent": false,
+   "score": 5.2
+  },
   {
    "key": "nvidia+security",
    "label": "Nvidia · security problem",
@@ -185,12 +215,12 @@
       {
        "title": "Hackers Exploit Nvidia GPU Driver Vulnerability to Breach NHN Cloud Data Center",
        "url": "https://news.ycombinator.com/item?id=50798510",
-       "points": 3
+       "points": 4
       },
       {
        "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
        "url": "https://news.ycombinator.com/item?id=50797010",
-       "points": 2
+       "points": 3
       },
       {
        "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
@@ -211,17 +241,17 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "x": {
-     "now": 217,
+     "now": 218,
      "usual": 62,
-     "lift": 3.4,
+     "lift": 3.5,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
-   "lift": 3.4,
+   "lift": 3.5,
    "serious": false,
    "urgent": false,
-   "score": 3.4
+   "score": 3.5
   }
  ],
  "urgent": [],
@@ -232,14 +262,14 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 12490,
+    "stars": 12495,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2107,
+    "stars": 2116,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -260,7 +290,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 623,
+    "stars": 624,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T18:35:54+00:00",
+ "generated_at": "2026-12-07T18:41:11+00:00",
  "services_watched": 48,
  "measured_from": "2026-12-07",
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
- "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title.",
+ "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents.",
  "highlights": [
   "Most incidents reported: Fireworks AI, about 44.2 a month (25 since 20 Nov).",
-  "Longest incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
+  "Longest major incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
   "Fastest typical fix (3+ incidents): Modal, 10 minutes.",
   "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Synthesia, Jasper, Poe and others."
  ],
@@ -59,7 +59,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 105,
+    "median_ms": 94,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -73,11 +73,13 @@
     "median_fix_min": 118,
     "durations": "company times",
     "longest": {
-     "title": "Intermittent errors starting and resuming Codex Cloud tasks",
-     "minutes": 4227,
-     "start": "2026-12-04T19:10:39+00:00",
-     "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
-    }
+     "title": "Elevated error rates in the Agents API",
+     "minutes": 1234,
+     "start": "2026-12-04T22:46:18+00:00",
+     "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 25,
@@ -88,11 +90,13 @@
     "median_fix_min": 118,
     "durations": "company times",
     "longest": {
-     "title": "Intermittent errors starting and resuming Codex Cloud tasks",
-     "minutes": 4227,
-     "start": "2026-12-04T19:10:39+00:00",
-     "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1"
-    }
+     "title": "Elevated error rates in the Agents API",
+     "minutes": 1234,
+     "start": "2026-12-04T22:46:18+00:00",
+     "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated errors with ChatGPT conversations",
@@ -142,8 +146,10 @@
      "title": "Claude for Microsoft 365 add-in missing for some users",
      "minutes": 9875,
      "start": "2026-11-24T00:10:40+00:00",
-     "url": "https://stspg.io/ffdq2qfv8frk"
-    }
+     "url": "https://stspg.io/ffdq2qfv8frk",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 43,
@@ -157,8 +163,10 @@
      "title": "Claude for Microsoft 365 add-in missing for some users",
      "minutes": 9875,
      "start": "2026-11-24T00:10:40+00:00",
-     "url": "https://stspg.io/ffdq2qfv8frk"
-    }
+     "url": "https://stspg.io/ffdq2qfv8frk",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated errors for multiple models",
@@ -191,7 +199,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 37,
+    "median_ms": 32,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -204,7 +212,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -214,7 +223,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Vertex AI Gemini API customers experienced increased error rates when accessing the global endpoint.",
@@ -243,7 +253,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 148,
+    "median_ms": 144,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -257,11 +267,13 @@
     "median_fix_min": 94,
     "durations": "company times",
     "longest": {
-     "title": "Vibe Work issues with GLM 5.3 Short",
-     "minutes": 9136,
-     "start": "2026-11-19T15:06:46+00:00",
-     "url": "https://status.mistral.ai/incidents/b8cc1988-7510-45cc-bb41-bd2d10e730ec"
-    }
+     "title": "Vibe intermittently unavailable",
+     "minutes": 141,
+     "start": "2026-11-24T08:58:10+00:00",
+     "url": "https://status.mistral.ai/incidents/41c4c95f-4b03-474b-838e-2053bf84bbc4",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 24,
@@ -272,11 +284,13 @@
     "median_fix_min": 73,
     "durations": "company times",
     "longest": {
-     "title": "Vibe Work issues with GLM 5.3 Short",
-     "minutes": 9136,
-     "start": "2026-11-19T15:06:46+00:00",
-     "url": "https://status.mistral.ai/incidents/b8cc1988-7510-45cc-bb41-bd2d10e730ec"
-    }
+     "title": "GLM 5.2 Service Degraded",
+     "minutes": 226,
+     "start": "2026-09-10T16:47:01+00:00",
+     "url": "https://status.mistral.ai/incidents/8eb8a3a6-286f-48ab-8581-121d6394b28d",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated errors on Workflows API",
@@ -318,7 +332,8 @@
     "hours": 0.0,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 21,
@@ -328,7 +343,8 @@
     "hours": 0.0,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": {
     "title": "\u641c\u7d22\u670d\u52a1\u5f02\u5e38\uff08Search Service Error\uff09",
@@ -357,7 +373,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 108,
+    "median_ms": 89,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -370,7 +386,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -380,7 +397,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -420,8 +438,10 @@
      "title": "Slack integrations unavailable",
      "minutes": 2932,
      "start": "2026-12-04T17:10:25+00:00",
-     "url": "https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF"
-    }
+     "url": "https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF",
+     "impact": "none"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 3,
@@ -435,8 +455,10 @@
      "title": "Slack integrations unavailable",
      "minutes": 2932,
      "start": "2026-12-04T17:10:25+00:00",
-     "url": "https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF"
-    }
+     "url": "https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF",
+     "impact": "none"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Third-party Computer connectors unavailable",
@@ -465,7 +487,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 125,
+    "median_ms": 124,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -478,7 +500,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -488,7 +511,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Multiple Endpoint Disruptions",
@@ -534,8 +558,10 @@
      "title": "Kimi Code K3 TTFT \u54cd\u5e94\u5ef6\u8fdf\u5347\u9ad8",
      "minutes": 95,
      "start": "2026-11-17T08:37:44+00:00",
-     "url": "https://stspg.io/35g3z539m0mv"
-    }
+     "url": "https://stspg.io/35g3z539m0mv",
+     "impact": "critical"
+    },
+    "uniform_label": "critical"
    },
    "reported_90d": {
     "incidents": 50,
@@ -549,8 +575,10 @@
      "title": "Kimi Code K3 OTPS \u54cd\u5e94\u751f\u6210\u901f\u5ea6\u4e25\u91cd\u4e0b\u964d",
      "minutes": 460,
      "start": "2026-11-01T04:58:48+00:00",
-     "url": "https://stspg.io/l5797zbx1l7b"
-    }
+     "url": "https://stspg.io/l5797zbx1l7b",
+     "impact": "critical"
+    },
+    "uniform_label": "critical"
    },
    "last_incident": {
     "title": "Kimi Code K2.8 Preview \u8bf7\u6c42\u5904\u7406\u4e25\u91cd\u5f02\u5e38",
@@ -579,7 +607,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 212,
+    "median_ms": 208,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -592,7 +620,8 @@
     "hours": 0.0,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": "minor"
    },
    "reported_90d": {
     "incidents": 50,
@@ -602,7 +631,8 @@
     "hours": 0.0,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": "minor"
    },
    "last_incident": {
     "title": "Elevated errors on Text-to-Speech",
@@ -644,7 +674,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -654,7 +685,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -677,7 +709,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 418,
+    "median_ms": 426,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -690,7 +722,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -700,7 +733,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -723,7 +757,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 166,
+    "median_ms": 153,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -736,7 +770,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -746,7 +781,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -769,7 +805,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 75,
+    "median_ms": 82,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -782,7 +818,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -792,7 +829,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -815,7 +853,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 101,
+    "median_ms": 103,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -828,7 +866,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 3,
@@ -839,11 +878,13 @@
     "median_fix_min": 23,
     "durations": "company times",
     "longest": {
-     "title": "Model Performance or Availability Issue - minimaxai/minimax-m2.7",
-     "minutes": 365,
-     "start": "2026-10-10T10:09:21+00:00",
-     "url": "https://groqstatus.com/incidents/01M4JMKRA4NHDTCXSE2AYQB7SG"
-    }
+     "title": "Model Performance or Availability Issue",
+     "minutes": 18,
+     "start": "2026-10-12T18:17:47+00:00",
+     "url": "https://groqstatus.com/incidents/01M4RNBH8R850TCY7FTW0VBJ1T",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Model Performance or Availability Issue",
@@ -885,7 +926,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -895,7 +937,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 2,
@@ -918,7 +961,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 58,
+    "median_ms": 68,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -935,8 +978,10 @@
      "title": "Service Degradation for\u00a0Kimi K3.1 Pro US",
      "minutes": 100,
      "start": "2026-11-24T09:39:28+00:00",
-     "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9"
-    }
+     "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9",
+     "impact": "minor"
+    },
+    "uniform_label": "minor"
    },
    "reported_90d": {
     "incidents": 25,
@@ -950,8 +995,10 @@
      "title": "Service Degradation for\u00a0Kimi K3.1 Pro US",
      "minutes": 100,
      "start": "2026-11-24T09:39:28+00:00",
-     "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9"
-    }
+     "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9",
+     "impact": "minor"
+    },
+    "uniform_label": "minor"
    },
    "last_incident": {
     "title": "Service Degradation for\u00a0DeepSeek V4.1 Flash 1017 Flex",
@@ -980,7 +1027,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 50,
+    "median_ms": 60,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -993,7 +1040,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -1003,7 +1051,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -1043,8 +1092,10 @@
      "title": "Degraded performance - AWS CDN (Singapore)",
      "minutes": 136,
      "start": "2026-11-13T06:30:00+00:00",
-     "url": "https://status.huggingface.co/incident/1124142"
-    }
+     "url": "https://status.huggingface.co/incident/1124142",
+     "impact": "minor"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 3,
@@ -1055,11 +1106,13 @@
     "median_fix_min": 957,
     "durations": "approximate (first to last update)",
     "longest": {
-     "title": "Slower downloads in the Asia-Pacific region",
-     "minutes": 4314,
-     "start": "2026-09-22T18:48:00+00:00",
-     "url": "https://status.huggingface.co/incident/1071500"
-    }
+     "title": "Some GPU Jobs and Spaces failing to start",
+     "minutes": 957,
+     "start": "2026-09-24T18:00:00+00:00",
+     "url": "https://status.huggingface.co/incident/1073772",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Degraded performance - AWS CDN (Singapore)",
@@ -1105,8 +1158,10 @@
      "title": "Microsoft Azure is down on OpenRouter",
      "minutes": 96,
      "start": "2026-11-24T20:08:00+00:00",
-     "url": "https://status.openrouter.ai/b31edf5a-b5cb-4ac6-8abb-323618a2abe2"
-    }
+     "url": "https://status.openrouter.ai/b31edf5a-b5cb-4ac6-8abb-323618a2abe2",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 8,
@@ -1117,11 +1172,13 @@
     "median_fix_min": 97,
     "durations": "approximate (first to last update)",
     "longest": {
-     "title": "Activity logs, usage metrics reporting are experiencing delays",
-     "minutes": 2273,
-     "start": "2026-10-15T14:50:00+00:00",
-     "url": "https://status.openrouter.ai/22d9537c-f678-4fde-99d3-4eddaf812863"
-    }
+     "title": "Meta Provider API calls are failing on OpenRouter with error 401.",
+     "minutes": 98,
+     "start": "2026-09-24T22:55:00+00:00",
+     "url": "https://status.openrouter.ai/7e562219-ff53-496e-94b8-e416c40bfce0",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Errors on some requests routed to DeepSeek's own API",
@@ -1167,8 +1224,10 @@
      "title": "Partial Service Disruption",
      "minutes": 0,
      "start": "2026-12-01T11:49:37+00:00",
-     "url": "https://stspg.io/l4dzksgvqlx5"
-    }
+     "url": "https://stspg.io/l4dzksgvqlx5",
+     "impact": "minor"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 4,
@@ -1182,8 +1241,10 @@
      "title": "Partial Service Disruption",
      "minutes": 298,
      "start": "2026-09-25T12:16:49+00:00",
-     "url": "https://stspg.io/mnkgcr15z19x"
-    }
+     "url": "https://stspg.io/mnkgcr15z19x",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Partial Service Disruption",
@@ -1212,7 +1273,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 212,
+    "median_ms": 254,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1225,7 +1286,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -1235,7 +1297,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": {
     "title": "SambaNova Cloud login authentication is not functional",
@@ -1264,7 +1327,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 406,
+    "median_ms": 426,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1277,7 +1340,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -1287,7 +1351,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -1324,11 +1389,13 @@
     "median_fix_min": 32,
     "durations": "company times",
     "longest": {
-     "title": "Elevated errors for multiple models on Model APIs",
-     "minutes": 106,
-     "start": "2026-11-14T05:12:15+00:00",
-     "url": "https://stspg.io/704gwk5n8w86"
-    }
+     "title": "Model APIs are down for all models",
+     "minutes": 21,
+     "start": "2026-11-11T19:17:23+00:00",
+     "url": "https://stspg.io/1bf5v9jhdwt8",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 26,
@@ -1339,11 +1406,13 @@
     "median_fix_min": 32,
     "durations": "company times",
     "longest": {
-     "title": "Elevated errors for Kimi-K3 on Model APIs. **Dedicated Inference is not affected**",
-     "minutes": 309,
-     "start": "2026-11-05T21:35:45+00:00",
-     "url": "https://stspg.io/zfd8m82n5j8g"
-    }
+     "title": "Kimi K3 Model API outage",
+     "minutes": 55,
+     "start": "2026-09-20T07:19:01+00:00",
+     "url": "https://stspg.io/h2pvtp3x3np1",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated errors for Kimi-K3 in US",
@@ -1386,11 +1455,13 @@
     "median_fix_min": 16,
     "durations": "approximate (first to last update)",
     "longest": {
-     "title": "Datadog integrations disrupted",
-     "minutes": 124,
-     "start": "2026-11-18T23:35:00+00:00",
-     "url": "https://status.modal.com/incident/1129564"
-    }
+     "title": "Some Sandboxes experiencing creation failures",
+     "minutes": 24,
+     "start": "2026-11-10T19:35:00+00:00",
+     "url": "https://status.modal.com/incident/1121321",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 14,
@@ -1401,11 +1472,13 @@
     "median_fix_min": 10,
     "durations": "approximate (first to last update)",
     "longest": {
-     "title": "Datadog integrations disrupted",
-     "minutes": 124,
-     "start": "2026-11-18T23:35:00+00:00",
-     "url": "https://status.modal.com/incident/1129564"
-    }
+     "title": "Some Sandboxes experiencing creation failures",
+     "minutes": 24,
+     "start": "2026-11-10T19:35:00+00:00",
+     "url": "https://status.modal.com/incident/1121321",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Volume V1 and Deployment Degradation",
@@ -1447,7 +1520,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -1457,7 +1531,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated Error Rates For SSO Login",
@@ -1500,11 +1575,13 @@
     "median_fix_min": 88,
     "durations": "company times",
     "longest": {
-     "title": "Intermittent Elevated Tail Latency and Connection Timeouts",
-     "minutes": 1220,
-     "start": "2026-12-03T20:07:25+00:00",
-     "url": "https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB"
-    }
+     "title": "Increased Latency and Errors",
+     "minutes": 328,
+     "start": "2026-11-18T15:34:42+00:00",
+     "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 25,
@@ -1515,11 +1592,13 @@
     "median_fix_min": 108,
     "durations": "company times",
     "longest": {
-     "title": "Intermittent Elevated Tail Latency and Connection Timeouts",
-     "minutes": 1220,
-     "start": "2026-12-03T20:07:25+00:00",
-     "url": "https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB"
-    }
+     "title": "Increased Latency and Errors",
+     "minutes": 328,
+     "start": "2026-11-18T15:34:42+00:00",
+     "url": "https://status.elevenlabs.io/incidents/01M7QMQH05JXV3SKSM1H6PJZD2",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Studio Video Export Failures",
@@ -1562,11 +1641,13 @@
     "median_fix_min": 99,
     "durations": "company times",
     "longest": {
-     "title": "Degraded performance in Deepgram API (AU, EU, IN & Global)",
-     "minutes": 1464,
-     "start": "2026-12-04T13:00:34+00:00",
-     "url": "https://stspg.io/rdwdrgv89w9t"
-    }
+     "title": "Elevated error connecting to self hosted license server",
+     "minutes": 14,
+     "start": "2026-12-07T09:04:00+00:00",
+     "url": "https://stspg.io/xqztmw7f0gc4",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 24,
@@ -1577,11 +1658,13 @@
     "median_fix_min": 95,
     "durations": "company times",
     "longest": {
-     "title": "Degraded performance in Deepgram API (AU, EU, IN & Global)",
-     "minutes": 1464,
-     "start": "2026-12-04T13:00:34+00:00",
-     "url": "https://stspg.io/rdwdrgv89w9t"
-    }
+     "title": "Elevated 5xx Errors",
+     "minutes": 1139,
+     "start": "2026-10-22T16:00:55+00:00",
+     "url": "https://stspg.io/yfyw2wff9xjp",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated Connection Latency",
@@ -1627,8 +1710,10 @@
      "title": "Increase in errors on new connects for Real-time STT sessions in the US region",
      "minutes": 0,
      "start": "2026-11-20T19:05:47+00:00",
-     "url": "https://stspg.io/29vxjpnth0ct"
-    }
+     "url": "https://stspg.io/29vxjpnth0ct",
+     "impact": "minor"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 10,
@@ -1642,8 +1727,10 @@
      "title": "Increased processing times and errors for Universal-3.5 Pro on the EU async endpoint",
      "minutes": 78,
      "start": "2026-10-05T10:21:14+00:00",
-     "url": "https://stspg.io/t922x5tcvs4n"
-    }
+     "url": "https://stspg.io/t922x5tcvs4n",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Increase in errors on new connects for Real-time STT sessions in the US region",
@@ -1672,7 +1759,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 196,
+    "median_ms": 224,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1685,7 +1772,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 1,
@@ -1699,8 +1787,10 @@
      "title": "Investigating elevated 500s for generation endpoints",
      "minutes": 248,
      "start": "2026-09-14T16:33:20+00:00",
-     "url": "https://status.stability.ai/incidents/01M2GC86367SMXBZ6R9DJPYPVW"
-    }
+     "url": "https://status.stability.ai/incidents/01M2GC86367SMXBZ6R9DJPYPVW",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Investigating elevated 500s for generation endpoints",
@@ -1746,8 +1836,10 @@
      "title": "Elevated Gemini Omni Flash failures",
      "minutes": 905,
      "start": "2026-11-20T06:10:19+00:00",
-     "url": "https://stspg.io/9h4cvl58072g"
-    }
+     "url": "https://stspg.io/9h4cvl58072g",
+     "impact": "none"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 10,
@@ -1758,11 +1850,13 @@
     "median_fix_min": 142,
     "durations": "company times",
     "longest": {
-     "title": "Elevated Gemini Omni Flash failures",
-     "minutes": 905,
-     "start": "2026-11-20T06:10:19+00:00",
-     "url": "https://stspg.io/9h4cvl58072g"
-    }
+     "title": "Scheduled Maintenance",
+     "minutes": 144,
+     "start": "2026-10-17T18:55:03+00:00",
+     "url": "https://stspg.io/svh2jn535f9s",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated Gemini Omni Flash failures",
@@ -1804,7 +1898,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 2,
@@ -1818,8 +1913,10 @@
      "title": "Ray2 increased queue times",
      "minutes": 780,
      "start": "2026-09-16T12:00:00+00:00",
-     "url": "https://status.lumalabs.ai/incident/1065762"
-    }
+     "url": "https://status.lumalabs.ai/incident/1065762",
+     "impact": "minor"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Ray2 increased queue times",
@@ -1865,8 +1962,10 @@
      "title": "Ideogram website and API are down",
      "minutes": 67,
      "start": "2026-11-18T17:35:17+00:00",
-     "url": "https://stspg.io/2k0zb4ldxjh8"
-    }
+     "url": "https://stspg.io/2k0zb4ldxjh8",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 9,
@@ -1880,8 +1979,10 @@
      "title": "Outage",
      "minutes": 162,
      "start": "2026-10-21T10:38:50+00:00",
-     "url": "https://stspg.io/7ljfb9k9mg6d"
-    }
+     "url": "https://stspg.io/7ljfb9k9mg6d",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Ideogram website and API are down",
@@ -1927,8 +2028,10 @@
      "title": "Delays and failures in video generation",
      "minutes": 224,
      "start": "2026-11-13T03:05:38+00:00",
-     "url": "https://status.heygen.com/incidents/01M79DWBMD87758QBP9RXHF231"
-    }
+     "url": "https://status.heygen.com/incidents/01M79DWBMD87758QBP9RXHF231",
+     "impact": "minor"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 11,
@@ -1939,11 +2042,13 @@
     "median_fix_min": 81,
     "durations": "company times",
     "longest": {
-     "title": "incident fixed and monitoring",
-     "minutes": 1699,
-     "start": "2026-10-10T00:37:27+00:00",
-     "url": "https://status.heygen.com/incidents/01M4HKWJBW4FJCWTBH1FQ7AS63"
-    }
+     "title": "Video Agent GET /v3/video-agents/{session_id} 404s on all new sessions",
+     "minutes": 219,
+     "start": "2026-09-09T19:25:04+00:00",
+     "url": "https://status.heygen.com/incidents/01M23T30QPMKXVS460S0WHGC7V",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Some video generations are failing",
@@ -1985,7 +2090,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -1995,7 +2101,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Synthesia Loading Issues",
@@ -2038,11 +2145,13 @@
     "median_fix_min": 74,
     "durations": "company times",
     "longest": {
-     "title": "Custom AI Speakers, Generative Music and Sound Effects are down ",
-     "minutes": 327,
-     "start": "2026-11-18T15:42:11+00:00",
-     "url": "https://status.descript.com/incidents/01M7QN57F0MC3AP1EHJMJYPMKC"
-    }
+     "title": "Underlord is failing ",
+     "minutes": 251,
+     "start": "2026-12-03T17:48:39+00:00",
+     "url": "https://status.descript.com/incidents/01M8YGBJJGXCTEXY2QWDTC2G5S",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 14,
@@ -2053,11 +2162,13 @@
     "median_fix_min": 156,
     "durations": "company times",
     "longest": {
-     "title": "Increased latency for agent API jobs",
-     "minutes": 1997,
-     "start": "2026-10-29T17:07:32+00:00",
-     "url": "https://status.descript.com/incidents/01M64A34CQKWHKH2MAG6MG8149"
-    }
+     "title": "Avatar Outage",
+     "minutes": 337,
+     "start": "2026-11-02T18:27:32+00:00",
+     "url": "https://status.descript.com/incidents/01M6ER8G63ET2HPKQQ7JHNPN3D",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Search is not working",
@@ -2099,7 +2210,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -2109,7 +2221,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated errors caused by a Google Cloud incident",
@@ -2155,8 +2268,10 @@
      "title": "Issues signing in or signing up using Apple",
      "minutes": 235,
      "start": "2026-11-17T20:22:41+00:00",
-     "url": "https://stspg.io/nlt80624f7k6"
-    }
+     "url": "https://stspg.io/nlt80624f7k6",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 5,
@@ -2170,8 +2285,10 @@
      "title": "Issues signing in or signing up using Apple",
      "minutes": 235,
      "start": "2026-11-17T20:22:41+00:00",
-     "url": "https://stspg.io/nlt80624f7k6"
-    }
+     "url": "https://stspg.io/nlt80624f7k6",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "The Grammarly Editor is not working as expected",
@@ -2217,8 +2334,10 @@
      "title": "Otter Chat Down",
      "minutes": 1076,
      "start": "2026-11-30T18:57:37+00:00",
-     "url": "https://status.otter.ai/incidents/01M8PX3PA6HW7W85TSCFVCD77R"
-    }
+     "url": "https://status.otter.ai/incidents/01M8PX3PA6HW7W85TSCFVCD77R",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 7,
@@ -2232,8 +2351,10 @@
      "title": "Otter Chat Down",
      "minutes": 1076,
      "start": "2026-11-30T18:57:37+00:00",
-     "url": "https://status.otter.ai/incidents/01M8PX3PA6HW7W85TSCFVCD77R"
-    }
+     "url": "https://status.otter.ai/incidents/01M8PX3PA6HW7W85TSCFVCD77R",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Some users encountering error when logging in",
@@ -2276,11 +2397,13 @@
     "median_fix_min": 140,
     "durations": "company times",
     "longest": {
-     "title": "Issues with outlook connections",
-     "minutes": 1505,
-     "start": "2026-11-12T20:06:39+00:00",
-     "url": "https://www.notion-status.com/incidents/01M78NX55B86FBTY90PH64KV7R"
-    }
+     "title": "Some Notion Agent sessions may hang or stop updating",
+     "minutes": 140,
+     "start": "2026-11-10T19:54:16+00:00",
+     "url": "https://www.notion-status.com/incidents/01M73GD2431C577QYYH7W6TMNQ",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 25,
@@ -2291,11 +2414,13 @@
     "median_fix_min": 202,
     "durations": "company times",
     "longest": {
-     "title": "Degraded performance in Notion and the Notion API",
-     "minutes": 11618,
-     "start": "2026-10-13T17:17:50+00:00",
-     "url": "https://www.notion-status.com/incidents/01M4V4AG3010QFBRFHFP5ZGH1W"
-    }
+     "title": "Unable to install connections created by other workspace members",
+     "minutes": 1197,
+     "start": "2026-10-20T18:46:45+00:00",
+     "url": "https://www.notion-status.com/incidents/01M5DA6BAN51BD0SQJ54126TA6",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Database views may fail to load",
@@ -2337,7 +2462,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -2347,7 +2473,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -2370,7 +2497,7 @@
     "days": 1,
     "checks": 10,
     "answered_pct": 100.0,
-    "median_ms": 172,
+    "median_ms": 150,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -2383,7 +2510,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -2393,7 +2521,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": null,
    "history_items": 0,
@@ -2430,11 +2559,13 @@
     "median_fix_min": 33,
     "durations": "company times",
     "longest": {
-     "title": "Copilot experiencing degraded model availability for some GPT models",
-     "minutes": 74,
-     "start": "2026-11-13T20:13:51+00:00",
-     "url": "https://stspg.io/cppzsh0j19vy"
-    }
+     "title": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
+     "minutes": 49,
+     "start": "2026-11-09T23:16:32+00:00",
+     "url": "https://stspg.io/t5gqmprtrdf2",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 13,
@@ -2448,8 +2579,10 @@
      "title": "Disruption with some Copilot services",
      "minutes": 75,
      "start": "2026-10-28T14:12:53+00:00",
-     "url": "https://stspg.io/bwcyq078jzms"
-    }
+     "url": "https://stspg.io/bwcyq078jzms",
+     "impact": "critical"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Disruption with some GitHub services",
@@ -2492,11 +2625,13 @@
     "median_fix_min": 62,
     "durations": "company times",
     "longest": {
-     "title": "Degraded Gemini 4 Carbon",
-     "minutes": 9053,
-     "start": "2026-11-19T16:01:13+00:00",
-     "url": "https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b"
-    }
+     "title": "Elevated errors for some requests",
+     "minutes": 91,
+     "start": "2026-11-12T20:08:15+00:00",
+     "url": "https://status.x.ai/history?incident=cursor-com%2Fps_94275750e294382d",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 50,
@@ -2507,11 +2642,13 @@
     "median_fix_min": 67,
     "durations": "company times",
     "longest": {
-     "title": "Degraded Gemini 4 Carbon",
-     "minutes": 9053,
-     "start": "2026-11-19T16:01:13+00:00",
-     "url": "https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b"
-    }
+     "title": "Multiple services degraded",
+     "minutes": 118,
+     "start": "2026-10-28T21:15:10+00:00",
+     "url": "https://status.x.ai/history?incident=automations%2Fps_d25569b21cabd283",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Bugbot reviews delayed or not completing",
@@ -2553,7 +2690,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 0,
@@ -2563,7 +2701,8 @@
     "hours": null,
     "median_fix_min": null,
     "durations": null,
-    "longest": null
+    "longest": null,
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Elevated errors on Windsurf",
@@ -2609,8 +2748,10 @@
      "title": "11",
      "minutes": 1461,
      "start": "2026-11-24T18:26:04+00:00",
-     "url": "https://status.replit.com/incidents/e9ea6409-2777-4f6b-818e-76f76b0d222a"
-    }
+     "url": "https://status.replit.com/incidents/e9ea6409-2777-4f6b-818e-76f76b0d222a",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 24,
@@ -2624,8 +2765,10 @@
      "title": "GitHub connector may not be working for users",
      "minutes": 18647,
      "start": "2026-09-24T16:05:29+00:00",
-     "url": "https://status.replit.com/incidents/edf53552-3bc7-4cc7-a8a8-75a29fba548e"
-    }
+     "url": "https://status.replit.com/incidents/edf53552-3bc7-4cc7-a8a8-75a29fba548e",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Replit Agent is having errors with publishing",
@@ -2671,8 +2814,10 @@
      "title": "Intermittent errors for some users",
      "minutes": 294,
      "start": "2026-11-20T16:29:22+00:00",
-     "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1"
-    }
+     "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1",
+     "impact": "minor"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 25,
@@ -2683,11 +2828,13 @@
     "median_fix_min": 57,
     "durations": "company times",
     "longest": {
-     "title": "Intermittent errors for some users",
-     "minutes": 294,
-     "start": "2026-11-20T16:29:22+00:00",
-     "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1"
-    }
+     "title": "Delays syncing with GitHub",
+     "minutes": 129,
+     "start": "2026-10-21T16:33:16+00:00",
+     "url": "https://status.lovable.dev/incidents/01M5FMYN5WN99KFCDS5E4K09M9",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Lovable and published apps unavailable for many users",
@@ -2733,8 +2880,10 @@
      "title": "[Console][Nexus Public Preview] Intermittent errors on sign-in attempts",
      "minutes": 2985,
      "start": "2026-11-23T15:11:53+00:00",
-     "url": "https://stspg.io/wgrnj2h73cmm"
-    }
+     "url": "https://stspg.io/wgrnj2h73cmm",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "reported_90d": {
     "incidents": 10,
@@ -2748,8 +2897,10 @@
      "title": "[Console][Nexus Public Preview] Intermittent errors on sign-in attempts",
      "minutes": 2985,
      "start": "2026-11-23T15:11:53+00:00",
-     "url": "https://stspg.io/wgrnj2h73cmm"
-    }
+     "url": "https://stspg.io/wgrnj2h73cmm",
+     "impact": "major"
+    },
+    "uniform_label": null
    },
    "last_incident": {
     "title": "Some pod-based indexes inaccessible",
