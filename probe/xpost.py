@@ -201,7 +201,8 @@ def main(now=None):
     # 4. queue, feed items, one highlight
     todo, digest = plan(items, state, now)
     qp = ROOT / "state" / "x_queue.json"
-    queue = [q for q in (json.loads(qp.read_text()) if qp.exists() else []) if q.get("id") not in state["posted"]]
+    queue = [q for q in (json.loads(qp.read_text()) if qp.exists() else []) if q.get("id") not in state["posted"]
+             and (not q.get("after") or q["after"] <= now.isoformat())]   # "after": not before this UTC time (spaced findings posts)
     room = max(0, min(PER_RUN, PER_DAY - state["days"].get(day, 0)))
     qnow = queue[:room]
     todo = [{"guid": q["id"], "text": q["text"], "kind": "queue"} for q in qnow] + todo[: max(0, room - len(qnow))]
