@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-07T13:18:05+00:00",
+ "generated_at": "2026-12-07T14:19:12+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 953,
-   "stories_7d": 7769,
+   "stories_24h": 971,
+   "stories_7d": 7771,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     13
+     14
     ],
     [
      "Nvidia",
-     8
+     9
     ],
     [
      "OpenAI / ChatGPT",
-     7
+     6
     ],
     [
      "Perplexity",
@@ -32,156 +32,137 @@
      1
     ]
    ],
-   "as_of": "2026-12-07T13:18:05+00:00"
+   "as_of": "2026-12-07T14:19:12+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 72,
+   "samples_in_baseline": 73,
    "sample_seconds": 120,
-   "posts_sampled": 3032,
-   "ai_posts_per_hour": 360,
+   "posts_sampled": 3586,
+   "ai_posts_per_hour": 330,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     210
-    ],
-    [
-     "Anthropic / Claude",
-     90
+     150
     ],
     [
      "OpenAI / ChatGPT",
-     60
+     90
+    ],
+    [
+     "Anthropic / Claude",
+     30
+    ],
+    [
+     "Microsoft Copilot",
+     30
+    ],
+    [
+     "xAI / Grok",
+     30
     ]
    ],
-   "as_of": "2026-12-07T13:18:05+00:00"
+   "as_of": "2026-12-07T14:19:12+00:00"
   },
   "x": {
    "ok": true,
    "requests": 24,
-   "spikes": {
-    "anthropic+trouble": {
-     "now": 48,
-     "usual": 15,
-     "lift": 3.0,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1027
-    ],
-    [
-     "Anthropic / Claude",
-     765
-    ],
-    [
-     "xAI / Grok",
-     760
+     1455
     ],
     [
      "Nvidia",
-     518
+     1271
+    ],
+    [
+     "xAI / Grok",
+     1246
+    ],
+    [
+     "Anthropic / Claude",
+     1109
     ],
     [
      "DeepSeek",
-     110
+     141
     ],
     [
-     "Microsoft Copilot",
-     75
+     "Qwen (Alibaba)",
+     93
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 103491,
-   "mentions_usual_day": 125404,
+   "mentions_24h": 107222,
+   "mentions_usual_day": 124634,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 28184,
-     "usual": 31783
+     "h24": 29041,
+     "usual": 31648
     },
     {
      "name": "xAI / Grok",
-     "h24": 26925,
-     "usual": 29233
+     "h24": 27288,
+     "usual": 29126
     },
     {
      "name": "Nvidia",
-     "h24": 20455,
-     "usual": 31976
+     "h24": 21994,
+     "usual": 31759
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 19481,
-     "usual": 23351
+     "h24": 20192,
+     "usual": 23120
     },
     {
      "name": "DeepSeek",
-     "h24": 2507,
-     "usual": 2586
+     "h24": 2667,
+     "usual": 2555
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1740,
-     "usual": 1735
+     "h24": 1761,
+     "usual": 1728
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1638,
-     "usual": 1681
+     "h24": 1730,
+     "usual": 1666
     },
     {
      "name": "Google Gemini",
-     "h24": 1105,
-     "usual": 1253
+     "h24": 1079,
+     "usual": 1246
     }
    ],
-   "as_of": "2026-12-07T10:18:11+00:00",
-   "requests_today": 72,
+   "as_of": "2026-12-07T14:19:12+00:00",
+   "requests_today": 96,
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "anthropic+trouble",
-   "label": "Anthropic / Claude · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 48,
-     "usual": 15,
-     "lift": 3.0,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": true,
-   "urgent": false,
-   "score": 3.9
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
   "since": "2026-11-30",
   "repos": [
    {
-    "name": "wrong-nebula/forma",
-    "url": "https://github.com/wrong-nebula/forma",
-    "stars": 12219,
+    "name": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "stars": 12277,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 1725,
+    "stars": 1808,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -202,21 +183,21 @@
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 535,
+    "stars": 539,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 456,
+    "stars": 485,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
    {
     "name": "matheusmongarde/zapflow",
     "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 414,
+    "stars": 416,
     "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
     "created": "2026-12-02"
    },

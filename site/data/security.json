@@ -1,16 +1,8 @@
 {
- "generated_at": "2026-12-07T13:15:57+00:00",
+ "generated_at": "2026-12-07T14:15:56+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
-  {
-   "id": "CVE-2026-145918",
-   "keyword": "openai",
-   "published": "2026-12-07T02:18:57.363",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin parent dentries in SMB2 CREATE ACL path\n\nsmb2_open() and smb_inherit_dacl() read a child's d_parent without a\ndentry reference. A concurrent SMB request can move the child and\nremove the parent while ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145918"
-  },
   {
    "id": "CVE-2026-143658",
    "keyword": "llm",
@@ -132,17 +124,6 @@
    ],
    "summary": "vLLM from 0.32.0rc0 before 0.34.0 contains a protection mechanism bypass that allows remote callers to supply untrusted chat templates through the /v1/systemone endpoint's chat_template_kwargs, skipping validate_chat_template(). Attackers can replace operator-pinned system blocks",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037"
-  },
-  {
-   "id": "CVE-2026-144774",
-   "keyword": "openai",
-   "published": "2026-12-04T17:19:21.867",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A vulnerability was determined in OpenAirInterface oai-cn5g-amf 2.2.2. This impacts the function Nssai::Decode of the file src/common-src/nas/ies/Nssai.cpp of the component NAS. This manipulation causes out-of-bounds read. The attack may be initiated remotely. The exploit has bee",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144774"
   },
   {
    "id": "CVE-2026-144770",
@@ -379,6 +360,22 @@
    ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: drain link readers before stopping removed links\n\nRemoving an MLO link can leave work queued on its link container after\nthe container is freed.\n\nieee80211_tear_down_links() stops each link befor",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143068"
+  },
+  {
+   "id": "CVE-2026-143067",
+   "keyword": "llm",
+   "published": "2026-12-03T10:17:36.520",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: recheck injected headers after removing FCS\n\nInjecting a short frame with IEEE80211_RADIOTAP_F_FCS on a monitor\ninterface can pass a truncated 802.11 header to transmit handlers.\n\nieee80211_monit",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143067"
+  },
+  {
+   "id": "CVE-2026-143066",
+   "keyword": "llm",
+   "published": "2026-12-03T10:17:36.353",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: recheck the IBSS station limit before insertion\n\nFrames from successive unknown IBSS peers can make the deferred worker\ninstall more than 128 stations.\n\nThe receive path checks local->num_sta bef",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143066"
   }
  ]
 }
