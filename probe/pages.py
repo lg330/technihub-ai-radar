@@ -62,12 +62,16 @@ credit to "rAIdar by TechniHub" and a link; third-party data keeps its own licen
 <a href="{base}feed.xml">RSS</a> · <a href="{base}weekly/">AI this week</a></footer></main><!-- ANALYTICS --></body></html>
 """
 
-def render(slug, title, h1, desc, body, now, ld_type="WebPage"):
+def render(slug, title, h1, desc, body, now, ld_type="WebPage", faq=None):
     url = BASE + slug + "/"
-    ld = json.dumps({"@context": "https://schema.org", "@type": ld_type, "name": title, "description": desc, "url": url,
+    ld = ({"@context": "https://schema.org", "@type": ld_type, "name": title, "description": desc, "url": url,
                      "dateModified": now.replace(microsecond=0).isoformat(), "isAccessibleForFree": True,
                      "publisher": {"@type": "Organization", "name": "TechniHub FZE", "url": "https://technihub.net"},
-                     "license": "https://creativecommons.org/licenses/by/4.0/"}, ensure_ascii=False).replace("</", "<\\/")
+                     "license": "https://creativecommons.org/licenses/by/4.0/"})
+    if faq:   # FAQ structured data (search engines show it as questions and answers)
+        ld = [ld, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": an}} for q, an in faq]}]
+    ld = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     live = (load("forecasts.json", {}) or {}).get("status") == "published"
     nav = "".join(f'<a href="{BASE}{s}/">{e(t)}</a>' for s, t in NAV if s != slug and (live or s != "ai-forecasts"))
     out = SITE / slug / "index.html"
@@ -77,6 +81,54 @@ def render(slug, title, h1, desc, body, now, ld_type="WebPage"):
     return url
 
 # ---------- pages
+CORE_IDS = {"openai", "anthropic", "google", "mistral", "deepseek"}
+SHORT = {"xai": "Grok", "moonshot": "Kimi", "qwen": "Qwen", "zai": "GLM (Z.ai)", "nvidia": "NVIDIA NIM", "notion": "Notion AI",
+         "copilot_ms": "Microsoft Copilot", "github_copilot": "GitHub Copilot", "otter": "Otter.ai"}
+
+def service_down_pages(now):
+    """One 'Is <service> down?' page per watched AI service beyond the five headline ones, plus the hub table rows."""
+    W = load("watch_latest.json", {}) or {}
+    A = {x["id"]: x for x in (load("ai_reliability.json", {}) or {}).get("services", [])}
+    cats = json.loads((ROOT / "probe" / "watch.json").read_text())["categories"]
+    live = {x["id"]: x for x in W.get("services", [])}
+    ST = {"down": ("Yes: {a} looks down right now.", "bad", "Down"), "degraded": ("Partly: {a} is working, but there is a reported problem.", "warn", "Issue"),
+          "up": ("No: {a} is working.", "ok", "Working"), "unknown": ("Not known: {a} has no public live status we can read; see its recent incidents below.", "warn", "—")}
+    urls, rows = [], {}
+    for pid, x in A.items():
+        if pid in CORE_IDS: continue
+        app = SHORT.get(pid) or re.sub(r"\s*\(.*\)$", "", x["name"])
+        slug = re.sub(r"[^a-z0-9]+", "-", app.lower()).strip("-")
+        lv = live.get(pid) or {}
+        ans, cls, short = ST.get(lv.get("status") or "unknown", ST["unknown"])
+        ans = ans.format(a=app)
+        m, b30, b90 = x.get("measured") or {}, x["reported_30d"], x["reported_90d"]
+        inc = [i for i in lv.get("incidents") or [] if i.get("status") not in ("resolved", "postmortem")]
+        last = x.get("last_incident")
+        body = (f'<p class="ans {cls}">{e(ans)}</p>'
+                + (f'<p>Our check: {e(app)} {"answered" if (lv.get("api") or {}).get("state") == "ok" else "did not answer properly"}'
+                   f'{" in " + str(lv["api"]["latency_ms"]) + " ms" if (lv.get("api") or {}).get("latency_ms") else ""}, checked {ago(W.get("generated_at"), now)} (one US cloud data centre). Basis: {e(lv.get("basis"))}.</p>'
+                   if lv.get("api") else f'<p>Basis: {e(lv.get("basis") or "company status page")}; checked {ago(W.get("generated_at"), now)}.</p>')
+                + (f'<h2>What the company reports now</h2><ul>' + "".join(f'<li>{e(i.get("name"))} <span class="s">({e(i.get("impact"))}, {e(i.get("status"))})</span></li>' for i in inc) + "</ul>" if inc else "")
+                + f'<h2>Last 30 and 90 days</h2><ul>'
+                + (f'<li>Answered {m["answered_pct"]:g}% of our checks (since {fd(A and (load("ai_reliability.json", {}) or {}).get("measured_from"))}){", typical answer " + str(m["median_ms"]) + " ms" if m.get("median_ms") else ""}.</li>' if m.get("answered_pct") is not None else "")
+                + (f'<li>{b30["incidents"]} incidents reported in 30 days; {b90["incidents"]} in 90 days ({b90["major"]} major or critical){" since " + fd(b90["since"]) if b90.get("since") else ""}.</li>'
+                   f'<li>Typical time to fix: {fmt_min(b90.get("median_fix_min"))}; longest: {fmt_min((b90.get("longest") or {}).get("minutes"))}.</li>' if x.get("feed") else "<li>The company publishes no incident feed we can read.</li>")
+                + (f'<li>Last incident: {a(last.get("title"), last.get("url"))} ({fd(last.get("start"))}).</li>' if last else "")
+                + "</ul>"
+                + (f'<p>Official status page: {a(x["status_page"], x["status_page"])}</p>' if x.get("status_page") else "")
+                + f'<p class="s">Compare {e(app)} with 47 other AI services on the <a href="{BASE}ai-reliability/">AI reliability report</a> (free PDF and data). '
+                  f'All services at once: <a href="{BASE}is-ai-down/">Is AI down?</a></p>')
+        urls.append(render(f"is-{slug}-down", f"Is {app} down? Live status, checked every 15 minutes · rAIdar", f"Is {app} down right now?",
+                           f"Live check of {app}: working or not, the company's own status, incidents and time to fix in the last 90 days.", body, now,
+                           faq=[(f"Is {app} down right now?", f"{ans} Checked by rAIdar every 15 minutes."),
+                                (f"How often does {app} have incidents?", f"{b90['incidents']} incidents reported on its status page in the last 90 days, {b90['major']} major or critical; typical time to fix {fmt_min(b90.get('median_fix_min'))}." if x.get("feed") else f"{app} publishes no incident feed rAIdar can read.")]))
+        rows.setdefault(x["cat"], []).append(f'<tr><td><a href="{BASE}is-{slug}-down/">{e(app)}</a></td><td class="{cls}">{short}</td>'
+                                            f'<td>{(str(lv["api"]["latency_ms"]) + " ms") if (lv.get("api") or {}).get("latency_ms") else "—"}</td>'
+                                            f'<td>{b90["incidents"] if x.get("feed") else "—"}</td></tr>')
+    html_rows = "".join(f'<h2>{e(cats[c])}</h2><div class="tw"><table><tr><th>Service</th><th>Now</th><th>Answer time</th><th>Incidents (90 d)</th></tr>{"".join(r)}</table></div>'
+                        for c, r in rows.items())
+    return urls, html_rows
+
 def down_pages(now):
     L = load("latest.json", {}) or {}
     RM = ((load("reliability.json", {}) or {}).get("this_month") or {})
@@ -104,17 +156,22 @@ def down_pages(now):
                 + '<p class="s">We check every 15 minutes. "Working" means the service answered our test request; it does not test every feature. '
                   f'See all AI services at once on <a href="{BASE}is-ai-down/">Is AI down?</a></p>')
         urls.append(render(f"is-{slug}-down", f"Is {app} down? Live status, checked every 15 minutes · rAIdar",
-                           f"Is {app} down right now?", f"Live check of {app} ({co}): working or not, the company's own status, and the last 30 days.", body, now))
+                           f"Is {app} down right now?", f"Live check of {app} ({co}): working or not, the company's own status, and the last 30 days.", body, now,
+                           faq=[(f"Is {app} down right now?", f"{ans} Checked by rAIdar every 15 minutes; last check {L.get('generated_at', '')[:16].replace('T', ' ')} UTC."),
+                                (f"How can I check if {app} is down?", f"rAIdar checks {app} every 15 minutes and shows {co}'s own status page next to its own test: {BASE}is-{slug}-down/")]))
         rows.append(f'<tr><td><a href="{BASE}is-{slug}-down/">{e(app)}</a> <span class="s">{e(co)}</span></td><td class="{cls}">{e(ans.split(":")[0])}</td>'
                     f'<td>{str(api.get("latency_ms")) + " ms" if api.get("latency_ms") else "—"}</td><td>{f"{a30['answered_pct']:g}%" if a30.get("checks") else "—"}</td></tr>')
     CS = {"none": "working", "minor": "minor issue", "major": "major issue", "critical": "major outage", "maintenance": "maintenance"}
     cloud = "".join(f'<li>{e(c["name"])}: {e(CS.get(c.get("status"), c.get("status")))}{"; " + "; ".join(e(i["name"]) for i in c.get("incidents", [])[:2]) if c.get("incidents") else ""}</li>'
                     for c in (load("infra.json", {}) or {}).get("cloud", []))
+    more_urls, more = service_down_pages(now)
+    urls += more_urls
     body = ('<div class="tw"><table><tr><th>AI service</th><th>Down?</th><th>Answer time</th><th>This month</th></tr>' + "".join(rows) + "</table></div>"
+            + more
             + (f"<h2>Clouds AI runs on</h2><ul>{cloud}</ul>" if cloud else "")
             + '<p class="s">"No" = the service answered our test request in the last check. "Partly" = it answers, but the company reports a problem.</p>')
-    urls.append(render("is-ai-down", "Is AI down? ChatGPT, Claude, Gemini, Le Chat, DeepSeek: live status · rAIdar", "Is AI down right now?",
-                       "Live status of ChatGPT, Claude, Gemini, Le Chat and DeepSeek, checked every 15 minutes, with each company's own status.", body, now))
+    urls.append(render("is-ai-down", "Is AI down? ChatGPT, Claude, Gemini, Grok, Cursor and 40+ AI services: live status · rAIdar", "Is AI down right now?",
+                       "Live status of ChatGPT, Claude, Gemini, Grok, Perplexity, Cursor, GitHub Copilot, ElevenLabs and 40 more AI services, checked every 15 minutes, with each company's own status.", body, now))
     return urls
 
 REPORT_BOX = ('<div class="dl"><b>Free report (PDF):</b> <a href="{base}reports/raidar-ai-monitor-latest.pdf">AI Reliability &amp; Harms Monitor, {month}</a>'
@@ -386,7 +443,7 @@ def forecasts_page(now, preview=False):
                    body, now)]
 
 def sitemap(urls, now):
-    extra = [BASE, BASE + "about.html", BASE + "weekly/"] + [BASE + "weekly/" + p.name for p in sorted((SITE / "weekly").glob("*-W*.html"))]
+    extra = [BASE, BASE + "ar/", BASE + "es/", BASE + "fr/", BASE + "about.html", BASE + "weekly/"] + [BASE + "weekly/" + p.name for p in sorted((SITE / "weekly").glob("*-W*.html"))]
     stamp = now.date().isoformat()
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{e(u)}</loc><lastmod>{stamp}</lastmod></url>\n" for u in extra + urls) + "</urlset>\n")
