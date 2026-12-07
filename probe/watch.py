@@ -58,10 +58,12 @@ AI_MODELS, TODAY = {}, ""
 def check(p):
     """Company statement + our check. With an API key set, our check is a real AI reply (aicheck); otherwise the front door."""
     ai = aicheck.check(p["id"], TODAY, AI_MODELS)
-    if ai:
-        ap = {"state": ai["state"], "http": 200 if ai["state"] == "ok" else None, "latency_ms": ai["ms"], "error": ai.get("note"), "ai": True}
-    else:
+    if ai and ai["state"] == "ok":
+        ap = {"state": "ok", "http": 200, "latency_ms": ai["ms"], "error": None, "ai": True}
+    else:   # until a service's AI check has proven itself, a failed AI reply never turns the public status amber or red
         ap = api_now(p.get("api"))
+        if ai and ap is not None: ap = dict(ap, ai_failed=ai["state"], ai_note=ai.get("note"))
+    if ai: print(f"  ai check {p['id']}: {ai['state']} model={ai.get('model')} {ai.get('note') or ''} {ai.get('ms') or ''}".rstrip())
     return p["id"], status_now(p.get("status")), ap
 
 def verdict(sp, ap, prev_api):
@@ -134,7 +136,7 @@ def main(offline=False):
         status, basis = verdict(sp, ap, prev.get(p["id"]))
         out.append({"id": p["id"], "name": p["name"], "cat": p["cat"], "status": status, "basis": basis,
                     "company": (sp or {}).get("indicator"), "incidents": (sp or {}).get("incidents", []),
-                    "api": ap and {k: ap.get(k) for k in ("state", "http", "latency_ms")},
+                    "api": ap and {k: ap.get(k) for k in ("state", "http", "latency_ms", "ai_failed", "ai_note")},
                     "check": "AI reply (real request)" if (ap or {}).get("ai") else ("front door (no key)" if ap else None),
                     "model": (AI_MODELS.get(p["id"]) or {}).get("model") if (ap or {}).get("ai") else None})
         cells[p["id"]] = compact(status, ap, sp)

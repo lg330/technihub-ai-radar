@@ -51,7 +51,7 @@ def _req(url, key, kind, body=None):
     except urllib.error.HTTPError as e:
         return e.code, round((time.perf_counter() - t0) * 1000), b""
     except Exception as e:
-        return None, None, type(e).__name__.encode()
+        return None, None, (type(e).__name__ + ": " + str(e)[:80]).encode()
 
 def rank(names, kind):
     """Pick a small, cheap text model from a provider's model list."""
@@ -107,7 +107,9 @@ def check(pid, today, models):
     m = models.get(pid) or {}
     if m.get("day") != today or not m.get("model"):
         model = pick_model(pid, kind, base, key)
-        if not model: return {"state": "probe_issue", "ms": None, "model": None, "note": "could not list models"}
+        if not model:
+            code, _, _ = _req(f"{base}/models" if kind != "cohere" else f"{base}/v1/models", key, kind)
+            return {"state": "probe_issue", "ms": None, "model": None, "note": f"could not list models (HTTP {code})"}
         m = models[pid] = {"day": today, "model": model}
     code, ms, body = ask(kind, base, key, m["model"])
     if code == 200 and answered(kind, body): return {"state": "ok", "ms": ms, "model": m["model"]}
