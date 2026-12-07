@@ -1,23 +1,27 @@
 {
- "generated_at": "2026-12-07T08:18:21+00:00",
+ "generated_at": "2026-12-07T09:18:08+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 844,
-   "stories_7d": 7786,
+   "stories_24h": 873,
+   "stories_7d": 7778,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     12
+     11
+    ],
+    [
+     "OpenAI / ChatGPT",
+     7
     ],
     [
      "Nvidia",
      7
     ],
     [
-     "OpenAI / ChatGPT",
-     6
+     "DeepSeek",
+     1
     ],
     [
      "Hugging Face",
@@ -26,37 +30,37 @@
     [
      "Google Gemini",
      1
-    ],
-    [
-     "Meta AI / Llama",
-     1
     ]
    ],
-   "as_of": "2026-12-07T08:18:21+00:00"
+   "as_of": "2026-12-07T09:18:08+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 67,
+   "samples_in_baseline": 68,
    "sample_seconds": 120,
-   "posts_sampled": 1823,
-   "ai_posts_per_hour": 210,
+   "posts_sampled": 1878,
+   "ai_posts_per_hour": 270,
    "spikes": {},
    "most_mentioned": [
     [
+     "Anthropic / Claude",
+     90
+    ],
+    [
      "Nvidia",
-     120
+     90
     ],
     [
      "OpenAI / ChatGPT",
      60
     ],
     [
-     "Anthropic / Claude",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-07T08:18:21+00:00"
+   "as_of": "2026-12-07T09:18:08+00:00"
   },
   "x": {
    "ok": true,
@@ -147,28 +151,28 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 11794,
+    "stars": 11872,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1580,
+    "stars": 1581,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 1275,
+    "stars": 1368,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 513,
+    "stars": 520,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
@@ -182,7 +186,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 339,
+    "stars": 357,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -196,7 +200,7 @@
    {
     "name": "mrnote-ai/MRNote",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 222,
+    "stars": 228,
     "about": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "created": "2026-12-02"
    }
