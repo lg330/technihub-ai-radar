@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:33:37+00:00",
+ "generated_at": "2026-12-07T19:39:59+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 101
+    "latency_ms": 150
    },
    "check": "front door (no key)",
    "model": null
@@ -29,7 +29,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 67
+    "latency_ms": 96
    },
    "check": "front door (no key)",
    "model": null
@@ -77,7 +77,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 424
+    "latency_ms": 307
    },
    "check": "front door (no key)",
    "model": null
@@ -116,7 +116,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 61
+    "latency_ms": 300
    },
    "check": "front door (no key)",
    "model": null
@@ -132,7 +132,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 167
+    "latency_ms": 185
    },
    "check": "AI reply (real request)",
    "model": "north-mini-code-1.0"
@@ -148,7 +148,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 389
+    "latency_ms": 233
    },
    "check": "front door (no key)",
    "model": null
@@ -164,7 +164,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 93
+    "latency_ms": 369
    },
    "check": "front door (no key)",
    "model": null
@@ -180,7 +180,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 1042
+    "latency_ms": 568
    },
    "check": "front door (no key)",
    "model": null
@@ -196,7 +196,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 484
+    "latency_ms": 358
    },
    "check": "front door (no key)",
    "model": null
@@ -212,7 +212,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 208
+    "latency_ms": 157
    },
    "check": "front door (no key)",
    "model": null
@@ -221,14 +221,14 @@
    "id": "nvidia",
    "name": "NVIDIA (NIM API)",
    "cat": "cloud",
-   "status": "degraded",
-   "basis": "our measurement, unconfirmed (one failed check)",
+   "status": "up",
+   "basis": "our measurement",
    "company": null,
    "incidents": [],
    "api": {
-    "state": "fail",
-    "http": null,
-    "latency_ms": null
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 913
    },
    "check": "AI reply (real request)",
    "model": "z-ai/glm-5.3-flash"
@@ -244,7 +244,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 119
+    "latency_ms": 116
    },
    "check": "front door (no key)",
    "model": null
@@ -260,7 +260,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 149
+    "latency_ms": 81
    },
    "check": "front door (no key)",
    "model": null
@@ -276,7 +276,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 36
+    "latency_ms": 54
    },
    "check": "front door (no key)",
    "model": null
@@ -292,7 +292,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 60
+    "latency_ms": 83
    },
    "check": "front door (no key)",
    "model": null
@@ -308,7 +308,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 92
+    "latency_ms": 231
    },
    "check": "front door (no key)",
    "model": null
@@ -324,7 +324,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 186
+    "latency_ms": 162
    },
    "check": "AI reply (real request)",
    "model": "liquid/lfm-3-1.7b:free"
@@ -340,7 +340,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 105
+    "latency_ms": 169
    },
    "check": "front door (no key)",
    "model": null
@@ -356,7 +356,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 281
+    "latency_ms": 576
    },
    "check": "front door (no key)",
    "model": null
@@ -372,7 +372,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 449
+    "latency_ms": 321
    },
    "check": "front door (no key)",
    "model": null
@@ -436,7 +436,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 315
+    "latency_ms": 462
    },
    "check": "front door (no key)",
    "model": null
@@ -452,7 +452,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 482
+    "latency_ms": 143
    },
    "check": "front door (no key)",
    "model": null
@@ -468,7 +468,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 173
+    "latency_ms": 60
    },
    "check": "front door (no key)",
    "model": null
@@ -623,7 +623,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 142
+    "latency_ms": 339
    },
    "check": "front door (no key)",
    "model": null
