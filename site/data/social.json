@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T04:18:21+00:00",
+ "generated_at": "2026-12-07T04:23:24+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 813,
+   "stories_24h": 814,
    "stories_7d": 7790,
    "spikes": {},
    "most_mentioned": [
@@ -32,23 +32,35 @@
      1
     ]
    ],
-   "as_of": "2026-12-07T04:18:21+00:00"
+   "as_of": "2026-12-07T04:23:24+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 63,
    "sample_seconds": 120,
-   "posts_sampled": 2364,
-   "ai_posts_per_hour": 150,
+   "posts_sampled": 2537,
+   "ai_posts_per_hour": 180,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     150
+     60
+    ],
+    [
+     "Anthropic / Claude",
+     60
+    ],
+    [
+     "Mistral AI",
+     30
+    ],
+    [
+     "OpenAI / ChatGPT",
+     30
     ]
    ],
-   "as_of": "2026-12-07T04:18:21+00:00"
+   "as_of": "2026-12-07T04:23:24+00:00"
   },
   "x": {
    "ok": true,
@@ -139,7 +151,7 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 11492,
+    "stars": 11496,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
@@ -153,7 +165,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 976,
+    "stars": 981,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -181,7 +193,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 262,
+    "stars": 263,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
