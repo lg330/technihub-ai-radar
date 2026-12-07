@@ -13,9 +13,10 @@ ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state" / "ai_models.json"
 UA = "TechniHub-AI-Radar/0.2 (+https://technihub.net)"
 TIMEOUT = 25
+EVERY_MIN = {"openrouter": 60}   # free tiers with a small daily quota are checked hourly, not every 15 minutes
 PROMPT = "Reply with OK."
-PREFER = ["gpt-4.1-nano", "gpt-4o-mini", "flash-lite", "flash", "haiku", "nano", "mini", "small", "lite", "8b", "instant", "chat", "free"]
-AVOID = re.compile(r"^o\d|reason|thinking|embed|whisper|tts|audio|image|vision|moderation|rerank|realtime|transcri|search|guard|ocr|video|dall|sora|codex|preview-tts", re.I)
+PREFER = ["gpt-4.1-nano", "gpt-4o-mini", "flash-lite", "flash", "haiku", "nano", "mini", "small", "lite", "8b", "instant", "chat", "free", "instruct"]
+AVOID = re.compile(r"^o\d|reason|thinking|clip|parse|reward|guard|safety|retriev|vila|neva|kosmos|deplot|fuyu|paligemma|bge|colbert|detector|translat|embed|whisper|tts|audio|image|vision|moderation|rerank|realtime|transcri|search|guard|ocr|video|dall|sora|codex|preview-tts", re.I)
 
 # id: (env var, kind, base url)
 PROVIDERS = {
@@ -125,6 +126,9 @@ def check(pid, today, models, tries=3):
     env, kind, base = PROVIDERS[pid]
     key = os.environ.get(env, "").strip()
     if not key: return None
+    every = EVERY_MIN.get(pid)
+    if every == 60 and dt.datetime.now(dt.timezone.utc).minute >= 15:
+        return None   # hourly: only the run in the first quarter of each hour asks; other runs keep the keyless check
     m = models.get(pid) or {}
     if m.get("day") != today: m = {"day": today, "bad": []}
     last = None
