@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T23:46:16+00:00",
+ "generated_at": "2026-12-07T23:52:19+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1224,
-   "stories_7d": 7774,
+   "stories_24h": 1227,
+   "stories_7d": 7772,
    "spikes": {
     "nvidia+security": {
      "now": 3,
@@ -48,51 +48,35 @@
      1
     ],
     [
-     "Microsoft Copilot",
+     "Hugging Face",
      1
     ],
     [
-     "Qwen (Alibaba)",
+     "Microsoft Copilot",
      1
     ]
    ],
-   "as_of": "2026-12-07T23:46:16+00:00"
+   "as_of": "2026-12-07T23:52:19+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 83,
    "sample_seconds": 120,
-   "posts_sampled": 3712,
-   "ai_posts_per_hour": 510,
+   "posts_sampled": 3796,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     240
+     330
     ],
     [
      "Anthropic / Claude",
-     90
-    ],
-    [
-     "OpenAI / ChatGPT",
-     30
-    ],
-    [
-     "xAI / Grok",
-     30
-    ],
-    [
-     "Microsoft Copilot",
-     30
-    ],
-    [
-     "Qwen (Alibaba)",
-     30
+     60
     ]
    ],
-   "as_of": "2026-12-07T23:46:16+00:00"
+   "as_of": "2026-12-07T23:52:19+00:00"
   },
   "x": {
    "ok": true,
@@ -393,14 +377,14 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 12684,
+    "stars": 12687,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2330,
+    "stars": 2333,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -414,7 +398,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 721,
+    "stars": 722,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -433,18 +417,18 @@
     "created": "2026-12-02"
    },
    {
+    "name": "liebridunin1973/meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "stars": 387,
+    "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
+    "created": "2026-12-07"
+   },
+   {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
     "stars": 387,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
-   },
-   {
-    "name": "liebridunin1973/meshmuse",
-    "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 385,
-    "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
-    "created": "2026-12-07"
    }
   ]
  },
