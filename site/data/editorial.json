@@ -261,6 +261,56 @@
  },
  "topics": [
   {
+   "id": "t-nhn-cloud-gpu-breach",
+   "title": "NHN Cloud says hackers broke into its Gwangju AI cloud through a flaw in Nvidia GPU drivers and installed malware",
+   "updated": "2026-12-07",
+   "status": "Company statement (South Korea), reported by YTN, ZDNet Korea and Newspim; scope still under investigation",
+   "summary": "South Korean cloud provider NHN Cloud said on 6 Dec 2026 that attackers gained unauthorised access to its Gwangju cloud region by exploiting a vulnerability in some Nvidia GPU drivers, and installed malware. Some customers' virtual servers showed traces of communication with the attackers' external server; the company says no leak of personal information has been confirmed so far and that it is still investigating the scope of the damage.",
+   "known": [
+    [
+     "NHN Cloud says the first intrusion attempt was at about 5:25 a.m. Korean time on 29 Nov 2026.",
+     "https://zdnet.co.kr/view/?no=20261207090646"
+    ],
+    [
+     "The attackers exploited a vulnerability in some Nvidia GPU drivers to enter a container environment and reached the hypervisor that runs customers' virtual servers, Newspim reports.",
+     "https://newspim.com/news/view/20261207000160"
+    ],
+    [
+     "Some customers' virtual servers on the affected hypervisor showed traces of communication with the attackers' external server.",
+     "https://zdnet.co.kr/view/?no=20261207090646"
+    ],
+    [
+     "NHN Cloud reported the incident to the Korea Internet & Security Agency (KISA) and is notifying affected customers one by one.",
+     "https://zdnet.co.kr/view/?no=20261207090646"
+    ],
+    [
+     "The company blocked the attackers' IP addresses, suspended the API of a compromised management tool, isolated the relay node and deleted credentials believed leaked.",
+     "https://newspim.com/news/view/20261207000160"
+    ],
+    [
+     "NHN Cloud apologised and said it will \"thoroughly investigate\" the cause and the scope of the damage.",
+     "https://www.ytn.co.kr/_ln/0103_202612070326065747"
+    ]
+   ],
+   "not_shown": [
+    [
+     "NHN Cloud has not said how many customers were affected or which ones.",
+     "https://newspim.com/news/view/20261207000160"
+    ],
+    [
+     "The specific Nvidia driver flaw has not been named, and no comment from Nvidia was reported.",
+     "https://newspim.com/news/view/20261207000160"
+    ]
+   ],
+   "claims": [
+    [
+     "NHN Cloud says no leak of customers' personal information has been confirmed so far.",
+     "https://www.ytn.co.kr/_ln/0103_202612070326065747"
+    ]
+   ],
+   "act": "If you use NHN Cloud, read the company's breach notice and check your servers for unexpected outside connections. If you run shared GPU servers, keep Nvidia GPU drivers updated to the latest security release."
+  },
+  {
    "id": "t-slotkin-ai-pause",
    "title": "Senator Elissa Slotkin calls for pauses on advanced AI development, new AI data centers and AI chip sales to China, and a new AI Safety Agency",
    "updated": "2026-12-07",
