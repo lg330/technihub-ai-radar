@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:19:06+00:00",
+ "generated_at": "2026-12-07T06:17:52+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,9 +83,33 @@
    "items": 2
   }
  ],
- "headlines_24h": 18,
- "headlines_7d_sample": 211,
+ "headlines_24h": 17,
+ "headlines_7d_sample": 213,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "music",
+   "count": 3,
+   "prev": 1,
+   "lift": 18.8,
+   "examples": [
+    {
+     "title": "AI-generated music left unlabelled on major streaming platforms, industry report finds",
+     "url": "https://www.theguardian.com/business/2026/dec/07/ai-generated-music-left-unlabelled-major-streaming-platforms-industry-report",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "YouTube is demonetizing AI music",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+     "domain": "Wired"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }
