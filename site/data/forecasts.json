@@ -1,8 +1,8 @@
 {
- "edition": 1,
+ "edition": 2,
  "status": "published",
- "updated": "2026-12-06",
- "checked": "2026-12-06",
+ "updated": "2026-12-07",
+ "checked": "2026-12-07",
  "title": "The future of AI and the world: forecasts for 2027, 2030 and 2035",
  "intro": "What the best-known forecasters expect, field by field, and rAIdar's own view: for each risk rAIdar's headline number follows the most worried credible forecasters, with the middle estimate shown beside it. Published forecasts are quoted with their source and date. Where nobody has published a number, rAIdar makes its own forecast with the superforecasters' method and shows the working. Every forecast is kept, so we can show later who was right.",
  "method": "rAIdar forecasts use the method developed by Philip Tetlock's superforecasting research: start from how often something has happened before (the base rate), adjust for today's warning signs, compare with every published forecast, and give a range rather than a single number. rAIdar's view: where credible forecasters disagree, rAIdar's headline range follows the more worried side (for example domain experts rather than superforecasters, the shorter AI timelines, the higher published rates) and the middle estimate is shown beside it. Scenario chances for each year add up to about 100%. They are rAIdar's judgement, updated every week, not the view of any person or organisation named on this page.",
@@ -213,19 +213,25 @@
     "2035": "18–28%"
    },
    "lk_kind": "rAIdar",
-   "working": "rAIdar's view: the risk is treated as rising, not steady. State-based armed conflict is the second most likely trigger of a global crisis in the World Economic Forum's 2026 survey, the Doomsday Clock is at its closest ever, and AI-assisted cyber and drone warfare lowers the cost of escalation. rAIdar roughly triples the steady 1% a year implied by Metaculus's 22% before 2050.",
+   "working": "rAIdar's view: the risk is treated as rising, not steady. State-based armed conflict is the second most likely trigger of a global crisis in the World Economic Forum's 2026 survey, the Doomsday Clock is at its closest ever, and AI-assisted cyber and drone warfare lowers the cost of escalation. rAIdar roughly triples the steady 1% a year implied by Metaculus's 22% before 2050. New this week: on 2 Dec 2026 the US Secretary of State warned of 'almost unimaginable' dangers if the Ukraine war spreads, after Russian cruise missiles entered Poland and NATO ministers debated shooting down missiles over Ukraine. rAIdar keeps the range for now: a clear warning sign, but not yet direct fighting between NATO and Russian forces.",
    "published": [
     [
      "Chance of a 'World War Three' before 2050",
      "22%",
-     "Metaculus (3,300 forecasters), checked 6 Dec 2026",
+     "Metaculus (3,300 forecasters), checked 7 Dec 2026",
      "https://www.metaculus.com/questions/2534/world-war-three-before-2050/"
     ],
     [
      "Chance of a US-Russia war before 2050",
      "10%",
-     "Metaculus",
+     "Metaculus (406 forecasters), checked 7 Dec 2026",
      "https://www.metaculus.com/questions/7452/will-there-be-a-us-russia-war-by-2050"
+    ],
+    [
+     "A wider Ukraine war would bring 'almost unimaginable' dangers; Russian cruise missiles had entered Poland",
+     "warning",
+     "Marco Rubio, US Secretary of State, NATO meeting, 2 Dec 2026",
+     "https://aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
     ],
     [
      "Superforecasters: nuclear catastrophe by 2100",
@@ -290,7 +296,7 @@
      ]
     }
    },
-   "watch": "Direct military incidents between major powers; nuclear threats; AI-controlled weapons; breakdown of arms-control treaties.",
+   "watch": "Direct military incidents between major powers; Russian missiles and drones crossing into NATO territory; NATO decisions to shoot down missiles over Ukraine; nuclear threats; AI-controlled weapons; breakdown of arms-control treaties.",
    "likelihood_mid": {
     "2027": "1–2%",
     "2030": "4–7%",
@@ -309,7 +315,7 @@
     "2035": "32–45%"
    },
    "lk_kind": "published+rAIdar",
-   "working": "rAIdar's view: it starts from the highest credible published rate, the Center for Global Development's 4.2% a year (35% a decade) for a pandemic killing about 10 million, and adds AI: the International AI Safety Report 2026 and the head of MI6 both warn that AI may make biological weapons easier to obtain.",
+   "working": "rAIdar's view: it starts from the highest credible published rate, the Center for Global Development's 4.2% a year (35% a decade) for a pandemic killing about 10 million, and adds AI: the International AI Safety Report 2026 and the head of MI6 both warn that AI may make biological weapons easier to obtain. New this week: five more US dairy workers caught bird flu in Oct–Nov 2026 and one died, but no spread between people was found, so the range is unchanged.",
    "published": [
     [
      "Chance of a COVID-scale pandemic in any year",
@@ -334,6 +340,12 @@
      "warning",
      "Head of MI6, 5 Dec 2026",
      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
+    ],
+    [
+     "US human bird-flu (H5) cases since April 2024; spread between people 'remains rare'",
+     "76 cases, 3 deaths",
+     "European Centre for Disease Prevention and Control, 1 Dec 2026",
+     "https://www.ecdc.europa.eu/en/public-health-events/2024-irv-00003/2026-12-01"
     ]
    ],
    "scen": {
@@ -483,7 +495,7 @@
     "2035": "35–50%"
    },
    "lk_kind": "rAIdar",
-   "working": "rAIdar's view: it uses the upper end of the quantum experts' range (49% chance within 10 years of a computer able to break today's public-key encryption), adds the encryption weaknesses that OpenAI and Anthropic said on 5 Dec 2026 their AI had found, and assumes Bitcoin's switch to quantum-safe signatures is slow and contested. Bitcoin had already halved in a month, to below $41,000.",
+   "working": "rAIdar's view: it uses the upper end of the quantum experts' range (49% chance within 10 years of a computer able to break today's public-key encryption), adds the encryption weaknesses that OpenAI and Anthropic said on 5 Dec 2026 their AI had found, and assumes Bitcoin's switch to quantum-safe signatures is slow and contested. Bitcoin fell briefly below $41,000 in the week to 5 Dec 2026, its lowest since January 2024; it was back above $46,000 on 6 Dec, still about 64% below its October 2025 peak. Range unchanged: the fall is deep, but nowhere near the 95% in the question.",
    "published": [
     [
      "Chance of a quantum computer able to break RSA-2048 within 10 years / 15 years",
@@ -502,6 +514,12 @@
      "history",
      "Glassnode",
      "https://studio.glassnode.com/workbench/4893b7f3-394a-49ec-7e09-d5c09afb36a3"
+    ],
+    [
+     "Bitcoin below its all-time high ($126,080, Oct 2025)",
+     "about 64% (6 Dec 2026)",
+     "crypto.news market data",
+     "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/"
     ]
    ],
    "scen": {
@@ -567,7 +585,7 @@
     "2035": "50–65%"
    },
    "lk_kind": "rAIdar",
-   "working": "rAIdar's view: it assumes AI data-centre demand keeps outrunning new supply (NERC: 13 of 23 North American areas at elevated or high risk within five years), that AI-assisted cyberattacks on grids grow as the head of MI6 warned, and uses the older, higher estimate of an extreme solar storm (12% a decade).",
+   "working": "rAIdar's view: it assumes AI data-centre demand keeps outrunning new supply (NERC: 13 of 23 North American areas at elevated or high risk within five years), that AI-assisted cyberattacks on grids grow as the head of MI6 warned, and uses the older, higher estimate of an extreme solar storm (12% a decade). New this week: the FBI said in November 2026 that hackers, including state-aligned groups, use an AI tool to automate break-ins in sectors including energy; range unchanged.",
    "published": [
     [
      "Data-centre electricity, 2025 to 2030",
@@ -655,7 +673,7 @@
     [
      "Median date for the first general AI system (Metaculus definition); middle half Jun 2027 to Apr 2042",
      "Nov 2031",
-     "Metaculus (1,421 forecasters), checked 3 Dec 2026",
+     "Metaculus (1,421 forecasters), checked 7 Dec 2026",
      "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
     ],
     [
@@ -666,7 +684,7 @@
     ],
     [
      "Length of task AI agents can finish half the time doubles every",
-     "~3.6 months (now ~27 hours)",
+     "~3.6 months (now up to ~27 hours)",
      "METR, 20 Nov 2026",
      "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
     ],
@@ -1121,6 +1139,18 @@
      "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"
     ],
     [
+     "Cybercriminals and state-aligned hackers use an AI tool (ARTEX) to automate break-ins; some reach full access in under three hours",
+     "13 Nov 2026",
+     "FBI advisory (via IBTimes)",
+     "https://www.ibtimes.co.uk/fbi-warns-ai-artex-cyberattacks-1833001"
+    ],
+    [
+     "US cyber agency responding to 'numerous incidents' with AI hacking agents, some on federal networks",
+     "Dec 2026",
+     "CISA (via Federal News Network)",
+     "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"
+    ],
+    [
      "Cyber threats among the three key risks to financial stability",
      "Oct 2026",
      "IMF",
@@ -1365,6 +1395,38 @@
    "made": "2026-12-06",
    "status": "open",
    "src": ""
+  },
+  {
+   "by": "Metaculus community",
+   "claim": "22% chance of a World War Three before 2050",
+   "due": "2050",
+   "made": "2026-12-07",
+   "status": "open",
+   "src": "https://www.metaculus.com/questions/2534/world-war-three-before-2050/"
+  },
+  {
+   "by": "Metaculus community",
+   "claim": "10% chance of a US-Russia war before 2050",
+   "due": "2050",
+   "made": "2026-12-07",
+   "status": "open",
+   "src": "https://www.metaculus.com/questions/7452/will-there-be-a-us-russia-war-by-2050"
+  },
+  {
+   "by": "Global Risk Institute expert survey",
+   "claim": "28–49% chance a quantum computer can break today's public-key encryption within 10 years",
+   "due": "2035",
+   "made": "2025",
+   "status": "open",
+   "src": "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/"
+  },
+  {
+   "by": "Goldman Sachs",
+   "claim": "About 6 million commercial robotaxis worldwide",
+   "due": "2035",
+   "made": "2026-04",
+   "status": "open",
+   "src": "https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035"
   }
  ],
  "milestones": [
@@ -1442,5 +1504,5 @@
   ]
  ],
  "view": "pessimistic",
- "published_at": "2026-12-06T09:05:00Z"
+ "published_at": "2026-12-07T09:21:12Z"
 }
