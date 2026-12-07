@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T18:47:10+00:00",
+ "generated_at": "2026-12-07T19:01:26+00:00",
  "services_watched": 48,
  "people_down": null,
  "measured_from": "2026-12-07",
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
  "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents.",
  "highlights": [
-  "Most incidents reported: Fireworks AI, about 44.2 a month (25 since 20 Nov).",
+  "Most incidents reported: Fireworks AI, about 44.1 a month (25 since 20 Nov).",
   "Longest major incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
   "Fastest typical fix (3+ incidents): Modal, 10 minutes.",
   "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Synthesia, Jasper, Poe and others."
@@ -58,9 +58,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 104,
+    "median_ms": 105,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -128,7 +128,7 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
     "median_ms": 56,
     "down_min": 0,
@@ -193,7 +193,7 @@
    "status_page": null,
    "now": {
     "status": "up",
-    "basis": "our measurement (API answered; no key used)",
+    "basis": "provider statement",
     "company": "none"
    },
    "measured": {
@@ -252,7 +252,7 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
     "median_ms": 148,
     "down_min": 0,
@@ -322,7 +322,7 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
     "median_ms": 391,
     "down_min": 0,
@@ -376,9 +376,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 104,
+    "median_ms": 107,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -428,9 +428,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 76,
+    "median_ms": 89,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -494,9 +494,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 126,
+    "median_ms": 120,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -548,9 +548,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 375,
+    "median_ms": 374,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -614,9 +614,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 208,
+    "median_ms": 212,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -668,9 +668,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 1070,
+    "median_ms": 1065,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -716,9 +716,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 426,
+    "median_ms": 423,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -760,13 +760,13 @@
    "now": {
     "status": "up",
     "basis": "our measurement (API answered; no key used)",
-    "company": "none"
+    "company": "unknown"
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 161,
+    "median_ms": 166,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -812,9 +812,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 92,
+    "median_ms": 87,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -860,9 +860,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 108,
+    "median_ms": 104,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -920,9 +920,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 141,
+    "median_ms": 139,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -968,9 +968,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 78,
+    "median_ms": 74,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -978,7 +978,7 @@
    "reported_30d": {
     "incidents": 25,
     "major": 0,
-    "per_30d": 44.2,
+    "per_30d": 44.1,
     "since": "2026-11-20",
     "hours": 9.9,
     "median_fix_min": 17,
@@ -995,7 +995,7 @@
    "reported_90d": {
     "incidents": 25,
     "major": 0,
-    "per_30d": 44.2,
+    "per_30d": 44.1,
     "since": "2026-11-20",
     "hours": 9.9,
     "median_fix_min": 17,
@@ -1034,9 +1034,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 77,
+    "median_ms": 81,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1082,9 +1082,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 152,
+    "median_ms": 154,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1148,9 +1148,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 75,
+    "median_ms": 66,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1210,11 +1210,11 @@
    "now": {
     "status": "up",
     "basis": "our measurement (API answered; no key used)",
-    "company": "none"
+    "company": "unknown"
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
     "median_ms": 152,
     "down_min": 0,
@@ -1276,13 +1276,13 @@
    "now": {
     "status": "up",
     "basis": "our measurement (API answered; no key used)",
-    "company": "none"
+    "company": "unknown"
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 246,
+    "median_ms": 229,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1334,9 +1334,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 406,
+    "median_ms": 386,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1376,9 +1376,9 @@
    "feed": "statuspage",
    "status_page": "https://status.baseten.co",
    "now": {
-    "status": "up",
-    "basis": "provider statement",
-    "company": "none"
+    "status": "unknown",
+    "basis": "no data",
+    "company": "unknown"
    },
    "measured": {
     "days": 1,
@@ -1634,9 +1634,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 281,
+    "median_ms": 278,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1696,13 +1696,13 @@
    "now": {
     "status": "up",
     "basis": "our measurement (API answered; no key used)",
-    "company": "none"
+    "company": "unknown"
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 244,
+    "median_ms": 238,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1766,9 +1766,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 193,
+    "median_ms": 167,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1820,9 +1820,9 @@
    "feed": "statuspage",
    "status_page": "https://status.runwayml.com",
    "now": {
-    "status": "up",
-    "basis": "provider statement",
-    "company": "none"
+    "status": "unknown",
+    "basis": "no data",
+    "company": "unknown"
    },
    "measured": {
     "days": 1,
@@ -2078,9 +2078,9 @@
    "feed": "statuspage",
    "status_page": "https://status.synthesia.io",
    "now": {
-    "status": "up",
-    "basis": "provider statement",
-    "company": "none"
+    "status": "unknown",
+    "basis": "no data",
+    "company": "unknown"
    },
    "measured": {
     "days": 1,
@@ -2504,9 +2504,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 12,
+    "checks": 13,
     "answered_pct": 100.0,
-    "median_ms": 172,
+    "median_ms": 179,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -2623,7 +2623,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 8.3
+    "company_trouble_pct": 7.7
    },
    "reported_30d": {
     "incidents": 14,
@@ -2864,9 +2864,9 @@
    "feed": "statuspage",
    "status_page": "https://status.pinecone.io",
    "now": {
-    "status": "up",
-    "basis": "provider statement",
-    "company": "none"
+    "status": "unknown",
+    "basis": "no data",
+    "company": "unknown"
    },
    "measured": {
     "days": 1,

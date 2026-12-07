@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:47:09+00:00",
+ "generated_at": "2026-12-07T19:01:10+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 136
+    "latency_ms": 117
    },
    "check": "front door (no key)",
    "model": null
@@ -29,7 +29,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 123
+    "latency_ms": 100
    },
    "check": "front door (no key)",
    "model": null
@@ -39,15 +39,15 @@
    "name": "Google (Gemini)",
    "cat": "model",
    "status": "up",
-   "basis": "our measurement (API answered; no key used)",
+   "basis": "provider statement",
    "company": "none",
    "incidents": [],
    "api": {
-    "state": "ok",
-    "http": 403,
-    "latency_ms": 90
+    "state": "probe_issue",
+    "http": null,
+    "latency_ms": null
    },
-   "check": "front door (no key)",
+   "check": "AI reply (real request)",
    "model": null
   },
   {
@@ -61,7 +61,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 254
+    "latency_ms": 222
    },
    "check": "front door (no key)",
    "model": null
@@ -77,7 +77,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 419
+    "latency_ms": 267
    },
    "check": "front door (no key)",
    "model": null
@@ -93,7 +93,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 107
+    "latency_ms": 114
    },
    "check": "front door (no key)",
    "model": null
@@ -116,7 +116,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 203
+    "latency_ms": 138
    },
    "check": "front door (no key)",
    "model": null
@@ -132,7 +132,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 234
+    "latency_ms": 111
    },
    "check": "front door (no key)",
    "model": null
@@ -148,7 +148,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 374
+    "latency_ms": 289
    },
    "check": "front door (no key)",
    "model": null
@@ -164,7 +164,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 607
+    "latency_ms": 555
    },
    "check": "front door (no key)",
    "model": null
@@ -180,7 +180,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 1023
+    "latency_ms": 594
    },
    "check": "front door (no key)",
    "model": null
@@ -196,7 +196,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 341
+    "latency_ms": 239
    },
    "check": "front door (no key)",
    "model": null
@@ -207,12 +207,12 @@
    "cat": "model",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "none",
+   "company": "unknown",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 262
+    "latency_ms": 199
    },
    "check": "front door (no key)",
    "model": null
@@ -228,7 +228,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 144
+    "latency_ms": 44
    },
    "check": "front door (no key)",
    "model": null
@@ -244,7 +244,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 199
+    "latency_ms": 45
    },
    "check": "front door (no key)",
    "model": null
@@ -260,7 +260,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 177
+    "latency_ms": 52
    },
    "check": "front door (no key)",
    "model": null
@@ -276,7 +276,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 170
+    "latency_ms": 25
    },
    "check": "front door (no key)",
    "model": null
@@ -292,7 +292,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 156
+    "latency_ms": 81
    },
    "check": "front door (no key)",
    "model": null
@@ -308,7 +308,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 230
+    "latency_ms": 154
    },
    "check": "front door (no key)",
    "model": null
@@ -324,7 +324,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 181
+    "latency_ms": 54
    },
    "check": "front door (no key)",
    "model": null
@@ -335,12 +335,12 @@
    "cat": "cloud",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "none",
+   "company": "unknown",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 152
+    "latency_ms": 100
    },
    "check": "front door (no key)",
    "model": null
@@ -351,12 +351,12 @@
    "cat": "cloud",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "none",
+   "company": "unknown",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 264
+    "latency_ms": 112
    },
    "check": "front door (no key)",
    "model": null
@@ -372,7 +372,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 222
+    "latency_ms": 250
    },
    "check": "front door (no key)",
    "model": null
@@ -381,9 +381,9 @@
    "id": "baseten",
    "name": "Baseten",
    "cat": "cloud",
-   "status": "up",
-   "basis": "provider statement",
-   "company": "none",
+   "status": "unknown",
+   "basis": "no data",
+   "company": "unknown",
    "incidents": [],
    "api": null,
    "check": null,
@@ -436,7 +436,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 233
+    "latency_ms": 83
    },
    "check": "front door (no key)",
    "model": null
@@ -447,12 +447,12 @@
    "cat": "app",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "none",
+   "company": "unknown",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 207
+    "latency_ms": 7
    },
    "check": "front door (no key)",
    "model": null
@@ -468,7 +468,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 167
+    "latency_ms": 50
    },
    "check": "front door (no key)",
    "model": null
@@ -477,9 +477,9 @@
    "id": "runway",
    "name": "Runway",
    "cat": "app",
-   "status": "up",
-   "basis": "provider statement",
-   "company": "none",
+   "status": "unknown",
+   "basis": "no data",
+   "company": "unknown",
    "incidents": [],
    "api": null,
    "check": null,
@@ -525,9 +525,9 @@
    "id": "synthesia",
    "name": "Synthesia",
    "cat": "app",
-   "status": "up",
-   "basis": "provider statement",
-   "company": "none",
+   "status": "unknown",
+   "basis": "no data",
+   "company": "unknown",
    "incidents": [],
    "api": null,
    "check": null,
@@ -595,7 +595,14 @@
    "status": "up",
    "basis": "provider statement",
    "company": "none",
-   "incidents": [],
+   "incidents": [
+    {
+     "name": "Degraded service for some customers",
+     "impact": "none",
+     "status": "investigating",
+     "updated": "2026-12-07T18:52:38Z"
+    }
+   ],
    "api": null,
    "check": null,
    "model": null
@@ -623,7 +630,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 378
+    "latency_ms": 321
    },
    "check": "front door (no key)",
    "model": null
@@ -699,9 +706,9 @@
    "id": "pinecone",
    "name": "Pinecone",
    "cat": "infra",
-   "status": "up",
-   "basis": "provider statement",
-   "company": "none",
+   "status": "unknown",
+   "basis": "no data",
+   "company": "unknown",
    "incidents": [],
    "api": null,
    "check": null,

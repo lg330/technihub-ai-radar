@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:47:04+00:00",
+ "generated_at": "2026-12-07T19:01:09+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -20,7 +20,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 169,
+    "latency_ms": 71,
     "error": null,
     "keyless": true
    }
@@ -42,7 +42,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 111,
+    "latency_ms": 98,
     "error": null,
     "keyless": true
    }
@@ -55,7 +55,7 @@
    "lat": 37.42,
    "lng": -122.08,
    "status": "up",
-   "basis": "our measurement (API answered; no key used)",
+   "basis": "our measurement",
    "status_page": {
     "indicator": "none",
     "description": "0 ongoing Google Cloud incident(s) mentioning Gemini, Vertex AI",
@@ -63,10 +63,9 @@
    },
    "api": {
     "state": "ok",
-    "http": 403,
-    "latency_ms": 102,
-    "error": null,
-    "keyless": true
+    "http": 200,
+    "latency_ms": 118,
+    "error": null
    }
   },
   {
@@ -82,7 +81,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 230,
+    "latency_ms": 216,
     "error": null,
     "keyless": true
    }
@@ -100,7 +99,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 545,
+    "latency_ms": 287,
     "error": null,
     "keyless": true
    }
