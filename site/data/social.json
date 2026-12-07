@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T11:17:55+00:00",
+ "generated_at": "2026-12-07T11:23:20+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
    "stories_24h": 903,
-   "stories_7d": 7776,
+   "stories_7d": 7775,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,24 +32,24 @@
      1
     ]
    ],
-   "as_of": "2026-12-07T11:17:55+00:00"
+   "as_of": "2026-12-07T11:23:20+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 70,
    "sample_seconds": 120,
-   "posts_sampled": 2057,
-   "ai_posts_per_hour": 330,
+   "posts_sampled": 2270,
+   "ai_posts_per_hour": 510,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     150
+     240
     ],
     [
      "OpenAI / ChatGPT",
-     90
+     150
     ],
     [
      "Anthropic / Claude",
@@ -58,9 +58,13 @@
     [
      "xAI / Grok",
      30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-07T11:17:55+00:00"
+   "as_of": "2026-12-07T11:23:20+00:00"
   },
   "x": {
    "ok": true,
@@ -178,7 +182,7 @@
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 12031,
+    "stars": 12037,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
@@ -192,21 +196,21 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 1570,
+    "stars": 1580,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "sarvarbekabdupattoyev/dictator-win",
     "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-    "stars": 813,
+    "stars": 812,
     "about": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore De",
     "created": "2026-12-03"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 527,
+    "stars": 528,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
@@ -220,7 +224,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 404,
+    "stars": 407,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
