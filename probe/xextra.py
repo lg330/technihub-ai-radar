@@ -26,7 +26,11 @@ HL_LINK = {"harms": ("ai-harms/", "Every reported AI harm, with sources"), "mode
            "buzz": ("#s-trends", "The AI buzz score, live")}
 
 
+BIG = ("major", "critical")
+
+
 def outage_link(v):
+    if v[4] is None: return None   # other services: no paid link reply
     slug = SLUG.get(v[0])
     return f"Live status of {v[1]}, checked every 15 minutes: https://radar.technihub.net/is-{slug}-down/" if slug else None
 
@@ -60,12 +64,26 @@ def open_problems():
             out[f"{p['id']}|{i.get('name')}"] = (p["id"], app, co, i.get("name"), ok, i.get("impact"))
         if p.get("status") == "down":
             out[f"{p['id']}|down"] = (p["id"], app, co, None, False, "down")
+    # big outages elsewhere (chief editor 8 Dec): major or critical incidents at the clouds we track and at the other
+    # watched AI services also get an alert, inside the same 8-a-day alert allowance. ok=None marks these.
+    for c in (_j("infra.json") or {}).get("cloud", []):
+        for i in c.get("incidents", []):
+            if i.get("impact") in BIG and i.get("status") not in ("resolved", "postmortem"):
+                out[f"cloud:{c['id']}|{i.get('name')}"] = (c["id"], c["name"], c["name"], i.get("name"), None, i.get("impact"))
+    for w in (_j("watch_latest.json") or {}).get("services", []):
+        if w["id"] in APP: continue
+        for i in w.get("incidents", []):
+            if i.get("impact") in BIG and i.get("status") not in ("resolved", "postmortem"):
+                nm = re.sub(r"\s*\(.*\)$", "", w["name"])
+                out[f"watch:{w['id']}|{i.get('name')}"] = (w["id"], nm, nm, i.get("name"), None, i.get("impact"))
     return out
 
 
 def outage_text(v, now):
     pid, app, co, name, ok, impact = v
     t = now.strftime("%H:%M UTC")
+    if ok is None:
+        return f"🚨 {app} outage: “{name}”. {co} rates it {impact} ({t}).\n— rAIdar"
     if name:
         check = f"{app} still answered our test request." if ok else f"{app} did not answer our test request."
         return f"⚠️ Is {app} down? {co} reports a problem: “{name}” ({impact} impact, {t}).\n{check}\n— rAIdar"
@@ -138,7 +156,13 @@ EMOJI = [("Harm reported: ", "⚠️ AI harm reported: "), ("⚠ Security: ", "�
 
 def feed_skip(title):
     """Feed items not posted on X: outages (handled as alerts) and label-only updates."""
-    return title.startswith("AI services:") or "Label updated:" in title
+    return (title.startswith("AI services:") or "Label updated:" in title or "cloud status:" in title
+            or bool(re.match(r"^⚠ Cloud: .*: (major|critical) incident", title)))   # big cloud outages go out as alerts
+
+
+def important(title):
+    """Breaking items: they jump the queue and may use the last places of the day."""
+    return title.startswith("⚠") or title.startswith("Trending:")
 
 
 def feed_text(title):

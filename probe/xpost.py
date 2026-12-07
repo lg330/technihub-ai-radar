@@ -23,6 +23,7 @@ DATA = ROOT / "site" / "data"
 API = "https://api.x.com/2"
 SITE = "radar.technihub.net"
 PER_RUN, PER_DAY, FRESH_H, DIGEST_HOUR_UTC = 2, 12, 6, 12
+RESERVE = 3   # the last 3 places of the day are kept for breaking news (chief editor 8 Dec)
 MAX_W = 278
 
 
@@ -67,15 +68,16 @@ def post_text(title):
 
 
 def plan(items, state, now):
-    """Which feed items to post now (oldest first), and whether the daily digest is due."""
+    """(breaking, routine) feed items still to post, newest first, and whether the daily digest is due."""
     day = now.date().isoformat()
     used = state.get("days", {}).get(day, 0)
-    room = max(0, min(PER_RUN, PER_DAY - used))
     fresh = [i for i in items if i["guid"] not in state.get("posted", {}) and now - i["when"] <= dt.timedelta(hours=FRESH_H)
              and not xextra.feed_skip(i["title"])]
-    fresh.sort(key=lambda i: i["when"])
-    digest = now.hour >= DIGEST_HOUR_UTC and state.get("digest_day") != day and PER_DAY - used - min(room, len(fresh)) >= 1
-    return fresh[-room:] if room else [], digest
+    fresh.sort(key=lambda i: i["when"], reverse=True)
+    imp = [i for i in fresh if xextra.important(i["title"])]
+    rest = [i for i in fresh if not xextra.important(i["title"])]
+    digest = now.hour >= DIGEST_HOUR_UTC and state.get("digest_day") != day and PER_DAY - RESERVE - used >= 1
+    return imp, rest, digest
 
 
 def digest_text(items, now):
@@ -199,14 +201,19 @@ def main(now=None):
         state["poll_at"] = now.isoformat(); state["poll_n"] = state.get("poll_n", 0) + 1
 
     # 4. queue, feed items, one highlight
-    todo, digest = plan(items, state, now)
+    imp, rest, digest = plan(items, state, now)
     qp = ROOT / "state" / "x_queue.json"
     queue = [q for q in (json.loads(qp.read_text()) if qp.exists() else []) if q.get("id") not in state["posted"]
              and (not q.get("after") or q["after"] <= now.isoformat())]   # "after": not before this UTC time (spaced findings posts)
-    room = max(0, min(PER_RUN, PER_DAY - state["days"].get(day, 0)))
-    qnow = queue[:room]
-    todo = [{"guid": q["id"], "text": q["text"], "kind": "queue"} for q in qnow] + todo[: max(0, room - len(qnow))]
-    hl = None if th else xhighlights.pick(state, now, min(room - len(todo), PER_DAY - state["days"].get(day, 0) - len(todo) - (1 if digest else 0)))
+    used = state["days"].get(day, 0)
+    room = max(0, min(PER_RUN, PER_DAY - used))                 # breaking news may use every place
+    routine = max(0, min(room, PER_DAY - RESERVE - used))       # everything else stops 3 places early
+    todo = sorted(imp[:room], key=lambda i: i["when"])
+    routine = min(routine, room - len(todo))
+    qnow = queue[:routine]
+    todo += [{"guid": q["id"], "text": q["text"], "kind": "queue"} for q in qnow] + sorted(rest[: max(0, routine - len(qnow))], key=lambda i: i["when"])
+    left = min(routine - len(qnow) - len(rest[: max(0, routine - len(qnow))]), PER_DAY - RESERVE - used - len(todo) - (1 if digest else 0))
+    hl = None if th else xhighlights.pick(state, now, left)
     if hl: todo.append({"guid": None, "text": hl[2], "hl": hl, "kind": "hl-" + hl[0]})
     for i in todo:
         text = i["text"] if "text" in i else post_text(i["title"])
