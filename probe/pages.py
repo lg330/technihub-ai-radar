@@ -235,7 +235,7 @@ def reliability_page(now):
                 body += (f'<tr><td>{a(x["name"], x.get("status_page"))}</td><td>{ST.get((x.get("now") or {}).get("status"), "—")}</td>'
                          f'<td>{(format(m["answered_pct"], "g") + "%") if m.get("answered_pct") is not None else "—"}</td><td>{(str(m["median_ms"]) + " ms") if m.get("median_ms") else "—"}</td>'
                          f'<td>{a3["incidents"] if x.get("feed") else "—"}</td>'
-                         f'<td>{(str(b["incidents"]) + " (" + str(b["major"]) + ")" + ("<br><span class=s>since " + fd(b["since"]) + "</span>" if b.get("since") else "")) if x.get("feed") else "no public feed"}</td>'
+                         f'<td>{(str(b["incidents"]) + " (" + str(b["major"]) + ")" + ("<br><span class=s>since " + fd(b["since"]) + "</span>" if b.get("since") else "") + ("<br><span class=s>labels all " + e(b["uniform_label"]) + "</span>" if b.get("uniform_label") else "")) if x.get("feed") else "no public feed"}</td>'
                          f'<td>{b["per_30d"] if b.get("per_30d") is not None else "—"}</td><td>{fmt_min(b.get("median_fix_min"))}</td>'
                          f'<td>{a(fmt_min(b["longest"]["minutes"]), b["longest"].get("url")) if b.get("longest") else "—"}</td>'
                          f'<td>{(str(n["median_notice_days"]) + " days (" + str(n["models"]) + " models)") if n else "—"}</td></tr>')

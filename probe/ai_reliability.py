@@ -63,14 +63,18 @@ def reported(items, now, days):
     timed = lambda i: isinstance(i.get("minutes"), (int, float)) and i["minutes"] >= 1   # 0-minute records are back-filled notes, not fixes
     fix = [i["minutes"] for i in win if timed(i) and not i.get("approx")]
     fix_any = [i["minutes"] for i in win if timed(i)]
-    longest = max((i for i in win if isinstance(i.get("minutes"), (int, float))), key=lambda i: i["minutes"], default=None)
+    big = [i for i in win if i.get("impact") in ("major", "critical") and isinstance(i.get("minutes"), (int, float))]
+    longest = max(big or [i for i in win if isinstance(i.get("minutes"), (int, float))], key=lambda i: i["minutes"], default=None)   # longest serious one first
+    imps = {i.get("impact") for i in win}
+    uniform = next(iter(imps)) if len(win) >= 10 and len(imps) == 1 else None   # e.g. a company that labels every incident "critical"
     return {"incidents": len(win), "major": sum(i.get("impact") in ("major", "critical") for i in win),
             "per_30d": round(len(win) / span * 30, 1) if span else None,
             "since": since.date().isoformat() if since and cover and cover > start else None,
             "hours": round(sum(fix_any) / 60, 1) if fix_any else (0.0 if win else None),
             "median_fix_min": round(statistics.median(fix or fix_any)) if (fix or fix_any) else None,
             "durations": "company times" if fix else ("approximate (first to last update)" if fix_any else None),
-            "longest": {"title": longest.get("title"), "minutes": longest["minutes"], "start": longest.get("start"), "url": longest.get("url")} if longest else None}
+            "longest": {"title": longest.get("title"), "minutes": longest["minutes"], "start": longest.get("start"), "url": longest.get("url"),
+                        "impact": longest.get("impact")} if longest else None, "uniform_label": uniform}
 
 def retirements(now):
     G = load(DATA / "graveyard.json", {}) or {}
@@ -91,11 +95,11 @@ def highlights(rows):
         busy = max(rep, key=lambda r: r["reported_90d"]["per_30d"] or 0)
         out.append(f"Most incidents reported: {busy['name']}, about {busy['reported_90d']['per_30d']:g} a month "
                    f"({busy['reported_90d']['incidents']} " + (f"since {dt.date.fromisoformat(busy['reported_90d']['since']):%-d %b}" if busy['reported_90d']['since'] else "in the last 90 days") + ")." )
-        lon = [r for r in rep if r["reported_90d"].get("longest")]
+        lon = [r for r in rep if (r["reported_90d"].get("longest") or {}).get("impact") in ("major", "critical") and not r["reported_90d"].get("uniform_label")]
         if lon:
             L = max(lon, key=lambda r: r["reported_90d"]["longest"]["minutes"])
             m = L["reported_90d"]["longest"]["minutes"]
-            out.append(f"Longest incident in 90 days: {L['name']}, {m // 60} h {m % 60} min ({L['reported_90d']['longest']['title']}).")
+            out.append(f"Longest major incident in 90 days: {L['name']}, {m // 60} h {m % 60} min ({L['reported_90d']['longest']['title']}).")
         fx = [r for r in rep if r["reported_90d"].get("median_fix_min") is not None and r["reported_90d"]["incidents"] >= 3]
         if fx:
             F = min(fx, key=lambda r: r["reported_90d"]["median_fix_min"])
@@ -137,7 +141,7 @@ def main(now=None):
                       "maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). "
                       "A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. "
                       "We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. "
-                      "Impact words for feeds without a company impact level are rAIdar's reading of the incident title."),
+                      "Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents."),
            "highlights": highlights(rows), "categories": cats, "services": rows}
     (DATA / "ai_reliability.json").write_text(json.dumps(out, indent=1))
     buf = io.StringIO(); w = csv.writer(buf)
