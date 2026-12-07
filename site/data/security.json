@@ -1,11 +1,33 @@
 {
- "generated_at": "2026-12-07T16:24:29+00:00",
+ "generated_at": "2026-12-07T16:37:04+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
   {
+   "id": "CVE-2026-77245",
+   "keyword": "model context protocol",
+   "published": "2026-12-07T16:18:26.350",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts a URL that is fetched server-side without validation. An attacker controlling t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245"
+  },
+  {
+   "id": "CVE-2026-145477",
+   "keyword": "model context protocol",
+   "published": "2026-12-07T16:18:03.713",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, content written to Confluence comments/pages is not sanitized before storage. An attacker can inject JavaScript via an AI agent session that creates/updat",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477"
+  },
+  {
    "id": "CVE-2026-145476",
-   "keyword": "llm",
+   "keyword": "model context protocol",
    "published": "2026-12-07T16:18:03.570",
    "severity": [
     "MEDIUM",
@@ -13,6 +35,17 @@
    ],
    "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, Jira Query Language (JQL) strings are constructed by concatenating user-supplied input without parameterization. An attacker who can influence the JQL que",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145476"
+  },
+  {
+   "id": "CVE-2026-145373",
+   "keyword": "model context protocol",
+   "published": "2026-12-07T16:18:03.413",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373"
   },
   {
    "id": "CVE-2026-146661",
@@ -361,33 +394,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsched/uclamp: Reject clamp values above SCHED_CAPACITY_SCALE\n\nsched_setattr() accepts sched_util_min and sched_util_max values that do\nnot fit in uclamp_se::value. A single thread can do:\n\n  sched_setattr(max = ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143087"
-  },
-  {
-   "id": "CVE-2026-143086",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:39.380",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsched/core: Fix cpuset_mutex double unlock in __sched_setscheduler()\n\nA sched_setattr() with SCHED_FLAG_KEEP_POLICY on a SCHED_DEADLINE task\nunlocks cpuset_mutex twice if the task's policy changes concurrently:\n",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143086"
-  },
-  {
-   "id": "CVE-2026-143083",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:38.913",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: avoid requeueing pending control chunks\n\nThe T4 and RE-CONFIG timeout handlers take a reference to their cached\ncontrol chunk and submit it through SCTP_CMD_REPLY. A previous\ntransmission can still be on t",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143083"
-  },
-  {
-   "id": "CVE-2026-143073",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:37.453",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211_hwsim: ignore non-generic netlink releases\n\nClosing an unrelated netlink socket can remove mac80211_hwsim radios or\nclear the active wmediumd registration when its port ID matches a generic\nnetlin",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143073"
   }
  ]
 }

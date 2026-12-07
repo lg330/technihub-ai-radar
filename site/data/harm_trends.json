@@ -1,5 +1,6 @@
 {
- "generated_at": "2026-12-07T16:34:57+00:00",
+ "generated_at": "2026-12-07T16:47:49+00:00",
+ "v": 2,
  "export": "20261130",
  "file_url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261130.xlsx",
  "source_url": "https://incidentdatabase.ai/research/snapshots/",
@@ -373,47 +374,89 @@
   },
   "developers": [
    {
-    "name": "Deepfake Technology Developers",
-    "n": 112
-   },
-   {
-    "name": "Synthetic Media Generation Technology Developers",
-    "n": 94
-   },
-   {
-    "name": "Large Language Model Developers",
-    "n": 94
-   },
-   {
-    "name": "Synthetic Image Generation Technology Developers",
-    "n": 69
-   },
-   {
-    "name": "Ai Agent System Developers",
-    "n": 65
-   },
-   {
-    "name": "Synthetic Audio Generation Technology Developers",
-    "n": 53
-   },
-   {
     "name": "OpenAI",
     "n": 41
    },
    {
-    "name": "Chatbot Developers",
-    "n": 35
-   },
-   {
-    "name": "Synthetic Video Generation Technology Developers",
-    "n": 34
-   },
-   {
     "name": "Anthropic",
     "n": 31
+   },
+   {
+    "name": "Google",
+    "n": 18
+   },
+   {
+    "name": "xAI",
+    "n": 18
+   },
+   {
+    "name": "Waymo",
+    "n": 11
+   },
+   {
+    "name": "Meta",
+    "n": 8
+   },
+   {
+    "name": "Google Deepmind",
+    "n": 5
+   },
+   {
+    "name": "Peter Steinberger",
+    "n": 3
+   },
+   {
+    "name": "Tesla",
+    "n": 3
+   },
+   {
+    "name": "Flock Safety",
+    "n": 3
    }
   ],
   "deployers": [
+   {
+    "name": "OpenAI",
+    "n": 22
+   },
+   {
+    "name": "Waymo",
+    "n": 11
+   },
+   {
+    "name": "Anthropic",
+    "n": 9
+   },
+   {
+    "name": "xAI",
+    "n": 8
+   },
+   {
+    "name": "Google",
+    "n": 7
+   },
+   {
+    "name": "Minors",
+    "n": 7
+   },
+   {
+    "name": "Law Enforcement",
+    "n": 6
+   },
+   {
+    "name": "Meta",
+    "n": 6
+   },
+   {
+    "name": "Irregular",
+    "n": 6
+   },
+   {
+    "name": "Men And Boys",
+    "n": 5
+   }
+  ],
+  "actor_types": [
    {
     "name": "Synthetic Media Creators",
     "n": 76
@@ -439,19 +482,11 @@
     "n": 32
    },
    {
-    "name": "OpenAI",
-    "n": 22
-   },
-   {
     "name": "Chatbot Users",
     "n": 17
    },
    {
     "name": "Agentic Threat Actors",
-    "n": 15
-   },
-   {
-    "name": "Threat Actors",
     "n": 15
    }
   ],
@@ -488,5 +523,5 @@
    }
   ]
  },
- "method": "Incidents are counted by the date they happened. Harm types are rAIdar's own keyword tags on each incident's title and description (first match wins), so treat them as approximate. 'Rising' compares the last 3 complete months with the same months a year earlier and lists harm types with at least 5 incidents that grew 1.5 times or more (or were absent a year earlier). The database adds recent incidents with a delay, so the newest months rise later. Developers, deployers, sectors and countries are as named in the database. These are reported incidents; most harms are never reported."
+ "method": "Incidents are counted by the date they happened. Harm types are rAIdar's own keyword tags on each incident's title and description (first match wins), so treat them as approximate. 'Rising' compares the last 3 complete months with the same months a year earlier and lists harm types with at least 5 incidents that grew 1.5 times or more (or were absent a year earlier). The database adds recent incidents with a delay, so the newest months rise later. Developers, deployers, sectors and countries are as named in the database; generic groups (such as 'deepfake creators' or 'scammers') are listed separately as kinds of actors. These are reported incidents; most harms are never reported."
 }

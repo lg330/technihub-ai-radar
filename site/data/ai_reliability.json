@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:35:45+00:00",
+ "generated_at": "2026-12-07T16:47:48+00:00",
  "services_watched": 48,
  "measured_from": "2026-12-07",
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
@@ -7,8 +7,8 @@
  "highlights": [
   "Most incidents reported: Fireworks AI, about 44.4 a month (25 since 20 Nov).",
   "Longest incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
-  "Fastest typical fix (3+ incidents): ElevenLabs, 0 minutes.",
-  "No incident reported in 90 days: Google (Gemini), Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Synthesia, Jasper and others."
+  "Fastest typical fix (3+ incidents): Modal, 10 minutes.",
+  "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Synthesia, Jasper, Poe and others."
  ],
  "categories": {
   "model": {
@@ -57,9 +57,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 111,
+    "median_ms": 123,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -70,7 +70,7 @@
     "per_30d": 27.3,
     "since": "2026-11-10",
     "hours": 184.9,
-    "median_fix_min": 84,
+    "median_fix_min": 100,
     "durations": "company times",
     "longest": {
      "title": "Delayed Costs Data in the Compliance API",
@@ -85,7 +85,7 @@
     "per_30d": 27.3,
     "since": "2026-11-10",
     "hours": 184.9,
-    "median_fix_min": 84,
+    "median_fix_min": 100,
     "durations": "company times",
     "longest": {
      "title": "Delayed Costs Data in the Compliance API",
@@ -123,9 +123,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 78,
+    "median_ms": 68,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -136,7 +136,7 @@
     "per_30d": 19.0,
     "since": null,
     "hours": 327.9,
-    "median_fix_min": 75,
+    "median_fix_min": 78,
     "durations": "company times",
     "longest": {
      "title": "Claude for Microsoft 365 add-in missing for some users",
@@ -151,7 +151,7 @@
     "per_30d": 14.3,
     "since": null,
     "hours": 607.0,
-    "median_fix_min": 73,
+    "median_fix_min": 76,
     "durations": "company times",
     "longest": {
      "title": "Claude for Microsoft 365 add-in missing for some users",
@@ -189,9 +189,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 69,
+    "median_ms": 51,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -241,9 +241,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 173,
+    "median_ms": 158,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -254,7 +254,7 @@
     "per_30d": 6.0,
     "since": null,
     "hours": 157.7,
-    "median_fix_min": 85,
+    "median_fix_min": 94,
     "durations": "company times",
     "longest": {
      "title": "Vibe Work issues with GLM 5.3 Short",
@@ -269,7 +269,7 @@
     "per_30d": 8.0,
     "since": null,
     "hours": 250.6,
-    "median_fix_min": 72,
+    "median_fix_min": 73,
     "durations": "company times",
     "longest": {
      "title": "Vibe Work issues with GLM 5.3 Short",
@@ -303,9 +303,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 371,
+    "median_ms": 372,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -355,9 +355,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 127,
+    "median_ms": 104,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -401,9 +401,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 101,
+    "median_ms": 96,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -463,9 +463,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 217,
+    "median_ms": 182,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -515,9 +515,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 401,
+    "median_ms": 422,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -577,9 +577,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 171,
+    "median_ms": 320,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -629,9 +629,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 1127,
+    "median_ms": 1134,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -675,9 +675,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 411,
+    "median_ms": 554,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -721,9 +721,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 282,
+    "median_ms": 222,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -767,9 +767,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 173,
+    "median_ms": 117,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -813,9 +813,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 174,
+    "median_ms": 160,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -870,9 +870,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 180,
+    "median_ms": 158,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -916,9 +916,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 95,
+    "median_ms": 73,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -978,9 +978,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 159,
+    "median_ms": 117,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1024,9 +1024,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 184,
+    "median_ms": 156,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1086,9 +1086,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 87,
+    "median_ms": 82,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1148,9 +1148,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 152,
+    "median_ms": 158,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1161,8 +1161,8 @@
     "per_30d": 2.0,
     "since": null,
     "hours": 0.0,
-    "median_fix_min": 0,
-    "durations": "company times",
+    "median_fix_min": null,
+    "durations": null,
     "longest": {
      "title": "Partial Service Disruption",
      "minutes": 0,
@@ -1176,7 +1176,7 @@
     "per_30d": 1.3,
     "since": null,
     "hours": 7.5,
-    "median_fix_min": 76,
+    "median_fix_min": 226,
     "durations": "company times",
     "longest": {
      "title": "Partial Service Disruption",
@@ -1210,9 +1210,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 406,
+    "median_ms": 1542,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1262,9 +1262,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 361,
+    "median_ms": 431,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1512,7 +1512,7 @@
     "per_30d": 16.0,
     "since": "2026-10-21",
     "hours": 36.1,
-    "median_fix_min": 0,
+    "median_fix_min": 108,
     "durations": "company times",
     "longest": {
      "title": "Intermittent Elevated Tail Latency and Connection Timeouts",
@@ -1546,9 +1546,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 224,
+    "median_ms": 267,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1559,7 +1559,7 @@
     "per_30d": 9.0,
     "since": null,
     "hours": 36.3,
-    "median_fix_min": 55,
+    "median_fix_min": 88,
     "durations": "company times",
     "longest": {
      "title": "Degraded performance in Deepgram API (AU, EU, IN & Global)",
@@ -1574,7 +1574,7 @@
     "per_30d": 7.7,
     "since": null,
     "hours": 77.2,
-    "median_fix_min": 87,
+    "median_fix_min": 91,
     "durations": "company times",
     "longest": {
      "title": "Degraded performance in Deepgram API (AU, EU, IN & Global)",
@@ -1608,9 +1608,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 274,
+    "median_ms": 180,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1621,8 +1621,8 @@
     "per_30d": 1.0,
     "since": null,
     "hours": 0.0,
-    "median_fix_min": 0,
-    "durations": "company times",
+    "median_fix_min": null,
+    "durations": null,
     "longest": {
      "title": "Increase in errors on new connects for Real-time STT sessions in the US region",
      "minutes": 0,
@@ -1636,7 +1636,7 @@
     "per_30d": 3.3,
     "since": null,
     "hours": 5.8,
-    "median_fix_min": 28,
+    "median_fix_min": 42,
     "durations": "company times",
     "longest": {
      "title": "Increased processing times and errors for Universal-3.5 Pro on the EU async endpoint",
@@ -1670,9 +1670,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 293,
+    "median_ms": 292,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -2050,7 +2050,7 @@
     "per_30d": 4.7,
     "since": null,
     "hours": 75.6,
-    "median_fix_min": 122,
+    "median_fix_min": 156,
     "durations": "company times",
     "longest": {
      "title": "Increased latency for agent API jobs",
@@ -2226,7 +2226,7 @@
     "per_30d": 2.3,
     "since": null,
     "hours": 24.4,
-    "median_fix_min": 108,
+    "median_fix_min": 164,
     "durations": "company times",
     "longest": {
      "title": "Otter Chat Down",
@@ -2288,7 +2288,7 @@
     "per_30d": 9.2,
     "since": "2026-09-16",
     "hours": 639.9,
-    "median_fix_min": 186,
+    "median_fix_min": 202,
     "durations": "company times",
     "longest": {
      "title": "Degraded performance in Notion and the Notion API",
@@ -2368,9 +2368,9 @@
    },
    "measured": {
     "days": 1,
-    "checks": 1,
+    "checks": 2,
     "answered_pct": 100.0,
-    "median_ms": 207,
+    "median_ms": 191,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -2504,7 +2504,7 @@
     "per_30d": 24.3,
     "since": "2026-10-06",
     "hours": 248.1,
-    "median_fix_min": 60,
+    "median_fix_min": 64,
     "durations": "company times",
     "longest": {
      "title": "Degraded Gemini 4 Carbon",
@@ -2618,7 +2618,7 @@
     "per_30d": 8.0,
     "since": null,
     "hours": 431.9,
-    "median_fix_min": 103,
+    "median_fix_min": 114,
     "durations": "company times",
     "longest": {
      "title": "GitHub connector may not be working for users",
@@ -2742,7 +2742,7 @@
     "per_30d": 3.3,
     "since": null,
     "hours": 94.6,
-    "median_fix_min": 104,
+    "median_fix_min": 115,
     "durations": "company times",
     "longest": {
      "title": "[Console][Nexus Public Preview] Intermittent errors on sign-in attempts",

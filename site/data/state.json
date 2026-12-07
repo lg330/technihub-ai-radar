@@ -45,6 +45,16 @@
   ]
  },
  "cves": {
+  "CVE-2026-77245": [
+   "model context protocol",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-77245"
+  ],
+  "CVE-2026-145373": [
+   "model context protocol",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-145373"
+  ],
   "CVE-2026-146661": [
    "pytorch",
    "HIGH",
@@ -124,11 +134,6 @@
    "llm",
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-143136"
-  ],
-  "CVE-2026-143083": [
-   "llm",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-143083"
   ]
  },
  "harm": {
@@ -432,7 +437,7 @@
  ],
  "agents": [
   "2026-12-07",
-  85158
+  85174
  ],
  "retired": [
   "Anthropic claude-opus-4-1-20250805",
