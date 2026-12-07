@@ -1,23 +1,47 @@
 {
- "generated_at": "2026-12-07T17:39:18+00:00",
+ "generated_at": "2026-12-07T18:33:20+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1089,
-   "stories_7d": 7769,
-   "spikes": {},
+   "stories_24h": 1133,
+   "stories_7d": 7753,
+   "spikes": {
+    "nvidia+security": {
+     "now": 3,
+     "usual": 0.0,
+     "lift": 3.0,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "Hackers Exploit Nvidia GPU Driver Vulnerability to Breach NHN Cloud Data Center",
+       "url": "https://news.ycombinator.com/item?id=50798510",
+       "points": 3
+      },
+      {
+       "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
+       "url": "https://news.ycombinator.com/item?id=50797010",
+       "points": 2
+      },
+      {
+       "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
+       "url": "https://news.ycombinator.com/item?id=50798467",
+       "points": 1
+      }
+     ]
+    }
+   },
    "most_mentioned": [
+    [
+     "Nvidia",
+     18
+    ],
     [
      "Anthropic / Claude",
      15
     ],
     [
-     "Nvidia",
-     15
-    ],
-    [
      "OpenAI / ChatGPT",
-     5
+     6
     ],
     [
      "Hugging Face",
@@ -32,150 +56,172 @@
      1
     ]
    ],
-   "as_of": "2026-12-07T17:39:18+00:00"
+   "as_of": "2026-12-07T18:33:20+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 77,
+   "samples_in_baseline": 78,
    "sample_seconds": 120,
-   "posts_sampled": 4450,
-   "ai_posts_per_hour": 1140,
+   "posts_sampled": 4282,
+   "ai_posts_per_hour": 690,
+   "spikes": {},
+   "most_mentioned": [
+    [
+     "Nvidia",
+     540
+    ],
+    [
+     "OpenAI / ChatGPT",
+     120
+    ],
+    [
+     "Anthropic / Claude",
+     30
+    ]
+   ],
+   "as_of": "2026-12-07T18:33:20+00:00"
+  },
+  "x": {
+   "ok": true,
+   "requests": 24,
    "spikes": {
-    "nvidia+deal": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
+    "microsoft": {
+     "now": 217,
+     "usual": 62,
+     "lift": 3.4,
+     "unit": "posts in the last hour",
      "examples": []
     }
    },
    "most_mentioned": [
     [
      "Nvidia",
-     660
-    ],
-    [
-     "Anthropic / Claude",
-     210
+     1896
     ],
     [
      "OpenAI / ChatGPT",
-     180
-    ],
-    [
-     "Microsoft Copilot",
-     60
-    ],
-    [
-     "Hugging Face",
-     30
-    ],
-    [
-     "Google Gemini",
-     30
-    ]
-   ],
-   "as_of": "2026-12-07T17:39:18+00:00"
-  },
-  "x": {
-   "ok": true,
-   "requests": 24,
-   "spikes": {},
-   "most_mentioned": [
-    [
-     "OpenAI / ChatGPT",
-     1455
-    ],
-    [
-     "Nvidia",
-     1271
+     1841
     ],
     [
      "xAI / Grok",
-     1246
+     1747
     ],
     [
      "Anthropic / Claude",
-     1109
+     1153
+    ],
+    [
+     "Microsoft Copilot",
+     217
     ],
     [
      "DeepSeek",
-     141
-    ],
-    [
-     "Qwen (Alibaba)",
-     93
+     153
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 107222,
-   "mentions_usual_day": 124634,
+   "mentions_24h": 112989,
+   "mentions_usual_day": 123731,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 29041,
-     "usual": 31648
+     "h24": 30361,
+     "usual": 31523
     },
     {
      "name": "xAI / Grok",
-     "h24": 27288,
-     "usual": 29126
+     "h24": 28424,
+     "usual": 28980
     },
     {
      "name": "Nvidia",
-     "h24": 21994,
-     "usual": 31759
+     "h24": 24026,
+     "usual": 31664
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 20192,
-     "usual": 23120
+     "h24": 21030,
+     "usual": 22645
     },
     {
      "name": "DeepSeek",
-     "h24": 2667,
-     "usual": 2555
-    },
-    {
-     "name": "Qwen (Alibaba)",
-     "h24": 1761,
-     "usual": 1728
+     "h24": 2753,
+     "usual": 2559
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1730,
-     "usual": 1666
+     "h24": 1982,
+     "usual": 1612
+    },
+    {
+     "name": "Qwen (Alibaba)",
+     "h24": 1805,
+     "usual": 1735
     },
     {
      "name": "Google Gemini",
-     "h24": 1079,
-     "usual": 1246
+     "h24": 1049,
+     "usual": 1242
     }
    ],
-   "as_of": "2026-12-07T14:19:12+00:00",
-   "requests_today": 96,
+   "as_of": "2026-12-07T18:33:20+00:00",
+   "requests_today": 120,
    "daily_cap": 150
   }
  },
  "rising": [
   {
-   "key": "nvidia+deal",
-   "label": "Nvidia · deal or funding",
+   "key": "nvidia+security",
+   "label": "Nvidia · security problem",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "bluesky": {
-     "now": 90,
-     "usual": 0,
+    "hacker_news": {
+     "now": 3,
+     "usual": 0.0,
      "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "Hackers Exploit Nvidia GPU Driver Vulnerability to Breach NHN Cloud Data Center",
+       "url": "https://news.ycombinator.com/item?id=50798510",
+       "points": 3
+      },
+      {
+       "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
+       "url": "https://news.ycombinator.com/item?id=50797010",
+       "points": 2
+      },
+      {
+       "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
+       "url": "https://news.ycombinator.com/item?id=50798467",
+       "points": 1
+      }
+     ]
     }
    },
    "lift": 3.0,
+   "serious": true,
+   "urgent": false,
+   "score": 3.9
+  },
+  {
+   "key": "microsoft",
+   "label": "Microsoft Copilot",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 217,
+     "usual": 62,
+     "lift": 3.4,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 3.4,
    "serious": false,
    "urgent": false,
-   "score": 3.0
+   "score": 3.4
   }
  ],
  "urgent": [],
@@ -186,56 +232,56 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 12467,
+    "stars": 12490,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2062,
+    "stars": 2107,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1584,
+    "stars": 1585,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
    {
     "name": "sarvarbekabdupattoyev/dictator-win",
     "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-    "stars": 816,
+    "stars": 817,
     "about": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore De",
     "created": "2026-12-03"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 594,
+    "stars": 623,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 544,
+    "stars": 545,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
     "name": "matheusmongarde/zapflow",
     "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 420,
+    "stars": 425,
     "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
     "created": "2026-12-02"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 364,
+    "stars": 366,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    }
