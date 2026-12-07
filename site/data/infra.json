@@ -1,17 +1,11 @@
 {
- "generated_at": "2026-12-07T18:36:38+00:00",
+ "generated_at": "2026-12-07T19:34:04+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
-    {
-     "name": "Degraded R2 download performance in Western North America",
-     "impact": "minor",
-     "status": "investigating",
-     "updated": "2026-12-07T18:20:54.881Z"
-    },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
@@ -23,8 +17,15 @@
   {
    "id": "github",
    "name": "GitHub",
-   "status": "none",
-   "incidents": []
+   "status": "major",
+   "incidents": [
+    {
+     "name": "Disruption with GitHub Actions",
+     "impact": "critical",
+     "status": "investigating",
+     "updated": "2026-12-07T19:33:27.824Z"
+    }
+   ]
   },
   {
    "id": "gcp",

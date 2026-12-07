@@ -1,28 +1,56 @@
 {
- "generated_at": "2026-12-07T18:38:12+00:00",
+ "generated_at": "2026-12-07T19:36:28+00:00",
  "window_days": 30,
- "feed_from": "2026-12-02",
+ "feed_from": "2026-12-03",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 21,
-  "incidents": 43,
+  "located": 20,
+  "incidents": 45,
   "death_reported": 0,
   "confirmed": 0,
   "by_category": {
-   "Other": 5,
+   "Security and outages": 7,
+   "Other": 6,
    "Privacy and surveillance": 10,
    "Autonomous vehicles and robots": 6,
    "Mental health and chatbots": 3,
    "Misinformation and errors": 5,
    "Bias and discrimination": 1,
    "Deepfakes, scams and fraud": 6,
-   "Security and outages": 6,
    "Courts and legal": 1
   }
  },
  "items": [
+  {
+   "id": 1882,
+   "headline": "Incident report: what happened and what customers need to do",
+   "url": "https://incidentdatabase.ai/cite/1882",
+   "report_url": "https://chainstack.com/security-incident-nov-2026/",
+   "reports": 7,
+   "date": "2026-12-07",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1881,
+   "headline": "AI\u751f\u6210\u7167\u5973\u7db2\u53cb\u535a\u8001\u7fc1\u540c\u60c5 \u00a0\u82d7\u8b66\u9280\u806f\u624b\u963b\u8a50",
+   "url": "https://incidentdatabase.ai/cite/1881",
+   "report_url": "https://www.miaoli.gov.tw/News_Content2.aspx?n=285&s=1024310&sms=9462",
+   "reports": 4,
+   "date": "2026-12-07",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
   {
    "id": 1880,
    "headline": "Spain's National Police uncover a complex identity-theft scheme and identify an international cybercriminal",
@@ -255,21 +283,14 @@
    "headline": "College Board confirms data breach after unauthorized password changes",
    "url": "https://incidentdatabase.ai/cite/1868",
    "report_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-   "reports": 6,
+   "reports": 1,
    "date": "2026-12-03",
    "category": "Privacy and surveillance",
    "death_reported": false,
    "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
-   "where": {
-    "name": "United States",
-    "ll": [
-     39.5,
-     -98.35
-    ],
-    "basis": "approximate, from report text"
-   }
+   "where": null
   },
   {
    "id": 1867,
