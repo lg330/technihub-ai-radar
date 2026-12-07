@@ -1,28 +1,238 @@
 {
- "generated_at": "2026-12-07T02:17:34+00:00",
+ "generated_at": "2026-12-07T03:17:31+00:00",
  "window_days": 30,
- "feed_from": "2026-11-28",
+ "feed_from": "2026-12-02",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 13,
-  "incidents": 32,
+  "located": 21,
+  "incidents": 43,
   "death_reported": 0,
   "confirmed": 0,
   "by_category": {
-   "Other": 3,
-   "Privacy and surveillance": 8,
-   "Mental health and chatbots": 1,
-   "Deepfakes, scams and fraud": 5,
-   "Security and outages": 6,
-   "Misinformation and errors": 3,
+   "Other": 5,
+   "Privacy and surveillance": 10,
+   "Autonomous vehicles and robots": 6,
+   "Mental health and chatbots": 3,
+   "Misinformation and errors": 5,
    "Bias and discrimination": 1,
-   "Autonomous vehicles and robots": 4,
+   "Deepfakes, scams and fraud": 6,
+   "Security and outages": 6,
    "Courts and legal": 1
   }
  },
  "items": [
+  {
+   "id": 1880,
+   "headline": "La Polic\u00eda Nacional esclarece una compleja trama de usurpaci\u00f3n de identidad e identifica a una ciberdelincuente internacional",
+   "url": "https://incidentdatabase.ai/cite/1880",
+   "report_url": "https://elfarodemelilla.es/la-policia-nacional-esclarece-una-compleja-trama-de-usurpacion-de-identidad-e-identifica-a-una-ciberdelincuente-internacional/",
+   "reports": 3,
+   "date": "2026-12-06",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1879,
+   "headline": "U.S. Customs and Border Protection says photos of travelers were taken in a data breach",
+   "url": "https://incidentdatabase.ai/cite/1879",
+   "report_url": "https://www.washingtonpost.com/technology/2019/06/10/us-customs-border-protection-says-photos-travelers-into-out-country-were-recently-taken-data-breach/",
+   "reports": 2,
+   "date": "2026-12-06",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1878,
+   "headline": "The US Navy is building a drone fleet to take on China. It's not going well.",
+   "url": "https://incidentdatabase.ai/cite/1878",
+   "report_url": "https://www.reuters.com/business/aerospace-defense/us-navy-is-building-drone-fleet-take-china-its-not-going-well-2025-08-20/",
+   "reports": 3,
+   "date": "2026-12-06",
+   "category": "Autonomous vehicles and robots",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "China",
+    "ll": [
+     35.9,
+     104.2
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1877,
+   "headline": "Guard Identifies AI-Generated Fake Videos",
+   "url": "https://incidentdatabase.ai/cite/1877",
+   "report_url": "https://www.nationalguard.mil/News/Press-Releases/Article/4213989/guard-identifies-ai-generated-fake-videos/",
+   "reports": 3,
+   "date": "2026-12-06",
+   "category": "Mental health and chatbots",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1876,
+   "headline": "Mo\u00e7ambique. Governador de Gaza recebeu 3 mil motorizadas para auto-emprego jovem em Xai-Xai?",
+   "url": "https://incidentdatabase.ai/cite/1876",
+   "report_url": "https://poligrafoafrica.com/fact-check/mocambique-governador-de-gaza-recebeu-3-mil-motorizadas-para-auto-emprego-jovem-em-xai-xai/",
+   "reports": 2,
+   "date": "2026-12-06",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1875,
+   "headline": "Use of AI Leads Two DOJ Lawyers to Face Potential Bar Discipline",
+   "url": "https://incidentdatabase.ai/cite/1875",
+   "report_url": "https://news.bloomberglaw.com/us-law-week/use-of-ai-leads-two-doj-lawyers-to-face-potential-bar-discipline",
+   "reports": 5,
+   "date": "2026-12-06",
+   "category": "Misinformation and errors",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1874,
+   "headline": "Video shows Waymo car cross police tape in Phoenix days after freeway pause",
+   "url": "https://incidentdatabase.ai/cite/1874",
+   "report_url": "https://www.fox10phoenix.com/news/video-shows-waymo-car-cross-police-tape-phoenix-days-after-freeway-pause",
+   "reports": 2,
+   "date": "2026-12-06",
+   "category": "Autonomous vehicles and robots",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Arizona, US",
+    "ll": [
+     34.2,
+     -111.7
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1873,
+   "headline": "Settlement Agreement",
+   "url": "https://incidentdatabase.ai/cite/1873",
+   "report_url": "https://www.justice.gov/crt/media/1432361/dl",
+   "reports": 4,
+   "date": "2026-12-06",
+   "category": "Bias and discrimination",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1872,
+   "headline": "\u0986\u099c\u09b9\u09be\u09b0\u09c0, \u09a4\u09be\u09b8\u09a8\u09bf\u09ae \u099c\u09be\u09b0\u09be\u09b0 \u09a8\u09be\u09ae\u09c7 \u09a1\u09bf\u09aa\u09ab\u09c7\u0995 \u09ad\u09bf\u09a1\u09bf\u0993 \u09ac\u09be\u09a8\u09bf\u09df\u09c7 \u09ad\u09c1\u09df\u09be \u0993\u09b7\u09c1\u09a7 \u09ac\u09bf\u0995\u09cd\u09b0\u09bf, \u0997\u09cd\u09b0\u09c7\u09aa\u09cd\u09a4\u09be\u09b0 \u09e7\u09e6",
+   "url": "https://incidentdatabase.ai/cite/1872",
+   "report_url": "https://www.prothomalo.com/bangladesh/crime/r3i80y9irl",
+   "reports": 3,
+   "date": "2026-12-06",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1871,
+   "headline": "DoorDash says customers' personal data was accessed in AI-assisted cybersecurity breach",
+   "url": "https://incidentdatabase.ai/cite/1871",
+   "report_url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
+   "reports": 8,
+   "date": "2026-12-05",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Canada",
+    "ll": [
+     56.1,
+     -106.3
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1870,
+   "headline": "V.M. and N.C. v. Google LLC et al. \u2014 Complaint",
+   "url": "https://incidentdatabase.ai/cite/1870",
+   "report_url": "https://www.cpmlegal.com/media/matter/60057_2026-12-02%20COMPLAINT.pdf",
+   "reports": 5,
+   "date": "2026-12-05",
+   "category": "Mental health and chatbots",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "California, US",
+    "ll": [
+     36.78,
+     -119.42
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
   {
    "id": 1869,
    "headline": "Persio Maldonado's image used in AI-made video to promote a pyramid-scheme platform",
@@ -209,9 +419,9 @@
    "headline": "Adelphi University facing lawsuit after AI-assisted plagiarism accusation against student",
    "url": "https://incidentdatabase.ai/cite/1859",
    "report_url": "https://www.cbsnews.com/newyork/news/adelphi-university-artificial-intelligence-plagiarism-lawsuit/",
-   "reports": 6,
+   "reports": 2,
    "date": "2026-12-02",
-   "category": "Bias and discrimination",
+   "category": "Misinformation and errors",
    "death_reported": false,
    "label": "Reported",
    "confirmed_source": null,
