@@ -97,5 +97,26 @@ def main():
         for r in ex.map(lambda j: j[0](j[1], j[2]), jobs):
             print("DISCOVER " + json.dumps(r))
 
-if __name__ == "__main__":
+if __name__ == "__main__" and len(__import__("sys").argv) == 1:
     main()
+
+def extra():
+    """Second pass: formats we need to parse (AIID export header, RSS item shape, OpenAI incident fields)."""
+    import sys; sys.path.insert(0, "probe"); import harm_history as hh
+    url, stamp = hh.latest_export(hh.get(hh.SNAPSHOTS, 3_000_000).decode("utf-8", "replace"))
+    rows = hh.sheet_rows(hh.get(url))
+    for k, r in enumerate(rows[:3]): print("XLSX_ROW", k, json.dumps([str(x)[:80] for x in r]))
+    print("XLSX_ROWS", len(rows))
+    for host, path in (("status.huggingface.co", "/feed.rss"), ("status.together.ai", "/feed.rss"), ("status.deepseek.com", "/feed.rss"),
+                       ("status.openrouter.ai", "/feed.rss"), ("status.minimax.io", "/feed.rss"), ("status.modal.com", "/history.rss"),
+                       ("status.lumalabs.ai", "/history.rss"), ("status.jasper.ai", "/feed.rss")):
+        for p in (path, "/history.rss", "/feed.rss", "/rss", "/feed"):
+            code, ms, ct, body = fetch(f"https://{host}{p}")
+            if code == 200 and (b"<rss" in body[:400] or b"<feed" in body[:400]):
+                print("RSS", host, p, json.dumps(body[:1800].decode("utf-8", "replace"))); break
+    code, ms, ct, body = fetch("https://status.openai.com/api/v2/incidents.json")
+    inc = json.loads(body).get("incidents", [])
+    print("OPENAI_INC", json.dumps({k: (v if not isinstance(v, list) else (v[:1] if k != "incident_updates" else [{kk: u.get(kk) for kk in ("status", "created_at")} for u in v[:4]])) for k, v in inc[0].items()})[:2500])
+
+if __name__ == "__main__" and len(__import__("sys").argv) > 1 and __import__("sys").argv[1] == "extra":
+    extra()
