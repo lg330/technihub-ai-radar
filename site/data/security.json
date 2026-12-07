@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-07T20:46:05+00:00",
+ "generated_at": "2026-12-07T21:45:58+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-129298",
+   "keyword": "model context protocol",
+   "published": "2026-12-07T21:17:44.343",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "mcp-searxng is a Model Context Protocol server that gives AI assistants web search and URL-reading capabilities through SearXNG. Prior to 1.12.0, credentials embedded in SEARXNG_URL are included without redaction in stderr when the STDIO server starts and in MCP notifications/mes",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-129298"
+  },
   {
    "id": "CVE-2026-77304",
    "keyword": "llm",
@@ -389,17 +400,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ngtp: free the skb after handling an echo response\n\ngtp0_handle_echo_resp() and gtp1u_handle_echo_resp() return the result\nof genlmsg_multicast_netns() to gtp_encap_recv().  When the netlink\nnotification is deliv",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143141"
-  },
-  {
-   "id": "CVE-2026-143138",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:47.543",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: avoid parsing headers from shared fragments\n\nWhen an skb has an empty linear head, skb_gro_reset_offset() can expose\nthe first page fragment directly to GRO header parsers. For an\nSKBFL_SHARED_FRAG skb",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143138"
   }
  ]
 }
