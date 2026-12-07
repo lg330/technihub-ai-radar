@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:18:34+00:00",
+ "generated_at": "2026-12-07T15:18:25+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 23,
- "headlines_7d_sample": 218,
+ "headlines_24h": 26,
+ "headlines_7d_sample": 217,
  "baseline_note": null,
  "rising": [
   {
    "term": "security",
    "count": 3,
    "prev": 6,
-   "lift": 4.1,
+   "lift": 3.6,
    "examples": [
     {
      "title": "AI is raising concerns over digital security: tell us how you are responding",
@@ -112,10 +112,15 @@
   },
   {
    "term": "nvidia",
-   "count": 4,
+   "count": 5,
    "prev": 36,
-   "lift": 1.0,
+   "lift": 1.1,
    "examples": [
+    {
+     "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+     "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
@@ -125,11 +130,6 @@
      "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-     "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-     "domain": "TechCrunch"
     }
    ]
   }
