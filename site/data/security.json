@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-07T19:40:03+00:00",
+ "generated_at": "2026-12-07T20:46:05+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-77304",
+   "keyword": "llm",
+   "published": "2026-12-07T20:18:11.607",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "LLM Council is a multi-LLM council system with peer review and synthesis. From 0.22.0 until 0.39.0, verify() reads files from a Git snapshot and sends their contents in prompts to configured third-party LLM providers. When target_paths=None, the default verification and MCP verif",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304"
+  },
+  {
+   "id": "CVE-2026-67534",
+   "keyword": "model context protocol",
+   "published": "2026-12-07T20:18:11.440",
+   "severity": [
+    "HIGH",
+    8.4
+   ],
+   "summary": "FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP). Prior to 1.5.7, frontmcp install <source> reads a fetched package's *.manifest.json without validating its name and bundle fields. In libs/cli/src/commands/package/install.ts, the unvalidated name is p",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-67534"
+  },
+  {
+   "id": "CVE-2026-67533",
+   "keyword": "model context protocol",
+   "published": "2026-12-07T20:18:11.237",
+   "severity": [
+    "MEDIUM",
+    5.9
+   ],
+   "summary": "FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP). Prior to 1.5.6, the OpenAPI adapter's OpenApiSpecPoller.doFetch() in libs/adapters/src/openapi/openapi-spec-poller.ts uses raw fetch() to repeatedly request a spec URL, bypassing the safeFetch and asse",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-67533"
+  },
   {
    "id": "CVE-2026-77245",
    "keyword": "model context protocol",
@@ -171,7 +204,7 @@
   },
   {
    "id": "CVE-2026-145153",
-   "keyword": "llm",
+   "keyword": "langchain",
    "published": "2026-12-04T17:19:46.360",
    "severity": [
     "CRITICAL",
@@ -367,33 +400,6 @@
    ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: avoid parsing headers from shared fragments\n\nWhen an skb has an empty linear head, skb_gro_reset_offset() can expose\nthe first page fragment directly to GRO header parsers. For an\nSKBFL_SHARED_FRAG skb",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143138"
-  },
-  {
-   "id": "CVE-2026-143137",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:47.387",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: do not undo remote checksum offload on merged packets\n\nskb_gro_flush_final_remcsum() calls skb_gro_remcsum_cleanup() to undo\nthe checksum adjustment done by skb_gro_remcsum_process() when the\npacket wa",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143137"
-  },
-  {
-   "id": "CVE-2026-143136",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:47.240",
-   "severity": [
-    "HIGH",
-    8.1
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: gro: invalidate frag0 after a pull\n\nSince commit bd56a29c7a4e (\"net: gro: change skb_gro_network_header()\"),\nskb_gro_header_slow() no longer invalidates NAPI_GRO_CB(skb)->frag0\nafter pskb_may_pull(). skb_gr",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143136"
-  },
-  {
-   "id": "CVE-2026-143087",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:39.557",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nsched/uclamp: Reject clamp values above SCHED_CAPACITY_SCALE\n\nsched_setattr() accepts sched_util_min and sched_util_max values that do\nnot fit in uclamp_se::value. A single thread can do:\n\n  sched_setattr(max = ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143087"
   }
  ]
 }

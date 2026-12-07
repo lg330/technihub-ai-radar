@@ -34,7 +34,7 @@
   ],
   "github": [
    "GitHub",
-   "major"
+   "none"
   ],
   "gcp": [
    "Google Cloud",
@@ -42,6 +42,11 @@
   ]
  },
  "cves": {
+  "CVE-2026-67534": [
+   "model context protocol",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-67534"
+  ],
   "CVE-2026-77245": [
    "model context protocol",
    "HIGH",
@@ -83,7 +88,7 @@
    "https://nvd.nist.gov/vuln/detail/CVE-2026-145358"
   ],
   "CVE-2026-145153": [
-   "llm",
+   "langchain",
    "CRITICAL",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-145153"
   ],
@@ -126,11 +131,6 @@
    "llm",
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-143138"
-  ],
-  "CVE-2026-143136": [
-   "llm",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-143136"
   ]
  },
  "harm": {

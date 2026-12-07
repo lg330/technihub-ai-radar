@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-07T19:44:35+00:00",
+ "generated_at": "2026-12-07T20:50:50+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 423,
- "new_7d": 8,
- "new_14d": 13,
+ "models_listed": 428,
+ "new_7d": 9,
+ "new_14d": 14,
  "free_models": 6,
- "open_weight_share_pct": 40,
+ "open_weight_share_pct": 41,
  "median_price_in": 0.5,
  "median_price_out": 2.0,
  "cheapest_1m_context": [
@@ -99,6 +99,27 @@
     "text"
    ],
    "url": "https://openrouter.ai/stealth/tinsel-alpha"
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:tee",
+   "name": "Qwen4 35B A3B (TEE)",
+   "maker": "Qwen",
+   "org": "qwen",
+   "added": "2026-12-04",
+   "in": 0.039,
+   "out": 0.29,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee"
   },
   {
    "id": "qwen/qwen4-35b-a3b",

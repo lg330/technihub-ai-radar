@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:41:38+00:00",
+ "generated_at": "2026-12-07T20:47:40+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 0
   }
  ],
- "headlines_24h": 34,
- "headlines_7d_sample": 220,
+ "headlines_24h": 33,
+ "headlines_7d_sample": 222,
  "baseline_note": null,
  "rising": [
   {
    "term": "security",
    "count": 3,
    "prev": 6,
-   "lift": 2.8,
+   "lift": 2.9,
    "examples": [
     {
      "title": "AI is raising concerns over digital security: tell us how you are responding",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "openai",
+   "count": 4,
+   "prev": 19,
+   "lift": 1.3,
+   "examples": [
+    {
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "domain": "The Verge"
+    },
+    {
+     "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "domain": "MIT Technology Review"
+    }
+   ]
+  },
+  {
    "term": "nvidia",
-   "count": 8,
-   "prev": 36,
-   "lift": 1.4,
+   "count": 6,
+   "prev": 38,
+   "lift": 1.0,
    "examples": [
     {
      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
@@ -130,29 +153,6 @@
      "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
      "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "openai",
-   "count": 4,
-   "prev": 19,
-   "lift": 1.3,
-   "examples": [
-    {
-     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-     "domain": "The Verge"
-    },
-    {
-     "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-     "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-     "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-     "domain": "MIT Technology Review"
     }
    ]
   }
