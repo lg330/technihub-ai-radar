@@ -2,8 +2,8 @@
  "providers": {
   "openai": [
    "OpenAI",
-   "up",
-   "our measurement (API answered; no key used)"
+   "degraded",
+   "provider statement"
   ],
   "anthropic": [
    "Anthropic",
@@ -27,6 +27,7 @@
   ]
  },
  "p_incidents": [
+  "OpenAI: Elevated errors with ChatGPT conversations",
   "OpenAI: Intermittent errors starting and resuming Codex Cloud tasks"
  ],
  "cloud": {
@@ -354,8 +355,8 @@
   "google/cellgemma-e4b"
  ],
  "agents": [
-  "2026-12-06",
-  83758
+  "2026-12-07",
+  84539
  ],
  "retired": [
   "Anthropic claude-opus-4-1-20250805",
