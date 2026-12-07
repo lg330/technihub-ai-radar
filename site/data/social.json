@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-06T23:18:03+00:00",
+ "generated_at": "2026-12-07T00:18:12+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 784,
-   "stories_7d": 7776,
+   "stories_24h": 776,
+   "stories_7d": 7786,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     16
+     14
     ],
     [
      "OpenAI / ChatGPT",
-     10
+     9
     ],
     [
      "Nvidia",
@@ -32,39 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-06T23:18:03+00:00"
+   "as_of": "2026-12-07T00:18:12+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 58,
+   "samples_in_baseline": 59,
    "sample_seconds": 120,
-   "posts_sampled": 3521,
-   "ai_posts_per_hour": 240,
+   "posts_sampled": 3686,
+   "ai_posts_per_hour": 540,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     90
-    ],
-    [
-     "OpenAI / ChatGPT",
-     60
+     240
     ],
     [
      "Google Gemini",
-     30
+     120
     ],
     [
-     "Microsoft Copilot",
-     30
+     "OpenAI / ChatGPT",
+     90
     ],
     [
      "Anthropic / Claude",
+     60
+    ],
+    [
+     "Mistral AI",
      30
     ]
    ],
-   "as_of": "2026-12-06T23:18:03+00:00"
+   "as_of": "2026-12-07T00:18:12+00:00"
   },
   "x": {
    "ok": true,
@@ -150,33 +150,26 @@
  "urgent": [],
  "github": {
   "ok": true,
-  "since": "2026-11-29",
+  "since": "2026-11-30",
   "repos": [
    {
     "name": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma",
-    "stars": 11164,
+    "stars": 11204,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "okimesem1983/blender-ai-mcp-addon",
     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "stars": 1574,
+    "stars": 1575,
     "about": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op",
     "created": "2026-12-04"
    },
    {
-    "name": "mocasus/unprompted",
-    "url": "https://github.com/mocasus/unprompted",
-    "stars": 699,
-    "about": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check ",
-    "created": "2026-11-29"
-   },
-   {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 619,
+    "stars": 671,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -197,7 +190,7 @@
    {
     "name": "xintu1314/screenbench",
     "url": "https://github.com/xintu1314/screenbench",
-    "stars": 269,
+    "stars": 270,
     "about": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
     "created": "2026-11-30"
    },
@@ -207,6 +200,13 @@
     "stars": 219,
     "about": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.j",
     "created": "2026-12-05"
+   },
+   {
+    "name": "ForceCarpenterHearth/freellmapi-hub",
+    "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+    "stars": 212,
+    "about": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged ",
+    "created": "2026-12-04"
    }
   ]
  },
