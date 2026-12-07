@@ -99,3 +99,20 @@ class PeopleDownTest(unittest.TestCase):
         with mock.patch.object(ai_reliability, "load", lambda p, d=None: {"x": {"down_chatter": {"start": start.isoformat(), "hourly": h}}} if str(p).endswith("social.json") else d):
             r = ai_reliability.people_down([("ChatGPT", [{"impact": "minor", "start": "2026-12-07T10:10:00+00:00", "end": "2026-12-07T11:00:00+00:00"}])])
         self.assertEqual([x["open_incidents"] for x in r["spikes"]], [[], ["ChatGPT"]])
+
+class AiFallbackTest(unittest.TestCase):
+    def test_next_model_after_404_and_billing_note(self):
+        from unittest import mock
+        calls = []
+        def fake_req(url, key, kind, body=None):
+            if url.endswith("/models"): return 200, 5, json.dumps({"data": [{"id": "a-mini"}, {"id": "b-small"}]}).encode()
+            calls.append(body["model"])
+            return (404, 5, b"") if body["model"] == "a-mini" else (200, 7, json.dumps({"choices": [{"message": {"content": "OK"}}]}).encode())
+        with mock.patch.dict(os.environ, {"XAI_API_KEY": "k"}), mock.patch.object(aicheck, "_req", fake_req):
+            models = {}
+            r = aicheck.check("xai", "2026-12-07", models)
+        self.assertEqual((r["state"], r["model"]), ("ok", "b-small"))
+        self.assertEqual(models["xai"]["bad"], ["a-mini"])
+        with mock.patch.dict(os.environ, {"XAI_API_KEY": "k"}), mock.patch.object(aicheck, "_req", lambda u, k, kd, b=None: (200, 1, json.dumps({"data": [{"id": "m"}]}).encode()) if u.endswith("/models") else (402, 1, b"")):
+            r = aicheck.check("xai", "2026-12-07", {})
+        self.assertEqual(r["state"], "probe_issue"); self.assertIn("402", r["note"])

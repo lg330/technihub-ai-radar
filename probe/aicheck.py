@@ -53,6 +53,19 @@ def _req(url, key, kind, body=None):
     except Exception as e:
         return None, None, (type(e).__name__ + ": " + str(e)[:80]).encode()
 
+PREFER_BY = {"nvidia": ["llama-3.1-8b-instruct", "llama-3.2-3b-instruct", "8b-instruct", "mini"],
+             "google": ["flash-lite", "flash"]}
+
+def ranked(names, kind, pid=None, bad=()):
+    """Small, cheap text models from a provider's model list, best first; models that failed today are left out."""
+    ok = [n for n in names if n and not AVOID.search(n) and n not in bad]
+    if kind == "openrouter_free": ok = [n for n in ok if n.endswith(":free")] or ok
+    pref = PREFER_BY.get(pid, []) + PREFER
+    def score(n):
+        l = n.lower()
+        return (next((k for k, p in enumerate(pref) if p in l), len(pref)), len(n))
+    return sorted(ok, key=score)
+
 def rank(names, kind):
     """Pick a small, cheap text model from a provider's model list."""
     ok = [n for n in names if n and not AVOID.search(n)]
@@ -62,20 +75,25 @@ def rank(names, kind):
         return (next((k for k, p in enumerate(PREFER) if p in l), len(PREFER)), len(n))
     return sorted(ok, key=score)[0] if ok else None
 
-def pick_model(pid, kind, base, key):
+def list_models(pid, kind, base, key, bad=()):
+    """Candidate models, best first (empty list if the provider's model list cannot be read)."""
     if kind == "gemini":
         code, _, body = _req(f"{base}/models", key, kind)
-        if code != 200: return None
+        if code != 200: return []
         ms = [m["name"].split("/", 1)[-1] for m in json.loads(body).get("models", []) if "generateContent" in (m.get("supportedGenerationMethods") or [])]
-        return rank(ms, kind)
+        return ranked(ms, kind, pid, bad)
     if kind == "cohere":
         code, _, body = _req(f"{base}/v1/models?endpoint=chat", key, kind)
-        return rank([m.get("name") for m in json.loads(body).get("models", [])], kind) if code == 200 else None
+        return ranked([m.get("name") for m in json.loads(body).get("models", [])], kind, pid, bad) if code == 200 else []
     code, _, body = _req(f"{base}/models", key, kind)
-    if code != 200: return None
+    if code != 200: return []
     j = json.loads(body); items = j.get("data", j) if isinstance(j, dict) else j
     names = [m.get("id") for m in items if isinstance(m, dict)]
-    return rank(names, "openrouter_free" if pid == "openrouter" else kind)
+    return ranked(names, "openrouter_free" if pid == "openrouter" else kind, pid, bad)
+
+def pick_model(pid, kind, base, key, bad=()):
+    c = list_models(pid, kind, base, key, bad)
+    return c[0] if c else None
 
 def ask(kind, base, key, model):
     if kind == "anthropic":
@@ -98,25 +116,36 @@ def answered(kind, body):
     if kind == "cohere": return bool(j.get("message"))
     return bool(j.get("choices"))
 
-def check(pid, today, models):
-    """None when no key is set. Otherwise {"state": ok|fail|probe_issue, "ms", "model"}; never contains the key."""
+ACCOUNT = {401: "key refused", 402: "account needs a plan or credit (provider billing page)", 403: "key not allowed", 429: "rate limit or quota"}
+
+def check(pid, today, models, tries=3):
+    """None when no key is set. Otherwise {"state": ok|fail|probe_issue, "ms", "model", "note"}; never contains the key.
+    A model that answers 400/404 or times out is set aside for the day and the next candidate is tried (up to `tries`)."""
     if pid not in PROVIDERS: return None
     env, kind, base = PROVIDERS[pid]
     key = os.environ.get(env, "").strip()
     if not key: return None
     m = models.get(pid) or {}
-    if m.get("day") != today or not m.get("model"):
-        model = pick_model(pid, kind, base, key)
-        if not model:
-            code, _, _ = _req(f"{base}/models" if kind != "cohere" else f"{base}/v1/models", key, kind)
-            return {"state": "probe_issue", "ms": None, "model": None, "note": f"could not list models (HTTP {code})"}
-        m = models[pid] = {"day": today, "model": model}
-    code, ms, body = ask(kind, base, key, m["model"])
-    if code == 200 and answered(kind, body): return {"state": "ok", "ms": ms, "model": m["model"]}
-    if code in (400, 401, 403, 404, 422, 429):
-        if code in (400, 404): models.pop(pid, None)   # model may be gone: pick again next run
-        return {"state": "probe_issue", "ms": None, "model": m["model"], "note": f"HTTP {code}"}
-    return {"state": "fail", "ms": None, "model": m["model"], "note": f"HTTP {code}" if code else (body.decode() if isinstance(body, bytes) else "error")}
+    if m.get("day") != today: m = {"day": today, "bad": []}
+    last = None
+    for _ in range(tries):
+        if not m.get("model"):
+            model = pick_model(pid, kind, base, key, m.get("bad", []))
+            if not model:
+                models[pid] = m
+                return last or {"state": "probe_issue", "ms": None, "model": None, "note": "could not list models"}
+            m["model"] = model
+        models[pid] = m
+        code, ms, body = ask(kind, base, key, m["model"])
+        if code == 200 and answered(kind, body): return {"state": "ok", "ms": ms, "model": m["model"]}
+        if code in ACCOUNT: return {"state": "probe_issue", "ms": None, "model": m["model"], "note": f"HTTP {code}: {ACCOUNT[code]}"}
+        timeout = code is None and b"imeout" in (body or b"")
+        if code in (400, 404, 422) or timeout:   # this model does not work for us today: try the next one
+            last = {"state": "probe_issue", "ms": None, "model": m["model"], "note": f"HTTP {code}" if code else "timeout"}
+            m.setdefault("bad", []).append(m.pop("model"))
+            continue
+        return {"state": "fail", "ms": None, "model": m["model"], "note": f"HTTP {code}" if code else (body.decode() if isinstance(body, bytes) else "error")}
+    return last
 
 def load_models():
     try: return json.loads(STATE.read_text())
