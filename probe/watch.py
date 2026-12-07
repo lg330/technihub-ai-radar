@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
 CFG = json.loads((ROOT / "probe" / "watch.json").read_text())
 KEEP_H = 48
+AI_SLOW_MS = 30000
 COMP_BAD = {"degraded_performance": "minor", "partial_outage": "major", "major_outage": "critical"}
 
 def status_now(st):
@@ -70,6 +71,9 @@ def verdict(sp, ap, prev_api):
     """(status, basis). Same rules as the front page (probe.overall): a company statement of major/critical is 'down';
     our own check turns red only after two failed checks in a row."""
     if not sp and not ap: return "unknown", "no live feed (incident history only)"
+    if ap and ap.get("ai") and (ap.get("latency_ms") or 0) < AI_SLOW_MS:   # a real AI reply takes seconds: only very slow replies count as slow
+        st, basis = P.overall(sp, dict(ap, latency_ms=None), prev_api)
+        return st, (basis.replace("our measurement", "our measurement (real AI reply)") if st == "up" else basis)
     return P.overall(sp, ap, prev_api)
 
 def compact(status, ap, sp):
