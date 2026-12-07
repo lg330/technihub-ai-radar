@@ -128,8 +128,9 @@ def build(now):
                             "Counted by the month each incident happened; the newest months fill in later as the database catches up. Harm types are rAIdar's keyword tags.", S)]
         who = lambda k: ", ".join(f"{X(x['name'])} ({x['n']})" for x in l12.get(k, [])[:8]) or "–"
         story += [KeepTogether([Paragraph("Who is named most often (last 12 months)", H2),
-                                Paragraph(f"<b>AI developers:</b> {who('developers')}", P), Paragraph(f"<b>Deployers (who used the AI):</b> {who('deployers')}", P),
-                                Paragraph(f"<b>Sectors:</b> {who('sectors')}", P), Paragraph(f"<b>Countries:</b> {who('countries')}", P),
+                                Paragraph(f"<b>AI companies named as developer:</b> {who('developers')}", P), Paragraph(f"<b>Organisations named as user of the AI:</b> {who('deployers')}", P),
+                                Paragraph(f"<b>Who misused or deployed the AI, by kind:</b> {who('actor_types')}", P),
+                                *[Paragraph(f"<b>{lab}:</b> {who(k)}", P) for k, lab in (("sectors", "Sectors"), ("countries", "Countries")) if l12.get(k)],
                                 Paragraph("Being named in an incident report is not a finding of fault. Big companies are named more because their AI is used more.", S)])]
     if H.get("counts"):
         c = H["counts"]

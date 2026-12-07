@@ -20,6 +20,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
 MONTHS = 24
 MIN_RISING = 5
+VERSION = 2
+GENERIC = ("developer", "deployer", "creator", "user", "actor", "scammer", "criminal", "unknown", "operator", "individual", "people",
+           "student", "fraudster", "perpetrator", "hacker", "attacker", "manipulat", "organizations", "companies", "platforms", "providers",
+           "government", "agencies", "employer", "school", "police", "unidentified", "anonymous", "public")
+def generic(name): return any(g in name.lower() for g in GENERIC) and name.lower() not in ("openai", "github")
 
 def norm_names(cell):
     """'["openai", "microsoft"]' or 'openai; microsoft' -> ['OpenAI', 'Microsoft']."""
@@ -82,11 +87,13 @@ def analyse(inc, today):
     cut = today - dt.timedelta(days=365)
     last12 = [i for i in inc if i["d"] >= cut]
     top = lambda key, n=10: [{"name": k, "n": v} for k, v in collections.Counter(x for i in last12 for x in i[key]).most_common(n)]
+    named = lambda key, n=10: [{"name": k, "n": v} for k, v in collections.Counter(x for i in last12 for x in set(i[key]) if not generic(x)).most_common(n)]
+    kinds = [{"name": k, "n": v} for k, v in collections.Counter(x for i in last12 for x in set(i["dep"]) if generic(x)).most_common(8)]
     by_cat_12 = collections.Counter(i["cat"] for i in last12)
     return {"months": [{"m": k, **grid[k]} for k in keys], "categories": cats,
             "rising": rising, "rising_window": {"recent": recent, "year_ago": year_ago},
             "last12": {"incidents": len(last12), "by_category": dict(by_cat_12.most_common()),
-                       "developers": top("dev"), "deployers": top("dep"), "sectors": top("sector", 8), "countries": top("country", 10),
+                       "developers": named("dev"), "deployers": named("dep"), "actor_types": kinds, "sectors": top("sector", 8), "countries": top("country", 10),
                        "risk_domains": [{"name": k, "n": v} for k, v in collections.Counter(i["risk"] for i in last12 if i["risk"]).most_common(7)]}}
 
 def main(now=None):
@@ -95,18 +102,18 @@ def main(now=None):
     prev = json.loads(out_p.read_text()) if out_p.exists() else {}
     url, stamp = HH.latest_export(HH.get(HH.SNAPSHOTS, 3_000_000).decode("utf-8", "replace"))
     if not url: raise SystemExit("no export link; previous file kept")
-    if prev.get("export") == stamp and prev.get("generated_at", "")[:10] == now.date().isoformat():
+    if prev.get("export") == stamp and prev.get("v") == VERSION and prev.get("generated_at", "")[:10] == now.date().isoformat():
         print("harm trends: export", stamp, "already used today"); return
     inc = parse(HH.sheet_rows(HH.get(url)))
     res = analyse(inc, now.date())
-    out = {"generated_at": now.replace(microsecond=0).isoformat(), "export": stamp, "file_url": url, "source_url": HH.SNAPSHOTS,
+    out = {"generated_at": now.replace(microsecond=0).isoformat(), "v": VERSION, "export": stamp, "file_url": url, "source_url": HH.SNAPSHOTS,
            "source": "AI Incident Database (Responsible AI Collaborative), weekly export of all numbered incidents",
            "incidents_in_export": len(inc), **res,
            "method": ("Incidents are counted by the date they happened. Harm types are rAIdar's own keyword tags on each incident's title and "
                       "description (first match wins), so treat them as approximate. 'Rising' compares the last 3 complete months with the "
                       "same months a year earlier and lists harm types with at least 5 incidents that grew 1.5 times or more (or were absent a year "
                       "earlier). The database adds recent incidents with a delay, so the newest months rise later. Developers, deployers, sectors and "
-                      "countries are as named in the database. These are reported incidents; most harms are never reported.")}
+                      "countries are as named in the database; generic groups (such as 'deepfake creators' or 'scammers') are listed separately as kinds of actors. These are reported incidents; most harms are never reported.")}
     out_p.write_text(json.dumps(out, indent=1, default=str))
     buf = io.StringIO(); w = csv.writer(buf)
     w.writerow(["month"] + res["categories"])
@@ -114,7 +121,7 @@ def main(now=None):
     (DATA / "csv").mkdir(exist_ok=True)
     (DATA / "csv" / "harm_trends_monthly.csv").write_text(buf.getvalue())
     buf = io.StringIO(); w = csv.writer(buf); w.writerow(["kind", "name", "incidents_last_12_months"])
-    for kind in ("developers", "deployers", "sectors", "countries", "risk_domains"):
+    for kind in ("developers", "deployers", "actor_types", "sectors", "countries", "risk_domains"):
         for x in res["last12"][kind]: w.writerow([kind, x["name"], x["n"]])
     (DATA / "csv" / "harm_trends_who.csv").write_text(buf.getvalue())
     print("harm trends ok:", stamp, len(inc), "incidents;", len(res["rising"]), "rising harm types")

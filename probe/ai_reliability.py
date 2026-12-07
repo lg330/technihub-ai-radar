@@ -60,8 +60,9 @@ def reported(items, now, days):
     win = [i for i in inc if pdt(i["start"]) >= start]
     since = max(start, cover) if cover else None
     span = max(1.0, (now - since).total_seconds() / 86400) if since else None
-    fix = [i["minutes"] for i in win if isinstance(i.get("minutes"), (int, float)) and not i.get("approx")]
-    fix_any = [i["minutes"] for i in win if isinstance(i.get("minutes"), (int, float))]
+    timed = lambda i: isinstance(i.get("minutes"), (int, float)) and i["minutes"] >= 1   # 0-minute records are back-filled notes, not fixes
+    fix = [i["minutes"] for i in win if timed(i) and not i.get("approx")]
+    fix_any = [i["minutes"] for i in win if timed(i)]
     longest = max((i for i in win if isinstance(i.get("minutes"), (int, float))), key=lambda i: i["minutes"], default=None)
     return {"incidents": len(win), "major": sum(i.get("impact") in ("major", "critical") for i in win),
             "per_30d": round(len(win) / span * 30, 1) if span else None,
@@ -99,7 +100,7 @@ def highlights(rows):
         if fx:
             F = min(fx, key=lambda r: r["reported_90d"]["median_fix_min"])
             out.append(f"Fastest typical fix (3+ incidents): {F['name']}, {F['reported_90d']['median_fix_min']} minutes.")
-        quiet = [r["name"] for r in rows if r.get("feed") and not r["reported_90d"]["incidents"]]
+        quiet = [r["name"] for r in rows if r.get("feed") in ("statuspage", "rss") and not r["reported_90d"]["incidents"]]
         if quiet: out.append(f"No incident reported in 90 days: {', '.join(quiet[:8])}{' and others' if len(quiet) > 8 else ''}.")
     un = [r for r in rows if (r.get("measured") or {}).get("unreported_min")]
     if un:

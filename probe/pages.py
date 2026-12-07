@@ -226,7 +226,8 @@ def harm_trends_page(now):
             + f'<p class="ans">{l12.get("incidents", 0)} AI harm incidents in the last 12 months in the AI Incident Database ({T.get("incidents_in_export")} since records began).</p>'
             + (f"<h2>Early warning: harm types rising fastest</h2><ul>{rising}</ul>" if rising else "<h2>Early warning</h2><p>No harm type grew 1.5 times or more against a year earlier.</p>")
             + f'<h2>Incidents per month, by type</h2>{"".join(svg)}<p class="lgs">{legend}</p>'
-            + who("developers", "AI developers named most often (12 months)") + who("deployers", "Who used the AI (deployers, 12 months)")
+            + who("developers", "AI companies named most often as developer (12 months)") + who("deployers", "Organisations named most often as user of the AI (12 months)")
+            + who("actor_types", "Who misused or deployed the AI, by kind (12 months)") + who("risk_domains", "Risk domains (MIT AI Risk Repository, where classified)")
             + who("sectors", "Sectors (12 months)") + who("countries", "Countries (12 months)")
             + '<p class="s">Being named in an incident report is not a finding of fault; widely used AI is named more often. '
               f'See this month\'s individual reports on <a href="{BASE}ai-harms/">AI harms reported in the last 30 days</a>.</p>'
