@@ -1,13 +1,38 @@
 {
- "generated_at": "2026-12-07T15:15:57+00:00",
+ "generated_at": "2026-12-07T16:13:34+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
   {
+   "id": "CVE-2026-146661",
+   "keyword": "pytorch",
+   "published": "2026-12-07T15:22:54.307",
+   "severity": [
+    "HIGH",
+    8.5
+   ],
+   "summary": "chessimg2pos from 0.2.0 before 0.2.1 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying crafted PyTorch checkpoints loaded with torch.load(weights_only=False). Attackers can embed a pickle __reduce__ gadget in a .pt weights file ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146661"
+  },
+  {
+   "id": "CVE-2026-146595",
+   "keyword": "openai",
+   "published": "2026-12-07T15:22:47.680",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-tru",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595"
+  },
+  {
    "id": "CVE-2026-145918",
    "keyword": "openai",
    "published": "2026-12-07T02:18:57.363",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    8.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin parent dentries in SMB2 CREATE ACL path\n\nsmb2_open() and smb_inherit_dacl() read a child's d_parent without a\ndentry reference. A concurrent SMB request can move the child and\nremove the parent while ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145918"
   },
@@ -110,6 +135,17 @@
    ],
    "summary": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values,",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153"
+  },
+  {
+   "id": "CVE-2026-145073",
+   "keyword": "ollama",
+   "published": "2026-12-04T17:19:39.190",
+   "severity": [
+    "HIGH",
+    8.2
+   ],
+   "summary": "LaraDashboard through 1.5.2 contains a server-side request forgery vulnerability in OllamaUrlValidator that allows Superadmins to bypass the cloud-metadata blocklist using hex-group IPv4-mapped IPv6 addresses. Attackers can save an Ollama Base URL like [::ffff:a9fe:a9fe] so AiCon",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073"
   },
   {
    "id": "CVE-2026-145037",
@@ -349,33 +385,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: cfg80211: release rejected nontransmitted BSS reference\n\nRepeated MBSSID reports without an SSID can leak BSS entries outside the\nscan cache, where the BSS entry limit cannot account for them.\n\n__cfg80211_",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143071"
-  },
-  {
-   "id": "CVE-2026-143070",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.977",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: cfg80211: preserve mesh A-MSDU lengths when adding mesh headers\n\nA malformed mesh A-MSDU subframe with a declared payload length near\n65535 bytes can pass validation against a much shorter aggregate.\n\nieee",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143070"
-  },
-  {
-   "id": "CVE-2026-143068",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.690",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: drain link readers before stopping removed links\n\nRemoving an MLO link can leave work queued on its link container after\nthe container is freed.\n\nieee80211_tear_down_links() stops each link befor",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143068"
-  },
-  {
-   "id": "CVE-2026-143067",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:36.520",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: mac80211: recheck injected headers after removing FCS\n\nInjecting a short frame with IEEE80211_RADIOTAP_F_FCS on a monitor\ninterface can pass a truncated 802.11 header to transmit handlers.\n\nieee80211_monit",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143067"
   }
  ]
 }

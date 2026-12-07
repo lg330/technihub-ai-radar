@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-07T15:15:57+00:00",
+ "generated_at": "2026-12-07T16:13:34+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Cloudflare Network Interconnect Performance Issues",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-07T16:12:55.372Z"
+    },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",

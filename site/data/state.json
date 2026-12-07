@@ -45,6 +45,21 @@
   ]
  },
  "cves": {
+  "CVE-2026-146661": [
+   "pytorch",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-146661"
+  ],
+  "CVE-2026-146595": [
+   "openai",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-146595"
+  ],
+  "CVE-2026-145918": [
+   "openai",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-145918"
+  ],
   "CVE-2026-145808": [
    "transformers",
    "HIGH",
@@ -64,6 +79,11 @@
    "langchain",
    "CRITICAL",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-145153"
+  ],
+  "CVE-2026-145073": [
+   "ollama",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-145073"
   ],
   "CVE-2026-145037": [
    "vllm",
@@ -109,11 +129,6 @@
    "llm",
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-143083"
-  ],
-  "CVE-2026-143068": [
-   "llm",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-143068"
   ]
  },
  "harm": {
@@ -417,7 +432,7 @@
  ],
  "agents": [
   "2026-12-07",
-  84540
+  85151
  ],
  "retired": [
   "Anthropic claude-opus-4-1-20250805",
