@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-07T17:33:11+00:00",
+ "generated_at": "2026-12-07T17:39:18+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1087,
-   "stories_7d": 7772,
+   "stories_24h": 1089,
+   "stories_7d": 7769,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,20 +32,28 @@
      1
     ]
    ],
-   "as_of": "2026-12-07T17:33:11+00:00"
+   "as_of": "2026-12-07T17:39:18+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 77,
    "sample_seconds": 120,
-   "posts_sampled": 4355,
-   "ai_posts_per_hour": 1080,
-   "spikes": {},
+   "posts_sampled": 4450,
+   "ai_posts_per_hour": 1140,
+   "spikes": {
+    "nvidia+deal": {
+     "now": 90,
+     "usual": 0,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "Nvidia",
-     690
+     660
     ],
     [
      "Anthropic / Claude",
@@ -53,10 +61,14 @@
     ],
     [
      "OpenAI / ChatGPT",
-     120
+     180
     ],
     [
-     "xAI / Grok",
+     "Microsoft Copilot",
+     60
+    ],
+    [
+     "Hugging Face",
      30
     ],
     [
@@ -64,7 +76,7 @@
      30
     ]
    ],
-   "as_of": "2026-12-07T17:33:11+00:00"
+   "as_of": "2026-12-07T17:39:18+00:00"
   },
   "x": {
    "ok": true,
@@ -146,7 +158,26 @@
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "nvidia+deal",
+   "label": "Nvidia · deal or funding",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 90,
+     "usual": 0,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 3.0,
+   "serious": false,
+   "urgent": false,
+   "score": 3.0
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -155,14 +186,14 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 12465,
+    "stars": 12467,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2057,
+    "stars": 2062,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -183,7 +214,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 591,
+    "stars": 594,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -204,7 +235,7 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 363,
+    "stars": 364,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    }
@@ -214,7 +245,7 @@
   "ok": true,
   "papers_sampled": 1500,
   "rising": [],
-  "fetched_at": "2026-12-07T17:33:11+00:00"
+  "fetched_at": "2026-12-07T17:39:18+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
