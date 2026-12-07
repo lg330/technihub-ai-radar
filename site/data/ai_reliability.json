@@ -1,0 +1,2766 @@
+{
+ "generated_at": "2026-12-07T16:34:56+00:00",
+ "services_watched": 48,
+ "measured_from": "2026-12-07",
+ "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
+ "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title.",
+ "highlights": [
+  "Most incidents reported: Fireworks AI, about 44.4 a month (25 since 20 Nov).",
+  "Longest incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
+  "Fastest typical fix (3+ incidents): ElevenLabs, 0 minutes.",
+  "No incident reported in 90 days: Google (Gemini), Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Synthesia, Jasper and others."
+ ],
+ "categories": {
+  "model": {
+   "name": "AI model makers",
+   "services": 13,
+   "incidents_90d": 216,
+   "major_90d": 97
+  },
+  "cloud": {
+   "name": "AI model clouds (inference)",
+   "services": 13,
+   "incidents_90d": 83,
+   "major_90d": 16
+  },
+  "app": {
+   "name": "AI apps (voice, image, video, writing)",
+   "services": 16,
+   "incidents_90d": 142,
+   "major_90d": 49
+  },
+  "code": {
+   "name": "AI coding tools",
+   "services": 5,
+   "incidents_90d": 112,
+   "major_90d": 37
+  },
+  "infra": {
+   "name": "AI developer infrastructure",
+   "services": 1,
+   "incidents_90d": 10,
+   "major_90d": 6
+  }
+ },
+ "services": [
+  {
+   "id": "openai",
+   "name": "OpenAI (ChatGPT)",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "statuspage",
+   "status_page": "https://status.openai.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 80,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 25,
+    "major": 4,
+    "per_30d": 27.3,
+    "since": "2026-11-10",
+    "hours": 184.9,
+    "median_fix_min": 84,
+    "durations": "company times",
+    "longest": {
+     "title": "Delayed Costs Data in the Compliance API",
+     "minutes": 3367,
+     "start": "2026-11-13T16:10:07+00:00",
+     "url": "https://status.openai.com/incidents/01M7ATRS6BMZ61E4JDHJGM79Y0"
+    }
+   },
+   "reported_90d": {
+    "incidents": 25,
+    "major": 4,
+    "per_30d": 27.3,
+    "since": "2026-11-10",
+    "hours": 184.9,
+    "median_fix_min": 84,
+    "durations": "company times",
+    "longest": {
+     "title": "Delayed Costs Data in the Compliance API",
+     "minutes": 3367,
+     "start": "2026-11-13T16:10:07+00:00",
+     "url": "https://status.openai.com/incidents/01M7ATRS6BMZ61E4JDHJGM79Y0"
+    }
+   },
+   "last_incident": {
+    "title": "Elevated errors with ChatGPT conversations",
+    "start": "2026-12-07T02:58:56+00:00",
+    "minutes": null,
+    "impact": "minor",
+    "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
+   },
+   "history_items": 25,
+   "history_from": "2026-11-10T04:42:21+00:00",
+   "retirement_notice": {
+    "models": 10,
+    "median_notice_days": 94,
+    "shortest_notice_days": 20
+   }
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic (Claude)",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "statuspage",
+   "status_page": "https://status.claude.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 34,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 19,
+    "major": 13,
+    "per_30d": 19.0,
+    "since": null,
+    "hours": 327.9,
+    "median_fix_min": 75,
+    "durations": "company times",
+    "longest": {
+     "title": "Claude for Microsoft 365 add-in missing for some users",
+     "minutes": 9875,
+     "start": "2026-11-24T00:10:40+00:00",
+     "url": "https://stspg.io/ffdq2qfv8frk"
+    }
+   },
+   "reported_90d": {
+    "incidents": 43,
+    "major": 29,
+    "per_30d": 14.3,
+    "since": null,
+    "hours": 607.0,
+    "median_fix_min": 73,
+    "durations": "company times",
+    "longest": {
+     "title": "Claude for Microsoft 365 add-in missing for some users",
+     "minutes": 9875,
+     "start": "2026-11-24T00:10:40+00:00",
+     "url": "https://stspg.io/ffdq2qfv8frk"
+    }
+   },
+   "last_incident": {
+    "title": "Elevated errors for multiple models",
+    "start": "2026-12-07T07:30:15+00:00",
+    "minutes": 51,
+    "impact": "critical",
+    "url": "https://stspg.io/cqvbn61lxbwh"
+   },
+   "history_items": 50,
+   "history_from": "2026-08-31T19:21:32+00:00",
+   "retirement_notice": {
+    "models": 3,
+    "median_notice_days": 61,
+    "shortest_notice_days": 60
+   }
+  },
+  {
+   "id": "google",
+   "name": "Google (Gemini)",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "gcp",
+   "status_page": null,
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 17,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "Vertex AI Gemini API customers experienced increased error rates when accessing the global endpoint.",
+    "start": "2026-02-27T12:37:00+00:00",
+    "minutes": 118,
+    "impact": "minor",
+    "url": "https://status.cloud.google.com/incidents/41E5S3mkTGDfkZuJZH5k"
+   },
+   "history_items": 1,
+   "history_from": "2026-02-27T12:37:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral AI (Le Chat)",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "statuspage",
+   "status_page": "https://status.mistral.ai",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 119,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 6,
+    "major": 2,
+    "per_30d": 6.0,
+    "since": null,
+    "hours": 157.7,
+    "median_fix_min": 85,
+    "durations": "company times",
+    "longest": {
+     "title": "Vibe Work issues with GLM 5.3 Short",
+     "minutes": 9136,
+     "start": "2026-11-19T15:06:46+00:00",
+     "url": "https://status.mistral.ai/incidents/b8cc1988-7510-45cc-bb41-bd2d10e730ec"
+    }
+   },
+   "reported_90d": {
+    "incidents": 24,
+    "major": 8,
+    "per_30d": 8.0,
+    "since": null,
+    "hours": 250.6,
+    "median_fix_min": 72,
+    "durations": "company times",
+    "longest": {
+     "title": "Vibe Work issues with GLM 5.3 Short",
+     "minutes": 9136,
+     "start": "2026-11-19T15:06:46+00:00",
+     "url": "https://status.mistral.ai/incidents/b8cc1988-7510-45cc-bb41-bd2d10e730ec"
+    }
+   },
+   "last_incident": {
+    "title": "Elevated errors on Workflows API",
+    "start": "2026-12-04T10:17:31+00:00",
+    "minutes": 15,
+    "impact": "minor",
+    "url": "https://status.mistral.ai/incidents/35a1e285-b1e8-4fff-ad8d-3cfc5ac21ad1"
+   },
+   "history_items": 50,
+   "history_from": "2026-02-18T17:54:57+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "rss",
+   "status_page": "https://status.deepseek.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 460,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 5,
+    "major": 1,
+    "per_30d": 5.0,
+    "since": null,
+    "hours": 0.0,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 21,
+    "major": 6,
+    "per_30d": 7.5,
+    "since": "2026-09-14",
+    "hours": 0.0,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "\u641c\u7d22\u670d\u52a1\u5f02\u5e38\uff08Search Service Error\uff09",
+    "start": "2026-12-04T23:09:03+00:00",
+    "minutes": null,
+    "impact": "minor",
+    "url": "https://status.deepseek.com/incidents/7341763777072"
+   },
+   "history_items": 21,
+   "history_from": "2026-09-14T18:30:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "xai",
+   "name": "xAI (Grok)",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": null,
+   "status_page": null,
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 89,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "statuspage",
+   "status_page": "https://status.perplexity.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 41,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 2,
+    "major": 0,
+    "per_30d": 2.0,
+    "since": null,
+    "hours": 48.9,
+    "median_fix_min": 2932,
+    "durations": "company times",
+    "longest": {
+     "title": "Slack integrations unavailable",
+     "minutes": 2932,
+     "start": "2026-12-04T17:10:25+00:00",
+     "url": "https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF"
+    }
+   },
+   "reported_90d": {
+    "incidents": 3,
+    "major": 0,
+    "per_30d": 1.0,
+    "since": null,
+    "hours": 49.5,
+    "median_fix_min": 1484,
+    "durations": "company times",
+    "longest": {
+     "title": "Slack integrations unavailable",
+     "minutes": 2932,
+     "start": "2026-12-04T17:10:25+00:00",
+     "url": "https://status.perplexity.com/incidents/01M910J9KVFNZVQ1SESSS2VFZF"
+    }
+   },
+   "last_incident": {
+    "title": "Third-party Computer connectors unavailable",
+    "start": "2026-12-04T18:40:00+00:00",
+    "minutes": null,
+    "impact": "none",
+    "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
+   },
+   "history_items": 25,
+   "history_from": "2026-08-24T23:39:14+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "cohere",
+   "name": "Cohere",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "statuspage",
+   "status_page": "https://status.cohere.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 59,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "Multiple Endpoint Disruptions",
+    "start": "2026-09-01T15:41:03+00:00",
+    "minutes": 262,
+    "impact": "minor",
+    "url": "https://status.cohere.com/incidents/01M1ET335FBT8KKCYN3NAEVR04"
+   },
+   "history_items": 8,
+   "history_from": "2026-02-13T04:34:04+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "moonshot",
+   "name": "Moonshot AI (Kimi)",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "statuspage",
+   "status_page": "https://status.moonshot.cn",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 405,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 19,
+    "major": 19,
+    "per_30d": 19.0,
+    "since": null,
+    "hours": 7.8,
+    "median_fix_min": 13,
+    "durations": "company times",
+    "longest": {
+     "title": "Kimi Code K3 TTFT \u54cd\u5e94\u5ef6\u8fdf\u5347\u9ad8",
+     "minutes": 95,
+     "start": "2026-11-17T08:37:44+00:00",
+     "url": "https://stspg.io/35g3z539m0mv"
+    }
+   },
+   "reported_90d": {
+    "incidents": 50,
+    "major": 50,
+    "per_30d": 22.8,
+    "since": "2026-10-02",
+    "hours": 60.9,
+    "median_fix_min": 31,
+    "durations": "company times",
+    "longest": {
+     "title": "Kimi Code K3 OTPS \u54cd\u5e94\u751f\u6210\u901f\u5ea6\u4e25\u91cd\u4e0b\u964d",
+     "minutes": 460,
+     "start": "2026-11-01T04:58:48+00:00",
+     "url": "https://stspg.io/l5797zbx1l7b"
+    }
+   },
+   "last_incident": {
+    "title": "Kimi Code K2.8 Preview \u8bf7\u6c42\u5904\u7406\u4e25\u91cd\u5f02\u5e38",
+    "start": "2026-11-20T13:11:09+00:00",
+    "minutes": 12,
+    "impact": "critical",
+    "url": "https://stspg.io/4r3xq304tx4m"
+   },
+   "history_items": 50,
+   "history_from": "2026-10-02T22:21:12+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "minimax",
+   "name": "MiniMax",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "rss",
+   "status_page": "https://status.minimax.io",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 272,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 15,
+    "major": 0,
+    "per_30d": 15.0,
+    "since": null,
+    "hours": 0.0,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 50,
+    "major": 0,
+    "per_30d": 17.3,
+    "since": "2026-09-12",
+    "hours": 0.0,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "Elevated errors on Text-to-Speech",
+    "start": "2026-12-06T13:41:52+00:00",
+    "minutes": null,
+    "impact": "minor",
+    "url": "https://status.minimax.io/incidents/7348868761639"
+   },
+   "history_items": 50,
+   "history_from": "2026-09-12T02:02:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "qwen",
+   "name": "Alibaba Cloud (Qwen)",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": null,
+   "status_page": null,
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 1147,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "zai",
+   "name": "Z.ai (GLM)",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": null,
+   "status_page": null,
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 468,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "ai21",
+   "name": "AI21 Labs",
+   "cat": "model",
+   "cat_name": "AI model makers",
+   "feed": "statuspage",
+   "status_page": "https://status.ai21.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 170,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA (NIM API)",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": null,
+   "status_page": null,
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 27,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "groq",
+   "name": "Groq",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "statuspage",
+   "status_page": "https://groqstatus.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 121,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 3,
+    "major": 1,
+    "per_30d": 1.0,
+    "since": null,
+    "hours": 6.8,
+    "median_fix_min": 23,
+    "durations": "company times",
+    "longest": {
+     "title": "Model Performance or Availability Issue - minimaxai/minimax-m2.7",
+     "minutes": 365,
+     "start": "2026-10-10T10:09:21+00:00",
+     "url": "https://groqstatus.com/incidents/01M4JMKRA4NHDTCXSE2AYQB7SG"
+    }
+   },
+   "last_incident": {
+    "title": "Model Performance or Availability Issue",
+    "start": "2026-10-12T18:17:47+00:00",
+    "minutes": 18,
+    "impact": "major",
+    "url": "https://groqstatus.com/incidents/01M4RNBH8R850TCY7FTW0VBJ1T"
+   },
+   "history_items": 17,
+   "history_from": "2025-11-04T02:11:25+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "together",
+   "name": "Together AI",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "rss",
+   "status_page": "https://status.together.ai",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 130,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 2,
+   "history_from": "2026-04-21T22:03:02+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "fireworks",
+   "name": "Fireworks AI",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "statuspage",
+   "status_page": "https://status.fireworks.ai",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 16,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 25,
+    "major": 0,
+    "per_30d": 44.4,
+    "since": "2026-11-20",
+    "hours": 9.9,
+    "median_fix_min": 17,
+    "durations": "company times",
+    "longest": {
+     "title": "Service Degradation for\u00a0Kimi K3.1 Pro US",
+     "minutes": 100,
+     "start": "2026-11-24T09:39:28+00:00",
+     "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9"
+    }
+   },
+   "reported_90d": {
+    "incidents": 25,
+    "major": 0,
+    "per_30d": 44.4,
+    "since": "2026-11-20",
+    "hours": 9.9,
+    "median_fix_min": 17,
+    "durations": "company times",
+    "longest": {
+     "title": "Service Degradation for\u00a0Kimi K3.1 Pro US",
+     "minutes": 100,
+     "start": "2026-11-24T09:39:28+00:00",
+     "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9"
+    }
+   },
+   "last_incident": {
+    "title": "Service Degradation for\u00a0DeepSeek V4.1 Flash 1017 Flex",
+    "start": "2026-12-07T00:43:25+00:00",
+    "minutes": 18,
+    "impact": "minor",
+    "url": "https://status.fireworks.ai/incidents/01M96Z96PY3J17MCPJRJ27R1VG"
+   },
+   "history_items": 25,
+   "history_from": "2026-11-20T19:07:29+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "replicate",
+   "name": "Replicate",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": null,
+   "status_page": null,
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 25,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "huggingface",
+   "name": "Hugging Face",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "rss",
+   "status_page": "https://status.huggingface.co",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 107,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 1,
+    "major": 0,
+    "per_30d": 1.0,
+    "since": null,
+    "hours": 2.3,
+    "median_fix_min": 136,
+    "durations": "approximate (first to last update)",
+    "longest": {
+     "title": "Degraded performance - AWS CDN (Singapore)",
+     "minutes": 136,
+     "start": "2026-11-13T06:30:00+00:00",
+     "url": "https://status.huggingface.co/incident/1124142"
+    }
+   },
+   "reported_90d": {
+    "incidents": 3,
+    "major": 1,
+    "per_30d": 1.0,
+    "since": null,
+    "hours": 90.1,
+    "median_fix_min": 957,
+    "durations": "approximate (first to last update)",
+    "longest": {
+     "title": "Slower downloads in the Asia-Pacific region",
+     "minutes": 4314,
+     "start": "2026-09-22T18:48:00+00:00",
+     "url": "https://status.huggingface.co/incident/1071500"
+    }
+   },
+   "last_incident": {
+    "title": "Degraded performance - AWS CDN (Singapore)",
+    "start": "2026-11-13T06:30:00+00:00",
+    "minutes": 136,
+    "impact": "minor",
+    "url": "https://status.huggingface.co/incident/1124142"
+   },
+   "history_items": 14,
+   "history_from": "2026-06-10T07:00:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "openrouter",
+   "name": "OpenRouter",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "rss",
+   "status_page": "https://status.openrouter.ai",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 37,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 3,
+    "major": 1,
+    "per_30d": 3.0,
+    "since": null,
+    "hours": 2.6,
+    "median_fix_min": 46,
+    "durations": "approximate (first to last update)",
+    "longest": {
+     "title": "Microsoft Azure is down on OpenRouter",
+     "minutes": 96,
+     "start": "2026-11-24T20:08:00+00:00",
+     "url": "https://status.openrouter.ai/b31edf5a-b5cb-4ac6-8abb-323618a2abe2"
+    }
+   },
+   "reported_90d": {
+    "incidents": 8,
+    "major": 3,
+    "per_30d": 3.2,
+    "since": "2026-09-23",
+    "hours": 51.3,
+    "median_fix_min": 97,
+    "durations": "approximate (first to last update)",
+    "longest": {
+     "title": "Activity logs, usage metrics reporting are experiencing delays",
+     "minutes": 2273,
+     "start": "2026-10-15T14:50:00+00:00",
+     "url": "https://status.openrouter.ai/22d9537c-f678-4fde-99d3-4eddaf812863"
+    }
+   },
+   "last_incident": {
+    "title": "Errors on some requests routed to DeepSeek's own API",
+    "start": "2026-11-25T14:52:00+00:00",
+    "minutes": 46,
+    "impact": "minor",
+    "url": "https://status.openrouter.ai/dc3a3b58-894f-4208-8d6e-95a4730c9c35"
+   },
+   "history_items": 9,
+   "history_from": "2026-09-23T17:11:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "cerebras",
+   "name": "Cerebras",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "statuspage",
+   "status_page": "https://status.cerebras.ai",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 108,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 2,
+    "major": 0,
+    "per_30d": 2.0,
+    "since": null,
+    "hours": 0.0,
+    "median_fix_min": 0,
+    "durations": "company times",
+    "longest": {
+     "title": "Partial Service Disruption",
+     "minutes": 0,
+     "start": "2026-12-01T11:49:37+00:00",
+     "url": "https://stspg.io/l4dzksgvqlx5"
+    }
+   },
+   "reported_90d": {
+    "incidents": 4,
+    "major": 1,
+    "per_30d": 1.3,
+    "since": null,
+    "hours": 7.5,
+    "median_fix_min": 76,
+    "durations": "company times",
+    "longest": {
+     "title": "Partial Service Disruption",
+     "minutes": 298,
+     "start": "2026-09-25T12:16:49+00:00",
+     "url": "https://stspg.io/mnkgcr15z19x"
+    }
+   },
+   "last_incident": {
+    "title": "Partial Service Disruption",
+    "start": "2026-12-01T11:49:37+00:00",
+    "minutes": 0,
+    "impact": "minor",
+    "url": "https://stspg.io/l4dzksgvqlx5"
+   },
+   "history_items": 30,
+   "history_from": "2025-11-05T23:46:32+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "sambanova",
+   "name": "SambaNova",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "statuspage",
+   "status_page": "https://status.sambanova.ai",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 168,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "SambaNova Cloud login authentication is not functional",
+    "start": "2026-06-25T23:22:41+00:00",
+    "minutes": 8,
+    "impact": "none",
+    "url": "https://stspg.io/xb9r1y614w9b"
+   },
+   "history_items": 5,
+   "history_from": "2025-12-04T08:28:31+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "deepinfra",
+   "name": "DeepInfra",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": null,
+   "status_page": null,
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 839,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "baseten",
+   "name": "Baseten",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "statuspage",
+   "status_page": "https://status.baseten.co",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 8,
+    "major": 2,
+    "per_30d": 8.0,
+    "since": null,
+    "hours": 5.2,
+    "median_fix_min": 32,
+    "durations": "company times",
+    "longest": {
+     "title": "Elevated errors for multiple models on Model APIs",
+     "minutes": 106,
+     "start": "2026-11-14T05:12:15+00:00",
+     "url": "https://stspg.io/704gwk5n8w86"
+    }
+   },
+   "reported_90d": {
+    "incidents": 26,
+    "major": 8,
+    "per_30d": 8.7,
+    "since": null,
+    "hours": 18.7,
+    "median_fix_min": 32,
+    "durations": "company times",
+    "longest": {
+     "title": "Elevated errors for Kimi-K3 on Model APIs. **Dedicated Inference is not affected**",
+     "minutes": 309,
+     "start": "2026-11-05T21:35:45+00:00",
+     "url": "https://stspg.io/zfd8m82n5j8g"
+    }
+   },
+   "last_incident": {
+    "title": "Elevated errors for Kimi-K3 in US",
+    "start": "2026-12-02T07:03:21+00:00",
+    "minutes": 40,
+    "impact": "minor",
+    "url": "https://stspg.io/2dm6wbgp3ypc"
+   },
+   "history_items": 50,
+   "history_from": "2026-07-03T00:21:01+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "modal",
+   "name": "Modal",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "rss",
+   "status_page": "https://status.modal.com",
+   "now": {
+    "status": "unknown",
+    "basis": "no live feed (incident history only)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 6,
+    "major": 1,
+    "per_30d": 6.0,
+    "since": null,
+    "hours": 3.3,
+    "median_fix_min": 16,
+    "durations": "approximate (first to last update)",
+    "longest": {
+     "title": "Datadog integrations disrupted",
+     "minutes": 124,
+     "start": "2026-11-18T23:35:00+00:00",
+     "url": "https://status.modal.com/incident/1129564"
+    }
+   },
+   "reported_90d": {
+    "incidents": 14,
+    "major": 2,
+    "per_30d": 4.7,
+    "since": null,
+    "hours": 4.8,
+    "median_fix_min": 10,
+    "durations": "approximate (first to last update)",
+    "longest": {
+     "title": "Datadog integrations disrupted",
+     "minutes": 124,
+     "start": "2026-11-18T23:35:00+00:00",
+     "url": "https://status.modal.com/incident/1129564"
+    }
+   },
+   "last_incident": {
+    "title": "Volume V1 and Deployment Degradation",
+    "start": "2026-11-27T14:52:00+00:00",
+    "minutes": 17,
+    "impact": "minor",
+    "url": "https://status.modal.com/incident/1137815"
+   },
+   "history_items": 56,
+   "history_from": "2025-11-14T14:12:39+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "anyscale",
+   "name": "Anyscale",
+   "cat": "cloud",
+   "cat_name": "AI model clouds (inference)",
+   "feed": "statuspage",
+   "status_page": "https://status.anyscale.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "Elevated Error Rates For SSO Login",
+    "start": "2026-07-16T08:44:12+00:00",
+    "minutes": 135,
+    "impact": "critical",
+    "url": "https://status.anyscale.com/incidents/ccc5bbe8-c888-4938-9615-781133c52211"
+   },
+   "history_items": 9,
+   "history_from": "2025-11-18T12:14:49+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.elevenlabs.io",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 8,
+    "major": 3,
+    "per_30d": 8.0,
+    "since": null,
+    "hours": 31.9,
+    "median_fix_min": 88,
+    "durations": "company times",
+    "longest": {
+     "title": "Intermittent Elevated Tail Latency and Connection Timeouts",
+     "minutes": 1220,
+     "start": "2026-12-03T20:07:25+00:00",
+     "url": "https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB"
+    }
+   },
+   "reported_90d": {
+    "incidents": 25,
+    "major": 8,
+    "per_30d": 16.0,
+    "since": "2026-10-21",
+    "hours": 36.1,
+    "median_fix_min": 0,
+    "durations": "company times",
+    "longest": {
+     "title": "Intermittent Elevated Tail Latency and Connection Timeouts",
+     "minutes": 1220,
+     "start": "2026-12-03T20:07:25+00:00",
+     "url": "https://status.elevenlabs.io/incidents/01M8YR9NN4TCBXYHJYGQG35BKB"
+    }
+   },
+   "last_incident": {
+    "title": "Studio Video Export Failures",
+    "start": "2026-12-04T15:21:57+00:00",
+    "minutes": 120,
+    "impact": "major",
+    "url": "https://status.elevenlabs.io/incidents/01M90TBP0JKBYMTQASNSJP3ABJ"
+   },
+   "history_items": 25,
+   "history_from": "2026-10-21T17:30:25+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "deepgram",
+   "name": "Deepgram",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.deepgram.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 304,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 9,
+    "major": 2,
+    "per_30d": 9.0,
+    "since": null,
+    "hours": 36.3,
+    "median_fix_min": 55,
+    "durations": "company times",
+    "longest": {
+     "title": "Degraded performance in Deepgram API (AU, EU, IN & Global)",
+     "minutes": 1464,
+     "start": "2026-12-04T13:00:34+00:00",
+     "url": "https://stspg.io/rdwdrgv89w9t"
+    }
+   },
+   "reported_90d": {
+    "incidents": 23,
+    "major": 4,
+    "per_30d": 7.7,
+    "since": null,
+    "hours": 77.2,
+    "median_fix_min": 87,
+    "durations": "company times",
+    "longest": {
+     "title": "Degraded performance in Deepgram API (AU, EU, IN & Global)",
+     "minutes": 1464,
+     "start": "2026-12-04T13:00:34+00:00",
+     "url": "https://stspg.io/rdwdrgv89w9t"
+    }
+   },
+   "last_incident": {
+    "title": "Elevated error connecting to self hosted license server",
+    "start": "2026-12-07T09:04:00+00:00",
+    "minutes": 14,
+    "impact": "critical",
+    "url": "https://stspg.io/xqztmw7f0gc4"
+   },
+   "history_items": 50,
+   "history_from": "2026-03-25T15:16:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "assemblyai",
+   "name": "AssemblyAI",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.assemblyai.com",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 93,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 1,
+    "major": 0,
+    "per_30d": 1.0,
+    "since": null,
+    "hours": 0.0,
+    "median_fix_min": 0,
+    "durations": "company times",
+    "longest": {
+     "title": "Increase in errors on new connects for Real-time STT sessions in the US region",
+     "minutes": 0,
+     "start": "2026-11-20T19:05:47+00:00",
+     "url": "https://stspg.io/29vxjpnth0ct"
+    }
+   },
+   "reported_90d": {
+    "incidents": 10,
+    "major": 3,
+    "per_30d": 3.3,
+    "since": null,
+    "hours": 5.8,
+    "median_fix_min": 28,
+    "durations": "company times",
+    "longest": {
+     "title": "Increased processing times and errors for Universal-3.5 Pro on the EU async endpoint",
+     "minutes": 78,
+     "start": "2026-10-05T10:21:14+00:00",
+     "url": "https://stspg.io/t922x5tcvs4n"
+    }
+   },
+   "last_incident": {
+    "title": "Increase in errors on new connects for Real-time STT sessions in the US region",
+    "start": "2026-11-20T19:05:47+00:00",
+    "minutes": 0,
+    "impact": "minor",
+    "url": "https://stspg.io/29vxjpnth0ct"
+   },
+   "history_items": 40,
+   "history_from": "2025-11-15T14:30:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "stability",
+   "name": "Stability AI",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.stability.ai",
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 111,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 1,
+    "major": 1,
+    "per_30d": 0.3,
+    "since": null,
+    "hours": 4.1,
+    "median_fix_min": 248,
+    "durations": "company times",
+    "longest": {
+     "title": "Investigating elevated 500s for generation endpoints",
+     "minutes": 248,
+     "start": "2026-09-14T16:33:20+00:00",
+     "url": "https://status.stability.ai/incidents/01M2GC86367SMXBZ6R9DJPYPVW"
+    }
+   },
+   "last_incident": {
+    "title": "Investigating elevated 500s for generation endpoints",
+    "start": "2026-09-14T16:33:20+00:00",
+    "minutes": 248,
+    "impact": "major",
+    "url": "https://status.stability.ai/incidents/01M2GC86367SMXBZ6R9DJPYPVW"
+   },
+   "history_items": 2,
+   "history_from": "2025-11-18T18:09:56+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "runway",
+   "name": "Runway",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.runwayml.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 2,
+    "major": 0,
+    "per_30d": 2.0,
+    "since": null,
+    "hours": 15.9,
+    "median_fix_min": 476,
+    "durations": "company times",
+    "longest": {
+     "title": "Elevated Gemini Omni Flash failures",
+     "minutes": 905,
+     "start": "2026-11-20T06:10:19+00:00",
+     "url": "https://stspg.io/9h4cvl58072g"
+    }
+   },
+   "reported_90d": {
+    "incidents": 10,
+    "major": 2,
+    "per_30d": 3.3,
+    "since": null,
+    "hours": 40.7,
+    "median_fix_min": 142,
+    "durations": "company times",
+    "longest": {
+     "title": "Elevated Gemini Omni Flash failures",
+     "minutes": 905,
+     "start": "2026-11-20T06:10:19+00:00",
+     "url": "https://stspg.io/9h4cvl58072g"
+    }
+   },
+   "last_incident": {
+    "title": "Elevated Gemini Omni Flash failures",
+    "start": "2026-11-20T06:10:19+00:00",
+    "minutes": 905,
+    "impact": "none",
+    "url": "https://stspg.io/9h4cvl58072g"
+   },
+   "history_items": 50,
+   "history_from": "2025-12-12T10:40:17+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "luma",
+   "name": "Luma AI",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "rss",
+   "status_page": "https://status.lumalabs.ai",
+   "now": {
+    "status": "unknown",
+    "basis": "no live feed (incident history only)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 2,
+    "major": 0,
+    "per_30d": 0.7,
+    "since": null,
+    "hours": 15.0,
+    "median_fix_min": 450,
+    "durations": "approximate (first to last update)",
+    "longest": {
+     "title": "Ray2 increased queue times",
+     "minutes": 780,
+     "start": "2026-09-16T12:00:00+00:00",
+     "url": "https://status.lumalabs.ai/incident/1065762"
+    }
+   },
+   "last_incident": {
+    "title": "Ray2 increased queue times",
+    "start": "2026-09-16T12:00:00+00:00",
+    "minutes": 780,
+    "impact": "minor",
+    "url": "https://status.lumalabs.ai/incident/1065762"
+   },
+   "history_items": 28,
+   "history_from": "2025-11-19T13:40:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "ideogram",
+   "name": "Ideogram",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.ideogram.ai",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 1,
+    "major": 1,
+    "per_30d": 1.0,
+    "since": null,
+    "hours": 1.1,
+    "median_fix_min": 67,
+    "durations": "company times",
+    "longest": {
+     "title": "Ideogram website and API are down",
+     "minutes": 67,
+     "start": "2026-11-18T17:35:17+00:00",
+     "url": "https://stspg.io/2k0zb4ldxjh8"
+    }
+   },
+   "reported_90d": {
+    "incidents": 9,
+    "major": 9,
+    "per_30d": 3.0,
+    "since": null,
+    "hours": 8.3,
+    "median_fix_min": 22,
+    "durations": "company times",
+    "longest": {
+     "title": "Outage",
+     "minutes": 162,
+     "start": "2026-10-21T10:38:50+00:00",
+     "url": "https://stspg.io/7ljfb9k9mg6d"
+    }
+   },
+   "last_incident": {
+    "title": "Ideogram website and API are down",
+    "start": "2026-11-18T17:35:17+00:00",
+    "minutes": 67,
+    "impact": "critical",
+    "url": "https://stspg.io/2k0zb4ldxjh8"
+   },
+   "history_items": 21,
+   "history_from": "2025-11-06T10:54:48+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "heygen",
+   "name": "HeyGen",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.heygen.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 6,
+    "major": 0,
+    "per_30d": 6.0,
+    "since": null,
+    "hours": 9.9,
+    "median_fix_min": 61,
+    "durations": "company times",
+    "longest": {
+     "title": "Delays and failures in video generation",
+     "minutes": 224,
+     "start": "2026-11-13T03:05:38+00:00",
+     "url": "https://status.heygen.com/incidents/01M79DWBMD87758QBP9RXHF231"
+    }
+   },
+   "reported_90d": {
+    "incidents": 11,
+    "major": 2,
+    "per_30d": 3.7,
+    "since": null,
+    "hours": 48.9,
+    "median_fix_min": 81,
+    "durations": "company times",
+    "longest": {
+     "title": "incident fixed and monitoring",
+     "minutes": 1699,
+     "start": "2026-10-10T00:37:27+00:00",
+     "url": "https://status.heygen.com/incidents/01M4HKWJBW4FJCWTBH1FQ7AS63"
+    }
+   },
+   "last_incident": {
+    "title": "Some video generations are failing",
+    "start": "2026-12-01T22:31:27+00:00",
+    "minutes": 39,
+    "impact": "none",
+    "url": "https://status.heygen.com/incidents/01M8SVQYKPZFGH0S7C6RA08VC6"
+   },
+   "history_items": 25,
+   "history_from": "2026-04-13T15:48:15+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "synthesia",
+   "name": "Synthesia",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.synthesia.io",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "Synthesia Loading Issues",
+    "start": "2026-09-02T14:53:41+00:00",
+    "minutes": 89,
+    "impact": "minor",
+    "url": "https://stspg.io/ltz1v3p55v4m"
+   },
+   "history_items": 26,
+   "history_from": "2025-11-17T21:32:44+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "descript",
+   "name": "Descript",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.descript.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 6,
+    "major": 3,
+    "per_30d": 6.0,
+    "since": null,
+    "hours": 13.5,
+    "median_fix_min": 74,
+    "durations": "company times",
+    "longest": {
+     "title": "Custom AI Speakers, Generative Music and Sound Effects are down ",
+     "minutes": 327,
+     "start": "2026-11-18T15:42:11+00:00",
+     "url": "https://status.descript.com/incidents/01M7QN57F0MC3AP1EHJMJYPMKC"
+    }
+   },
+   "reported_90d": {
+    "incidents": 14,
+    "major": 7,
+    "per_30d": 4.7,
+    "since": null,
+    "hours": 75.6,
+    "median_fix_min": 122,
+    "durations": "company times",
+    "longest": {
+     "title": "Increased latency for agent API jobs",
+     "minutes": 1997,
+     "start": "2026-10-29T17:07:32+00:00",
+     "url": "https://status.descript.com/incidents/01M64A34CQKWHKH2MAG6MG8149"
+    }
+   },
+   "last_incident": {
+    "title": "Search is not working",
+    "start": "2026-12-04T22:39:31+00:00",
+    "minutes": 39,
+    "impact": "none",
+    "url": "https://status.descript.com/incidents/01M91KCWJP2XSXAY3KE0JRT757"
+   },
+   "history_items": 25,
+   "history_from": "2026-07-21T19:01:21+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "rss",
+   "status_page": "https://status.jasper.ai",
+   "now": {
+    "status": "unknown",
+    "basis": "no live feed (incident history only)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "Elevated errors caused by a Google Cloud incident",
+    "start": "2026-09-01T16:41:00+00:00",
+    "minutes": 9,
+    "impact": "minor",
+    "url": "https://status.jasper.ai/437c3640-3442-411a-aa2c-141b40c49620"
+   },
+   "history_items": 7,
+   "history_from": "2026-02-03T02:32:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "grammarly",
+   "name": "Grammarly",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.grammarly.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 3,
+    "major": 3,
+    "per_30d": 3.0,
+    "since": null,
+    "hours": 5.9,
+    "median_fix_min": 102,
+    "durations": "company times",
+    "longest": {
+     "title": "Issues signing in or signing up using Apple",
+     "minutes": 235,
+     "start": "2026-11-17T20:22:41+00:00",
+     "url": "https://stspg.io/nlt80624f7k6"
+    }
+   },
+   "reported_90d": {
+    "incidents": 5,
+    "major": 5,
+    "per_30d": 1.7,
+    "since": null,
+    "hours": 9.2,
+    "median_fix_min": 102,
+    "durations": "company times",
+    "longest": {
+     "title": "Issues signing in or signing up using Apple",
+     "minutes": 235,
+     "start": "2026-11-17T20:22:41+00:00",
+     "url": "https://stspg.io/nlt80624f7k6"
+    }
+   },
+   "last_incident": {
+    "title": "The Grammarly Editor is not working as expected",
+    "start": "2026-12-03T12:32:15+00:00",
+    "minutes": 16,
+    "impact": "critical",
+    "url": "https://stspg.io/g79pl3cgf3x3"
+   },
+   "history_items": 23,
+   "history_from": "2025-11-06T22:29:16+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "otter",
+   "name": "Otter.ai",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.otter.ai",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 3,
+    "major": 2,
+    "per_30d": 3.0,
+    "since": null,
+    "hours": 18.9,
+    "median_fix_min": 567,
+    "durations": "company times",
+    "longest": {
+     "title": "Otter Chat Down",
+     "minutes": 1076,
+     "start": "2026-11-30T18:57:37+00:00",
+     "url": "https://status.otter.ai/incidents/01M8PX3PA6HW7W85TSCFVCD77R"
+    }
+   },
+   "reported_90d": {
+    "incidents": 7,
+    "major": 4,
+    "per_30d": 2.3,
+    "since": null,
+    "hours": 24.4,
+    "median_fix_min": 108,
+    "durations": "company times",
+    "longest": {
+     "title": "Otter Chat Down",
+     "minutes": 1076,
+     "start": "2026-11-30T18:57:37+00:00",
+     "url": "https://status.otter.ai/incidents/01M8PX3PA6HW7W85TSCFVCD77R"
+    }
+   },
+   "last_incident": {
+    "title": "Some users encountering error when logging in",
+    "start": "2026-12-07T13:35:53+00:00",
+    "minutes": null,
+    "impact": "minor",
+    "url": "https://status.otter.ai/incidents/01M98BFKVPE6S3HAGJTNPKQ324"
+   },
+   "history_items": 25,
+   "history_from": "2026-01-21T20:15:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "notion",
+   "name": "Notion (Notion AI)",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://www.notion-status.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 5,
+    "major": 1,
+    "per_30d": 5.0,
+    "since": null,
+    "hours": 36.3,
+    "median_fix_min": 140,
+    "durations": "company times",
+    "longest": {
+     "title": "Issues with outlook connections",
+     "minutes": 1505,
+     "start": "2026-11-12T20:06:39+00:00",
+     "url": "https://www.notion-status.com/incidents/01M78NX55B86FBTY90PH64KV7R"
+    }
+   },
+   "reported_90d": {
+    "incidents": 25,
+    "major": 4,
+    "per_30d": 9.2,
+    "since": "2026-09-16",
+    "hours": 639.9,
+    "median_fix_min": 186,
+    "durations": "company times",
+    "longest": {
+     "title": "Degraded performance in Notion and the Notion API",
+     "minutes": 11618,
+     "start": "2026-10-13T17:17:50+00:00",
+     "url": "https://www.notion-status.com/incidents/01M4V4AG3010QFBRFHFP5ZGH1W"
+    }
+   },
+   "last_incident": {
+    "title": "Database views may fail to load",
+    "start": "2026-12-02T08:21:00+00:00",
+    "minutes": 116,
+    "impact": "minor",
+    "url": "https://www.notion-status.com/incidents/01M8TXFF0B003S1FA8XBG6D2DM"
+   },
+   "history_items": 25,
+   "history_from": "2026-09-16T23:58:51+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "poe",
+   "name": "Poe",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": "statuspage",
+   "status_page": "https://status.poe.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "copilot_ms",
+   "name": "Microsoft Copilot",
+   "cat": "app",
+   "cat_name": "AI apps (voice, image, video, writing)",
+   "feed": null,
+   "status_page": null,
+   "now": {
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": null
+   },
+   "measured": {
+    "days": 1,
+    "checks": 1,
+    "answered_pct": 100.0,
+    "median_ms": 111,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": null
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": null,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": null,
+   "history_items": 0,
+   "history_from": null,
+   "retirement_notice": null
+  },
+  {
+   "id": "github_copilot",
+   "name": "GitHub Copilot",
+   "cat": "code",
+   "cat_name": "AI coding tools",
+   "feed": "statuspage",
+   "status_page": "https://www.githubstatus.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 9,
+    "major": 3,
+    "per_30d": 9.0,
+    "since": null,
+    "hours": 5.2,
+    "median_fix_min": 33,
+    "durations": "company times",
+    "longest": {
+     "title": "Copilot experiencing degraded model availability for some GPT models",
+     "minutes": 74,
+     "start": "2026-11-13T20:13:51+00:00",
+     "url": "https://stspg.io/cppzsh0j19vy"
+    }
+   },
+   "reported_90d": {
+    "incidents": 13,
+    "major": 4,
+    "per_30d": 8.7,
+    "since": "2026-10-23",
+    "hours": 8.3,
+    "median_fix_min": 34,
+    "durations": "company times",
+    "longest": {
+     "title": "Disruption with some Copilot services",
+     "minutes": 75,
+     "start": "2026-10-28T14:12:53+00:00",
+     "url": "https://stspg.io/bwcyq078jzms"
+    }
+   },
+   "last_incident": {
+    "title": "Disruption with some GitHub services",
+    "start": "2026-12-03T11:29:40+00:00",
+    "minutes": 28,
+    "impact": "critical",
+    "url": "https://stspg.io/44r0zc0cdyxh"
+   },
+   "history_items": 13,
+   "history_from": "2026-10-23T23:41:54+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor",
+   "cat": "code",
+   "cat_name": "AI coding tools",
+   "feed": "statuspage",
+   "status_page": "https://status.cursor.com",
+   "now": {
+    "status": "degraded",
+    "basis": "provider statement",
+    "company": "minor"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 100.0
+   },
+   "reported_30d": {
+    "incidents": 14,
+    "major": 7,
+    "per_30d": 14.0,
+    "since": null,
+    "hours": 184.5,
+    "median_fix_min": 48,
+    "durations": "company times",
+    "longest": {
+     "title": "Degraded Gemini 4 Carbon",
+     "minutes": 9053,
+     "start": "2026-11-19T16:01:13+00:00",
+     "url": "https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b"
+    }
+   },
+   "reported_90d": {
+    "incidents": 50,
+    "major": 12,
+    "per_30d": 24.3,
+    "since": "2026-10-06",
+    "hours": 248.1,
+    "median_fix_min": 60,
+    "durations": "company times",
+    "longest": {
+     "title": "Degraded Gemini 4 Carbon",
+     "minutes": 9053,
+     "start": "2026-11-19T16:01:13+00:00",
+     "url": "https://status.x.ai/history?incident=third-party-models%2Fps_c953d2fd3da8691b"
+    }
+   },
+   "last_incident": {
+    "title": "Bugbot reviews delayed or not completing",
+    "start": "2026-12-07T15:16:05+00:00",
+    "minutes": null,
+    "impact": "major",
+    "url": "https://status.x.ai/history?incident=grok-bot%2Fps_45bb55f3127cb516"
+   },
+   "history_items": 50,
+   "history_from": "2026-10-06T22:48:00+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "windsurf",
+   "name": "Windsurf",
+   "cat": "code",
+   "cat_name": "AI coding tools",
+   "feed": "statuspage",
+   "status_page": "https://status.windsurf.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "reported_90d": {
+    "incidents": 0,
+    "major": 0,
+    "per_30d": 0.0,
+    "since": null,
+    "hours": null,
+    "median_fix_min": null,
+    "durations": null,
+    "longest": null
+   },
+   "last_incident": {
+    "title": "Elevated errors on Windsurf",
+    "start": "2026-05-26T17:43:33+00:00",
+    "minutes": 98,
+    "impact": "minor",
+    "url": "https://stspg.io/d0hf8bck0mz8"
+   },
+   "history_items": 12,
+   "history_from": "2025-11-12T05:01:56+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "replit",
+   "name": "Replit",
+   "cat": "code",
+   "cat_name": "AI coding tools",
+   "feed": "statuspage",
+   "status_page": "https://status.replit.com",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 8,
+    "major": 5,
+    "per_30d": 8.0,
+    "since": null,
+    "hours": 51.4,
+    "median_fix_min": 122,
+    "durations": "company times",
+    "longest": {
+     "title": "11",
+     "minutes": 1461,
+     "start": "2026-11-24T18:26:04+00:00",
+     "url": "https://status.replit.com/incidents/e9ea6409-2777-4f6b-818e-76f76b0d222a"
+    }
+   },
+   "reported_90d": {
+    "incidents": 24,
+    "major": 15,
+    "per_30d": 8.0,
+    "since": null,
+    "hours": 431.9,
+    "median_fix_min": 103,
+    "durations": "company times",
+    "longest": {
+     "title": "GitHub connector may not be working for users",
+     "minutes": 18647,
+     "start": "2026-09-24T16:05:29+00:00",
+     "url": "https://status.replit.com/incidents/edf53552-3bc7-4cc7-a8a8-75a29fba548e"
+    }
+   },
+   "last_incident": {
+    "title": "Replit Agent is having errors with publishing",
+    "start": "2026-12-02T17:24:37+00:00",
+    "minutes": 46,
+    "impact": "major",
+    "url": "https://status.replit.com/incidents/53ef17c8-9888-439b-9dcb-43296c5eed83"
+   },
+   "history_items": 50,
+   "history_from": "2026-07-29T23:48:59+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "lovable",
+   "name": "Lovable",
+   "cat": "code",
+   "cat_name": "AI coding tools",
+   "feed": "statuspage",
+   "status_page": "https://status.lovable.dev",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 9,
+    "major": 0,
+    "per_30d": 9.0,
+    "since": null,
+    "hours": 12.6,
+    "median_fix_min": 38,
+    "durations": "company times",
+    "longest": {
+     "title": "Intermittent errors for some users",
+     "minutes": 294,
+     "start": "2026-11-20T16:29:22+00:00",
+     "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1"
+    }
+   },
+   "reported_90d": {
+    "incidents": 25,
+    "major": 6,
+    "per_30d": 9.8,
+    "since": "2026-09-22",
+    "hours": 28.9,
+    "median_fix_min": 57,
+    "durations": "company times",
+    "longest": {
+     "title": "Intermittent errors for some users",
+     "minutes": 294,
+     "start": "2026-11-20T16:29:22+00:00",
+     "url": "https://status.lovable.dev/incidents/01M7WWN25ZB1G2EBRE035KJYV1"
+    }
+   },
+   "last_incident": {
+    "title": "Lovable and published apps unavailable for many users",
+    "start": "2026-12-03T14:29:09+00:00",
+    "minutes": 17,
+    "impact": "minor",
+    "url": "https://status.lovable.dev/incidents/01M8Y4Y8SV25WVQWK5CE8H5FH6"
+   },
+   "history_items": 25,
+   "history_from": "2026-09-22T07:53:14+00:00",
+   "retirement_notice": null
+  },
+  {
+   "id": "pinecone",
+   "name": "Pinecone",
+   "cat": "infra",
+   "cat_name": "AI developer infrastructure",
+   "feed": "statuspage",
+   "status_page": "https://status.pinecone.io",
+   "now": {
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
+   },
+   "measured": {
+    "days": 1,
+    "checks": 0,
+    "answered_pct": null,
+    "median_ms": null,
+    "down_min": 0,
+    "unreported_min": 0,
+    "company_trouble_pct": 0.0
+   },
+   "reported_30d": {
+    "incidents": 3,
+    "major": 3,
+    "per_30d": 3.0,
+    "since": null,
+    "hours": 76.4,
+    "median_fix_min": 1482,
+    "durations": "company times",
+    "longest": {
+     "title": "[Console][Nexus Public Preview] Intermittent errors on sign-in attempts",
+     "minutes": 2985,
+     "start": "2026-11-23T15:11:53+00:00",
+     "url": "https://stspg.io/wgrnj2h73cmm"
+    }
+   },
+   "reported_90d": {
+    "incidents": 10,
+    "major": 6,
+    "per_30d": 3.3,
+    "since": null,
+    "hours": 94.6,
+    "median_fix_min": 104,
+    "durations": "company times",
+    "longest": {
+     "title": "[Console][Nexus Public Preview] Intermittent errors on sign-in attempts",
+     "minutes": 2985,
+     "start": "2026-11-23T15:11:53+00:00",
+     "url": "https://stspg.io/wgrnj2h73cmm"
+    }
+   },
+   "last_incident": {
+    "title": "Some pod-based indexes inaccessible",
+    "start": "2026-11-24T16:15:03+00:00",
+    "minutes": 1482,
+    "impact": "major",
+    "url": "https://stspg.io/hztkpfkrq0c3"
+   },
+   "history_items": 42,
+   "history_from": "2025-11-06T14:38:10+00:00",
+   "retirement_notice": null
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "generated_at": "2026-12-07T16:24:26+00:00",
+ "vantage": "one US cloud data centre (GitHub Actions)",
+ "services": [
+  {
+   "id": "openai",
+   "name": "OpenAI (ChatGPT)",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [
+    {
+     "name": "Elevated errors with ChatGPT conversations",
+     "impact": "minor",
+     "status": "monitoring",
+     "updated": "2026-12-07T03:01:35Z"
+    },
+    {
+     "name": "Intermittent errors starting and resuming Codex Cloud tasks",
+     "impact": "none",
+     "status": "monitoring",
+     "updated": "2026-12-04T19:40:22Z"
+    }
+   ],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 80
+   }
+  },
+  {
+   "id": "anthropic",
+   "name": "Anthropic (Claude)",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 34
+   }
+  },
+  {
+   "id": "google",
+   "name": "Google (Gemini)",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 403,
+    "latency_ms": 17
+   }
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral AI (Le Chat)",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 119
+   }
+  },
+  {
+   "id": "deepseek",
+   "name": "DeepSeek",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 460
+   }
+  },
+  {
+   "id": "xai",
+   "name": "xAI (Grok)",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 89
+   }
+  },
+  {
+   "id": "perplexity",
+   "name": "Perplexity",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [
+    {
+     "name": "Third-party Computer connectors unavailable",
+     "impact": "none",
+     "status": "monitoring",
+     "updated": "2026-12-05T02:03:50Z"
+    }
+   ],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 41
+   }
+  },
+  {
+   "id": "cohere",
+   "name": "Cohere",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 59
+   }
+  },
+  {
+   "id": "moonshot",
+   "name": "Moonshot AI (Kimi)",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 405
+   }
+  },
+  {
+   "id": "minimax",
+   "name": "MiniMax",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 272
+   }
+  },
+  {
+   "id": "qwen",
+   "name": "Alibaba Cloud (Qwen)",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 1147
+   }
+  },
+  {
+   "id": "zai",
+   "name": "Z.ai (GLM)",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 468
+   }
+  },
+  {
+   "id": "ai21",
+   "name": "AI21 Labs",
+   "cat": "model",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 170
+   }
+  },
+  {
+   "id": "nvidia",
+   "name": "NVIDIA (NIM API)",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 27
+   }
+  },
+  {
+   "id": "groq",
+   "name": "Groq",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 121
+   }
+  },
+  {
+   "id": "together",
+   "name": "Together AI",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 130
+   }
+  },
+  {
+   "id": "fireworks",
+   "name": "Fireworks AI",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 16
+   }
+  },
+  {
+   "id": "replicate",
+   "name": "Replicate",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 25
+   }
+  },
+  {
+   "id": "huggingface",
+   "name": "Hugging Face",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 107
+   }
+  },
+  {
+   "id": "openrouter",
+   "name": "OpenRouter",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 37
+   }
+  },
+  {
+   "id": "cerebras",
+   "name": "Cerebras",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 403,
+    "latency_ms": 108
+   }
+  },
+  {
+   "id": "sambanova",
+   "name": "SambaNova",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 168
+   }
+  },
+  {
+   "id": "deepinfra",
+   "name": "DeepInfra",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 839
+   }
+  },
+  {
+   "id": "baseten",
+   "name": "Baseten",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "modal",
+   "name": "Modal",
+   "cat": "cloud",
+   "status": "unknown",
+   "basis": "no live feed (incident history only)",
+   "company": null,
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "anyscale",
+   "name": "Anyscale",
+   "cat": "cloud",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "deepgram",
+   "name": "Deepgram",
+   "cat": "app",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 304
+   }
+  },
+  {
+   "id": "assemblyai",
+   "name": "AssemblyAI",
+   "cat": "app",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 93
+   }
+  },
+  {
+   "id": "stability",
+   "name": "Stability AI",
+   "cat": "app",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 401,
+    "latency_ms": 111
+   }
+  },
+  {
+   "id": "runway",
+   "name": "Runway",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "luma",
+   "name": "Luma AI",
+   "cat": "app",
+   "status": "unknown",
+   "basis": "no live feed (incident history only)",
+   "company": null,
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "ideogram",
+   "name": "Ideogram",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "heygen",
+   "name": "HeyGen",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "synthesia",
+   "name": "Synthesia",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "descript",
+   "name": "Descript",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "cat": "app",
+   "status": "unknown",
+   "basis": "no live feed (incident history only)",
+   "company": null,
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "grammarly",
+   "name": "Grammarly",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "otter",
+   "name": "Otter.ai",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [
+    {
+     "name": "Some users encountering error when logging in",
+     "impact": "minor",
+     "status": "monitoring",
+     "updated": "2026-12-07T15:24:41Z"
+    }
+   ],
+   "api": null
+  },
+  {
+   "id": "notion",
+   "name": "Notion (Notion AI)",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "poe",
+   "name": "Poe",
+   "cat": "app",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "copilot_ms",
+   "name": "Microsoft Copilot",
+   "cat": "app",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": null,
+   "incidents": [],
+   "api": {
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 111
+   }
+  },
+  {
+   "id": "github_copilot",
+   "name": "GitHub Copilot",
+   "cat": "code",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "cursor",
+   "name": "Cursor",
+   "cat": "code",
+   "status": "degraded",
+   "basis": "provider statement",
+   "company": "minor",
+   "incidents": [
+    {
+     "name": "Bugbot reviews delayed or not completing",
+     "impact": "major",
+     "status": "investigating",
+     "updated": "2026-12-07T16:19:56.000Z"
+    },
+    {
+     "name": "Gmail connector errors in Grok Bot",
+     "impact": "none",
+     "status": "investigating",
+     "updated": "2026-12-07T14:47:43.000Z"
+    }
+   ],
+   "api": null
+  },
+  {
+   "id": "windsurf",
+   "name": "Windsurf",
+   "cat": "code",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "replit",
+   "name": "Replit",
+   "cat": "code",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "lovable",
+   "name": "Lovable",
+   "cat": "code",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  },
+  {
+   "id": "pinecone",
+   "name": "Pinecone",
+   "cat": "infra",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
+   "incidents": [],
+   "api": null
+  }
+ ]
+}
