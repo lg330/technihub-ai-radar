@@ -83,7 +83,7 @@ PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name=
 <title>{title}</title><meta name="description" content="{desc}"><link rel="alternate" type="application/rss+xml" title="rAIdar by TechniHub" href="{site}feed.xml">
 <style>body{{margin:0;background:#141414;color:#dddcd7;font:16px/1.7 Inter,system-ui,"Segoe UI",Arial,sans-serif}}main{{max-width:760px;margin:0 auto;padding:28px 20px 60px}}
 h1{{font:600 30px/1.2 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:0 0 6px}}h1 b{{color:#38d3f2}}h2{{font:600 20px/1.3 "Space Grotesk",Inter,sans-serif;color:#f5f5f2;margin:30px 0 6px}}
-a{{color:#7dd3fc}}.s{{color:#a3a3a3;font-size:14px}}li{{margin:6px 0}}nav a{{margin-right:14px;font-size:14px}}footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style><script src="https://observatory.technihub.net/tc/v1/tag.js" data-site="t_0bad31d1354ebef1" defer></script></head>
+a{{color:#7dd3fc}}.s{{color:#a3a3a3;font-size:14px}}li{{margin:6px 0}}nav a{{margin-right:14px;font-size:14px}}footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style><script src="https://observatory.technihub.net/tc/v1/tag.js?s=t_0bad31d1354ebef1" data-site="t_0bad31d1354ebef1" defer></script></head>
 <body><main><nav><a href="{site}">← rAIdar</a><a href="{site}weekly/">All weeks</a><a href="{site}feed.xml">RSS feed</a></nav>{body}
 <footer>rAIdar by TechniHub. Built from the radar's own data; every item links to its source and keeps its label. Free to reuse under CC BY 4.0 with credit to "rAIdar by TechniHub" and a link. Third-party data keeps its own licence.</footer></main><!-- ANALYTICS --></body></html>
 """

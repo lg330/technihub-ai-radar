@@ -52,7 +52,7 @@ a{{color:#7dd3fc}}.s{{color:#a3a3a3;font-size:14px}}.ans{{font-size:22px;color:#
 li{{margin:7px 0}}.lbl{{display:inline-block;font-size:12px;padding:0 7px;border:1px solid #444;border-radius:9px;color:#bbb;margin-left:4px}}.unc{{color:#fbbf24;border-color:#92400e}}
 table{{border-collapse:collapse;width:100%;font-size:15px}}td,th{{text-align:left;padding:6px 8px;border-bottom:1px solid #2a2a2a}}th{{color:#a3a3a3;font-weight:500}}
 nav{{display:flex;flex-wrap:wrap;gap:2px 14px}}nav a{{font-size:14px;white-space:nowrap}}.tw{{overflow-x:auto}}.help{{background:#1e1b2e;border-left:3px solid #818cf8;padding:10px 12px;font-size:14px}}
-footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style><script src="https://observatory.technihub.net/tc/v1/tag.js" data-site="t_0bad31d1354ebef1" defer></script></head>
+footer{{margin-top:40px;color:#a3a3a3;font-size:13px;border-top:1px solid #2a2a2a;padding-top:12px}}</style><script src="https://observatory.technihub.net/tc/v1/tag.js?s=t_0bad31d1354ebef1" data-site="t_0bad31d1354ebef1" defer></script></head>
 <body><main><nav><a href="{base}">← rAIdar (live page)</a>{nav}</nav>
 <h1>{h1}</h1><p class="s">Updated {updated} UTC · from rAIdar's data files, every item with its source</p>
 {body}
