@@ -3,7 +3,7 @@ import datetime as dt, json, sys, unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "probe"))
-import watch, incidents, ai_reliability, harm_trends
+import watch, incidents, ai_reliability, harm_trends, aicheck, os
 
 NOW = dt.datetime(2026, 12, 7, 12, 0, tzinfo=dt.timezone.utc)
 
@@ -25,8 +25,21 @@ class WatchTest(unittest.TestCase):
         self.assertEqual((d["checks"], d["answered"], d["failed"], d["unreported"], d["trouble"]), (5, 2, 2, 1, 1))
 
     def test_compact_cell(self):
-        self.assertEqual(watch.compact("up", {"state": "ok", "latency_ms": 80}, {"indicator": "none"}), ["u", 80, "o", "n"])
-        self.assertEqual(watch.compact("unknown", None, None), ["?", None, "-", "-"])
+        self.assertEqual(watch.compact("up", {"state": "ok", "latency_ms": 80}, {"indicator": "none"}), ["u", 80, "o", "n", "door"])
+        self.assertEqual(watch.compact("unknown", None, None), ["?", None, "-", "-", "door"])
+        self.assertEqual(watch.compact("up", {"state": "ok", "latency_ms": 300, "ai": True}, None)[4], "ai")
+
+class AiCheckTest(unittest.TestCase):
+    def test_no_key_means_no_ai_check(self):
+        os.environ.pop("XAI_API_KEY", None)
+        self.assertIsNone(aicheck.check("xai", "2026-12-07", {}))
+        self.assertIsNone(aicheck.check("unknown-service", "2026-12-07", {}))
+
+    def test_rank_prefers_small_text_models(self):
+        self.assertEqual(aicheck.rank(["gpt-5", "o4-mini", "gpt-4o-mini", "text-embedding-3", "gpt-4o-mini-tts"], "oai"), "gpt-4o-mini")
+        self.assertEqual(aicheck.rank(["gemini-3-pro", "gemini-3.5-flash-lite", "gemini-3.5-flash"], "gemini"), "gemini-3.5-flash-lite")
+        self.assertEqual(aicheck.rank(["claude-opus-5", "claude-haiku-5"], "anthropic"), "claude-haiku-5")
+        self.assertTrue(aicheck.rank(["a/big", "b/small:free"], "openrouter_free").endswith(":free"))
 
 class IncidentsTest(unittest.TestCase):
     def test_read_impact(self):
