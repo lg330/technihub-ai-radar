@@ -87,6 +87,24 @@ def retirements(now):
         by.setdefault(pid, []).append((r - a).days)
     return {pid: {"models": len(v), "median_notice_days": round(statistics.median(v)), "shortest_notice_days": min(v)} for pid, v in by.items()}
 
+def people_down(svc_items):
+    """Hourly count of X posts saying an AI service is down (social.py, last 7 days), spikes, and which company incidents
+    were open in each spike hour. A spike with no open incident is a possible unreported problem (not proof)."""
+    X = ((load(DATA / "social.json", {}) or {}).get("x") or {}).get("down_chatter") or {}
+    h, start = X.get("hourly") or [], pdt(X.get("start"))
+    if len(h) < 26 or not start: return None
+    full = h[:-1]                                    # the newest bucket is the current, partial hour
+    usual = statistics.median(full) if full else 0
+    spikes = []
+    for k, n in enumerate(full):
+        if n >= max(20, 3 * (usual + 1)):
+            t0 = start + dt.timedelta(hours=k); t1 = t0 + dt.timedelta(hours=1)
+            open_ = sorted({name for name, items in svc_items for i in items if i.get("impact") != "maintenance" and pdt(i.get("start"))
+                            and pdt(i["start"]) < t1 and (pdt(i.get("end")) or pdt(i["start"]) + dt.timedelta(hours=6)) >= t0})
+            spikes.append({"t": t0.isoformat(), "n": n, "usual": round(usual), "open_incidents": open_})
+    return {"start": start.isoformat(), "hourly": full, "usual_per_hour": round(usual), "spikes": spikes[-20:],
+            "source": "X recent counts (numbers only, no posts read): posts saying ChatGPT, Claude, Gemini, Grok, Copilot, Cursor, Perplexity or DeepSeek is down"}
+
 def highlights(rows):
     """Plain-language findings, each computed from the table (no opinion)."""
     out = []
@@ -134,7 +152,8 @@ def main(now=None):
     for r in rows:
         c = cats.setdefault(r["cat"], {"name": r["cat_name"], "services": 0, "incidents_90d": 0, "major_90d": 0})
         c["services"] += 1; c["incidents_90d"] += r["reported_90d"]["incidents"]; c["major_90d"] += r["reported_90d"]["major"]
-    out = {"generated_at": now.isoformat(), "services_watched": len(rows),
+    pd_ = people_down([(p["name"], (load(DATA / "incidents" / f"{p['id']}.json", {}) or {}).get("items", [])) for p in CFG["providers"]])
+    out = {"generated_at": now.isoformat(), "services_watched": len(rows), "people_down": pd_,
            "measured_from": meas_from, "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
            "method": ("Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. "
                       "Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; "
@@ -142,7 +161,8 @@ def main(now=None):
                       "A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. "
                       "We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. "
                       "Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents."),
-           "highlights": highlights(rows), "categories": cats, "services": rows}
+           "highlights": highlights(rows) + ([f"X posts saying an AI service is down spiked {len([x for x in pd_['spikes'] if not x['open_incidents']])} time(s) in 7 days with no company incident open at that hour."]
+                                             if pd_ and any(not x["open_incidents"] for x in pd_["spikes"]) else []), "categories": cats, "services": rows}
     (DATA / "ai_reliability.json").write_text(json.dumps(out, indent=1))
     buf = io.StringIO(); w = csv.writer(buf)
     w.writerow(["service", "category", "status_now", "answered_pct_30d", "median_ms_30d", "down_min_30d_measured", "unreported_down_min_30d",

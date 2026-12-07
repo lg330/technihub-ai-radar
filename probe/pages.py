@@ -225,6 +225,19 @@ def reliability_page(now):
                                 "", color="#0e7490", second="#ef4444")
                      + '<p class="s">Blue: incidents per month on the company\'s own status page (last 90 days, or since the oldest one listed). Red: the part that was major or critical. '
                        'A company that reports small problems openly can look worse than one that reports less, so this is not a ranking.</p>')
+        PD = A.get("people_down")
+        if PD and PD.get("hourly"):
+            hh, mx = PD["hourly"], max(PD["hourly"]) or 1
+            W2, H2 = 760, 120
+            pts = " ".join(f"{k * W2 / max(1, len(hh) - 1):.1f},{H2 - 6 - (H2 - 12) * v / mx:.1f}" for k, v in enumerate(hh))
+            sp = PD.get("spikes") or []
+            body += ('<h2>People saying AI is down on X (last 7 days, per hour)</h2>'
+                     f'<svg class="chart" viewBox="0 0 {W2} {H2}" role="img" aria-label="hourly posts saying an AI service is down" xmlns="http://www.w3.org/2000/svg">'
+                     f'<polyline fill="none" stroke="#fbbf24" stroke-width="2" points="{pts}"/></svg>'
+                     f'<p class="s">Usual: about {PD["usual_per_hour"]} posts an hour; highest {mx}. {e(PD["source"])}.</p>'
+                     + ("<ul>" + "".join(f'<li>{e(x["t"][:16].replace("T", " "))} UTC: {x["n"]} posts (usual {x["usual"]}) · '
+                                          + (f'company incidents open: {e(", ".join(x["open_incidents"][:4]))}' if x["open_incidents"] else '<b class="warn">no company incident open</b>')
+                                          + "</li>" for x in sp[::-1][:10]) + "</ul>" if sp else "<p>No spike in the last 7 days.</p>"))
         for cat, cname in W["categories"].items():
             rs = [x for x in svc if x["cat"] == cat]
             if not rs: continue

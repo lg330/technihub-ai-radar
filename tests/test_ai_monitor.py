@@ -90,3 +90,12 @@ class HarmTrendsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class PeopleDownTest(unittest.TestCase):
+    def test_spike_matched_with_open_incident(self):
+        from unittest import mock
+        start = dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc)
+        h = [5] * 160; h[154] = 200; h[100] = 150
+        with mock.patch.object(ai_reliability, "load", lambda p, d=None: {"x": {"down_chatter": {"start": start.isoformat(), "hourly": h}}} if str(p).endswith("social.json") else d):
+            r = ai_reliability.people_down([("ChatGPT", [{"impact": "minor", "start": "2026-12-07T10:10:00+00:00", "end": "2026-12-07T11:00:00+00:00"}])])
+        self.assertEqual([x["open_incidents"] for x in r["spikes"]], [[], ["ChatGPT"]])

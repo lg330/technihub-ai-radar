@@ -321,6 +321,10 @@ X_TERMS = {  # X search syntax; kept short and specific to avoid ordinary words
     "nvidia": '(Nvidia)', "perplexity": '("Perplexity AI")', "huggingface": '("Hugging Face")'}
 X_TROUBLE = '(outage OR "is down" OR "not working" OR leak OR leaked OR breach OR hacked OR jailbreak OR lawsuit OR sued OR banned)'
 X_EVERY = dt.timedelta(minutes=230)
+# people telling each other an AI service is down (one extra request per run, inside the approved daily cap); used by
+# ai_reliability.py to line up spikes of "is down" posts with the companies' own incidents
+X_DOWN = ('("ChatGPT down" OR "ChatGPT is down" OR "Claude down" OR "Claude is down" OR "Gemini down" OR "Gemini is down" '
+          'OR "Grok down" OR "Grok is down" OR "Copilot down" OR "Cursor down" OR "Perplexity down" OR "DeepSeek down")')
 
 
 def x_counts(query, token, now):
@@ -342,6 +346,16 @@ def x_spike(hourly, min_now):
 def x_signals(token, now, budget, meter):
     """Up to 2 requests per company; meter["used"] counts every request sent, even if a later one fails."""
     spikes, top, day_now, day_usual, talked = {}, [], 0, 0.0, []
+    down = None
+    if meter["used"] + 1 <= budget:
+        meter["used"] += 1
+        try:
+            dh = x_counts(X_DOWN, token, now)
+            if dh:
+                start = (now - dt.timedelta(days=6, hours=23)).replace(minute=0, second=0, microsecond=0)
+                down = {"start": start.isoformat(), "hourly": dh, "query": X_DOWN, "spike": x_spike(dh, 20)}
+        except Exception as ex:   # a failed extra request must not stop the company counts
+            down = {"error": type(ex).__name__}
     for k, q in X_TERMS.items():
         if meter["used"] + 2 > budget: break
         meter["used"] += 1; h = x_counts(q, token, now)
@@ -351,7 +365,7 @@ def x_signals(token, now, budget, meter):
         if (sp := x_spike(h, 50)): spikes[k] = sp
         if (sp := x_spike(t, 15)): spikes[f"{k}+trouble"] = sp
     top.sort(key=lambda x: -x[1])
-    out = {"ok": True, "requests": meter["used"], "spikes": spikes, "most_mentioned": top[:6], "method": "X recent counts (numbers only, no posts read)"}
+    out = {"ok": True, "requests": meter["used"], "spikes": spikes, "down_chatter": down, "most_mentioned": top[:6], "method": "X recent counts (numbers only, no posts read)"}
     if day_usual: out["mentions_24h"], out["mentions_usual_day"] = day_now, round(day_usual)
     if talked: out["talked_about"] = sorted(talked, key=lambda r: -r["h24"])[:8]   # last 24 full hours vs the usual day, per company
     return out

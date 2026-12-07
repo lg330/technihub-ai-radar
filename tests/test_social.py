@@ -104,14 +104,15 @@ class XCounts(unittest.TestCase):
         def fake(q, token, now):
             calls.append(q); return [10] * 160 + [100, 3] if "outage" in q else [10] * 162
         hist = {}
-        with mock.patch.dict(so.os.environ, {"X_BEARER_TOKEN": "t", "X_MAX_REQUESTS_PER_DAY": "10"}), mock.patch.object(so, "x_counts", fake):
+        with mock.patch.dict(so.os.environ, {"X_BEARER_TOKEN": "t", "X_MAX_REQUESTS_PER_DAY": "11"}), mock.patch.object(so, "x_counts", fake):
             b, _ = so.x_run(NOW, hist, None)
-            self.assertEqual(len(calls), 10)                   # cap respected: 5 companies x 2
+            self.assertEqual(len(calls), 11)                   # cap respected: 1 "AI is down" query + 5 companies x 2
+            self.assertEqual(len(b["down_chatter"]["hourly"]), 162)
             self.assertIn("openai+trouble", b["spikes"])
-            self.assertEqual(hist["x_requests"][NOW.date().isoformat()], 10)
+            self.assertEqual(hist["x_requests"][NOW.date().isoformat()], 11)
             again, _ = so.x_run(NOW + dt.timedelta(minutes=30), hist, b)
             self.assertIs(again, b)                            # not due yet: no new requests
-            self.assertEqual(len(calls), 10)
+            self.assertEqual(len(calls), 11)
             later, _ = so.x_run(NOW + dt.timedelta(hours=5), hist, b)
             self.assertFalse(later["ok"])                      # today's cap used up
         boom = mock.Mock(side_effect=[[10] * 162, OSError("x down")])
