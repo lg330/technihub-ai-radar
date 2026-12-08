@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-08T17:16:03+00:00",
+ "generated_at": "2026-12-08T18:16:02+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Unable to Change CNI Configuration",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-08T18:14:26.391Z"
+    },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",

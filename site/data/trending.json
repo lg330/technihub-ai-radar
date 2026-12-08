@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:17:39+00:00",
+ "generated_at": "2026-12-08T18:17:36+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,23 +75,46 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 4
+   "items": 3
   }
  ],
- "headlines_24h": 58,
- "headlines_7d_sample": 236,
+ "headlines_24h": 68,
+ "headlines_7d_sample": 237,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "nano banana",
+   "count": 4,
+   "prev": 0,
+   "lift": 13.9,
+   "examples": [
+    {
+     "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+     "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+     "domain": "The Verge"
+    }
+   ]
+  },
   {
    "term": "york times",
    "count": 3,
    "prev": 0,
-   "lift": 12.2,
+   "lift": 10.5,
    "examples": [
     {
      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -114,7 +137,7 @@
    "term": "wants",
    "count": 4,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 7.0,
    "examples": [
     {
      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -136,18 +159,18 @@
   {
    "term": "safety",
    "count": 5,
-   "prev": 4,
-   "lift": 4.1,
+   "prev": 3,
+   "lift": 4.4,
    "examples": [
-    {
-     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-     "domain": "CNBC"
-    },
     {
      "title": "World on borrowed time with AI safety, Microsoft warns",
      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
+    },
+    {
+     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+     "domain": "CNBC"
     },
     {
      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
@@ -157,38 +180,61 @@
    ]
   },
   {
-   "term": "lawyer",
-   "count": 3,
-   "prev": 3,
-   "lift": 3.1,
+   "term": "china",
+   "count": 7,
+   "prev": 8,
+   "lift": 2.7,
    "examples": [
     {
-     "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
      "domain": "CNBC"
     },
     {
-     "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-     "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+     "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
      "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+     "domain": "CNBC"
     }
    ]
   },
   {
-   "term": "chip",
+   "term": "chinese",
    "count": 3,
-   "prev": 5,
-   "lift": 2.0,
+   "prev": 3,
+   "lift": 2.6,
    "examples": [
     {
-     "title": "Nvidia keeps finding out about chip diversion from journalists",
-     "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+     "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "data",
+   "count": 3,
+   "prev": 5,
+   "lift": 1.7,
+   "examples": [
+    {
+     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+     "domain": "Ars Technica"
     },
     {
      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
@@ -196,32 +242,9 @@
      "domain": "CNBC"
     },
     {
-     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "google",
-   "count": 3,
-   "prev": 7,
-   "lift": 1.5,
-   "examples": [
-    {
-     "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
-     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-     "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-     "domain": "Wired"
+     "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+     "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+     "domain": "The New York Times"
     }
    ]
   },
@@ -229,7 +252,7 @@
    "term": "openai",
    "count": 3,
    "prev": 21,
-   "lift": 0.6,
+   "lift": 0.5,
    "examples": [
     {
      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",

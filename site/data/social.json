@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T17:18:18+00:00",
+ "generated_at": "2026-12-08T18:18:12+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1316,
-   "stories_7d": 7826,
+   "stories_24h": 1318,
+   "stories_7d": 7829,
    "spikes": {
     "nvidia+legal": {
      "now": 4,
@@ -33,7 +33,7 @@
    "most_mentioned": [
     [
      "Nvidia",
-     31
+     33
     ],
     [
      "Anthropic / Claude",
@@ -41,7 +41,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     16
+     15
     ],
     [
      "Hugging Face",
@@ -50,53 +50,49 @@
     [
      "Google Gemini",
      2
+    ],
+    [
+     "Microsoft Copilot",
+     1
     ]
    ],
-   "as_of": "2026-12-08T17:18:18+00:00"
+   "as_of": "2026-12-08T18:18:12+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 101,
+   "samples_in_baseline": 102,
    "sample_seconds": 120,
-   "posts_sampled": 4763,
-   "ai_posts_per_hour": 1350,
-   "spikes": {
-    "google": {
-     "now": 240,
-     "usual": 0,
-     "lift": 8.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4485,
+   "ai_posts_per_hour": 1290,
+   "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
      660
     ],
     [
-     "Google Gemini",
-     240
-    ],
-    [
      "Anthropic / Claude",
-     180
+     270
     ],
     [
      "OpenAI / ChatGPT",
-     150
+     120
     ],
     [
-     "xAI / Grok",
-     90
+     "Google Gemini",
+     120
     ],
     [
-     "Perplexity",
+     "Microsoft Copilot",
+     60
+    ],
+    [
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-08T17:18:18+00:00"
+   "as_of": "2026-12-08T18:18:12+00:00"
   },
   "x": {
    "ok": true,
@@ -381,24 +377,6 @@
    "score": 7.5
   },
   {
-   "key": "google",
-   "label": "Google Gemini",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 240,
-     "usual": 0,
-     "lift": 8.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 8.0,
-   "serious": false,
-   "urgent": false,
-   "score": 8.0
-  },
-  {
    "key": "nvidia+legal",
    "label": "Nvidia · legal action",
    "status": "Rising chatter, not confirmed",
@@ -460,21 +438,21 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13654,
+    "stars": 13694,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3431,
+    "stars": 3459,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 960,
+    "stars": 973,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -495,7 +473,7 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 684,
+    "stars": 686,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    },
