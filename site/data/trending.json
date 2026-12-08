@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:47:41+00:00",
+ "generated_at": "2026-12-08T03:47:48+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "outlet": "Engadget",
@@ -84,14 +84,14 @@
   }
  ],
  "headlines_24h": 38,
- "headlines_7d_sample": 226,
+ "headlines_7d_sample": 227,
  "baseline_note": null,
  "rising": [
   {
    "term": "affair",
    "count": 3,
    "prev": 0,
-   "lift": 17.8,
+   "lift": 17.9,
    "examples": [
     {
      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
@@ -114,7 +114,7 @@
    "term": "security",
    "count": 3,
    "prev": 6,
-   "lift": 2.5,
+   "lift": 2.6,
    "examples": [
     {
      "title": "AI is raising concerns over digital security: tell us how you are responding",
@@ -130,6 +130,29 @@
      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
+    }
+   ]
+  },
+  {
+   "term": "china",
+   "count": 3,
+   "prev": 8,
+   "lift": 2.0,
+   "examples": [
+    {
+     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+     "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+     "domain": "CNBC"
     }
    ]
   },
