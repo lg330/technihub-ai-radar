@@ -1,11 +1,34 @@
 {
- "generated_at": "2026-12-08T03:48:25+00:00",
+ "generated_at": "2026-12-08T04:41:34+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1229,
-   "stories_7d": 7802,
+   "stories_24h": 1233,
+   "stories_7d": 7814,
    "spikes": {
+    "nvidia+security": {
+     "now": 3,
+     "usual": 0.0,
+     "lift": 3.0,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "Hackers Exploit Nvidia GPU Driver Vulnerability to Breach NHN Cloud Data Center",
+       "url": "https://news.ycombinator.com/item?id=50798510",
+       "points": 4
+      },
+      {
+       "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
+       "url": "https://news.ycombinator.com/item?id=50797010",
+       "points": 3
+      },
+      {
+       "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
+       "url": "https://news.ycombinator.com/item?id=50798467",
+       "points": 3
+      }
+     ]
+    },
     "nvidia+legal": {
      "now": 4,
      "usual": 0.0,
@@ -25,30 +48,7 @@
       {
        "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
        "url": "https://news.ycombinator.com/item?id=50803435",
-       "points": 7
-      }
-     ]
-    },
-    "nvidia+security": {
-     "now": 3,
-     "usual": 0.0,
-     "lift": 3.0,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Hackers Exploit Nvidia GPU Driver Vulnerability to Breach NHN Cloud Data Center",
-       "url": "https://news.ycombinator.com/item?id=50798510",
-       "points": 4
-      },
-      {
-       "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
-       "url": "https://news.ycombinator.com/item?id=50798467",
-       "points": 3
-      },
-      {
-       "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
-       "url": "https://news.ycombinator.com/item?id=50797010",
-       "points": 3
+       "points": 9
       }
      ]
     }
@@ -56,7 +56,7 @@
    "most_mentioned": [
     [
      "Nvidia",
-     26
+     27
     ],
     [
      "Anthropic / Claude",
@@ -71,39 +71,39 @@
      2
     ],
     [
-     "xAI / Grok",
+     "Qwen (Alibaba)",
      1
     ],
     [
-     "Perplexity",
+     "xAI / Grok",
      1
     ]
    ],
-   "as_of": "2026-12-08T03:48:25+00:00"
+   "as_of": "2026-12-08T04:41:34+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 87,
+   "samples_in_baseline": 88,
    "sample_seconds": 120,
-   "posts_sampled": 3035,
+   "posts_sampled": 2414,
    "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     210
+     150
+    ],
+    [
+     "OpenAI / ChatGPT",
+     90
     ],
     [
      "Anthropic / Claude",
      60
-    ],
-    [
-     "OpenAI / ChatGPT",
-     30
     ]
    ],
-   "as_of": "2026-12-08T03:48:25+00:00"
+   "as_of": "2026-12-08T04:41:34+00:00"
   },
   "x": {
    "ok": true,
@@ -385,7 +385,7 @@
       {
        "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
        "url": "https://news.ycombinator.com/item?id=50803435",
-       "points": 7
+       "points": 9
       }
      ]
     }
@@ -412,13 +412,13 @@
        "points": 4
       },
       {
-       "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
-       "url": "https://news.ycombinator.com/item?id=50798467",
+       "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
+       "url": "https://news.ycombinator.com/item?id=50797010",
        "points": 3
       },
       {
-       "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
-       "url": "https://news.ycombinator.com/item?id=50797010",
+       "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
+       "url": "https://news.ycombinator.com/item?id=50798467",
        "points": 3
       }
      ]
@@ -438,14 +438,14 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 12937,
+    "stars": 12980,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2639,
+    "stars": 2700,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -459,28 +459,28 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 787,
+    "stars": 803,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 577,
+    "stars": 580,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 483,
+    "stars": 506,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 478,
+    "stars": 495,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    },
