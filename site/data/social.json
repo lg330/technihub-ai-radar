@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T21:15:55+00:00",
+ "generated_at": "2026-12-08T21:21:29+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1317,
-   "stories_7d": 7848,
+   "stories_24h": 1313,
+   "stories_7d": 7849,
    "spikes": {
     "nvidia+legal": {
      "now": 5,
@@ -56,39 +56,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-08T21:15:55+00:00"
+   "as_of": "2026-12-08T21:21:29+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 105,
    "sample_seconds": 120,
-   "posts_sampled": 4180,
-   "ai_posts_per_hour": 870,
+   "posts_sampled": 4272,
+   "ai_posts_per_hour": 480,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
+     "Nvidia",
      330
     ],
     [
-     "Nvidia",
-     300
-    ],
-    [
      "Anthropic / Claude",
-     150
-    ],
-    [
-     "xAI / Grok",
      60
     ],
     [
-     "Microsoft Copilot",
+     "xAI / Grok",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
+    ],
+    [
+     "OpenAI / ChatGPT",
      30
     ]
    ],
-   "as_of": "2026-12-08T21:15:55+00:00"
+   "as_of": "2026-12-08T21:21:29+00:00"
   },
   "x": {
    "ok": true,
@@ -440,14 +440,14 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13833,
+    "stars": 13839,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3520,
+    "stars": 3522,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -468,7 +468,7 @@
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 761,
+    "stars": 762,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
@@ -480,18 +480,18 @@
     "created": "2026-12-04"
    },
    {
+    "name": "onuncapca1973/patchmind-free-api-for-blender",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "stars": 625,
+    "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
+    "created": "2026-12-07"
+   },
+   {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
     "stars": 624,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
-   },
-   {
-    "name": "onuncapca1973/patchmind-free-api-for-blender",
-    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 623,
-    "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
-    "created": "2026-12-07"
    }
   ]
  },
