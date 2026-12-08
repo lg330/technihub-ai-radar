@@ -261,6 +261,109 @@
  },
  "topics": [
   {
+   "id": "t-crypto",
+   "title": "Anthropic bans using Claude to find new ways to break widely used encryption, days after it and OpenAI said their unreleased AI found weaknesses in it",
+   "updated": "2026-12-08",
+   "status": "Company policy change (Anthropic, 8 Dec) after company and government statements; no practical attack shown",
+   "editor": "TechniHub editor",
+   "summary": "On 8 Dec 2026 Anthropic barred use of its Claude models to develop new or improved methods for breaking widely used cryptography, effective immediately and for all customers, citing the accelerating mathematical abilities of advanced models. On 5 Dec OpenAI and Anthropic had said their unreleased AI models found weaknesses in some widely used encryption, with no immediate threat to the public; Bitcoin fell below $41,000, about half its value a month earlier.",
+   "known": [
+    [
+     "On 8 Dec 2026 Anthropic said it bars use of Claude to develop new or improved methods for breaking widely used cryptography, and expanded its cyber safeguards to enforce the ban.",
+     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
+    ],
+    [
+     "The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including those in its Cyber Verification Program.",
+     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
+    ],
+    [
+     "The ban covers attacks on standard algorithms and on their post-quantum replacements, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ],
+    [
+     "The policy took effect immediately, CBS News reports.",
+     "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
+    ],
+    [
+     "On 5 Dec 2026 OpenAI and Anthropic said in a joint statement that their researchers, using unreleased models, had independently found weaknesses in cryptography used to secure the internet and reported them to the US government.",
+     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    ],
+    [
+     "The two companies said the findings do not pose an immediate threat to the public and do not affect the US post-quantum encryption standards; they did not name the affected algorithms.",
+     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    ],
+    [
+     "They said they are restricting access to the findings, adding safeguards so their models cannot be used to attack the cryptography, and moving their own systems to post-quantum encryption in the first half of 2027.",
+     "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+    ],
+    [
+     "On 5 Dec 2026 Bitcoin traded below $41,000, roughly half its value a month earlier.",
+     "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+    ],
+    [
+     "On 2 Dec 2026 the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting the security of some cryptography in use today, and judged this not an immediate and widespread threat.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "The NSA told operators of the most sensitive government networks to speed up the move to quantum-resistant (post-quantum) encryption.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support moving to the post-quantum standards as soon as possible.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "On 4 Dec 2026 Bitcoin fell below $50,000 for the first time since August 2024, down about 17% in five days, after warnings that AI and quantum computers threaten encryption.",
+     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+    ],
+    [
+     "Tokens that claim resistance to quantum attacks rose and cybersecurity shares jumped, Reuters reported.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Which systems are affected has not been made public, and no practical attack on Bitcoin has been demonstrated. Bitcoin's signatures use elliptic curves, not RSA.",
+     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    ],
+    [
+     "There is still no publicly disclosed practical attack on Bitcoin, a wealth adviser told Fox Business.",
+     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+    ]
+   ],
+   "claims": [
+    [
+     "Anthropic warned the safeguards may block \"some non-violative work\", including some maths research that overlaps with cryptography, and said it would work to reduce this.",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ],
+    [
+     "The NSA is weighing restrictions on AI-powered cryptography research, and Anthropic and OpenAI have paused some related work at its request, Reuters reported.",
+     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
+    ],
+    [
+     "Anthropic found a flaw in elliptic-curve cryptography in October and OpenAI reproduced it the following month, TechCrunch reports, citing The New York Times.",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ],
+    [
+     "The companies said their discoveries are the ones behind the NSA's warning earlier that week.",
+     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    ],
+    [
+     "Some investors warn AI could eventually break Bitcoin's cryptography; research firm K33 says no compromise has been demonstrated.",
+     "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549"
+    ],
+    [
+     "The chief executive of a quantum-security crypto project said the NSA has not specified the risk, but its relevance to blockchains is clear.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ],
+    [
+     "Crypto executives have tried to play down the immediate risk, Reuters reported.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ]
+   ],
+   "act": "Expect scams that use this news, such as fake urgent requests to move your coins or reset your wallet: never share recovery phrases. Organisations: plan the move to post-quantum encryption."
+  },
+  {
    "id": "t-nvidia-china-chips",
    "title": "US prosecutors charge three men over an alleged scheme to divert about $2.5 billion of Nvidia GPU servers to Megaspeed for customers in China",
    "updated": "2026-12-08",
@@ -1239,80 +1342,6 @@
     ]
    ],
    "act": "When a company cites outside safety tests, check what access the testers had and whether they published their findings."
-  },
-  {
-   "id": "t-crypto",
-   "title": "OpenAI and Anthropic say their unreleased AI found weaknesses in encryption that secures the internet; Bitcoin falls below $41,000",
-   "updated": "2026-12-05",
-   "status": "Company and government statements and market reaction; no practical attack shown",
-   "summary": "AI's rapid progress in mathematics has raised fears that it could break the codes that protect banking, websites and cryptocurrencies. On 5 Dec OpenAI and Anthropic confirmed that their unreleased AI models found weaknesses in some widely used encryption, saying there is no immediate threat to the public. Bitcoin fell below $41,000, about half its value a month earlier.",
-   "known": [
-    [
-     "On 5 Dec 2026 OpenAI and Anthropic said in a joint statement that their researchers, using unreleased models, had independently found weaknesses in cryptography used to secure the internet and reported them to the US government.",
-     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    ],
-    [
-     "The two companies said the findings do not pose an immediate threat to the public and do not affect the US post-quantum encryption standards; they did not name the affected algorithms.",
-     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    ],
-    [
-     "They said they are restricting access to the findings, adding safeguards so their models cannot be used to attack the cryptography, and moving their own systems to post-quantum encryption in the first half of 2027.",
-     "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
-    ],
-    [
-     "On 5 Dec 2026 Bitcoin traded below $41,000, roughly half its value a month earlier.",
-     "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
-    ],
-    [
-     "On 2 Dec 2026 the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting the security of some cryptography in use today, and judged this not an immediate and widespread threat.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ],
-    [
-     "The NSA told operators of the most sensitive government networks to speed up the move to quantum-resistant (post-quantum) encryption.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ],
-    [
-     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support moving to the post-quantum standards as soon as possible.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ],
-    [
-     "On 4 Dec 2026 Bitcoin fell below $50,000 for the first time since August 2024, down about 17% in five days, after warnings that AI and quantum computers threaten encryption.",
-     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
-    ],
-    [
-     "Tokens that claim resistance to quantum attacks rose and cybersecurity shares jumped, Reuters reported.",
-     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
-    ]
-   ],
-   "not_shown": [
-    [
-     "Which systems are affected has not been made public, and no practical attack on Bitcoin has been demonstrated. Bitcoin's signatures use elliptic curves, not RSA.",
-     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
-    ],
-    [
-     "There is still no publicly disclosed practical attack on Bitcoin, a wealth adviser told Fox Business.",
-     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
-    ]
-   ],
-   "claims": [
-    [
-     "The companies said their discoveries are the ones behind the NSA's warning earlier that week.",
-     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    ],
-    [
-     "Some investors warn AI could eventually break Bitcoin's cryptography; research firm K33 says no compromise has been demonstrated.",
-     "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549"
-    ],
-    [
-     "The chief executive of a quantum-security crypto project said the NSA has not specified the risk, but its relevance to blockchains is clear.",
-     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
-    ],
-    [
-     "Crypto executives have tried to play down the immediate risk, Reuters reported.",
-     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
-    ]
-   ],
-   "act": "Expect scams that use this news, such as fake urgent requests to move your coins or reset your wallet: never share recovery phrases. Organisations: plan the move to post-quantum encryption."
   },
   {
    "id": "t-us-agency-hacks",
