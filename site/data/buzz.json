@@ -1,24 +1,25 @@
 {
- "generated_at": "2026-12-07T23:54:47+00:00",
- "score": 100,
+ "generated_at": "2026-12-08T00:47:02+00:00",
+ "score": 98,
  "parts": {
   "news": {
-   "ready": false,
+   "ready": true,
    "now": 37,
-   "note": "baseline building (4 of 5 days)"
+   "usual": 41.2,
+   "ratio": 0.9
   },
   "hn": {
    "ready": true,
-   "now": 1227,
+   "now": 1232,
    "usual": 1110,
    "ratio": 1.11
   },
   "bluesky": {
    "ready": true,
-   "now": 4.89,
-   "usual": 5.35,
+   "now": 4.97,
+   "usual": 5.34,
    "unit": "AI mentions per 1,000 posts",
-   "ratio": 0.91
+   "ratio": 0.93
   },
   "x": {
    "ready": true,
@@ -29,6 +30,7 @@
   }
  },
  "parts_ready": [
+  "news",
   "hn",
   "bluesky",
   "x"
@@ -57,6 +59,16 @@
    "parts": {
     "hn": 1.11,
     "bluesky": 0.91,
+    "x": 0.97
+   }
+  },
+  {
+   "d": "2026-12-08",
+   "score": 98,
+   "parts": {
+    "news": 0.9,
+    "hn": 1.11,
+    "bluesky": 0.93,
     "x": 0.97
    }
   }

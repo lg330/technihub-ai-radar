@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:51:39+00:00",
+ "generated_at": "2026-12-08T00:43:59+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 1
+   "items": 2
   }
  ],
  "headlines_24h": 36,
- "headlines_7d_sample": 225,
+ "headlines_7d_sample": 226,
  "baseline_note": null,
  "rising": [
   {
-   "term": "nvidia's",
+   "term": "huang's",
    "count": 3,
-   "prev": 1,
-   "lift": 9.4,
+   "prev": 2,
+   "lift": 6.3,
    "examples": [
     {
      "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
@@ -104,9 +104,9 @@
      "domain": "Engadget"
     },
     {
-     "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-     "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
-     "domain": "Engadget"
+     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   },
@@ -137,7 +137,7 @@
    "term": "openai",
    "count": 4,
    "prev": 19,
-   "lift": 1.2,
+   "lift": 1.3,
    "examples": [
     {
      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
@@ -153,6 +153,29 @@
      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
      "domain": "MIT Technology Review"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 7,
+   "prev": 38,
+   "lift": 1.1,
+   "examples": [
+    {
+     "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   }
