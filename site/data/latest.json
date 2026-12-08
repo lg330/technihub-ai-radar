@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T06:51:08+00:00",
+ "generated_at": "2026-12-08T07:00:59+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -10,17 +10,24 @@
    "country": "US",
    "lat": 37.77,
    "lng": -122.42,
-   "status": "up",
-   "basis": "our measurement (API answered; no key used)",
+   "status": "degraded",
+   "basis": "provider statement",
    "status_page": {
-    "indicator": "none",
-    "description": "All Systems Operational",
-    "incidents": []
+    "indicator": "minor",
+    "description": "Partial System Degradation",
+    "incidents": [
+     {
+      "name": "Elevated errors with ChatGPT conversations",
+      "impact": "minor",
+      "status": "identified",
+      "updated": "2026-12-08T07:00:16Z"
+     }
+    ]
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 79,
+    "latency_ms": 159,
     "error": null,
     "keyless": true
    }
@@ -42,7 +49,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 129,
+    "latency_ms": 117,
     "error": null,
     "keyless": true
    }
@@ -64,7 +71,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 135,
+    "latency_ms": 120,
     "error": null
    }
   },
@@ -81,7 +88,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 331,
+    "latency_ms": 764,
     "error": null
    }
   },
@@ -98,7 +105,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 425,
+    "latency_ms": 369,
     "error": null,
     "keyless": true
    }
