@@ -17,9 +17,12 @@
   "model": "ministral-3b-2512"
  },
  "nvidia": {
-  "bad": [],
-  "day": "2026-12-08",
-  "model": "minimaxai/minimax-m3.1-flash"
+  "bad": [
+   "minimaxai/minimax-m3.1-flash",
+   "z-ai/glm-5.3-flash",
+   "fastino/gliner2-pii"
+  ],
+  "day": "2026-12-08"
  },
  "openrouter": {
   "bad": [],
