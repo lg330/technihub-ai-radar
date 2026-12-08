@@ -1,39 +1,15 @@
 {
- "generated_at": "2026-12-08T18:18:12+00:00",
+ "generated_at": "2026-12-08T19:18:33+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1318,
-   "stories_7d": 7829,
-   "spikes": {
-    "nvidia+legal": {
-     "now": 4,
-     "usual": 0.0,
-     "lift": 4.0,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-       "url": "https://news.ycombinator.com/item?id=50799927",
-       "points": 18
-      },
-      {
-       "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
-       "url": "https://news.ycombinator.com/item?id=50802465",
-       "points": 16
-      },
-      {
-       "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-       "url": "https://news.ycombinator.com/item?id=50803435",
-       "points": 11
-      }
-     ]
-    }
-   },
+   "stories_24h": 1319,
+   "stories_7d": 7840,
+   "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     33
+     32
     ],
     [
      "Anthropic / Claude",
@@ -44,11 +20,11 @@
      15
     ],
     [
-     "Hugging Face",
-     2
+     "Google Gemini",
+     4
     ],
     [
-     "Google Gemini",
+     "Hugging Face",
      2
     ],
     [
@@ -56,43 +32,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-08T18:18:12+00:00"
+   "as_of": "2026-12-08T19:18:33+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 102,
+   "samples_in_baseline": 103,
    "sample_seconds": 120,
-   "posts_sampled": 4485,
-   "ai_posts_per_hour": 1290,
+   "posts_sampled": 4644,
+   "ai_posts_per_hour": 1170,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     660
+     600
     ],
     [
      "Anthropic / Claude",
-     270
+     210
     ],
     [
      "OpenAI / ChatGPT",
-     120
-    ],
-    [
-     "Google Gemini",
-     120
+     150
     ],
     [
      "Microsoft Copilot",
+     120
+    ],
+    [
+     "Hugging Face",
      60
     ],
     [
-     "DeepSeek",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-08T18:18:12+00:00"
+   "as_of": "2026-12-08T19:18:33+00:00"
   },
   "x": {
    "ok": true,
@@ -375,40 +351,6 @@
    "serious": true,
    "urgent": true,
    "score": 7.5
-  },
-  {
-   "key": "nvidia+legal",
-   "label": "Nvidia · legal action",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "hacker_news": {
-     "now": 4,
-     "usual": 0.0,
-     "lift": 4.0,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-       "url": "https://news.ycombinator.com/item?id=50799927",
-       "points": 18
-      },
-      {
-       "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
-       "url": "https://news.ycombinator.com/item?id=50802465",
-       "points": 16
-      },
-      {
-       "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-       "url": "https://news.ycombinator.com/item?id=50803435",
-       "points": 11
-      }
-     ]
-    }
-   },
-   "lift": 4.0,
-   "serious": true,
-   "urgent": false,
-   "score": 5.2
   }
  ],
  "urgent": [
@@ -438,21 +380,21 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13694,
+    "stars": 13745,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3459,
+    "stars": 3487,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 973,
+    "stars": 980,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },

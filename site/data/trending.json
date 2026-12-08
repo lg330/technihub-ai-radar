@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:17:36+00:00",
+ "generated_at": "2026-12-08T19:18:01+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,14 +84,14 @@
   }
  ],
  "headlines_24h": 68,
- "headlines_7d_sample": 237,
+ "headlines_7d_sample": 238,
  "baseline_note": null,
  "rising": [
   {
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 13.9,
+   "lift": 14.0,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -180,48 +180,117 @@
    ]
   },
   {
-   "term": "china",
-   "count": 7,
-   "prev": 8,
-   "lift": 2.7,
-   "examples": [
-    {
-     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-     "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "chinese",
-   "count": 3,
+   "count": 4,
    "prev": 3,
-   "lift": 2.6,
+   "lift": 3.5,
    "examples": [
     {
      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
      "domain": "CNBC"
+    },
+    {
+     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "domain": "The Guardian"
     },
     {
      "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
      "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
      "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "megaspeed",
+   "count": 3,
+   "prev": 2,
+   "lift": 3.5,
+   "examples": [
+    {
+     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "domain": "The Guardian"
     },
     {
-     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
      "domain": "TechCrunch"
+    },
+    {
+     "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "claude",
+   "count": 3,
+   "prev": 2,
+   "lift": 3.5,
+   "examples": [
+    {
+     "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+     "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Claude Duet vs. ChatGPT Dots: How these personal AI agents compare",
+     "url": "https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "How One Man Uses Claude as His Secret Dating Coach",
+     "url": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "lawyer",
+   "count": 3,
+   "prev": 3,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+     "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "chips",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.1,
+   "examples": [
+    {
+     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+     "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+     "domain": "The New York Times"
     }
    ]
   },
@@ -229,7 +298,7 @@
    "term": "data",
    "count": 3,
    "prev": 5,
-   "lift": 1.7,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
@@ -245,29 +314,6 @@
      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
      "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "openai",
-   "count": 3,
-   "prev": 21,
-   "lift": 0.5,
-   "examples": [
-    {
-     "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-     "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "OpenAI claims breakthrough on century-old mathematics question",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-     "domain": "The Verge"
     }
    ]
   }
