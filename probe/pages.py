@@ -395,7 +395,12 @@ def agents_page(now):
             f'<h2>By company</h2>{tbl([r for r in B["operators"] if r[0] != "Other"], ["Company", "Share", "Change (points)"])}'
             + (f'<h2>By crawler</h2>{tbl(B.get("agents", [])[:10], ["Crawler", "Share", "Change (points)"])}' if B.get("agents") else "")
             + (f'<h2>What they crawl for</h2>{tbl(B.get("purpose", []), ["Purpose", "Share", "Change (points)"])}' if B.get("purpose") else "")
-            + f'<p class="s">{e(A.get("caveat"))} Source: {e(A.get("credit"))}, shown unedited.</p>')
+            + f'<p class="s">{e(A.get("caveat"))} Source: {e(A.get("credit"))}, shown unedited.</p>'
+            + '<h2>Run an AI agent? Get it recognised</h2><p>Agents that prove who operates them (a verified Web Bot Auth '
+              'signature, a name that matches their network, a working contact) get the free <b>Recognised by rAIdar</b> '
+              'badge and a public page. <a href="https://observatory.technihub.net/agent-check">Run the Agent check</a> · '
+              '<a href="https://observatory.technihub.net/agent-check/recognised">See recognised agents</a>. '
+              'The badge confirms identity only, not safety or quality.</p>')
     return [render("ai-agents", "AI agents and crawlers on the web: who sends them and why · rAIdar", "AI agents on the web this week",
                    "Which companies' AI crawlers and agents are most active on the web, what they crawl for, and how that changed week on week.", body, now, "Dataset")]
 
