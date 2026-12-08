@@ -1,35 +1,29 @@
 {
  "cohere": {
-  "day": "2026-12-07",
+  "bad": [],
+  "day": "2026-12-08",
   "model": "north-mini-code-1.0"
  },
  "google": {
   "bad": [
-   "gemini-2.5-flash-lite",
-   "gemini-3.1-flash-lite"
+   "gemini-2.5-flash-lite"
   ],
-  "day": "2026-12-07",
-  "model": "gemini-3.5-flash-lite"
+  "day": "2026-12-08",
+  "model": "gemini-3.1-flash-lite"
  },
  "mistral": {
-  "day": "2026-12-07",
+  "bad": [],
+  "day": "2026-12-08",
   "model": "ministral-3b-2512"
  },
  "nvidia": {
-  "bad": [
-   "z-ai/glm-5.3-flash",
-   "minimaxai/minimax-m3.1-flash",
-   "nvidia/nvclip",
-   "fastino/gliner2-pii",
-   "google/gemma-3-4b-it",
-   "google/gemma-3-12b-it",
-   "bigcode/starcoder2-15b"
-  ],
-  "day": "2026-12-07",
-  "model": "poolside/laguna-xs-2.1"
+  "bad": [],
+  "day": "2026-12-08",
+  "model": "minimaxai/minimax-m3.1-flash"
  },
  "openrouter": {
-  "day": "2026-12-07",
+  "bad": [],
+  "day": "2026-12-08",
   "model": "liquid/lfm-3-1.7b:free"
  }
 }
