@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T10:33:15+00:00",
+ "generated_at": "2026-12-08T11:33:44+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1224,
-   "stories_7d": 7856,
+   "stories_24h": 1227,
+   "stories_7d": 7857,
    "spikes": {
     "nvidia+legal": {
      "now": 4,
@@ -60,7 +60,7 @@
     ],
     [
      "Anthropic / Claude",
-     25
+     23
     ],
     [
      "OpenAI / ChatGPT",
@@ -79,44 +79,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-08T10:33:15+00:00"
+   "as_of": "2026-12-08T11:33:44+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 94,
-   "sample_seconds": 120,
-   "posts_sampled": 2015,
-   "ai_posts_per_hour": 330,
+   "samples_in_baseline": 95,
+   "sample_seconds": 121,
+   "posts_sampled": 2412,
+   "ai_posts_per_hour": 803,
    "spikes": {},
    "most_mentioned": [
     [
+     "Nvidia",
+     446
+    ],
+    [
      "OpenAI / ChatGPT",
-     180
+     179
     ],
     [
      "Anthropic / Claude",
-     90
+     149
     ],
     [
-     "Nvidia",
-     60
+     "xAI / Grok",
+     30
     ]
    ],
-   "as_of": "2026-12-08T10:33:15+00:00"
+   "as_of": "2026-12-08T11:33:44+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-01T07:00:00+00:00",
+    "start": "2026-12-01T12:00:00+00:00",
     "hourly": [
-     4,
-     1,
-     2,
-     0,
-     0,
      0,
      0,
      2,
@@ -228,7 +227,7 @@
      1,
      4,
      0,
-     1,
+     2,
      3,
      1,
      0,
@@ -279,7 +278,12 @@
      1,
      0,
      3,
-     6
+     6,
+     2,
+     1,
+     0,
+     4,
+     2
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -287,76 +291,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1019
+     1100
     ],
     [
      "xAI / Grok",
-     948
-    ],
-    [
-     "Nvidia",
-     739
+     852
     ],
     [
      "Anthropic / Claude",
-     612
+     623
     ],
     [
-     "DeepSeek",
-     103
+     "Nvidia",
+     583
     ],
     [
      "Microsoft Copilot",
-     72
+     113
+    ],
+    [
+     "DeepSeek",
+     93
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 121607,
-   "mentions_usual_day": 122103,
+   "mentions_24h": 121498,
+   "mentions_usual_day": 121660,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31071,
-     "usual": 31212
+     "h24": 31269,
+     "usual": 31112
     },
     {
      "name": "xAI / Grok",
-     "h24": 30063,
-     "usual": 28527
+     "h24": 30281,
+     "usual": 28459
     },
     {
      "name": "Nvidia",
-     "h24": 29367,
-     "usual": 31783
+     "h24": 29692,
+     "usual": 31550
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21366,
-     "usual": 21684
+     "h24": 20449,
+     "usual": 21604
     },
     {
      "name": "DeepSeek",
-     "h24": 2874,
-     "usual": 2574
+     "h24": 2843,
+     "usual": 2577
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 2322,
-     "usual": 1596
+     "h24": 2407,
+     "usual": 1608
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1835,
-     "usual": 1762
+     "h24": 1778,
+     "usual": 1790
     },
     {
      "name": "Google Gemini",
-     "h24": 1092,
-     "usual": 1214
+     "h24": 1127,
+     "usual": 1208
     }
    ],
-   "as_of": "2026-12-08T06:53:13+00:00",
-   "requests_today": 50,
+   "as_of": "2026-12-08T11:33:44+00:00",
+   "requests_today": 75,
    "daily_cap": 150
   }
  },
@@ -438,21 +442,21 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13327,
+    "stars": 13377,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3117,
+    "stars": 3175,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 872,
+    "stars": 890,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -466,28 +470,28 @@
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 656,
+    "stars": 684,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 607,
+    "stars": 613,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 601,
+    "stars": 611,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    },
    {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 513,
+    "stars": 539,
     "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "created": "2026-12-07"
    }
