@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08T11:36:16+00:00",
+ "generated_at": "2026-12-08T12:36:34+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 428,
- "new_7d": 8,
- "new_14d": 13,
+ "models_listed": 430,
+ "new_7d": 9,
+ "new_14d": 14,
  "free_models": 6,
  "open_weight_share_pct": 41,
  "median_price_in": 0.5,
@@ -221,6 +221,25 @@
     "text"
    ],
    "url": "https://openrouter.ai/scaledown/toolcall"
+  },
+  {
+   "id": "amazon/ergo-1.0:tee",
+   "name": "Amazon Ergo (TEE)",
+   "maker": "Amazon",
+   "org": "amazon",
+   "added": "2026-12-01",
+   "in": 0.765,
+   "out": 2.385,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/amazon/ergo-1.0:tee"
   },
   {
    "id": "amazon/ergo-1.0",

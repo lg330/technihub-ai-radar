@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:33:05+00:00",
+ "generated_at": "2026-12-08T12:33:25+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 39,
- "headlines_7d_sample": 231,
+ "headlines_24h": 43,
+ "headlines_7d_sample": 232,
  "baseline_note": null,
  "rising": [
   {
    "term": "wants",
    "count": 3,
    "prev": 1,
-   "lift": 8.9,
+   "lift": 8.1,
    "examples": [
     {
      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "shares",
+   "count": 3,
+   "prev": 1,
+   "lift": 8.1,
+   "examples": [
+    {
+     "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+     "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
    "term": "lawyer",
    "count": 3,
    "prev": 3,
-   "lift": 4.4,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
@@ -134,10 +157,33 @@
    ]
   },
   {
+   "term": "safety",
+   "count": 3,
+   "prev": 4,
+   "lift": 3.2,
+   "examples": [
+    {
+     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+     "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+     "domain": "Wired"
+    },
+    {
+     "title": "California bill would place third-party safety auditors in major AI companies",
+     "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
    "term": "openai",
    "count": 4,
    "prev": 21,
-   "lift": 1.1,
+   "lift": 1.0,
    "examples": [
     {
      "title": "OpenAI claims breakthrough on century-old mathematics question",
