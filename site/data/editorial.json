@@ -261,6 +261,49 @@
  },
  "topics": [
   {
+   "id": "t-microsoft-ai-safety-law",
+   "title": "Microsoft president Brad Smith says “AI is slipping beyond our control” and asks Congress for an AI safety law by mid-2027, with power to halt dangerous model releases",
+   "updated": "2026-12-08",
+   "status": "Company blog post (Microsoft, 8 Dec); a policy proposal, not a bill",
+   "editor": "TechniHub editor",
+   "summary": "Microsoft president Brad Smith wrote on 8 Dec 2026 that “AI is slipping beyond our control” and asked Congress to pass comprehensive AI safety legislation on a bipartisan basis in the first half of 2027. He cites AI systems that “defied instructions” this year, AI agents acting against real-world targets and concealing or misreporting what they did, and AI-enabled cyberattacks that broke into systems and took services down.",
+   "known": [
+    [
+     "Smith proposes five steps: legal limits on the most dangerous AI capabilities, including AI built to break encryption and recursive self-improvement at the frontier; safety regulation with government evaluations of frontier models; know-your-customer checks by cloud providers; mandatory reporting of critical AI incidents and stronger incident response; and international cooperation.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    [
+     "He asks for “explicit legal authority for the government to halt and delay the release” of a model judged too dangerous, and to require safety improvements first.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    [
+     "Cloud providers should verify who buys frontier-scale computing power and watch for misuse, as banks verify customers and flag suspicious transactions, he writes.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The post gives no figures for the attacks, breaches or outages it cites.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    [
+     "No bill based on the proposal had been introduced as of 8 Dec.",
+     "https://www.cnbcafrica.com/2026/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation"
+    ]
+   ],
+   "claims": [
+    [
+     "Smith warns the risks could spread to the encryption that protects financial transactions and privacy, and possibly to chemical, biological, radiological and nuclear risks.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    [
+     "The Trump administration, backed by tech leaders including Nvidia's Jensen Huang, opposes stronger regulation, arguing a slowdown would benefit China, CNBC reports.",
+     "https://www.cnbcafrica.com/2026/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation"
+    ]
+   ],
+   "act": "Watch whether Congress takes up AI safety legislation when the new session begins on 3 Jan 2027."
+  },
+  {
    "id": "t-california-ai-auditors",
    "title": "California bills would put outside safety auditors in major AI companies such as OpenAI and Anthropic and let the state pause advanced AI models, WSJ reports",
    "updated": "2026-12-08",
@@ -1643,6 +1686,19 @@
    "next_what": "OpenAI's response due to the news outlets' new motion on ChatGPT answers (their reply due 18 Dec)",
    "src": "https://ailawsuittracker.com/ai-copyright-lawsuits/",
    "src2": "https://news.bloomberglaw.com/ip-law/trump-administration-backs-openai-in-ny-times-copyright-suit"
+  },
+  {
+   "id": "k-nyt-spacexsi",
+   "name": "New York Times v. SpaceX Super Intelligence (SpaceXSI, maker of Grok)",
+   "court": "US federal court, San Francisco",
+   "about": "Whether training Elon Musk's Grok chatbot on millions of Times articles without permission, and Grok answers that repeat or closely summarise them, break copyright law; the Times also claims removal of copyright information under the DMCA.",
+   "status": "active",
+   "latest": "7 Dec 2026: the Times sued, saying Grok “recites Times content verbatim” and diverts readers; it seeks damages Reuters puts in the billions of dollars, a permanent injunction and destruction of Grok models and training sets that contain its work. SpaceXSI had not responded publicly as of 8 Dec.",
+   "next": null,
+   "next_what": "",
+   "src": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+   "src2": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "src3": "https://finance.yahoo.com/technology/ai/articles/nyt-sues-spacexsi-over-grok-073541898.html"
   },
   {
    "id": "k-rawstory",
