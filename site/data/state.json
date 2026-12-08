@@ -2,8 +2,8 @@
  "providers": {
   "openai": [
    "OpenAI",
-   "degraded",
-   "provider statement"
+   "up",
+   "our measurement (API answered; no key used)"
   ],
   "anthropic": [
    "Anthropic",
@@ -26,9 +26,7 @@
    "our measurement (API answered; no key used)"
   ]
  },
- "p_incidents": [
-  "OpenAI: Elevated errors with ChatGPT conversations"
- ],
+ "p_incidents": [],
  "cloud": {
   "cloudflare": [
    "Cloudflare",
