@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T16:18:13+00:00",
+ "generated_at": "2026-12-08T17:18:18+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1306,
-   "stories_7d": 7820,
+   "stories_24h": 1316,
+   "stories_7d": 7826,
    "spikes": {
     "nvidia+legal": {
      "now": 4,
@@ -15,7 +15,7 @@
       {
        "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
        "url": "https://news.ycombinator.com/item?id=50799927",
-       "points": 17
+       "points": 18
       },
       {
        "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
@@ -28,43 +28,20 @@
        "points": 11
       }
      ]
-    },
-    "nvidia+security": {
-     "now": 3,
-     "usual": 0.0,
-     "lift": 3.0,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Hackers Exploit Nvidia GPU Driver Vulnerability to Breach NHN Cloud Data Center",
-       "url": "https://news.ycombinator.com/item?id=50798510",
-       "points": 4
-      },
-      {
-       "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
-       "url": "https://news.ycombinator.com/item?id=50798467",
-       "points": 3
-      },
-      {
-       "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
-       "url": "https://news.ycombinator.com/item?id=50797010",
-       "points": 3
-      }
-     ]
     }
    },
    "most_mentioned": [
     [
      "Nvidia",
-     32
+     31
     ],
     [
      "Anthropic / Claude",
-     30
+     31
     ],
     [
      "OpenAI / ChatGPT",
-     13
+     16
     ],
     [
      "Hugging Face",
@@ -73,49 +50,53 @@
     [
      "Google Gemini",
      2
-    ],
-    [
-     "Microsoft Copilot",
-     1
     ]
    ],
-   "as_of": "2026-12-08T16:18:13+00:00"
+   "as_of": "2026-12-08T17:18:18+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 100,
-   "sample_seconds": 122,
-   "posts_sampled": 3410,
-   "ai_posts_per_hour": 1062,
-   "spikes": {},
+   "samples_in_baseline": 101,
+   "sample_seconds": 120,
+   "posts_sampled": 4763,
+   "ai_posts_per_hour": 1350,
+   "spikes": {
+    "google": {
+     "now": 240,
+     "usual": 0,
+     "lift": 8.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "Nvidia",
-     649
-    ],
-    [
-     "OpenAI / ChatGPT",
-     177
-    ],
-    [
-     "Anthropic / Claude",
-     118
-    ],
-    [
-     "Microsoft Copilot",
-     30
-    ],
-    [
-     "DeepSeek",
-     30
+     660
     ],
     [
      "Google Gemini",
+     240
+    ],
+    [
+     "Anthropic / Claude",
+     180
+    ],
+    [
+     "OpenAI / ChatGPT",
+     150
+    ],
+    [
+     "xAI / Grok",
+     90
+    ],
+    [
+     "Perplexity",
      30
     ]
    ],
-   "as_of": "2026-12-08T16:18:13+00:00"
+   "as_of": "2026-12-08T17:18:18+00:00"
   },
   "x": {
    "ok": true,
@@ -400,6 +381,24 @@
    "score": 7.5
   },
   {
+   "key": "google",
+   "label": "Google Gemini",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 240,
+     "usual": 0,
+     "lift": 8.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 8.0,
+   "serious": false,
+   "urgent": false,
+   "score": 8.0
+  },
+  {
    "key": "nvidia+legal",
    "label": "Nvidia · legal action",
    "status": "Rising chatter, not confirmed",
@@ -413,7 +412,7 @@
       {
        "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
        "url": "https://news.ycombinator.com/item?id=50799927",
-       "points": 17
+       "points": 18
       },
       {
        "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
@@ -432,40 +431,6 @@
    "serious": true,
    "urgent": false,
    "score": 5.2
-  },
-  {
-   "key": "nvidia+security",
-   "label": "Nvidia · security problem",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "hacker_news": {
-     "now": 3,
-     "usual": 0.0,
-     "lift": 3.0,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Hackers Exploit Nvidia GPU Driver Vulnerability to Breach NHN Cloud Data Center",
-       "url": "https://news.ycombinator.com/item?id=50798510",
-       "points": 4
-      },
-      {
-       "title": "South Korean cloud firm hacked, Nvidia GPU flaw exploited to install malware",
-       "url": "https://news.ycombinator.com/item?id=50798467",
-       "points": 3
-      },
-      {
-       "title": "China Exploited a Loophole to Access Nvidia Chips and American Money",
-       "url": "https://news.ycombinator.com/item?id=50797010",
-       "points": 3
-      }
-     ]
-    }
-   },
-   "lift": 3.0,
-   "serious": true,
-   "urgent": false,
-   "score": 3.9
   }
  ],
  "urgent": [
@@ -495,21 +460,21 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13610,
-    "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "stars": 13654,
+    "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3405,
+    "stars": 3431,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 948,
+    "stars": 960,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -530,14 +495,14 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 674,
+    "stars": 684,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 623,
+    "stars": 624,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },

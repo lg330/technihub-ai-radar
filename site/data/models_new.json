@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:20:50+00:00",
+ "generated_at": "2026-12-08T17:20:51+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
@@ -7,7 +7,7 @@
  "models_listed": 434,
  "new_7d": 10,
  "new_14d": 15,
- "free_models": 7,
+ "free_models": 6,
  "open_weight_share_pct": 41,
  "median_price_in": 0.5,
  "median_price_out": 2.0,
@@ -101,27 +101,25 @@
    "url": "https://openrouter.ai/meta/muse-ember-1.1"
   },
   {
-   "id": "stealth/tinsel-alpha",
-   "name": "Tinsel Alpha",
-   "maker": "Stealth",
-   "org": "stealth",
-   "added": "2026-12-04",
-   "in": 0.0,
-   "out": 0.0,
-   "free": true,
-   "context": 1048576,
+   "id": "google/gemini-nano-banana-3",
+   "name": "Nano Banana 3",
+   "maker": "Google",
+   "org": "google",
+   "added": "2026-12-08",
+   "in": 1.5,
+   "out": 7.5,
+   "free": false,
+   "context": 131072,
    "open": false,
    "inputs": [
-    "text",
     "image",
-    "video",
-    "file",
-    "audio"
-   ],
-   "outputs": [
     "text"
    ],
-   "url": "https://openrouter.ai/stealth/tinsel-alpha"
+   "outputs": [
+    "image",
+    "text"
+   ],
+   "url": "https://openrouter.ai/google/gemini-nano-banana-3"
   },
   {
    "id": "qwen/qwen4-35b-a3b:tee",
@@ -429,27 +427,25 @@
    "company": "Anthropic"
   },
   {
-   "id": "google/gemini-4-neon",
-   "name": "Gemini 4 Neon",
+   "id": "google/gemini-nano-banana-3",
+   "name": "Nano Banana 3",
    "maker": "Google",
    "org": "google",
-   "added": "2026-11-18",
-   "in": 3.0,
-   "out": 15.0,
+   "added": "2026-12-08",
+   "in": 1.5,
+   "out": 7.5,
    "free": false,
-   "context": 1048576,
+   "context": 131072,
    "open": false,
    "inputs": [
-    "audio",
-    "file",
     "image",
-    "text",
-    "video"
-   ],
-   "outputs": [
     "text"
    ],
-   "url": "https://openrouter.ai/google/gemini-4-neon",
+   "outputs": [
+    "image",
+    "text"
+   ],
+   "url": "https://openrouter.ai/google/gemini-nano-banana-3",
    "company": "Google"
   },
   {

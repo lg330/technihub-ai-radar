@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:17:39+00:00",
+ "generated_at": "2026-12-08T17:17:39+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 4
   }
  ],
- "headlines_24h": 49,
- "headlines_7d_sample": 238,
+ "headlines_24h": 58,
+ "headlines_7d_sample": 236,
  "baseline_note": null,
  "rising": [
   {
    "term": "york times",
    "count": 3,
    "prev": 0,
-   "lift": 14.6,
+   "lift": 12.2,
    "examples": [
     {
      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -112,10 +112,15 @@
   },
   {
    "term": "wants",
-   "count": 3,
+   "count": 4,
    "prev": 1,
-   "lift": 7.3,
+   "lift": 8.1,
    "examples": [
+    {
+     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+     "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+     "domain": "Wired"
+    },
     {
      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
@@ -125,19 +130,14 @@
      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
      "domain": "Wired"
-    },
-    {
-     "title": "Suno wants to redefine what counts as AI-generated music with new label",
-     "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-     "domain": "TechCrunch"
     }
    ]
   },
   {
    "term": "safety",
-   "count": 4,
+   "count": 5,
    "prev": 4,
-   "lift": 3.9,
+   "lift": 4.1,
    "examples": [
     {
      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -145,14 +145,14 @@
      "domain": "CNBC"
     },
     {
+     "title": "World on borrowed time with AI safety, Microsoft warns",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
      "domain": "The Guardian"
-    },
-    {
-     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-     "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-     "domain": "Wired"
     }
    ]
   },
@@ -160,7 +160,7 @@
    "term": "lawyer",
    "count": 3,
    "prev": 3,
-   "lift": 3.6,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
@@ -183,7 +183,7 @@
    "term": "chip",
    "count": 3,
    "prev": 5,
-   "lift": 2.4,
+   "lift": 2.0,
    "examples": [
     {
      "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -203,20 +203,43 @@
    ]
   },
   {
+   "term": "google",
+   "count": 3,
+   "prev": 7,
+   "lift": 1.5,
+   "examples": [
+    {
+     "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+     "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+     "domain": "Wired"
+    }
+   ]
+  },
+  {
    "term": "openai",
    "count": 3,
    "prev": 21,
-   "lift": 0.7,
+   "lift": 0.6,
    "examples": [
-    {
-     "title": "OpenAI claims breakthrough on century-old mathematics question",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
-     "domain": "The Guardian"
-    },
     {
      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
      "domain": "The New York Times"
+    },
+    {
+     "title": "OpenAI claims breakthrough on century-old mathematics question",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough",
+     "domain": "The Guardian"
     },
     {
      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
