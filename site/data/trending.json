@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:32:44+00:00",
+ "generated_at": "2026-12-08T14:24:58+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 43,
- "headlines_7d_sample": 233,
+ "headlines_24h": 44,
+ "headlines_7d_sample": 236,
  "baseline_note": null,
  "rising": [
   {
    "term": "wants",
    "count": 3,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 8.0,
    "examples": [
     {
      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -114,7 +114,7 @@
    "term": "shares",
    "count": 3,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 8.0,
    "examples": [
     {
      "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
@@ -134,10 +134,33 @@
    ]
   },
   {
+   "term": "safety",
+   "count": 4,
+   "prev": 4,
+   "lift": 4.3,
+   "examples": [
+    {
+     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+     "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+     "domain": "Wired"
+    }
+   ]
+  },
+  {
    "term": "lawyer",
    "count": 3,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
@@ -153,29 +176,6 @@
      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
      "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
      "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "safety",
-   "count": 3,
-   "prev": 4,
-   "lift": 3.3,
-   "examples": [
-    {
-     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-     "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-     "domain": "Wired"
-    },
-    {
-     "title": "California bill would place third-party safety auditors in major AI companies",
-     "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
-     "domain": "Engadget"
     }
    ]
   },

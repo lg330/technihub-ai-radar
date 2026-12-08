@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T13:33:22+00:00",
+ "generated_at": "2026-12-08T14:25:39+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1238,
-   "stories_7d": 7851,
+   "stories_24h": 1285,
+   "stories_7d": 7819,
    "spikes": {
     "nvidia+legal": {
      "now": 4,
@@ -56,11 +56,11 @@
    "most_mentioned": [
     [
      "Nvidia",
-     31
+     32
     ],
     [
      "Anthropic / Claude",
-     25
+     27
     ],
     [
      "OpenAI / ChatGPT",
@@ -79,47 +79,31 @@
      1
     ]
    ],
-   "as_of": "2026-12-08T13:33:22+00:00"
+   "as_of": "2026-12-08T14:25:39+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 97,
-   "sample_seconds": 120,
-   "posts_sampled": 3573,
-   "ai_posts_per_hour": 1020,
-   "spikes": {
-    "openai+legal": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "samples_in_baseline": 98,
+   "sample_seconds": 122,
+   "posts_sampled": 3854,
+   "ai_posts_per_hour": 443,
+   "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     480
-    ],
-    [
-     "OpenAI / ChatGPT",
-     270
+     177
     ],
     [
      "Anthropic / Claude",
-     150
+     148
     ],
     [
-     "xAI / Grok",
-     60
-    ],
-    [
-     "Qwen (Alibaba)",
-     60
+     "OpenAI / ChatGPT",
+     118
     ]
    ],
-   "as_of": "2026-12-08T13:33:22+00:00"
+   "as_of": "2026-12-08T14:25:39+00:00"
   },
   "x": {
    "ok": true,
@@ -378,24 +362,6 @@
  },
  "rising": [
   {
-   "key": "openai+legal",
-   "label": "OpenAI / ChatGPT · legal action",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": true,
-   "urgent": true,
-   "score": 6.5
-  },
-  {
    "key": "nvidia+legal",
    "label": "Nvidia · legal action",
    "status": "Rising chatter, not confirmed",
@@ -464,26 +430,7 @@
    "score": 3.9
   }
  ],
- "urgent": [
-  {
-   "key": "openai+legal",
-   "label": "OpenAI / ChatGPT · legal action",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": true,
-   "urgent": true,
-   "score": 6.5
-  }
- ],
+ "urgent": [],
  "github": {
   "ok": true,
   "since": "2026-12-01",
@@ -491,21 +438,21 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13486,
+    "stars": 13532,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3273,
+    "stars": 3324,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 917,
+    "stars": 926,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -519,28 +466,28 @@
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 736,
+    "stars": 740,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 635,
+    "stars": 648,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 620,
+    "stars": 621,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 592,
+    "stars": 597,
     "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "created": "2026-12-07"
    }
@@ -549,8 +496,129 @@
  "arxiv": {
   "ok": true,
   "papers_sampled": 1500,
-  "rising": [],
-  "fetched_at": "2026-12-07T17:39:18+00:00"
+  "rising": [
+   {
+    "term": "learn",
+    "count": 6,
+    "lift": 5.4,
+    "examples": [
+     {
+      "title": "Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories",
+      "url": "http://arxiv.org/abs/2612.11310v1"
+     },
+     {
+      "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
+      "url": "http://arxiv.org/abs/2612.11204v1"
+     }
+    ]
+   },
+   {
+    "term": "flow matching",
+    "count": 6,
+    "lift": 5.4,
+    "examples": [
+     {
+      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+      "url": "http://arxiv.org/abs/2612.11580v1"
+     },
+     {
+      "title": "ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction",
+      "url": "http://arxiv.org/abs/2612.11458v1"
+     }
+    ]
+   },
+   {
+    "term": "should",
+    "count": 5,
+    "lift": 4.5,
+    "examples": [
+     {
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "url": "http://arxiv.org/abs/2612.11710v1"
+     },
+     {
+      "title": "Robust Experimental Design Should Target Actions, Not Uncertainty",
+      "url": "http://arxiv.org/abs/2612.11038v1"
+     }
+    ]
+   },
+   {
+    "term": "in-context",
+    "count": 5,
+    "lift": 4.5,
+    "examples": [
+     {
+      "title": "Tables as Graphs: A Unified GNN-Transformer Framework for In-Context Tabular Prediction",
+      "url": "http://arxiv.org/abs/2612.11366v1"
+     },
+     {
+      "title": "Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+      "url": "http://arxiv.org/abs/2612.11190v1"
+     }
+    ]
+   },
+   {
+    "term": "classifiers",
+    "count": 5,
+    "lift": 4.5,
+    "examples": [
+     {
+      "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+      "url": "http://arxiv.org/abs/2612.11281v1"
+     },
+     {
+      "title": "Support Vector Machines as Degenerate Fermi and Bose Systems: Exclusion, Residual Entropy and Condensation in Margin Classifiers",
+      "url": "http://arxiv.org/abs/2612.11257v1"
+     }
+    ]
+   },
+   {
+    "term": "target",
+    "count": 4,
+    "lift": 3.6,
+    "examples": [
+     {
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "url": "http://arxiv.org/abs/2612.11116v1"
+     },
+     {
+      "title": "Robust Experimental Design Should Target Actions, Not Uncertainty",
+      "url": "http://arxiv.org/abs/2612.11038v1"
+     }
+    ]
+   },
+   {
+    "term": "tabular",
+    "count": 4,
+    "lift": 3.6,
+    "examples": [
+     {
+      "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+      "url": "http://arxiv.org/abs/2612.11450v1"
+     },
+     {
+      "title": "Tables as Graphs: A Unified GNN-Transformer Framework for In-Context Tabular Prediction",
+      "url": "http://arxiv.org/abs/2612.11366v1"
+     }
+    ]
+   },
+   {
+    "term": "spectral",
+    "count": 4,
+    "lift": 3.6,
+    "examples": [
+     {
+      "title": "Spectral Flow Matching: Stabilizing Stochastic GFlowNets via Frequency-Domain Regularization",
+      "url": "http://arxiv.org/abs/2612.11033v1"
+     },
+     {
+      "title": "Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits",
+      "url": "http://arxiv.org/abs/2612.10917v1"
+     }
+    ]
+   }
+  ],
+  "fetched_at": "2026-12-08T14:25:39+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
