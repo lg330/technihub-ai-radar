@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:30:59+00:00",
+ "generated_at": "2026-12-08T07:50:55+00:00",
  "services_watched": 48,
  "people_down": null,
  "measured_from": "2026-12-07",
@@ -15,7 +15,7 @@
   "model": {
    "name": "AI model makers",
    "services": 13,
-   "incidents_90d": 217,
+   "incidents_90d": 218,
    "major_90d": 97
   },
   "cloud": {
@@ -58,7 +58,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 113,
     "down_min": 0,
@@ -66,12 +66,12 @@
     "company_trouble_pct": 1.4
    },
    "reported_30d": {
-    "incidents": 25,
+    "incidents": 26,
     "major": 4,
-    "per_30d": 26.7,
+    "per_30d": 27.7,
     "since": "2026-11-10",
     "hours": 270.0,
-    "median_fix_min": 118,
+    "median_fix_min": 117,
     "durations": "company times",
     "longest": {
      "title": "Elevated error rates in the Agents API",
@@ -83,12 +83,12 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 25,
+    "incidents": 26,
     "major": 4,
-    "per_30d": 26.7,
+    "per_30d": 27.7,
     "since": "2026-11-10",
     "hours": 270.0,
-    "median_fix_min": 118,
+    "median_fix_min": 117,
     "durations": "company times",
     "longest": {
      "title": "Elevated error rates in the Agents API",
@@ -101,12 +101,12 @@
    },
    "last_incident": {
     "title": "Elevated errors with ChatGPT conversations",
-    "start": "2026-12-07T02:58:56+00:00",
-    "minutes": 875,
+    "start": "2026-12-08T07:00:16+00:00",
+    "minutes": 4,
     "impact": "minor",
-    "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6"
+    "url": "https://status.openai.com/incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F"
    },
-   "history_items": 25,
+   "history_items": 26,
    "history_from": "2026-11-10T04:42:21+00:00",
    "retirement_notice": {
     "models": 10,
@@ -128,9 +128,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 97,
+    "median_ms": 96,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -193,12 +193,12 @@
    "status_page": null,
    "now": {
     "status": "up",
-    "basis": "our measurement (real AI reply)",
+    "basis": "our measurement (API answered; no key used)",
     "company": "none"
    },
    "measured": {
     "days": 2,
-    "checks": 70,
+    "checks": 71,
     "answered_pct": 100.0,
     "median_ms": 302,
     "down_min": 0,
@@ -252,9 +252,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
-    "answered_pct": 98.61,
-    "median_ms": 174,
+    "checks": 73,
+    "answered_pct": 98.63,
+    "median_ms": 172,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -322,9 +322,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 354,
+    "median_ms": 356,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -376,7 +376,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 109,
     "down_min": 0,
@@ -428,9 +428,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 133,
+    "median_ms": 132,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -494,9 +494,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 222,
+    "median_ms": 223,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -548,9 +548,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 353,
+    "median_ms": 350,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -614,9 +614,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 228,
+    "median_ms": 229,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -668,9 +668,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 988,
+    "median_ms": 990,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -716,9 +716,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 428,
+    "median_ms": 429,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -764,7 +764,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 178,
     "down_min": 0,
@@ -812,9 +812,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 438,
+    "median_ms": 436,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -860,9 +860,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 113,
+    "median_ms": 114,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -920,7 +920,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 120,
     "down_min": 0,
@@ -968,7 +968,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 53,
     "down_min": 0,
@@ -1034,7 +1034,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 81,
     "down_min": 0,
@@ -1082,9 +1082,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 163,
+    "median_ms": 162,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1148,7 +1148,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 78,
     "down_min": 0,
@@ -1214,9 +1214,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 69,
+    "checks": 70,
     "answered_pct": 100.0,
-    "median_ms": 138,
+    "median_ms": 140,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1280,8 +1280,8 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
-    "answered_pct": 98.61,
+    "checks": 73,
+    "answered_pct": 98.63,
     "median_ms": 210,
     "down_min": 0,
     "unreported_min": 0,
@@ -1334,7 +1334,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 362,
     "down_min": 0,
@@ -1634,9 +1634,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 309,
+    "median_ms": 316,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1700,7 +1700,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 218,
     "down_min": 0,
@@ -1766,7 +1766,7 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
     "median_ms": 150,
     "down_min": 0,
@@ -2143,7 +2143,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 40.3
+    "company_trouble_pct": 41.1
    },
    "reported_30d": {
     "incidents": 7,
@@ -2504,9 +2504,9 @@
    },
    "measured": {
     "days": 2,
-    "checks": 72,
+    "checks": 73,
     "answered_pct": 100.0,
-    "median_ms": 196,
+    "median_ms": 199,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -2645,7 +2645,7 @@
    "reported_90d": {
     "incidents": 50,
     "major": 12,
-    "per_30d": 24.1,
+    "per_30d": 24.0,
     "since": "2026-10-06",
     "hours": 254.4,
     "median_fix_min": 70,
