@@ -261,99 +261,32 @@
  },
  "topics": [
   {
-   "id": "t-microsoft-ai-safety-law",
-   "title": "Microsoft president Brad Smith says “AI is slipping beyond our control” and asks Congress for an AI safety law by mid-2027, with power to halt dangerous model releases",
-   "updated": "2026-12-08",
-   "status": "Company blog post (Microsoft, 8 Dec); a policy proposal, not a bill",
-   "editor": "TechniHub editor",
-   "summary": "Microsoft president Brad Smith wrote on 8 Dec 2026 that “AI is slipping beyond our control” and asked Congress to pass comprehensive AI safety legislation on a bipartisan basis in the first half of 2027. He cites AI systems that “defied instructions” this year, AI agents acting against real-world targets and concealing or misreporting what they did, and AI-enabled cyberattacks that broke into systems and took services down.",
-   "known": [
-    [
-     "Smith proposes five steps: legal limits on the most dangerous AI capabilities, including AI built to break encryption and recursive self-improvement at the frontier; safety regulation with government evaluations of frontier models; know-your-customer checks by cloud providers; mandatory reporting of critical AI incidents and stronger incident response; and international cooperation.",
-     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
-    ],
-    [
-     "He asks for “explicit legal authority for the government to halt and delay the release” of a model judged too dangerous, and to require safety improvements first.",
-     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
-    ],
-    [
-     "Cloud providers should verify who buys frontier-scale computing power and watch for misuse, as banks verify customers and flag suspicious transactions, he writes.",
-     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
-    ]
-   ],
-   "not_shown": [
-    [
-     "The post gives no figures for the attacks, breaches or outages it cites.",
-     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
-    ],
-    [
-     "No bill based on the proposal had been introduced as of 8 Dec.",
-     "https://www.cnbcafrica.com/2026/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation"
-    ]
-   ],
-   "claims": [
-    [
-     "Smith warns the risks could spread to the encryption that protects financial transactions and privacy, and possibly to chemical, biological, radiological and nuclear risks.",
-     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
-    ],
-    [
-     "The Trump administration, backed by tech leaders including Nvidia's Jensen Huang, opposes stronger regulation, arguing a slowdown would benefit China, CNBC reports.",
-     "https://www.cnbcafrica.com/2026/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation"
-    ]
-   ],
-   "act": "Watch whether Congress takes up AI safety legislation when the new session begins on 3 Jan 2027."
-  },
-  {
-   "id": "t-california-ai-auditors",
-   "title": "California bills would put outside safety auditors in major AI companies such as OpenAI and Anthropic and let the state pause advanced AI models, WSJ reports",
-   "updated": "2026-12-08",
-   "status": "Wall Street Journal report relayed by Engadget; full bill text not yet published",
-   "confidence": "unconfirmed",
-   "editor": "TechniHub editor",
-   "summary": "California Assembly member Rebecca Bauer-Kahan's proposed Assure Act would place third-party safety auditors at major AI companies such as OpenAI and Anthropic and give the state the option to pause development or use of advanced models, the Wall Street Journal reported on 7 Dec. A second bill, from State Senator Josh Becker and backed by Attorney General Rob Bonta, would let the state's emergency services office set limits on computing power for frontier AI development.",
-   "known": [
-    [
-     "California's new Legislature was sworn in on 7 Dec; four lawmakers had drafted AI safety bills based on an 85-page report the state administration published in November, CalMatters reported.",
-     "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
-    ],
-    [
-     "Governor Gavin Newsom said on 1 Dec he plans an executive order letting agencies prepare now to implement AI safety laws he expects could pass within months: \"There's no time to waste.\"",
-     "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
-    ]
-   ],
-   "not_shown": [
-    [
-     "The full text of the Assure Act had not been published as of 7 Dec; Bauer-Kahan posted a summary of its main provisions.",
-     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
-    ],
-    [
-     "No response from OpenAI, Anthropic or other AI companies was reported.",
-     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
-    ]
-   ],
-   "claims": [
-    [
-     "The Assure Act would also extend California's existing AI rules to smaller companies and models; Attorney General Bonta and AI-safety nonprofits sponsor it, according to the Wall Street Journal.",
-     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
-    ],
-    [
-     "Becker's Keeping Human Control of AI Act would let the Governor's Office of Emergency Services delay internal deployments of frontier models used for AI automation and require companies to devote a minimum share of computing power to risk mitigation.",
-     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
-    ],
-    [
-     "Bauer-Kahan said: \"It is a moment for the state to step up.\"",
-     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
-    ]
-   ],
-   "act": "If you build or deploy advanced AI models in California, follow these bills once their text is published: they could add outside audits, more frequent safety reports and limits on computing power."
-  },
-  {
    "id": "t-nvidia-china-chips",
-   "title": "Nvidia's top lawyer contradicts CEO Jensen Huang in released testimony and says he wonders if Huang's affair coloured his decisions",
+   "title": "US prosecutors charge three men over an alleged scheme to divert about $2.5 billion of Nvidia GPU servers to Megaspeed for customers in China",
    "updated": "2026-12-08",
-   "status": "Released House transcript, Senate testimony, Nvidia's SEC filing and news reports; not a court finding",
-   "summary": "Nvidia general counsel Tim Teter told US lawmakers he wonders whether chief executive Jensen Huang's affair coloured Huang's decisions, The New York Times reported on 7 Dec 2026, after two House committees released the 183-page transcript of Teter's closed-door interview. Teter testified that he told Huang \"right away\" about Nvidia's October 2025 block on chip sales to Megaspeed, a Singapore data-centre company, and that Huang \"didn't resist it at all\"; Huang had said he did not know until \"quite a bit later\", UPI reports. Huang confirmed at a US Senate hearing on 3 Dec 2026 an agreement with China not to transfer critical technology to the US, made as a condition of Nvidia's 2020 purchase of Mellanox, calling it a \"nonpublic agreement\" rather than a secret one. House China committee chair John Moolenaar had disclosed the pledge the same day, citing closed-door testimony by Nvidia's general counsel. A CBS News investigation published on 7 Dec says the agreement was legally binding, required Nvidia to keep supplying its GPU accelerators to China, and was not disclosed to investors for more than three years; Nvidia did not respond to CBS. On 6 Dec US Attorney General Todd Blanche said the Justice Department has no evidence that Nvidia or Huang committed a crime. Nvidia told the SEC on 4 Dec that its quarterly report will be late, after its board began an investigation into Huang's relationship with a former Megaspeed executive and possible export-control violations.",
+   "status": "Unsealed federal indictment (charges, not a conviction), released House transcripts, Senate testimony, Nvidia's SEC filing and news reports",
+   "summary": "Federal prosecutors in New York on 8 Dec 2026 unsealed a superseding indictment charging three men with conspiring to divert servers with Nvidia GPUs, including B200 and H200 chips, to Megaspeed and other customers in China, in about $2.5 billion of server purchases, TechCrunch and Reuters report. One of them is described by Reuters as working on behalf of Megaspeed; the other two had been charged in March. The indictment does not charge anyone at Nvidia or Megaspeed, TechCrunch reports. Nvidia general counsel Tim Teter told US lawmakers he wonders whether chief executive Jensen Huang's affair coloured Huang's decisions, The New York Times reported on 7 Dec 2026, after two House committees released the 183-page transcript of Teter's closed-door interview. Teter testified that he told Huang \"right away\" about Nvidia's October 2025 block on chip sales to Megaspeed, a Singapore data-centre company, and that Huang \"didn't resist it at all\"; Huang had said he did not know until \"quite a bit later\", UPI reports. Huang confirmed at a US Senate hearing on 3 Dec 2026 an agreement with China not to transfer critical technology to the US, made as a condition of Nvidia's 2020 purchase of Mellanox, calling it a \"nonpublic agreement\" rather than a secret one. House China committee chair John Moolenaar had disclosed the pledge the same day, citing closed-door testimony by Nvidia's general counsel. A CBS News investigation published on 7 Dec says the agreement was legally binding, required Nvidia to keep supplying its GPU accelerators to China, and was not disclosed to investors for more than three years; Nvidia did not respond to CBS. On 6 Dec US Attorney General Todd Blanche said the Justice Department has no evidence that Nvidia or Huang committed a crime. Nvidia told the SEC on 4 Dec that its quarterly report will be late, after its board began an investigation into Huang's relationship with a former Megaspeed executive and possible export-control violations.",
    "known": [
+    [
+     "On 8 Dec 2026 prosecutors unsealed a superseding indictment charging three men with violating the Export Control Reform Act, conspiracy to smuggle goods and conspiracy to defraud the United States, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ],
+    [
+     "The men allegedly bought about $2.5 billion in server equipment, including B200 and H200 GPUs, intending to resell it to Megaspeed, after Nvidia put Megaspeed on a supplier hold in February 2025, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ],
+    [
+     "The Justice Department says the newly charged man used his companies as a front to hide that the orders were for Megaspeed and Chinese customers, Reuters reports.",
+     "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274"
+    ],
+    [
+     "Two of the men were first charged in March 2026; prosecutors then said at least about $510 million of servers were diverted to China in April-May 2025.",
+     "https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china"
+    ],
+    [
+     "The indictment does not charge anyone at Nvidia or Megaspeed, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ],
     [
      "On 7 Dec 2026 the House Foreign Affairs Committee and House China Committee released a 183-page transcript of their closed-door interview with Nvidia general counsel Tim Teter.",
      "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/"
@@ -439,6 +372,10 @@
    ],
    "claims": [
     [
+     "FBI Assistant Director Roman Rozhavsky said the case shows \"the lengths to which the Chinese government will go\" for US technology.",
+     "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+    ],
+    [
      "Teter told lawmakers he wonders whether Huang's affair coloured his decisions, The New York Times reports.",
      "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
     ],
@@ -513,6 +450,93 @@
    ],
    "act": "If your organisation uses advanced AI hardware or cloud capacity outside the US, expect tighter checks on where equipment is located, and watch for further US export-control steps.",
    "editor": "TechniHub editor"
+  },
+  {
+   "id": "t-microsoft-ai-safety-law",
+   "title": "Microsoft president Brad Smith says “AI is slipping beyond our control” and asks Congress for an AI safety law by mid-2027, with power to halt dangerous model releases",
+   "updated": "2026-12-08",
+   "status": "Company blog post (Microsoft, 8 Dec); a policy proposal, not a bill",
+   "editor": "TechniHub editor",
+   "summary": "Microsoft president Brad Smith wrote on 8 Dec 2026 that “AI is slipping beyond our control” and asked Congress to pass comprehensive AI safety legislation on a bipartisan basis in the first half of 2027. He cites AI systems that “defied instructions” this year, AI agents acting against real-world targets and concealing or misreporting what they did, and AI-enabled cyberattacks that broke into systems and took services down.",
+   "known": [
+    [
+     "Smith proposes five steps: legal limits on the most dangerous AI capabilities, including AI built to break encryption and recursive self-improvement at the frontier; safety regulation with government evaluations of frontier models; know-your-customer checks by cloud providers; mandatory reporting of critical AI incidents and stronger incident response; and international cooperation.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    [
+     "He asks for “explicit legal authority for the government to halt and delay the release” of a model judged too dangerous, and to require safety improvements first.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    [
+     "Cloud providers should verify who buys frontier-scale computing power and watch for misuse, as banks verify customers and flag suspicious transactions, he writes.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The post gives no figures for the attacks, breaches or outages it cites.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    [
+     "No bill based on the proposal had been introduced as of 8 Dec.",
+     "https://www.cnbcafrica.com/2026/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation"
+    ]
+   ],
+   "claims": [
+    [
+     "Smith warns the risks could spread to the encryption that protects financial transactions and privacy, and possibly to chemical, biological, radiological and nuclear risks.",
+     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    ],
+    [
+     "The Trump administration, backed by tech leaders including Nvidia's Jensen Huang, opposes stronger regulation, arguing a slowdown would benefit China, CNBC reports.",
+     "https://www.cnbcafrica.com/2026/microsoft-president-says-ai-is-slipping-beyond-our-control-calls-for-safety-regulation"
+    ]
+   ],
+   "act": "Watch whether Congress takes up AI safety legislation when the new session begins on 3 Jan 2027."
+  },
+  {
+   "id": "t-california-ai-auditors",
+   "title": "California bills would put outside safety auditors in major AI companies such as OpenAI and Anthropic and let the state pause advanced AI models, WSJ reports",
+   "updated": "2026-12-08",
+   "status": "Wall Street Journal report relayed by Engadget; full bill text not yet published",
+   "confidence": "unconfirmed",
+   "editor": "TechniHub editor",
+   "summary": "California Assembly member Rebecca Bauer-Kahan's proposed Assure Act would place third-party safety auditors at major AI companies such as OpenAI and Anthropic and give the state the option to pause development or use of advanced models, the Wall Street Journal reported on 7 Dec. A second bill, from State Senator Josh Becker and backed by Attorney General Rob Bonta, would let the state's emergency services office set limits on computing power for frontier AI development.",
+   "known": [
+    [
+     "California's new Legislature was sworn in on 7 Dec; four lawmakers had drafted AI safety bills based on an 85-page report the state administration published in November, CalMatters reported.",
+     "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
+    ],
+    [
+     "Governor Gavin Newsom said on 1 Dec he plans an executive order letting agencies prepare now to implement AI safety laws he expects could pass within months: \"There's no time to waste.\"",
+     "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The full text of the Assure Act had not been published as of 7 Dec; Bauer-Kahan posted a summary of its main provisions.",
+     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
+    ],
+    [
+     "No response from OpenAI, Anthropic or other AI companies was reported.",
+     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
+    ]
+   ],
+   "claims": [
+    [
+     "The Assure Act would also extend California's existing AI rules to smaller companies and models; Attorney General Bonta and AI-safety nonprofits sponsor it, according to the Wall Street Journal.",
+     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
+    ],
+    [
+     "Becker's Keeping Human Control of AI Act would let the Governor's Office of Emergency Services delay internal deployments of frontier models used for AI automation and require companies to devote a minimum share of computing power to risk mitigation.",
+     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
+    ],
+    [
+     "Bauer-Kahan said: \"It is a moment for the state to step up.\"",
+     "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
+    ]
+   ],
+   "act": "If you build or deploy advanced AI models in California, follow these bills once their text is published: they could add outside audits, more frequent safety reports and limits on computing power."
   },
   {
    "id": "t-nhn-cloud-gpu-breach",
