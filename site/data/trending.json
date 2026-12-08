@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:24:58+00:00",
+ "generated_at": "2026-12-08T15:17:53+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,38 @@
    "items": 3
   }
  ],
- "headlines_24h": 44,
+ "headlines_24h": 45,
  "headlines_7d_sample": 236,
  "baseline_note": null,
  "rising": [
   {
+   "term": "york times",
+   "count": 3,
+   "prev": 0,
+   "lift": 15.7,
+   "examples": [
+    {
+     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+     "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "New York Times sues SpaceX over Grok copyright infringement",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "wants",
    "count": 3,
    "prev": 1,
-   "lift": 8.0,
+   "lift": 7.9,
    "examples": [
     {
      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -114,7 +137,7 @@
    "term": "shares",
    "count": 3,
    "prev": 1,
-   "lift": 8.0,
+   "lift": 7.9,
    "examples": [
     {
      "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
@@ -137,7 +160,7 @@
    "term": "safety",
    "count": 4,
    "prev": 4,
-   "lift": 4.3,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -160,7 +183,7 @@
    "term": "lawyer",
    "count": 3,
    "prev": 3,
-   "lift": 4.0,
+   "lift": 3.9,
    "examples": [
     {
      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
@@ -182,7 +205,7 @@
   {
    "term": "openai",
    "count": 4,
-   "prev": 21,
+   "prev": 20,
    "lift": 1.0,
    "examples": [
     {
