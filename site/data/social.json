@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T06:48:09+00:00",
+ "generated_at": "2026-12-08T06:53:13+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1246,
-   "stories_7d": 7816,
+   "stories_24h": 1243,
+   "stories_7d": 7818,
    "spikes": {
     "nvidia+security": {
      "now": 3,
@@ -36,14 +36,14 @@
      "unit": "stories today",
      "examples": [
       {
-       "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-       "url": "https://news.ycombinator.com/item?id=50799927",
+       "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
+       "url": "https://news.ycombinator.com/item?id=50802465",
        "points": 16
       },
       {
-       "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
-       "url": "https://news.ycombinator.com/item?id=50802465",
-       "points": 15
+       "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+       "url": "https://news.ycombinator.com/item?id=50799927",
+       "points": 16
       },
       {
        "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
@@ -79,27 +79,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-08T06:48:09+00:00"
+   "as_of": "2026-12-08T06:53:13+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 90,
    "sample_seconds": 120,
-   "posts_sampled": 1894,
-   "ai_posts_per_hour": 240,
-   "spikes": {},
+   "posts_sampled": 2051,
+   "ai_posts_per_hour": 570,
+   "spikes": {
+    "nvidia+launch": {
+     "now": 180,
+     "usual": 0,
+     "lift": 6.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "Nvidia",
-     210
+     390
     ],
     [
-     "xAI / Grok",
-     30
+     "OpenAI / ChatGPT",
+     120
+    ],
+    [
+     "Anthropic / Claude",
+     60
     ]
    ],
-   "as_of": "2026-12-08T06:48:09+00:00"
+   "as_of": "2026-12-08T06:53:13+00:00"
   },
   "x": {
    "ok": true,
@@ -275,7 +287,7 @@
      1,
      0,
      3,
-     5
+     6
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -283,15 +295,15 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1015
+     1019
     ],
     [
      "xAI / Grok",
-     949
+     948
     ],
     [
      "Nvidia",
-     741
+     739
     ],
     [
      "Anthropic / Claude",
@@ -307,56 +319,74 @@
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 121861,
-   "mentions_usual_day": 122290,
+   "mentions_24h": 121607,
+   "mentions_usual_day": 122103,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31134,
-     "usual": 31253
+     "h24": 31071,
+     "usual": 31212
     },
     {
      "name": "xAI / Grok",
-     "h24": 30106,
-     "usual": 28562
+     "h24": 30063,
+     "usual": 28527
     },
     {
      "name": "Nvidia",
-     "h24": 29419,
-     "usual": 31832
+     "h24": 29367,
+     "usual": 31783
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21434,
-     "usual": 21732
+     "h24": 21366,
+     "usual": 21684
     },
     {
      "name": "DeepSeek",
-     "h24": 2885,
-     "usual": 2576
+     "h24": 2874,
+     "usual": 2574
     },
     {
      "name": "Microsoft Copilot",
      "h24": 2322,
-     "usual": 1600
+     "usual": 1596
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1833,
-     "usual": 1765
+     "h24": 1835,
+     "usual": 1762
     },
     {
      "name": "Google Gemini",
-     "h24": 1099,
-     "usual": 1220
+     "h24": 1092,
+     "usual": 1214
     }
    ],
-   "as_of": "2026-12-08T06:48:09+00:00",
+   "as_of": "2026-12-08T06:53:13+00:00",
    "requests_today": 50,
    "daily_cap": 150
   }
  },
  "rising": [
+  {
+   "key": "nvidia+launch",
+   "label": "Nvidia · launch or release",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 180,
+     "usual": 0,
+     "lift": 6.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 6.0,
+   "serious": false,
+   "urgent": false,
+   "score": 6.0
+  },
   {
    "key": "nvidia+legal",
    "label": "Nvidia · legal action",
@@ -369,14 +399,14 @@
      "unit": "stories today",
      "examples": [
       {
-       "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
-       "url": "https://news.ycombinator.com/item?id=50799927",
+       "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
+       "url": "https://news.ycombinator.com/item?id=50802465",
        "points": 16
       },
       {
-       "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
-       "url": "https://news.ycombinator.com/item?id=50802465",
-       "points": 15
+       "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+       "url": "https://news.ycombinator.com/item?id=50799927",
+       "points": 16
       },
       {
        "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
@@ -434,14 +464,14 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13119,
+    "stars": 13125,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2865,
+    "stars": 2872,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -462,14 +492,14 @@
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 590,
+    "stars": 591,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 564,
+    "stars": 565,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
