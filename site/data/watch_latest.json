@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:00:57+00:00",
+ "generated_at": "2026-12-08T13:15:57+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 114,
+    "latency_ms": 77,
     "ai_failed": null,
     "ai_note": null
    },
@@ -31,7 +31,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 69,
+    "latency_ms": 104,
     "ai_failed": null,
     "ai_note": null
    },
@@ -43,18 +43,18 @@
    "name": "Google (Gemini)",
    "cat": "model",
    "status": "up",
-   "basis": "our measurement (API answered; no key used)",
+   "basis": "our measurement (real AI reply)",
    "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
-    "http": 403,
-    "latency_ms": 21,
-    "ai_failed": "fail",
-    "ai_note": "HTTP 503"
+    "http": 200,
+    "latency_ms": 1481,
+    "ai_failed": null,
+    "ai_note": null
    },
-   "check": "front door (no key)",
-   "model": null
+   "check": "AI reply (real request)",
+   "model": "gemini-3.5-flash-lite"
   },
   {
    "id": "mistral",
@@ -67,7 +67,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 125,
+    "latency_ms": 177,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -85,7 +85,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 368,
+    "latency_ms": 365,
     "ai_failed": null,
     "ai_note": null
    },
@@ -103,7 +103,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 75,
+    "latency_ms": 112,
     "ai_failed": null,
     "ai_note": null
    },
@@ -128,7 +128,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 51,
+    "latency_ms": 173,
     "ai_failed": null,
     "ai_note": null
    },
@@ -146,7 +146,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 213,
+    "latency_ms": 308,
     "ai_failed": null,
     "ai_note": null
    },
@@ -164,7 +164,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 346,
+    "latency_ms": 262,
     "ai_failed": null,
     "ai_note": null
    },
@@ -182,7 +182,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 195,
+    "latency_ms": 272,
     "ai_failed": null,
     "ai_note": null
    },
@@ -200,7 +200,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 1268,
+    "latency_ms": 1086,
     "ai_failed": null,
     "ai_note": null
    },
@@ -218,7 +218,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 401,
+    "latency_ms": 367,
     "ai_failed": null,
     "ai_note": null
    },
@@ -236,7 +236,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 123,
+    "latency_ms": 126,
     "ai_failed": null,
     "ai_note": null
    },
@@ -254,7 +254,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 192,
+    "latency_ms": 237,
     "ai_failed": null,
     "ai_note": null
    },
@@ -272,7 +272,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 103,
+    "latency_ms": 91,
     "ai_failed": null,
     "ai_note": null
    },
@@ -290,7 +290,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 106,
+    "latency_ms": 48,
     "ai_failed": null,
     "ai_note": null
    },
@@ -315,7 +315,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 25,
+    "latency_ms": 52,
     "ai_failed": null,
     "ai_note": null
    },
@@ -333,7 +333,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 61,
+    "latency_ms": 82,
     "ai_failed": null,
     "ai_note": null
    },
@@ -351,7 +351,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 63,
+    "latency_ms": 205,
     "ai_failed": null,
     "ai_note": null
    },
@@ -363,18 +363,18 @@
    "name": "OpenRouter",
    "cat": "cloud",
    "status": "up",
-   "basis": "our measurement (real AI reply)",
+   "basis": "our measurement (API answered; no key used)",
    "company": null,
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 272,
+    "latency_ms": 54,
     "ai_failed": null,
     "ai_note": null
    },
-   "check": "AI reply (real request)",
-   "model": "liquid/lfm-3-1.7b:free"
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "cerebras",
@@ -387,7 +387,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 41,
+    "latency_ms": 115,
     "ai_failed": null,
     "ai_note": null
    },
@@ -405,7 +405,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 207,
+    "latency_ms": 112,
     "ai_failed": null,
     "ai_note": null
    },
@@ -423,7 +423,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 432,
+    "latency_ms": 310,
     "ai_failed": null,
     "ai_note": null
    },
@@ -489,7 +489,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 338,
+    "latency_ms": 264,
     "ai_failed": null,
     "ai_note": null
    },
@@ -507,7 +507,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 84,
+    "latency_ms": 139,
     "ai_failed": null,
     "ai_note": null
    },
@@ -525,7 +525,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 198,
+    "latency_ms": 52,
     "ai_failed": null,
     "ai_note": null
    },
@@ -682,7 +682,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 89,
+    "latency_ms": 197,
     "ai_failed": null,
     "ai_note": null
    },
