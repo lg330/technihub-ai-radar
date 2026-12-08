@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T15:20:59+00:00",
+ "generated_at": "2026-12-08T16:20:50+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 429,
- "new_7d": 9,
- "new_14d": 14,
- "free_models": 6,
+ "models_listed": 434,
+ "new_7d": 10,
+ "new_14d": 15,
+ "free_models": 7,
  "open_weight_share_pct": 41,
  "median_price_in": 0.5,
  "median_price_out": 2.0,
@@ -77,6 +77,29 @@
   }
  ],
  "new": [
+  {
+   "id": "meta/muse-ember-1.1:free",
+   "name": "Muse Ember 1.1 (free)",
+   "maker": "Meta",
+   "org": "meta",
+   "added": "2026-12-08",
+   "in": 0.0,
+   "out": 0.0,
+   "free": true,
+   "context": 1048576,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "video",
+    "file",
+    "audio"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/meta/muse-ember-1.1"
+  },
   {
    "id": "stealth/tinsel-alpha",
    "name": "Tinsel Alpha",

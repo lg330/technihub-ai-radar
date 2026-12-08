@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:17:53+00:00",
+ "generated_at": "2026-12-08T16:17:39+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 3
+   "items": 4
   }
  ],
- "headlines_24h": 45,
- "headlines_7d_sample": 236,
+ "headlines_24h": 49,
+ "headlines_7d_sample": 238,
  "baseline_note": null,
  "rising": [
   {
    "term": "york times",
    "count": 3,
    "prev": 0,
-   "lift": 15.7,
+   "lift": 14.6,
    "examples": [
     {
      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -114,7 +114,7 @@
    "term": "wants",
    "count": 3,
    "prev": 1,
-   "lift": 7.9,
+   "lift": 7.3,
    "examples": [
     {
      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
@@ -134,33 +134,10 @@
    ]
   },
   {
-   "term": "shares",
-   "count": 3,
-   "prev": 1,
-   "lift": 7.9,
-   "examples": [
-    {
-     "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-     "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
    "term": "safety",
    "count": 4,
    "prev": 4,
-   "lift": 4.2,
+   "lift": 3.9,
    "examples": [
     {
      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -183,7 +160,7 @@
    "term": "lawyer",
    "count": 3,
    "prev": 3,
-   "lift": 3.9,
+   "lift": 3.6,
    "examples": [
     {
      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
@@ -203,10 +180,33 @@
    ]
   },
   {
+   "term": "chip",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.4,
+   "examples": [
+    {
+     "title": "Nvidia keeps finding out about chip diversion from journalists",
+     "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
    "term": "openai",
-   "count": 4,
-   "prev": 20,
-   "lift": 1.0,
+   "count": 3,
+   "prev": 21,
+   "lift": 0.7,
    "examples": [
     {
      "title": "OpenAI claims breakthrough on century-old mathematics question",
