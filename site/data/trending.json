@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:11:51+00:00",
+ "generated_at": "2026-12-08T21:15:21+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 74,
- "headlines_7d_sample": 239,
+ "headlines_24h": 76,
+ "headlines_7d_sample": 238,
  "baseline_note": null,
  "rising": [
   {
    "term": "york times",
    "count": 4,
    "prev": 0,
-   "lift": 12.9,
+   "lift": 12.5,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -114,7 +114,7 @@
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 12.9,
+   "lift": 12.5,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -137,7 +137,7 @@
    "term": "megaspeed",
    "count": 5,
    "prev": 2,
-   "lift": 5.4,
+   "lift": 5.2,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -160,7 +160,7 @@
    "term": "microsoft",
    "count": 6,
    "prev": 3,
-   "lift": 4.8,
+   "lift": 4.7,
    "examples": [
     {
      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -180,10 +180,33 @@
    ]
   },
   {
+   "term": "nothing",
+   "count": 3,
+   "prev": 1,
+   "lift": 4.7,
+   "examples": [
+    {
+     "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+     "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+     "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+     "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "claude",
    "count": 4,
    "prev": 2,
-   "lift": 4.3,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
@@ -206,7 +229,7 @@
    "term": "chinese",
    "count": 4,
    "prev": 3,
-   "lift": 3.2,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -229,7 +252,7 @@
    "term": "wants",
    "count": 3,
    "prev": 2,
-   "lift": 3.2,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -252,7 +275,7 @@
    "term": "stop",
    "count": 3,
    "prev": 2,
-   "lift": 3.2,
+   "lift": 3.1,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -275,7 +298,7 @@
    "term": "chips",
    "count": 4,
    "prev": 4,
-   "lift": 2.6,
+   "lift": 2.5,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -291,29 +314,6 @@
      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
      "domain": "Ars Technica"
-    }
-   ]
-  },
-  {
-   "term": "lawyer",
-   "count": 3,
-   "prev": 3,
-   "lift": 2.4,
-   "examples": [
-    {
-     "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-     "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
-     "domain": "The New York Times"
     }
    ]
   }
