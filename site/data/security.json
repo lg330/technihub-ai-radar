@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-08T22:22:20+00:00",
+ "generated_at": "2026-12-08T23:16:00+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-77631",
+   "keyword": "model context protocol",
+   "published": "2026-12-08T22:19:39.310",
+   "severity": [
+    "CRITICAL",
+    9.3
+   ],
+   "summary": "SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the create_table tool passed user-supplied SQL to validateCreateTableQuery, which verified that the text started with CREATE TABLE but did ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631"
+  },
   {
    "id": "CVE-2026-147571",
    "keyword": "llm",
@@ -398,14 +409,6 @@
    ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/rds: Do not unpin a page after a failed atomic pin\n\nrds_cmsg_atomic() assumes that a non-NULL output from rds_pin_pages()\nrepresents a pin that it owns. However, pin_user_pages_fast() can roll\nback a fast-GU",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143161"
-  },
-  {
-   "id": "CVE-2026-143155",
-   "keyword": "anthropic",
-   "published": "2026-12-03T10:17:50.297",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/virtio: clear vqs[] to avoid a UAF on a failed PM restore\n\nvirtio_vsock_vqs_del() frees the virtqueues but leaves vsock->vqs[]\npointing at them. If virtio_vsock_restore() then fails, the driver\nstays bound",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143155"
   }
  ]
 }

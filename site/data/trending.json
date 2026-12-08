@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:23:57+00:00",
+ "generated_at": "2026-12-08T23:17:33+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,10 +80,10 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 4
   }
  ],
- "headlines_24h": 75,
+ "headlines_24h": 79,
  "headlines_7d_sample": 240,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "york times",
    "count": 4,
    "prev": 0,
-   "lift": 12.8,
+   "lift": 12.2,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -114,7 +114,7 @@
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 12.8,
+   "lift": 12.2,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -134,10 +134,102 @@
    ]
   },
   {
+   "term": "bans claude",
+   "count": 3,
+   "prev": 0,
+   "lift": 9.1,
+   "examples": [
+    {
+     "title": "Anthropic bans using Claude to break widely used cryptography",
+     "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "laws",
+   "count": 3,
+   "prev": 0,
+   "lift": 9.1,
+   "examples": [
+    {
+     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "language",
+   "count": 3,
+   "prev": 0,
+   "lift": 9.1,
+   "examples": [
+    {
+     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Dex is making its AI language learning camera even more useful for kids",
+     "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "break",
+   "count": 3,
+   "prev": 0,
+   "lift": 9.1,
+   "examples": [
+    {
+     "title": "Anthropic bans using Claude to break widely used cryptography",
+     "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+     "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
    "term": "megaspeed",
    "count": 5,
    "prev": 2,
-   "lift": 5.3,
+   "lift": 5.1,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -157,33 +249,10 @@
    ]
   },
   {
-   "term": "microsoft",
-   "count": 6,
-   "prev": 3,
-   "lift": 4.8,
-   "examples": [
-    {
-     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
-     "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
    "term": "nothing",
    "count": 3,
    "prev": 1,
-   "lift": 4.8,
+   "lift": 4.6,
    "examples": [
     {
      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
@@ -203,10 +272,33 @@
    ]
   },
   {
+   "term": "safety",
+   "count": 5,
+   "prev": 3,
+   "lift": 3.8,
+   "examples": [
+    {
+     "title": "World on borrowed time with AI safety, Microsoft warns",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
    "term": "wants",
    "count": 3,
    "prev": 2,
-   "lift": 3.2,
+   "lift": 3.0,
    "examples": [
     {
      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -222,98 +314,6 @@
      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
      "domain": "Wired"
-    }
-   ]
-  },
-  {
-   "term": "stop",
-   "count": 3,
-   "prev": 2,
-   "lift": 3.2,
-   "examples": [
-    {
-     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Some businesses simply can’t stop a compromised agent, report finds",
-     "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-     "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "claude",
-   "count": 4,
-   "prev": 3,
-   "lift": 3.2,
-   "examples": [
-    {
-     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-     "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "chips",
-   "count": 4,
-   "prev": 4,
-   "lift": 2.6,
-   "examples": [
-    {
-     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
-     "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-     "domain": "Ars Technica"
-    }
-   ]
-  },
-  {
-   "term": "lawyer",
-   "count": 3,
-   "prev": 3,
-   "lift": 2.4,
-   "examples": [
-    {
-     "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-     "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
-     "domain": "The New York Times"
     }
    ]
   }

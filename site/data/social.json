@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T22:24:27+00:00",
+ "generated_at": "2026-12-08T23:18:05+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1314,
+   "stories_24h": 1315,
    "stories_7d": 7844,
    "spikes": {
     "nvidia+legal": {
@@ -33,11 +33,11 @@
    "most_mentioned": [
     [
      "Nvidia",
-     33
+     32
     ],
     [
      "Anthropic / Claude",
-     31
+     32
     ],
     [
      "OpenAI / ChatGPT",
@@ -56,50 +56,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-08T22:24:27+00:00"
+   "as_of": "2026-12-08T23:18:05+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 106,
-   "sample_seconds": 121,
-   "posts_sampled": 4278,
-   "ai_posts_per_hour": 803,
-   "spikes": {
-    "xai+legal": {
-     "now": 179,
-     "usual": 0,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "xai": {
-     "now": 179,
-     "usual": 0,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "samples_in_baseline": 107,
+   "sample_seconds": 120,
+   "posts_sampled": 3950,
+   "ai_posts_per_hour": 450,
+   "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     387
-    ],
-    [
-     "OpenAI / ChatGPT",
-     208
-    ],
-    [
-     "xAI / Grok",
-     179
+     150
     ],
     [
      "Anthropic / Claude",
+     120
+    ],
+    [
+     "OpenAI / ChatGPT",
+     90
+    ],
+    [
+     "xAI / Grok",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
+    ],
+    [
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-08T22:24:27+00:00"
+   "as_of": "2026-12-08T23:18:05+00:00"
   },
   "x": {
    "ok": true,
@@ -373,24 +366,6 @@
  },
  "rising": [
   {
-   "key": "xai+legal",
-   "label": "xAI / Grok · legal action",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 179,
-     "usual": 0,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 6.0,
-   "serious": true,
-   "urgent": true,
-   "score": 7.8
-  },
-  {
    "key": "nvidia+legal",
    "label": "Nvidia · legal action",
    "status": "Rising chatter, not confirmed",
@@ -461,26 +436,7 @@
    "score": 4.3
   }
  ],
- "urgent": [
-  {
-   "key": "xai+legal",
-   "label": "xAI / Grok · legal action",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 179,
-     "usual": 0,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 6.0,
-   "serious": true,
-   "urgent": true,
-   "score": 7.8
-  }
- ],
+ "urgent": [],
  "github": {
   "ok": true,
   "since": "2026-12-01",
@@ -488,21 +444,21 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 13885,
+    "stars": 13917,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3537,
+    "stars": 3547,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 994,
+    "stars": 1001,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -516,28 +472,28 @@
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 771,
+    "stars": 775,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 694,
+    "stars": 699,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
    },
    {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 634,
+    "stars": 636,
     "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "created": "2026-12-07"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 624,
+    "stars": 625,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    }
