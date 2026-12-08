@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-08T01:48:08+00:00",
+ "generated_at": "2026-12-08T02:48:13+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1238,
-   "stories_7d": 7785,
+   "stories_24h": 1235,
+   "stories_7d": 7789,
    "spikes": {
     "nvidia+legal": {
-     "now": 3,
+     "now": 4,
      "usual": 0.0,
-     "lift": 3.0,
+     "lift": 4.0,
      "unit": "stories today",
      "examples": [
       {
@@ -20,7 +20,7 @@
       {
        "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
        "url": "https://news.ycombinator.com/item?id=50802465",
-       "points": 11
+       "points": 12
       },
       {
        "title": "Nvidia board sued by investor for rehiring Jensen Huang after affairs",
@@ -60,11 +60,11 @@
     ],
     [
      "Nvidia",
-     22
+     24
     ],
     [
      "OpenAI / ChatGPT",
-     9
+     10
     ],
     [
      "Hugging Face",
@@ -79,27 +79,31 @@
      1
     ]
    ],
-   "as_of": "2026-12-08T01:48:08+00:00"
+   "as_of": "2026-12-08T02:48:13+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 85,
+   "samples_in_baseline": 86,
    "sample_seconds": 120,
-   "posts_sampled": 3408,
-   "ai_posts_per_hour": 360,
+   "posts_sampled": 3297,
+   "ai_posts_per_hour": 420,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     270
-    ],
-    [
-     "Qwen (Alibaba)",
-     30
+     240
     ],
     [
      "OpenAI / ChatGPT",
+     90
+    ],
+    [
+     "Microsoft Copilot",
+     30
+    ],
+    [
+     "DeepSeek",
      30
     ],
     [
@@ -107,19 +111,15 @@
      30
     ]
    ],
-   "as_of": "2026-12-08T01:48:08+00:00"
+   "as_of": "2026-12-08T02:48:13+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-11-30T23:00:00+00:00",
+    "start": "2026-12-01T03:00:00+00:00",
     "hourly": [
-     4,
-     2,
-     1,
-     1,
      3,
      1,
      3,
@@ -283,84 +283,88 @@
      0,
      3,
      2,
-     2
+     2,
+     1,
+     2,
+     3,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "Nvidia",
-     1769
+     "xAI / Grok",
+     1162
     ],
     [
-     "xAI / Grok",
-     1441
+     "Nvidia",
+     1143
     ],
     [
      "OpenAI / ChatGPT",
-     1264
+     1089
     ],
     [
      "Anthropic / Claude",
-     730
-    ],
-    [
-     "DeepSeek",
-     106
+     834
     ],
     [
      "Microsoft Copilot",
-     89
+     94
+    ],
+    [
+     "DeepSeek",
+     88
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 118604,
-   "mentions_usual_day": 122674,
+   "mentions_24h": 120807,
+   "mentions_usual_day": 122163,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 30872,
-     "usual": 31303
+     "h24": 31151,
+     "usual": 31256
     },
     {
      "name": "xAI / Grok",
-     "h24": 29292,
-     "usual": 28670
+     "h24": 29743,
+     "usual": 28574
     },
     {
      "name": "Nvidia",
-     "h24": 27503,
-     "usual": 31628
+     "h24": 28631,
+     "usual": 31665
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21371,
-     "usual": 22194
+     "h24": 21660,
+     "usual": 21792
     },
     {
      "name": "DeepSeek",
-     "h24": 2850,
-     "usual": 2557
+     "h24": 2871,
+     "usual": 2556
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 2163,
-     "usual": 1596
+     "h24": 2271,
+     "usual": 1591
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1816,
-     "usual": 1740
+     "h24": 1798,
+     "usual": 1758
     },
     {
      "name": "Google Gemini",
-     "h24": 1086,
-     "usual": 1228
+     "h24": 1077,
+     "usual": 1218
     }
    ],
-   "as_of": "2026-12-07T22:48:31+00:00",
-   "requests_today": 145,
+   "as_of": "2026-12-08T02:48:13+00:00",
+   "requests_today": 25,
    "daily_cap": 150
   }
  },
@@ -371,9 +375,9 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 3,
+     "now": 4,
      "usual": 0.0,
-     "lift": 3.0,
+     "lift": 4.0,
      "unit": "stories today",
      "examples": [
       {
@@ -384,7 +388,7 @@
       {
        "title": "Nvidia's deal with Beijing regulators helped Chinese AI labs catch up",
        "url": "https://news.ycombinator.com/item?id=50802465",
-       "points": 11
+       "points": 12
       },
       {
        "title": "Nvidia board sued by investor for rehiring Jensen Huang after affairs",
@@ -394,10 +398,10 @@
      ]
     }
    },
-   "lift": 3.0,
+   "lift": 4.0,
    "serious": true,
    "urgent": false,
-   "score": 3.9
+   "score": 5.2
   },
   {
    "key": "nvidia+security",
@@ -442,14 +446,14 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 12794,
+    "stars": 12869,
     "about": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 2468,
+    "stars": 2547,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -463,37 +467,37 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 763,
+    "stars": 780,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
    {
     "name": "l0K1ngg/how-to-train-your-gpt-zh",
     "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-    "stars": 562,
+    "stars": 570,
     "about": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
     "created": "2026-12-01"
    },
    {
-    "name": "matheusmongarde/zapflow",
-    "url": "https://github.com/matheusmongarde/zapflow",
-    "stars": 436,
-    "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
-    "created": "2026-12-02"
-   },
-   {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 433,
+    "stars": 458,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 418,
+    "stars": 443,
     "about": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
     "created": "2026-12-04"
+   },
+   {
+    "name": "matheusmongarde/zapflow",
+    "url": "https://github.com/matheusmongarde/zapflow",
+    "stars": 437,
+    "about": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu ",
+    "created": "2026-12-02"
    }
   ]
  },
