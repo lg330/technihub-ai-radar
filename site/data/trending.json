@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:17:37+00:00",
+ "generated_at": "2026-12-09T09:17:34+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 79,
- "headlines_7d_sample": 248,
+ "headlines_24h": 78,
+ "headlines_7d_sample": 249,
  "baseline_note": null,
  "rising": [
   {
    "term": "york times",
    "count": 4,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 12.8,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -114,7 +114,7 @@
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 12.8,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -137,7 +137,7 @@
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 9.4,
+   "lift": 9.6,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -160,7 +160,7 @@
    "term": "slipping",
    "count": 3,
    "prev": 0,
-   "lift": 9.4,
+   "lift": 9.6,
    "examples": [
     {
      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -183,7 +183,7 @@
    "term": "break",
    "count": 3,
    "prev": 0,
-   "lift": 9.4,
+   "lift": 9.6,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -206,7 +206,7 @@
    "term": "megaspeed",
    "count": 5,
    "prev": 2,
-   "lift": 5.2,
+   "lift": 5.3,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -229,7 +229,7 @@
    "term": "nothing",
    "count": 3,
    "prev": 1,
-   "lift": 4.7,
+   "lift": 4.8,
    "examples": [
     {
      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
@@ -249,10 +249,33 @@
    ]
   },
   {
+   "term": "crack",
+   "count": 3,
+   "prev": 1,
+   "lift": 4.8,
+   "examples": [
+    {
+     "title": "Anthropic blocks Claude AI from being used to crack security systems",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "chatgpt",
    "count": 5,
    "prev": 3,
-   "lift": 3.9,
+   "lift": 4.0,
    "examples": [
     {
      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
@@ -272,33 +295,10 @@
    ]
   },
   {
-   "term": "wants",
-   "count": 3,
-   "prev": 2,
-   "lift": 3.1,
-   "examples": [
-    {
-     "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-     "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-     "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-     "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-     "domain": "Wired"
-    }
-   ]
-  },
-  {
    "term": "stop",
    "count": 3,
    "prev": 2,
-   "lift": 3.1,
+   "lift": 3.2,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
