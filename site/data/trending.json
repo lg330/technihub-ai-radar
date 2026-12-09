@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:17:41+00:00",
+ "generated_at": "2026-12-09T23:17:44+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,28 +70,28 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 17
+   "items": 18
   },
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 7
+   "items": 6
   }
  ],
- "headlines_24h": 71,
- "headlines_7d_sample": 299,
+ "headlines_24h": 73,
+ "headlines_7d_sample": 303,
  "baseline_note": null,
  "rising": [
   {
    "term": "shooter",
    "count": 3,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 12.5,
    "examples": [
     {
      "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
@@ -114,7 +114,7 @@
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 12.5,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -134,33 +134,10 @@
    ]
   },
   {
-   "term": "claude",
-   "count": 6,
-   "prev": 7,
-   "lift": 3.2,
-   "examples": [
-    {
-     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
-     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
-     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
    "term": "data center",
    "count": 3,
    "prev": 3,
-   "lift": 3.2,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
@@ -183,7 +160,7 @@
    "term": "business",
    "count": 3,
    "prev": 3,
-   "lift": 3.2,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Nvidia Outlines New Risks to Its Business in Filing",
@@ -199,29 +176,6 @@
      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
      "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "warning",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.5,
-   "examples": [
-    {
-     "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-     "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-     "domain": "The Verge"
-    },
-    {
-     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-     "domain": "TechCrunch"
     }
    ]
   },
@@ -249,6 +203,29 @@
    ]
   },
   {
+   "term": "amazon",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.1,
+   "examples": [
+    {
+     "title": "Amazon trials step-climbing robot delivery dog in Texas",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/amazon-trials-step-climbing-robot-delivery-dog-in-texas",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+     "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "security",
    "count": 4,
    "prev": 9,
@@ -272,25 +249,48 @@
    ]
   },
   {
-   "term": "cryptography",
-   "count": 3,
-   "prev": 7,
-   "lift": 1.6,
+   "term": "claude",
+   "count": 4,
+   "prev": 9,
+   "lift": 1.7,
    "examples": [
     {
-     "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-     "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-     "domain": "CNBC"
+     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+     "domain": "ZDNET"
     },
     {
-     "title": "The transition to post-quantum cryptography is urgent but confusing",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-     "domain": "The Verge"
+     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Anthropic bans using Claude to break widely used cryptography",
-     "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
-     "domain": "Engadget"
+     "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "china",
+   "count": 4,
+   "prev": 15,
+   "lift": 1.0,
+   "examples": [
+    {
+     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   },
