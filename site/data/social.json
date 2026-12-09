@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T09:18:04+00:00",
+ "generated_at": "2026-12-09T10:18:59+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1332,
-   "stories_7d": 7860,
+   "stories_24h": 1343,
+   "stories_7d": 7849,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,43 +32,35 @@
      1
     ]
    ],
-   "as_of": "2026-12-09T09:18:04+00:00"
+   "as_of": "2026-12-09T10:18:59+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 117,
+   "samples_in_baseline": 118,
    "sample_seconds": 120,
-   "posts_sampled": 2021,
-   "ai_posts_per_hour": 420,
+   "posts_sampled": 2039,
+   "ai_posts_per_hour": 450,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
+     240
+    ],
+    [
+     "OpenAI / ChatGPT",
      120
     ],
     [
      "Anthropic / Claude",
-     120
+     60
     ],
     [
-     "OpenAI / ChatGPT",
-     90
-    ],
-    [
-     "Microsoft Copilot",
-     30
-    ],
-    [
-     "Qwen (Alibaba)",
-     30
-    ],
-    [
-     "Google Gemini",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-09T09:18:04+00:00"
+   "as_of": "2026-12-09T10:18:59+00:00"
   },
   "x": {
    "ok": true,
@@ -334,35 +326,35 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 14500,
+    "stars": 14584,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3817,
+    "stars": 3842,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
-    "name": "EL4CTEO/rust-blender-mcp",
-    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1069,
-    "about": "Blender MCP, in Rust. 20x faster tool calls.",
-    "created": "2026-12-03"
-   },
-   {
     "name": "mrnote-ai/MRNote",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 1005,
+    "stars": 1163,
     "about": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "created": "2026-12-02"
    },
    {
+    "name": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "stars": 1073,
+    "about": "Blender MCP, in Rust. 20x faster tool calls.",
+    "created": "2026-12-03"
+   },
+   {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 834,
+    "stars": 836,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
@@ -376,14 +368,14 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 751,
+    "stars": 754,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 707,
+    "stars": 713,
     "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "created": "2026-12-07"
    }
