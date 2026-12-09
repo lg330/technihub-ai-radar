@@ -90,7 +90,8 @@ def retirements(now):
 def people_down(svc_items):
     """Hourly count of X posts saying an AI service is down (social.py, last 7 days), spikes, and which company incidents
     were open in each spike hour. A spike with no open incident is a possible unreported problem (not proof)."""
-    X = ((load(DATA / "social.json", {}) or {}).get("x") or {}).get("down_chatter") or {}
+    S = load(DATA / "social.json", {}) or {}
+    X = ((S.get("sources") or {}).get("x") or S.get("x") or {}).get("down_chatter") or {}   # social.py keeps X under "sources"
     h, start = X.get("hourly") or [], pdt(X.get("start"))
     if len(h) < 26 or not start: return None
     full = h[:-1]                                    # the newest bucket is the current, partial hour
