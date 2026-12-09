@@ -1,66 +1,66 @@
 {
- "generated_at": "2026-12-08T23:46:01+00:00",
+ "generated_at": "2026-12-09T00:01:09+00:00",
  "source": "rAIdar's own checks every 15 minutes (one US cloud data centre)",
  "method": "Every 15 minutes we send each service a small test request from one US cloud data centre. Answered: the share of those checks the service answered. Typical answer: the middle answer time, network distance included. Company reported a problem: the share of checks made while the company's own status page showed a problem of any size. Checks with no reading are left out. The ranking uses only what we measure (answered share, then speed); company-reported problems are shown but not ranked, because companies differ in how openly they report small issues. This tests whether a service is available, not how good its answers are.",
  "this_month": {
   "month": "2026-12",
   "partial": true,
   "from": "2026-12-03",
-  "to": "2026-12-08",
+  "to": "2026-12-09",
   "ranking": [
    {
     "id": "google",
     "name": "Gemini (Google)",
-    "checks": 532,
-    "days": 6,
+    "checks": 533,
+    "days": 7,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 56,
+    "median_ms": 59,
     "rank": 1
    },
    {
     "id": "openai",
     "name": "ChatGPT (OpenAI)",
-    "checks": 532,
-    "days": 6,
+    "checks": 533,
+    "days": 7,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 24.4,
-    "median_ms": 102,
+    "median_ms": 100,
     "rank": 2
    },
    {
     "id": "mistral",
     "name": "Le Chat (Mistral AI)",
-    "checks": 490,
-    "days": 5,
+    "checks": 491,
+    "days": 6,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.4,
-    "median_ms": 213,
+    "median_ms": 217,
     "rank": 3
    },
    {
     "id": "deepseek",
     "name": "DeepSeek",
-    "checks": 490,
-    "days": 5,
+    "checks": 491,
+    "days": 6,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.2,
-    "median_ms": 428,
+    "median_ms": 426,
     "rank": 4
    },
    {
     "id": "anthropic",
     "name": "Claude (Anthropic)",
-    "checks": 532,
-    "days": 6,
+    "checks": 533,
+    "days": 7,
     "answered_pct": 99.25,
     "down_checks": 4,
     "trouble_pct": 0.8,
-    "median_ms": 90,
+    "median_ms": 88,
     "rank": 5
    }
   ]
