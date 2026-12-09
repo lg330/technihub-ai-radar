@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:17:51+00:00",
+ "generated_at": "2026-12-09T13:17:45+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "outlet": "Engadget",
@@ -83,7 +83,7 @@
    "items": 3
   }
  ],
- "headlines_24h": 74,
+ "headlines_24h": 78,
  "headlines_7d_sample": 255,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 13.8,
+   "lift": 13.1,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -114,7 +114,7 @@
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 10.3,
+   "lift": 9.8,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -137,7 +137,7 @@
    "term": "slipping",
    "count": 3,
    "prev": 0,
-   "lift": 10.3,
+   "lift": 9.8,
    "examples": [
     {
      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -160,7 +160,7 @@
    "term": "york",
    "count": 4,
    "prev": 1,
-   "lift": 6.9,
+   "lift": 6.5,
    "examples": [
     {
      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
@@ -183,7 +183,7 @@
    "term": "megaspeed",
    "count": 5,
    "prev": 2,
-   "lift": 5.7,
+   "lift": 5.4,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -206,7 +206,7 @@
    "term": "nothing",
    "count": 3,
    "prev": 1,
-   "lift": 5.2,
+   "lift": 4.9,
    "examples": [
     {
      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
@@ -229,7 +229,7 @@
    "term": "crack",
    "count": 3,
    "prev": 1,
-   "lift": 5.2,
+   "lift": 4.9,
    "examples": [
     {
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -249,33 +249,10 @@
    ]
   },
   {
-   "term": "chatgpt",
-   "count": 5,
-   "prev": 3,
-   "lift": 4.3,
-   "examples": [
-    {
-     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-     "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "stop",
    "count": 3,
    "prev": 2,
-   "lift": 3.4,
+   "lift": 3.3,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -298,7 +275,7 @@
    "term": "raises",
    "count": 3,
    "prev": 2,
-   "lift": 3.4,
+   "lift": 3.3,
    "examples": [
     {
      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
@@ -314,6 +291,29 @@
      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "chatgpt",
+   "count": 4,
+   "prev": 4,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+     "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "domain": "The Guardian"
     }
    ]
   }
