@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:17:33+00:00",
+ "generated_at": "2026-12-09T00:17:43+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "outlet": "TechCrunch",
@@ -75,23 +75,23 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 4
+   "items": 3
   }
  ],
- "headlines_24h": 79,
- "headlines_7d_sample": 240,
+ "headlines_24h": 78,
+ "headlines_7d_sample": 243,
  "baseline_note": null,
  "rising": [
   {
    "term": "york times",
    "count": 4,
    "prev": 0,
-   "lift": 12.2,
+   "lift": 12.5,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -114,7 +114,7 @@
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 12.2,
+   "lift": 12.5,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -137,7 +137,7 @@
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 9.1,
+   "lift": 9.3,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -160,7 +160,7 @@
    "term": "laws",
    "count": 3,
    "prev": 0,
-   "lift": 9.1,
+   "lift": 9.3,
    "examples": [
     {
      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
@@ -183,7 +183,7 @@
    "term": "language",
    "count": 3,
    "prev": 0,
-   "lift": 9.1,
+   "lift": 9.3,
    "examples": [
     {
      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
@@ -206,7 +206,7 @@
    "term": "break",
    "count": 3,
    "prev": 0,
-   "lift": 9.1,
+   "lift": 9.3,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -229,7 +229,7 @@
    "term": "megaspeed",
    "count": 5,
    "prev": 2,
-   "lift": 5.1,
+   "lift": 5.2,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -252,7 +252,7 @@
    "term": "nothing",
    "count": 3,
    "prev": 1,
-   "lift": 4.6,
+   "lift": 4.7,
    "examples": [
     {
      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
@@ -272,33 +272,10 @@
    ]
   },
   {
-   "term": "safety",
-   "count": 5,
-   "prev": 3,
-   "lift": 3.8,
-   "examples": [
-    {
-     "title": "World on borrowed time with AI safety, Microsoft warns",
-     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "wants",
    "count": 3,
    "prev": 2,
-   "lift": 3.0,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -314,6 +291,29 @@
      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
      "domain": "Wired"
+    }
+   ]
+  },
+  {
+   "term": "stop",
+   "count": 3,
+   "prev": 2,
+   "lift": 3.1,
+   "examples": [
+    {
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Some businesses simply can’t stop a compromised agent, report finds",
+     "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+     "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+     "domain": "The New York Times"
     }
    ]
   }
