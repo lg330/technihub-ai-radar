@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:17:39+00:00",
+ "generated_at": "2026-12-09T02:17:34+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "outlet": "TechCrunch",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 16
+   "items": 15
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 77,
- "headlines_7d_sample": 245,
+ "headlines_24h": 78,
+ "headlines_7d_sample": 246,
  "baseline_note": null,
  "rising": [
   {
    "term": "york times",
    "count": 4,
    "prev": 0,
-   "lift": 12.7,
+   "lift": 12.6,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -114,7 +114,7 @@
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 12.7,
+   "lift": 12.6,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -252,7 +252,7 @@
    "term": "nothing",
    "count": 3,
    "prev": 1,
-   "lift": 4.8,
+   "lift": 4.7,
    "examples": [
     {
      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
@@ -273,10 +273,15 @@
   },
   {
    "term": "chatgpt",
-   "count": 4,
+   "count": 5,
    "prev": 3,
-   "lift": 3.2,
+   "lift": 3.9,
    "examples": [
+    {
+     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+     "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+     "domain": "CNBC"
+    },
     {
      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
@@ -286,11 +291,6 @@
      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
-    },
-    {
-     "title": "Claude Duet vs. ChatGPT Dots: How these personal AI agents compare",
-     "url": "https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/",
-     "domain": "Engadget"
     }
    ]
   },
