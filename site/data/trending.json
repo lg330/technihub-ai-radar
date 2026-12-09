@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:17:56+00:00",
+ "generated_at": "2026-12-09T16:17:45+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 5
   }
  ],
- "headlines_24h": 81,
- "headlines_7d_sample": 262,
+ "headlines_24h": 75,
+ "headlines_7d_sample": 267,
  "baseline_note": null,
  "rising": [
   {
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 12.9,
+   "lift": 14.2,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -114,7 +114,7 @@
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 9.7,
+   "lift": 10.7,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -137,7 +137,7 @@
    "term": "megaspeed",
    "count": 5,
    "prev": 2,
-   "lift": 5.4,
+   "lift": 5.9,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -157,33 +157,10 @@
    ]
   },
   {
-   "term": "nothing",
-   "count": 3,
-   "prev": 1,
-   "lift": 4.9,
-   "examples": [
-    {
-     "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-     "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-     "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-     "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "gemini",
    "count": 3,
    "prev": 1,
-   "lift": 4.9,
+   "lift": 5.3,
    "examples": [
     {
      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
@@ -206,7 +183,7 @@
    "term": "crack",
    "count": 3,
    "prev": 1,
-   "lift": 4.9,
+   "lift": 5.3,
    "examples": [
     {
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -229,7 +206,7 @@
    "term": "microsoft",
    "count": 6,
    "prev": 4,
-   "lift": 3.9,
+   "lift": 4.3,
    "examples": [
     {
      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -252,7 +229,7 @@
    "term": "stop",
    "count": 3,
    "prev": 2,
-   "lift": 3.2,
+   "lift": 3.6,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -272,33 +249,56 @@
    ]
   },
   {
-   "term": "help",
+   "term": "raises",
    "count": 3,
-   "prev": 2,
-   "lift": 3.2,
+   "prev": 3,
+   "lift": 2.7,
    "examples": [
     {
-     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
      "domain": "TechCrunch"
     },
     {
-     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-     "domain": "The Verge"
+     "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+     "domain": "The Guardian"
     },
     {
-     "title": "Nori launches an AI agent to help families manage their everyday lives",
-     "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
      "domain": "TechCrunch"
     }
    ]
   },
   {
+   "term": "chinese",
+   "count": 3,
+   "prev": 5,
+   "lift": 1.8,
+   "examples": [
+    {
+     "title": "Open-source Chinese AI found to be as good at cyber-attacks as restricted US models",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
    "term": "chatgpt",
-   "count": 4,
-   "prev": 4,
-   "lift": 2.6,
+   "count": 3,
+   "prev": 5,
+   "lift": 1.8,
    "examples": [
     {
      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",

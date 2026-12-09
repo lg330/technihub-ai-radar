@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-09T15:18:27+00:00",
+ "generated_at": "2026-12-09T16:18:27+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1341,
+   "stories_24h": 1326,
    "stories_7d": 7831,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     34
+     31
     ],
     [
      "Nvidia",
-     23
+     24
     ],
     [
      "OpenAI / ChatGPT",
-     19
+     21
     ],
     [
      "Google Gemini",
@@ -32,51 +32,47 @@
      1
     ]
    ],
-   "as_of": "2026-12-09T15:18:27+00:00"
+   "as_of": "2026-12-09T16:18:27+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 123,
+   "samples_in_baseline": 124,
    "sample_seconds": 120,
-   "posts_sampled": 3956,
-   "ai_posts_per_hour": 540,
+   "posts_sampled": 4202,
+   "ai_posts_per_hour": 480,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     210
-    ],
-    [
      "Nvidia",
      180
+    ],
+    [
+     "OpenAI / ChatGPT",
+     120
     ],
     [
      "Google Gemini",
      90
     ],
     [
-     "xAI / Grok",
-     30
+     "Anthropic / Claude",
+     60
     ],
     [
-     "Anthropic / Claude",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-09T15:18:27+00:00"
+   "as_of": "2026-12-09T16:18:27+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-02T13:00:00+00:00",
+    "start": "2026-12-02T17:00:00+00:00",
     "hourly": [
-     4,
-     1,
-     1,
-     2,
      4,
      2,
      1,
@@ -240,7 +236,11 @@
      0,
      2,
      1,
-     0
+     1,
+     6,
+     6,
+     4,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -248,76 +248,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1222
+     1789
     ],
     [
      "xAI / Grok",
-     995
+     1599
     ],
     [
      "Anthropic / Claude",
-     754
+     1243
     ],
     [
      "Nvidia",
-     684
+     1175
     ],
     [
      "DeepSeek",
-     99
+     142
     ],
     [
      "Microsoft Copilot",
-     91
+     139
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 120542,
-   "mentions_usual_day": 121008,
+   "mentions_24h": 119794,
+   "mentions_usual_day": 120626,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 31050,
-     "usual": 27988
+     "h24": 31042,
+     "usual": 27837
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 30810,
-     "usual": 31599
+     "h24": 30559,
+     "usual": 31474
     },
     {
      "name": "Nvidia",
-     "h24": 25047,
-     "usual": 30950
+     "h24": 24470,
+     "usual": 30747
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 22735,
-     "usual": 21490
+     "h24": 22808,
+     "usual": 21532
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 2737,
-     "usual": 1723
+     "h24": 2658,
+     "usual": 1762
     },
     {
      "name": "DeepSeek",
-     "h24": 2673,
-     "usual": 2577
+     "h24": 2656,
+     "usual": 2586
     },
     {
      "name": "Google Gemini",
-     "h24": 1816,
-     "usual": 1160
+     "h24": 1897,
+     "usual": 1159
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1696,
-     "usual": 1865
+     "h24": 1679,
+     "usual": 1879
     }
    ],
-   "as_of": "2026-12-09T12:18:28+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-09T16:18:27+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -330,35 +330,35 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 15039,
+    "stars": 15153,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 4224,
+    "stars": 4299,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1231,
+    "stars": 1240,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "mrnote-ai/MRNote",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 1178,
+    "stars": 1181,
     "about": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "created": "2026-12-02"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1112,
+    "stars": 1121,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -372,7 +372,7 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 771,
+    "stars": 772,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
