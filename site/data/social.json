@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T03:17:00+00:00",
+ "generated_at": "2026-12-09T03:22:12+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1312,
-   "stories_7d": 7846,
+   "stories_24h": 1313,
+   "stories_7d": 7844,
    "spikes": {},
    "most_mentioned": [
     [
@@ -24,39 +24,51 @@
      5
     ],
     [
+     "xAI / Grok",
+     1
+    ],
+    [
      "Microsoft Copilot",
      1
     ]
    ],
-   "as_of": "2026-12-09T03:17:00+00:00"
+   "as_of": "2026-12-09T03:22:12+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 111,
-   "sample_seconds": 120,
-   "posts_sampled": 3146,
-   "ai_posts_per_hour": 420,
+   "sample_seconds": 121,
+   "posts_sampled": 3164,
+   "ai_posts_per_hour": 536,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     210
-    ],
-    [
-     "Anthropic / Claude",
-     90
+     208
     ],
     [
      "OpenAI / ChatGPT",
-     90
+     119
+    ],
+    [
+     "xAI / Grok",
+     60
+    ],
+    [
+     "Google Gemini",
+     60
+    ],
+    [
+     "Anthropic / Claude",
+     30
     ],
     [
      "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-09T03:17:00+00:00"
+   "as_of": "2026-12-09T03:22:12+00:00"
   },
   "x": {
    "ok": true,
@@ -322,21 +334,21 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 14123,
+    "stars": 14129,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3639,
+    "stars": 3642,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1029,
+    "stars": 1031,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -371,7 +383,7 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 517,
+    "stars": 520,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    }

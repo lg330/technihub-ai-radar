@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:19:38+00:00",
+ "generated_at": "2026-12-09T03:24:42+00:00",
  "services_watched": 48,
  "people_down": null,
  "measured_from": "2026-12-07",
@@ -496,7 +496,7 @@
     "days": 3,
     "checks": 164,
     "answered_pct": 100.0,
-    "median_ms": 244,
+    "median_ms": 246,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -670,7 +670,7 @@
     "days": 3,
     "checks": 164,
     "answered_pct": 100.0,
-    "median_ms": 968,
+    "median_ms": 978,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -718,7 +718,7 @@
     "days": 3,
     "checks": 164,
     "answered_pct": 100.0,
-    "median_ms": 426,
+    "median_ms": 424,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -922,7 +922,7 @@
     "days": 3,
     "checks": 164,
     "answered_pct": 100.0,
-    "median_ms": 125,
+    "median_ms": 118,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1143,7 +1143,7 @@
    "status_page": "https://status.openrouter.ai",
    "now": {
     "status": "up",
-    "basis": "our measurement (real AI reply)",
+    "basis": "our measurement (API answered; no key used)",
     "company": null
    },
    "measured": {
@@ -1376,9 +1376,9 @@
    "feed": "statuspage",
    "status_page": "https://status.baseten.co",
    "now": {
-    "status": "degraded",
+    "status": "up",
     "basis": "provider statement",
-    "company": "minor"
+    "company": "none"
    },
    "measured": {
     "days": 3,
@@ -1387,7 +1387,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 5.6
+    "company_trouble_pct": 4.9
    },
    "reported_30d": {
     "incidents": 11,
@@ -2579,7 +2579,7 @@
    "reported_90d": {
     "incidents": 13,
     "major": 4,
-    "per_30d": 8.5,
+    "per_30d": 8.4,
     "since": "2026-10-23",
     "hours": 8.3,
     "median_fix_min": 34,
