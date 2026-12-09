@@ -42,6 +42,16 @@
   ]
  },
  "cves": {
+  "CVE-2026-65955": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-65955"
+  ],
+  "CVE-2026-42330": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-42330"
+  ],
   "CVE-2026-79757": [
    "openai",
    "HIGH",
@@ -121,16 +131,6 @@
    "transformers",
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-112253"
-  ],
-  "CVE-2026-143270": [
-   "llm",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-143270"
-  ],
-  "CVE-2026-143210": [
-   "llm",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-143210"
   ]
  },
  "harm": {
@@ -473,10 +473,10 @@
  },
  "trending": [
   "Qwen/Qwen4-35B-A3B",
+  "baidu/Unlimited-SVG",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
   "Amazon-FMR/Ergo",
-  "CohereLabs/cohere-transcribe-2.0",
-  "baidu/Unlimited-SVG"
+  "openbmb/MiniCPM5-15B-A2.5B"
  ],
  "agents": [
   "2026-12-09",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:17:38+00:00",
+ "generated_at": "2026-12-09T21:17:35+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,41 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 5
+   "items": 6
   }
  ],
- "headlines_24h": 63,
- "headlines_7d_sample": 298,
+ "headlines_24h": 67,
+ "headlines_7d_sample": 299,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "shooter",
+   "count": 3,
+   "prev": 0,
+   "lift": 13.4,
+   "examples": [
+    {
+     "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+     "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+     "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+     "domain": "The Guardian"
+    }
+   ]
+  },
   {
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 14.2,
+   "lift": 13.4,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -114,7 +137,7 @@
    "term": "crack",
    "count": 3,
    "prev": 1,
-   "lift": 7.1,
+   "lift": 6.7,
    "examples": [
     {
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -134,48 +157,25 @@
    ]
   },
   {
-   "term": "raises",
-   "count": 4,
+   "term": "data center",
+   "count": 3,
    "prev": 3,
-   "lift": 4.7,
+   "lift": 3.3,
    "examples": [
     {
-     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
      "domain": "TechCrunch"
     },
     {
-     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+     "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+     "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
      "domain": "TechCrunch"
     },
     {
-     "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "chatgpt",
-   "count": 4,
-   "prev": 5,
-   "lift": 3.2,
-   "examples": [
-    {
-     "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-     "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-     "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-     "domain": "CNBC"
+     "title": "New Data Center Demos an Energy-Saving Mode",
+     "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+     "domain": "IEEE Spectrum"
     }
    ]
   },
@@ -183,7 +183,7 @@
    "term": "warning",
    "count": 3,
    "prev": 4,
-   "lift": 2.8,
+   "lift": 2.7,
    "examples": [
     {
      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -203,10 +203,33 @@
    ]
   },
   {
+   "term": "raises",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.7,
+   "examples": [
+    {
+     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
    "term": "security",
    "count": 4,
    "prev": 9,
-   "lift": 1.9,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -229,7 +252,7 @@
    "term": "cryptography",
    "count": 3,
    "prev": 7,
-   "lift": 1.8,
+   "lift": 1.7,
    "examples": [
     {
      "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
@@ -249,15 +272,15 @@
    ]
   },
   {
-   "term": "nvidia",
+   "term": "china",
    "count": 3,
-   "prev": 55,
-   "lift": 0.3,
+   "prev": 15,
+   "lift": 0.8,
    "examples": [
     {
-     "title": "Nvidia prioritized growth over governance. Now it's paying the price",
-     "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
-     "domain": "CNBC"
+     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+     "domain": "Ars Technica"
     },
     {
      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
