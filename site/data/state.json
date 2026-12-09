@@ -42,6 +42,11 @@
   ]
  },
  "cves": {
+  "CVE-2026-79757": [
+   "openai",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-79757"
+  ],
   "CVE-2026-77631": [
    "model context protocol",
    "CRITICAL",
@@ -126,11 +131,6 @@
    "llm",
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-143210"
-  ],
-  "CVE-2026-143161": [
-   "llm",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-143161"
   ]
  },
  "harm": {
@@ -449,10 +449,10 @@
  },
  "trending": [
   "Qwen/Qwen4-35B-A3B",
-  "Amazon-FMR/Ergo",
   "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-  "baidu/Unlimited-SVG",
-  "CohereLabs/cohere-transcribe-2.0"
+  "Amazon-FMR/Ergo",
+  "CohereLabs/cohere-transcribe-2.0",
+  "baidu/Unlimited-SVG"
  ],
  "agents": [
   "2026-12-09",

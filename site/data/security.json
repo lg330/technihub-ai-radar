@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-09T18:16:11+00:00",
+ "generated_at": "2026-12-09T19:16:05+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-79757",
+   "keyword": "openai",
+   "published": "2026-12-09T16:16:51.117",
+   "severity": [
+    "HIGH",
+    8.3
+   ],
+   "summary": "OpenAI4S is a pure-standard-library hybrid Code-as-Action scientific research agent. Prior to 0.1.0, the OpenAI4S daemon listens on 127.0.0.1:8760 by default, disables token authentication when running in loopback mode, and protects mutating endpoints only by comparing the Origin",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-79757"
+  },
   {
    "id": "CVE-2026-77631",
    "keyword": "model context protocol",
@@ -398,17 +409,6 @@
    ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: skbuff: uncharge trimmed zerocopy frags on error\n\n__zerocopy_sg_from_iter() accounts for the frags that it adds even when\nit returns an error: it adds the growth of skb->truesize to\nsk_wmem_queued and, unle",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143210"
-  },
-  {
-   "id": "CVE-2026-143161",
-   "keyword": "llm",
-   "published": "2026-12-03T10:17:51.243",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/rds: Do not unpin a page after a failed atomic pin\n\nrds_cmsg_atomic() assumes that a non-NULL output from rds_pin_pages()\nrepresents a pin that it owns. However, pin_user_pages_fast() can roll\nback a fast-GU",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143161"
   }
  ]
 }

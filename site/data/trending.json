@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:19:10+00:00",
+ "generated_at": "2026-12-09T19:18:33+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "outlet": "TechCrunch",
@@ -70,12 +70,12 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 16
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,38 @@
    "items": 4
   }
  ],
- "headlines_24h": 62,
- "headlines_7d_sample": 288,
+ "headlines_24h": 68,
+ "headlines_7d_sample": 287,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "chips china",
+   "count": 3,
+   "prev": 0,
+   "lift": 12.7,
+   "examples": [
+    {
+     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China",
+     "url": "https://www.engadget.com/2339856/doj-charges-exec-who-worked-with-megaspeed-for-allegedly-redirecting-nvidia-chips-to-china/",
+     "domain": "Engadget"
+    }
+   ]
+  },
   {
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 13.9,
+   "lift": 12.7,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -114,7 +137,7 @@
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 13.9,
+   "lift": 12.7,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -137,7 +160,7 @@
    "term": "crack",
    "count": 3,
    "prev": 1,
-   "lift": 7.0,
+   "lift": 6.3,
    "examples": [
     {
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -160,7 +183,7 @@
    "term": "raises",
    "count": 4,
    "prev": 3,
-   "lift": 4.6,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
@@ -180,33 +203,10 @@
    ]
   },
   {
-   "term": "megaspeed",
-   "count": 4,
-   "prev": 3,
-   "lift": 4.6,
-   "examples": [
-    {
-     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-     "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-     "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
    "term": "york",
    "count": 3,
    "prev": 3,
-   "lift": 3.5,
+   "lift": 3.2,
    "examples": [
     {
      "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
@@ -229,7 +229,7 @@
    "term": "chatgpt",
    "count": 4,
    "prev": 5,
-   "lift": 3.1,
+   "lift": 2.8,
    "examples": [
     {
      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
@@ -249,10 +249,33 @@
    ]
   },
   {
+   "term": "warning",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.5,
+   "examples": [
+    {
+     "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+     "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+     "domain": "The Verge"
+    },
+    {
+     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "amazon",
    "count": 3,
    "prev": 4,
-   "lift": 2.8,
+   "lift": 2.5,
    "examples": [
     {
      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
@@ -272,48 +295,25 @@
    ]
   },
   {
-   "term": "microsoft",
+   "term": "cryptography",
    "count": 4,
    "prev": 6,
-   "lift": 2.7,
+   "lift": 2.4,
    "examples": [
     {
-     "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
-     "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
-   "term": "chinese",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.3,
-   "examples": [
-    {
-     "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-     "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+     "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+     "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
      "domain": "CNBC"
     },
     {
-     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-     "domain": "The Guardian"
+     "title": "The transition to post-quantum cryptography is urgent but confusing",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Anthropic bans using Claude to break widely used cryptography",
+     "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+     "domain": "Engadget"
     }
    ]
   }
