@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:17:51+00:00",
+ "generated_at": "2026-12-09T12:17:51+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,38 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 77,
- "headlines_7d_sample": 251,
+ "headlines_24h": 74,
+ "headlines_7d_sample": 255,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "york times",
-   "count": 4,
-   "prev": 0,
-   "lift": 13.0,
-   "examples": [
-    {
-     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
-     "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-     "domain": "The Guardian"
-    }
-   ]
-  },
   {
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 13.0,
+   "lift": 13.8,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -137,7 +114,7 @@
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 9.8,
+   "lift": 10.3,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -160,7 +137,7 @@
    "term": "slipping",
    "count": 3,
    "prev": 0,
-   "lift": 9.8,
+   "lift": 10.3,
    "examples": [
     {
      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -180,25 +157,25 @@
    ]
   },
   {
-   "term": "break",
-   "count": 3,
-   "prev": 0,
-   "lift": 9.8,
+   "term": "york",
+   "count": 4,
+   "prev": 1,
+   "lift": 6.9,
    "examples": [
     {
-     "title": "Anthropic bans using Claude to break widely used cryptography",
-     "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
-     "domain": "Engadget"
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "domain": "The Verge"
     },
     {
-     "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-     "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-     "domain": "CNBC"
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "domain": "Ars Technica"
     },
     {
-     "title": "AI is helping people break up - and also driving couples apart: ‘Chat said, don’t cheat on your girlfriend’",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice",
-     "domain": "The Guardian"
+     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -206,7 +183,7 @@
    "term": "megaspeed",
    "count": 5,
    "prev": 2,
-   "lift": 5.4,
+   "lift": 5.7,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -229,7 +206,7 @@
    "term": "nothing",
    "count": 3,
    "prev": 1,
-   "lift": 4.9,
+   "lift": 5.2,
    "examples": [
     {
      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
@@ -252,7 +229,7 @@
    "term": "crack",
    "count": 3,
    "prev": 1,
-   "lift": 4.9,
+   "lift": 5.2,
    "examples": [
     {
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -275,7 +252,7 @@
    "term": "chatgpt",
    "count": 5,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.3,
    "examples": [
     {
      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
@@ -298,7 +275,7 @@
    "term": "stop",
    "count": 3,
    "prev": 2,
-   "lift": 3.3,
+   "lift": 3.4,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -314,6 +291,29 @@
      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
      "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "raises",
+   "count": 3,
+   "prev": 2,
+   "lift": 3.4,
+   "examples": [
+    {
+     "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+     "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+     "domain": "TechCrunch"
     }
    ]
   }
