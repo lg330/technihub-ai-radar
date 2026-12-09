@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:17:38+00:00",
+ "generated_at": "2026-12-09T15:17:56+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 5
   }
  ],
- "headlines_24h": 78,
- "headlines_7d_sample": 260,
+ "headlines_24h": 81,
+ "headlines_7d_sample": 262,
  "baseline_note": null,
  "rising": [
   {
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 13.3,
+   "lift": 12.9,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -114,7 +114,7 @@
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 10.0,
+   "lift": 9.7,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -134,56 +134,10 @@
    ]
   },
   {
-   "term": "slipping",
-   "count": 3,
-   "prev": 0,
-   "lift": 10.0,
-   "examples": [
-    {
-     "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "york",
-   "count": 4,
-   "prev": 1,
-   "lift": 6.7,
-   "examples": [
-    {
-     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-     "domain": "The Verge"
-    },
-    {
-     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "megaspeed",
    "count": 5,
    "prev": 2,
-   "lift": 5.6,
+   "lift": 5.4,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -206,7 +160,7 @@
    "term": "nothing",
    "count": 3,
    "prev": 1,
-   "lift": 5.0,
+   "lift": 4.9,
    "examples": [
     {
      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
@@ -226,10 +180,33 @@
    ]
   },
   {
+   "term": "gemini",
+   "count": 3,
+   "prev": 1,
+   "lift": 4.9,
+   "examples": [
+    {
+     "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+     "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Google is rolling out its Gemini AI agent for work",
+     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "crack",
    "count": 3,
    "prev": 1,
-   "lift": 5.0,
+   "lift": 4.9,
    "examples": [
     {
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -249,10 +226,33 @@
    ]
   },
   {
+   "term": "microsoft",
+   "count": 6,
+   "prev": 4,
+   "lift": 3.9,
+   "examples": [
+    {
+     "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
+     "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
    "term": "stop",
    "count": 3,
    "prev": 2,
-   "lift": 3.3,
+   "lift": 3.2,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -272,10 +272,33 @@
    ]
   },
   {
+   "term": "help",
+   "count": 3,
+   "prev": 2,
+   "lift": 3.2,
+   "examples": [
+    {
+     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Nori launches an AI agent to help families manage their everyday lives",
+     "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "chatgpt",
    "count": 4,
    "prev": 4,
-   "lift": 2.7,
+   "lift": 2.6,
    "examples": [
     {
      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
@@ -291,29 +314,6 @@
      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
      "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "time",
-   "count": 3,
-   "prev": 5,
-   "lift": 1.7,
-   "examples": [
-    {
-     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-     "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-     "domain": "The Verge"
-    },
-    {
-     "title": "World on borrowed time with AI safety, Microsoft warns",
-     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
     }
    ]
   }
