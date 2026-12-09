@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:19:27+00:00",
+ "generated_at": "2026-12-09T18:19:10+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 14
+   "items": 13
   },
   {
    "outlet": "CNBC",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 5
+   "items": 4
   }
  ],
- "headlines_24h": 67,
- "headlines_7d_sample": 278,
+ "headlines_24h": 62,
+ "headlines_7d_sample": 288,
  "baseline_note": null,
  "rising": [
   {
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 12.4,
+   "lift": 13.9,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -111,11 +111,16 @@
    ]
   },
   {
-   "term": "gemini",
+   "term": "minis",
    "count": 3,
-   "prev": 1,
-   "lift": 6.2,
+   "prev": 0,
+   "lift": 13.9,
    "examples": [
+    {
+     "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
@@ -125,11 +130,6 @@
      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Google is rolling out its Gemini AI agent for work",
-     "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-     "domain": "The Verge"
     }
    ]
   },
@@ -137,7 +137,7 @@
    "term": "crack",
    "count": 3,
    "prev": 1,
-   "lift": 6.2,
+   "lift": 7.0,
    "examples": [
     {
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -160,7 +160,7 @@
    "term": "raises",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.6,
    "examples": [
     {
      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
@@ -183,7 +183,7 @@
    "term": "megaspeed",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.6,
    "examples": [
     {
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
@@ -203,10 +203,79 @@
    ]
   },
   {
-   "term": "microsoft",
-   "count": 5,
-   "prev": 5,
+   "term": "york",
+   "count": 3,
+   "prev": 3,
    "lift": 3.5,
+   "examples": [
+    {
+     "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+     "domain": "The Verge"
+    },
+    {
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "term": "chatgpt",
+   "count": 4,
+   "prev": 5,
+   "lift": 3.1,
+   "examples": [
+    {
+     "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+     "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+     "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "amazon",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.8,
+   "examples": [
+    {
+     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+     "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+     "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "term": "microsoft",
+   "count": 4,
+   "prev": 6,
+   "lift": 2.7,
    "examples": [
     {
      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -229,7 +298,7 @@
    "term": "chinese",
    "count": 3,
    "prev": 5,
-   "lift": 2.1,
+   "lift": 2.3,
    "examples": [
     {
      "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
@@ -245,75 +314,6 @@
      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
      "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
      "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "chatgpt",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.1,
-   "examples": [
-    {
-     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-     "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "amazon",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.1,
-   "examples": [
-    {
-     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-     "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-     "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-     "domain": "Ars Technica"
-    }
-   ]
-  },
-  {
-   "term": "data",
-   "count": 3,
-   "prev": 7,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-     "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "New Data Center Demos an Energy-Saving Mode",
-     "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-     "domain": "IEEE Spectrum"
-    },
-    {
-     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-     "domain": "Ars Technica"
     }
    ]
   }

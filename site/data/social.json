@@ -1,82 +1,70 @@
 {
- "generated_at": "2026-12-09T17:20:03+00:00",
+ "generated_at": "2026-12-09T18:19:44+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1324,
-   "stories_7d": 7815,
+   "stories_24h": 1309,
+   "stories_7d": 7805,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     31
-    ],
-    [
-     "Nvidia",
-     22
+     30
     ],
     [
      "OpenAI / ChatGPT",
      18
     ],
     [
+     "Nvidia",
+     17
+    ],
+    [
      "Google Gemini",
-     8
+     7
     ],
     [
      "xAI / Grok",
-     2
+     3
     ],
     [
-     "Microsoft Copilot",
+     "Hugging Face",
      1
     ]
    ],
-   "as_of": "2026-12-09T17:20:03+00:00"
+   "as_of": "2026-12-09T18:19:44+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 125,
-   "sample_seconds": 121,
-   "posts_sampled": 4320,
-   "ai_posts_per_hour": 893,
-   "spikes": {
-    "openai": {
-     "now": 417,
-     "usual": 90,
-     "lift": 3.5,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "samples_in_baseline": 126,
+   "sample_seconds": 120,
+   "posts_sampled": 4517,
+   "ai_posts_per_hour": 990,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     417
-    ],
-    [
-     "Anthropic / Claude",
-     238
+     330
     ],
     [
      "Nvidia",
-     119
+     270
     ],
     [
-     "Microsoft Copilot",
-     60
-    ],
-    [
-     "xAI / Grok",
-     30
+     "Anthropic / Claude",
+     240
     ],
     [
      "Google Gemini",
+     120
+    ],
+    [
+     "Meta AI / Llama",
      30
     ]
    ],
-   "as_of": "2026-12-09T17:20:03+00:00"
+   "as_of": "2026-12-09T18:19:44+00:00"
   },
   "x": {
    "ok": true,
@@ -333,26 +321,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 417,
-     "usual": 90,
-     "lift": 3.5,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.5,
-   "serious": false,
-   "urgent": false,
-   "score": 3.5
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -361,14 +330,14 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 15282,
+    "stars": 15395,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 4376,
+    "stars": 4434,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -382,14 +351,14 @@
    {
     "name": "mrnote-ai/MRNote",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 1181,
+    "stars": 1183,
     "about": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "created": "2026-12-02"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1127,
+    "stars": 1133,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
