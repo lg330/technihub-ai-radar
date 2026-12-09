@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:17:45+00:00",
+ "generated_at": "2026-12-09T17:19:27+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 5
+   "items": 4
   },
   {
    "outlet": "TechCrunch",
@@ -83,38 +83,15 @@
    "items": 5
   }
  ],
- "headlines_24h": 75,
- "headlines_7d_sample": 267,
+ "headlines_24h": 67,
+ "headlines_7d_sample": 278,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "nano banana",
-   "count": 4,
-   "prev": 0,
-   "lift": 14.2,
-   "examples": [
-    {
-     "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-     "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-     "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-     "domain": "The Verge"
-    }
-   ]
-  },
   {
    "term": "bans claude",
    "count": 3,
    "prev": 0,
-   "lift": 10.7,
+   "lift": 12.4,
    "examples": [
     {
      "title": "Anthropic bans using Claude to break widely used cryptography",
@@ -134,33 +111,10 @@
    ]
   },
   {
-   "term": "megaspeed",
-   "count": 5,
-   "prev": 2,
-   "lift": 5.9,
-   "examples": [
-    {
-     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-     "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-     "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
    "term": "gemini",
    "count": 3,
    "prev": 1,
-   "lift": 5.3,
+   "lift": 6.2,
    "examples": [
     {
      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
@@ -183,7 +137,7 @@
    "term": "crack",
    "count": 3,
    "prev": 1,
-   "lift": 5.3,
+   "lift": 6.2,
    "examples": [
     {
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -203,10 +157,56 @@
    ]
   },
   {
+   "term": "raises",
+   "count": 4,
+   "prev": 3,
+   "lift": 4.1,
+   "examples": [
+    {
+     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "megaspeed",
+   "count": 4,
+   "prev": 3,
+   "lift": 4.1,
+   "examples": [
+    {
+     "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+     "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "microsoft",
-   "count": 6,
-   "prev": 4,
-   "lift": 4.3,
+   "count": 5,
+   "prev": 5,
+   "lift": 3.5,
    "examples": [
     {
      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
@@ -226,59 +226,13 @@
    ]
   },
   {
-   "term": "stop",
-   "count": 3,
-   "prev": 2,
-   "lift": 3.6,
-   "examples": [
-    {
-     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Some businesses simply can’t stop a compromised agent, report finds",
-     "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-     "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "raises",
-   "count": 3,
-   "prev": 3,
-   "lift": 2.7,
-   "examples": [
-    {
-     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "chinese",
    "count": 3,
    "prev": 5,
-   "lift": 1.8,
+   "lift": 2.1,
    "examples": [
     {
-     "title": "Open-source Chinese AI found to be as good at cyber-attacks as restricted US models",
+     "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
      "domain": "The Guardian"
     },
@@ -298,7 +252,7 @@
    "term": "chatgpt",
    "count": 3,
    "prev": 5,
-   "lift": 1.8,
+   "lift": 2.1,
    "examples": [
     {
      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
@@ -314,6 +268,52 @@
      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
      "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "amazon",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.1,
+   "examples": [
+    {
+     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+     "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+     "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+     "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "term": "data",
+   "count": 3,
+   "prev": 7,
+   "lift": 1.6,
+   "examples": [
+    {
+     "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+     "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "New Data Center Demos an Energy-Saving Mode",
+     "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+     "domain": "IEEE Spectrum"
+    },
+    {
+     "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+     "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+     "domain": "Ars Technica"
     }
    ]
   }
