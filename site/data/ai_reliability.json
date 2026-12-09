@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09T02:46:23+00:00",
+ "generated_at": "2026-12-09T03:07:51+00:00",
  "services_watched": 48,
  "people_down": null,
  "measured_from": "2026-12-07",
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
  "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents.",
  "highlights": [
-  "Most incidents reported: Fireworks AI, about 45.9 a month (28 since 20 Nov).",
+  "Most incidents reported: Fireworks AI, about 45.8 a month (28 since 20 Nov).",
   "Longest major incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
   "Fastest typical fix (3+ incidents): Modal, 10 minutes.",
   "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Synthesia, Poe, Windsurf."
@@ -58,7 +58,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 111,
     "down_min": 0,
@@ -128,7 +128,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 92,
     "down_min": 0,
@@ -140,8 +140,8 @@
     "major": 13,
     "per_30d": 19.0,
     "since": null,
-    "hours": 327.5,
-    "median_fix_min": 84,
+    "hours": 328.4,
+    "median_fix_min": 78,
     "durations": "company times",
     "longest": {
      "title": "Claude for Microsoft 365 add-in missing for some users",
@@ -157,8 +157,8 @@
     "major": 29,
     "per_30d": 14.7,
     "since": null,
-    "hours": 607.0,
-    "median_fix_min": 76,
+    "hours": 607.9,
+    "median_fix_min": 75,
     "durations": "company times",
     "longest": {
      "title": "Claude for Microsoft 365 add-in missing for some users",
@@ -172,7 +172,7 @@
    "last_incident": {
     "title": "Some users unable to make purchases in the Claude iOS app",
     "start": "2026-12-09T01:17:10+00:00",
-    "minutes": null,
+    "minutes": 55,
     "impact": "minor",
     "url": "https://stspg.io/w8qh6bxhn3vr"
    },
@@ -198,7 +198,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 160,
+    "checks": 161,
     "answered_pct": 100.0,
     "median_ms": 800,
     "down_min": 0,
@@ -252,8 +252,8 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
-    "answered_pct": 99.38,
+    "checks": 163,
+    "answered_pct": 99.39,
     "median_ms": 169,
     "down_min": 0,
     "unreported_min": 0,
@@ -322,7 +322,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 350,
     "down_min": 0,
@@ -376,7 +376,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 110,
     "down_min": 0,
@@ -428,7 +428,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 138,
     "down_min": 0,
@@ -494,9 +494,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
-    "median_ms": 254,
+    "median_ms": 247,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -548,7 +548,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 358,
     "down_min": 0,
@@ -614,7 +614,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 268,
     "down_min": 0,
@@ -668,7 +668,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 968,
     "down_min": 0,
@@ -716,9 +716,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
-    "median_ms": 424,
+    "median_ms": 426,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -764,7 +764,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 172,
     "down_min": 0,
@@ -807,12 +807,12 @@
    "status_page": null,
    "now": {
     "status": "up",
-    "basis": "our measurement (real AI reply)",
+    "basis": "our measurement (API answered; no key used)",
     "company": null
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 248,
     "down_min": 0,
@@ -860,7 +860,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 111,
     "down_min": 0,
@@ -902,8 +902,8 @@
     "impact": "major",
     "url": "https://groqstatus.com/incidents/01M4RNBH8R850TCY7FTW0VBJ1T"
    },
-   "history_items": 17,
-   "history_from": "2025-11-04T02:11:25+00:00",
+   "history_items": 16,
+   "history_from": "2025-11-05T20:03:00+00:00",
    "retirement_notice": null
   },
   {
@@ -920,9 +920,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
-    "median_ms": 118,
+    "median_ms": 121,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -968,17 +968,17 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 56,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 46.3
+    "company_trouble_pct": 46.0
    },
    "reported_30d": {
     "incidents": 28,
     "major": 0,
-    "per_30d": 45.9,
+    "per_30d": 45.8,
     "since": "2026-11-20",
     "hours": 25.8,
     "median_fix_min": 16,
@@ -995,7 +995,7 @@
    "reported_90d": {
     "incidents": 28,
     "major": 0,
-    "per_30d": 45.9,
+    "per_30d": 45.8,
     "since": "2026-11-20",
     "hours": 25.8,
     "median_fix_min": 16,
@@ -1034,7 +1034,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 78,
     "down_min": 0,
@@ -1082,7 +1082,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -1143,12 +1143,12 @@
    "status_page": "https://status.openrouter.ai",
    "now": {
     "status": "up",
-    "basis": "our measurement (API answered; no key used)",
+    "basis": "our measurement (real AI reply)",
     "company": null
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 75,
     "down_min": 0,
@@ -1214,7 +1214,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 152,
+    "checks": 153,
     "answered_pct": 100.0,
     "median_ms": 144,
     "down_min": 0,
@@ -1280,8 +1280,8 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
-    "answered_pct": 99.38,
+    "checks": 163,
+    "answered_pct": 99.39,
     "median_ms": 222,
     "down_min": 0,
     "unreported_min": 0,
@@ -1334,7 +1334,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 372,
     "down_min": 0,
@@ -1387,7 +1387,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 4.4
+    "company_trouble_pct": 5.0
    },
    "reported_30d": {
     "incidents": 11,
@@ -1424,7 +1424,7 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Outage on US-only GLM 5.4 in Model APIs",
+    "title": "Outage on US-only GLM 5.4 on Model APIs",
     "start": "2026-12-09T01:35:40+00:00",
     "minutes": null,
     "impact": "major",
@@ -1634,9 +1634,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
-    "median_ms": 262,
+    "median_ms": 263,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1700,9 +1700,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
-    "median_ms": 231,
+    "median_ms": 225,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1766,9 +1766,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
-    "median_ms": 144,
+    "median_ms": 153,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -2143,7 +2143,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 73.5
+    "company_trouble_pct": 73.6
    },
    "reported_30d": {
     "incidents": 7,
@@ -2504,7 +2504,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 162,
+    "checks": 163,
     "answered_pct": 100.0,
     "median_ms": 185,
     "down_min": 0,
