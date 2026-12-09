@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-09T07:17:33+00:00",
+ "generated_at": "2026-12-09T08:17:36+00:00",
  "checked": "2026-12-03",
  "curated": [
+  {
+   "date": "2026-12-08",
+   "area": "Science",
+   "title": "Anthropic says a University of Toronto PhD student using Claude found a dwarf planet candidate about 700\u2013900 km across in public telescope data; an MIT team found the same object independently",
+   "basis": "company announcement",
+   "src": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+   "src2": "https://arxiv.org/pdf/2611.18452",
+   "place": "Toronto, Canada (University of Toronto)",
+   "ll": [
+    43.66,
+    -79.4
+   ],
+   "where_basis": "researcher's university",
+   "why": "An AI model ran a search of years of public archive images (TESS, Pan-STARRS, ZTF) for a faint moving object beyond Neptune; at about a third of Pluto's diameter it would rank around 20th by size among known dwarf planets and candidates.",
+   "also": "Still a candidate: its size depends on assumed reflectivity (the MIT team estimates about 910 km, with a range of 520\u20131300 km), the measurements were sent to the Minor Planet Center, and the MIT paper is a preprint not yet peer-reviewed.",
+   "editor": "TechniHub editor"
+  },
   {
    "date": "2026-12-04",
    "area": "Science",
@@ -122,7 +139,7 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
    "created": "2026-12-03",
-   "likes": 7153,
+   "likes": 7184,
    "downloads": 155467
   },
   {
@@ -130,7 +147,7 @@
    "url": "https://huggingface.co/Amazon-FMR/Ergo",
    "task": "text-generation",
    "created": "2026-11-23",
-   "likes": 2785,
+   "likes": 2795,
    "downloads": 31798
   },
   {
@@ -138,7 +155,7 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "task": "image-text-to-text",
    "created": "2026-12-05",
-   "likes": 1119,
+   "likes": 1128,
    "downloads": 951905
   },
   {
@@ -146,7 +163,7 @@
    "url": "https://huggingface.co/baidu/Unlimited-SVG",
    "task": "image-text-to-text",
    "created": "2026-11-25",
-   "likes": 2878,
+   "likes": 2884,
    "downloads": 30993
   },
   {
@@ -154,7 +171,7 @@
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
    "task": "automatic-speech-recognition",
    "created": "2026-12-04",
-   "likes": 542,
+   "likes": 552,
    "downloads": 3334
   }
  ],
