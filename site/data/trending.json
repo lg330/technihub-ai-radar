@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:17:35+00:00",
+ "generated_at": "2026-12-09T22:17:41+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,20 +70,20 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 6
+   "items": 7
   }
  ],
- "headlines_24h": 67,
+ "headlines_24h": 71,
  "headlines_7d_sample": 299,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "shooter",
    "count": 3,
    "prev": 0,
-   "lift": 13.4,
+   "lift": 12.6,
    "examples": [
     {
      "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
@@ -114,7 +114,7 @@
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 13.4,
+   "lift": 12.6,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -134,25 +134,25 @@
    ]
   },
   {
-   "term": "crack",
-   "count": 3,
-   "prev": 1,
-   "lift": 6.7,
+   "term": "claude",
+   "count": 6,
+   "prev": 7,
+   "lift": 3.2,
    "examples": [
     {
-     "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+     "domain": "ZDNET"
     },
     {
-     "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-     "domain": "The Guardian"
+     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-     "domain": "The Verge"
+     "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+     "domain": "ZDNET"
     }
    ]
   },
@@ -160,7 +160,7 @@
    "term": "data center",
    "count": 3,
    "prev": 3,
-   "lift": 3.3,
+   "lift": 3.2,
    "examples": [
     {
      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
@@ -180,10 +180,33 @@
    ]
   },
   {
+   "term": "business",
+   "count": 3,
+   "prev": 3,
+   "lift": 3.2,
+   "examples": [
+    {
+     "title": "Nvidia Outlines New Risks to Its Business in Filing",
+     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+     "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
    "term": "warning",
    "count": 3,
    "prev": 4,
-   "lift": 2.7,
+   "lift": 2.5,
    "examples": [
     {
      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -206,7 +229,7 @@
    "term": "raises",
    "count": 3,
    "prev": 4,
-   "lift": 2.7,
+   "lift": 2.5,
    "examples": [
     {
      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
@@ -229,7 +252,7 @@
    "term": "security",
    "count": 4,
    "prev": 9,
-   "lift": 1.8,
+   "lift": 1.7,
    "examples": [
     {
      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -252,7 +275,7 @@
    "term": "cryptography",
    "count": 3,
    "prev": 7,
-   "lift": 1.7,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
@@ -272,20 +295,20 @@
    ]
   },
   {
-   "term": "china",
+   "term": "ceo",
    "count": 3,
-   "prev": 15,
+   "prev": 14,
    "lift": 0.8,
    "examples": [
     {
-     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-     "domain": "Ars Technica"
+     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+     "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+     "domain": "CNBC"
     },
     {
      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
