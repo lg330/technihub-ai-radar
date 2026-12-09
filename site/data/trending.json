@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:17:56+00:00",
+ "generated_at": "2026-12-09T07:17:34+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,14 +84,14 @@
   }
  ],
  "headlines_24h": 79,
- "headlines_7d_sample": 247,
+ "headlines_7d_sample": 248,
  "baseline_note": null,
  "rising": [
   {
    "term": "york times",
    "count": 4,
    "prev": 0,
-   "lift": 12.5,
+   "lift": 12.6,
    "examples": [
     {
      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -114,7 +114,7 @@
    "term": "nano banana",
    "count": 4,
    "prev": 0,
-   "lift": 12.5,
+   "lift": 12.6,
    "examples": [
     {
      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
@@ -157,48 +157,25 @@
    ]
   },
   {
-   "term": "laws",
+   "term": "slipping",
    "count": 3,
    "prev": 0,
    "lift": 9.4,
    "examples": [
     {
-     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+     "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
      "domain": "TechCrunch"
+    },
+    {
+     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+     "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+     "domain": "CNBC"
     },
     {
      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
      "domain": "The Guardian"
-    },
-    {
-     "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "language",
-   "count": 3,
-   "prev": 0,
-   "lift": 9.4,
-   "examples": [
-    {
-     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-     "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Dex is making its AI language learning camera even more useful for kids",
-     "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
-     "domain": "Engadget"
     }
    ]
   },
@@ -278,6 +255,11 @@
    "lift": 3.9,
    "examples": [
     {
+     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
      "domain": "CNBC"
@@ -286,11 +268,6 @@
      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
      "domain": "The Guardian"
-    },
-    {
-     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-     "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
     }
    ]
   },
@@ -314,6 +291,29 @@
      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
      "domain": "Wired"
+    }
+   ]
+  },
+  {
+   "term": "stop",
+   "count": 3,
+   "prev": 2,
+   "lift": 3.1,
+   "examples": [
+    {
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+     "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Some businesses simply can’t stop a compromised agent, report finds",
+     "url": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+     "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+     "domain": "The New York Times"
     }
    ]
   }
