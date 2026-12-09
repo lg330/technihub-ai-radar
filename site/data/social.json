@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T10:18:59+00:00",
+ "generated_at": "2026-12-09T11:18:34+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1343,
+   "stories_24h": 1350,
    "stories_7d": 7849,
    "spikes": {},
    "most_mentioned": [
@@ -17,7 +17,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     17
+     18
     ],
     [
      "Google Gemini",
@@ -32,35 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-09T10:18:59+00:00"
+   "as_of": "2026-12-09T11:18:34+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 118,
+   "samples_in_baseline": 119,
    "sample_seconds": 120,
-   "posts_sampled": 2039,
-   "ai_posts_per_hour": 450,
+   "posts_sampled": 2424,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     240
-    ],
-    [
-     "OpenAI / ChatGPT",
      120
     ],
     [
-     "Anthropic / Claude",
+     "xAI / Grok",
      60
     ],
     [
-     "xAI / Grok",
+     "OpenAI / ChatGPT",
+     60
+    ],
+    [
+     "Microsoft Copilot",
+     30
+    ],
+    [
+     "Anthropic / Claude",
      30
     ]
    ],
-   "as_of": "2026-12-09T10:18:59+00:00"
+   "as_of": "2026-12-09T11:18:34+00:00"
   },
   "x": {
    "ok": true,
@@ -326,28 +330,28 @@
    {
     "name": "wrong-nebula/sculta",
     "url": "https://github.com/wrong-nebula/sculta",
-    "stars": 14584,
+    "stars": 14666,
     "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "created": "2026-12-02"
    },
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 3842,
+    "stars": 3901,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "mrnote-ai/MRNote",
     "url": "https://github.com/mrnote-ai/MRNote",
-    "stars": 1163,
+    "stars": 1169,
     "about": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "created": "2026-12-02"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1073,
+    "stars": 1077,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -368,7 +372,7 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 754,
+    "stars": 757,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
@@ -386,127 +390,127 @@
   "papers_sampled": 1500,
   "rising": [
    {
-    "term": "learn",
+    "term": "experience",
     "count": 6,
-    "lift": 5.4,
+    "lift": 6.6,
     "examples": [
      {
-      "title": "Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories",
-      "url": "http://arxiv.org/abs/2612.11310v1"
+      "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+      "url": "http://arxiv.org/abs/2612.13513v1"
      },
      {
-      "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
-      "url": "http://arxiv.org/abs/2612.11204v1"
+      "title": "Learning to Act from Unified Visual Experience",
+      "url": "http://arxiv.org/abs/2612.13253v1"
      }
     ]
    },
    {
-    "term": "flow matching",
-    "count": 6,
-    "lift": 5.4,
-    "examples": [
-     {
-      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
-      "url": "http://arxiv.org/abs/2612.11580v1"
-     },
-     {
-      "title": "ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction",
-      "url": "http://arxiv.org/abs/2612.11458v1"
-     }
-    ]
-   },
-   {
-    "term": "should",
+    "term": "schema",
     "count": 5,
-    "lift": 4.5,
+    "lift": 5.5,
     "examples": [
      {
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "url": "http://arxiv.org/abs/2612.11710v1"
+      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+      "url": "http://arxiv.org/abs/2612.13658v1"
      },
      {
-      "title": "Robust Experimental Design Should Target Actions, Not Uncertainty",
-      "url": "http://arxiv.org/abs/2612.11038v1"
+      "title": "When Negative Triples Aren't Completely False: A Schema Injection Approach for Link Prediction",
+      "url": "http://arxiv.org/abs/2612.13369v1"
      }
     ]
    },
    {
     "term": "in-context",
-    "count": 5,
-    "lift": 4.5,
+    "count": 8,
+    "lift": 4.4,
     "examples": [
      {
-      "title": "Tables as Graphs: A Unified GNN-Transformer Framework for In-Context Tabular Prediction",
-      "url": "http://arxiv.org/abs/2612.11366v1"
+      "title": "LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning",
+      "url": "http://arxiv.org/abs/2612.12709v1"
      },
      {
-      "title": "Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
-      "url": "http://arxiv.org/abs/2612.11190v1"
+      "title": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
+      "url": "http://arxiv.org/abs/2612.12704v1"
      }
     ]
    },
    {
-    "term": "classifiers",
-    "count": 5,
-    "lift": 4.5,
+    "term": "evolution",
+    "count": 8,
+    "lift": 4.4,
     "examples": [
      {
-      "title": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
-      "url": "http://arxiv.org/abs/2612.11281v1"
+      "title": "LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution",
+      "url": "http://arxiv.org/abs/2612.13521v1"
      },
      {
-      "title": "Support Vector Machines as Degenerate Fermi and Bose Systems: Exclusion, Residual Entropy and Condensation in Margin Classifiers",
-      "url": "http://arxiv.org/abs/2612.11257v1"
+      "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+      "url": "http://arxiv.org/abs/2612.13341v1"
      }
     ]
    },
    {
-    "term": "target",
+    "term": "unlocking",
     "count": 4,
-    "lift": 3.6,
+    "lift": 4.4,
     "examples": [
      {
-      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
-      "url": "http://arxiv.org/abs/2612.11116v1"
+      "title": "Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets",
+      "url": "http://arxiv.org/abs/2612.13190v1"
      },
      {
-      "title": "Robust Experimental Design Should Target Actions, Not Uncertainty",
-      "url": "http://arxiv.org/abs/2612.11038v1"
+      "title": "Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities",
+      "url": "http://arxiv.org/abs/2612.12438v1"
      }
     ]
    },
    {
-    "term": "tabular",
+    "term": "mistakes",
     "count": 4,
-    "lift": 3.6,
+    "lift": 4.4,
     "examples": [
      {
-      "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
-      "url": "http://arxiv.org/abs/2612.11450v1"
+      "title": "Learning Which Mistakes Matter: Topology- and Repair-Aware Neural Large Neighborhood Search for Mixed-Integer Programming",
+      "url": "http://arxiv.org/abs/2612.13129v1"
      },
      {
-      "title": "Tables as Graphs: A Unified GNN-Transformer Framework for In-Context Tabular Prediction",
-      "url": "http://arxiv.org/abs/2612.11366v1"
+      "title": "Measuring the Mistakes: Evaluating Code Hallucinations in LLMs",
+      "url": "http://arxiv.org/abs/2612.12651v1"
      }
     ]
    },
    {
-    "term": "spectral",
+    "term": "evolving",
     "count": 4,
-    "lift": 3.6,
+    "lift": 4.4,
     "examples": [
      {
-      "title": "Spectral Flow Matching: Stabilizing Stochastic GFlowNets via Frequency-Domain Regularization",
-      "url": "http://arxiv.org/abs/2612.11033v1"
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "url": "http://arxiv.org/abs/2612.12514v1"
      },
      {
-      "title": "Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits",
-      "url": "http://arxiv.org/abs/2612.10917v1"
+      "title": "CookLab: Benchmarking Multimodal Perception of Evolving Physical and Chemical Processes",
+      "url": "http://arxiv.org/abs/2612.12352v1"
+     }
+    ]
+   },
+   {
+    "term": "algorithm",
+    "count": 4,
+    "lift": 4.4,
+    "examples": [
+     {
+      "title": "ClipVR-MGDA: Optimal Stochastic Algorithm for Generalized-Smooth Multi-Objective Optimization",
+      "url": "http://arxiv.org/abs/2612.12134v1"
+     },
+     {
+      "title": "A supervised learning filter for column selection in column generation-and-enumeration algorithm",
+      "url": "http://arxiv.org/abs/2612.11297v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-08T14:25:39+00:00"
+  "fetched_at": "2026-12-09T11:18:34+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
