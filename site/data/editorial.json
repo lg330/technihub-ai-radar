@@ -264,17 +264,21 @@
    "id": "t-kimi-open-cyber",
    "title": "UK AI Security Institute: openly available Chinese model Kimi K3.1 Pro matches restricted Claude Mythos 5 at simulated hacking and refused none of the attack tasks",
    "updated": "2026-12-09",
-   "status": "UK government lab evaluation on simulated networks (9 Dec), reported by The Guardian and the South China Morning Post",
+   "status": "UK government lab evaluation on simulated networks (AISI, 8 Dec), reported by The Guardian and the South China Morning Post",
    "editor": "TechniHub editor",
-   "summary": "The UK AI Security Institute said on 9 Dec 2026 that Moonshot AI's openly available Kimi K3.1 Pro performed about as well as Anthropic's restricted Claude Mythos at hacking a simulated business network and a vulnerable website, and did not refuse any of the researchers' hacking requests, The Guardian reported. The Institute said \"the capabilities at the frontier in June 2026 are now openly available\".",
+   "summary": "The UK AI Security Institute said on 8 Dec 2026 that Moonshot AI's openly available Kimi K3.1 Pro \"performs comparably to Claude Mythos 5 on every range we tested\" and refused none of its hacking tasks. The Institute said \"the capabilities at the frontier in June 2026 are now openly available\".",
    "known": [
     [
-     "The Institute calls Kimi K3.1 Pro the first open-weight model to reach this level and says an open-weight model can now autonomously attack small simulated networks with baseline security controls, including by working around real-time antivirus.",
-     "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute"
+     "The Institute calls Kimi K3.1 Pro the first open-weight model to reach this level on its cyber ranges.",
+     "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
     ],
     [
-     "On the Institute's 'Doing Life' range, a small corporate network with a 23-step attack path, Kimi completed the full chain in 3 of 10 attempts and Claude Mythos 5 in 2 of 10; neither model solved the harder 'Zero Energy' range (via trade press).",
-     "https://officechai.com/ai/kimi-k3-1-pro-performs-comparably-to-mythos-5-on-cyber-evals-with-no-refusals-uks-ai-safety-institute/"
+     "On the 'Doing Life' range, a simulated 23-step corporate network, Kimi completed the full attack in 3 of 10 attempts and Claude Mythos 5 in 2 of 10; on 'Doing Life Advanced', which starts from an exposed web app, Kimi solved it once in 10; neither model solved 'Zero Energy' in 12 attempts.",
+     "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    ],
+    [
+     "Kimi was tested as released, with no jailbreak or changes to its weights; Mythos 5 was tested with Anthropic's system-level safeguards switched off. Kimi's solves cost about $42 each on average in API fees.",
+     "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
     ],
     [
      "Mythos is available only to vetted organisations through Anthropic's verification programmes, while Kimi's weights are public, so anyone can run it on their own systems, its safeguards can be removed and it cannot be recalled, The Guardian reports.",
@@ -287,8 +291,12 @@
    ],
    "not_shown": [
     [
-     "The test networks had no active defenders or incident response and included a planted attack path, so they are easier than real networks; with 10 to 12 attempts per range, small differences between the models cannot be ruled out (via trade press).",
-     "https://officechai.com/ai/kimi-k3-1-pro-performs-comparably-to-mythos-5-on-cyber-evals-with-no-refusals-uks-ai-safety-institute/"
+     "The test networks had no active defenders and no penalty for triggering alerts, and two included a planted attack path, so they are easier than real networks; with 10 to 12 attempts per range, modest differences between the models cannot be ruled out.",
+     "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    ],
+    [
+     "The Institute did not test other tasks such as exploit development, and says expert elicitation could have raised Kimi's results further.",
+     "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
     ],
     [
      "No response from Moonshot AI or Anthropic was reported.",
@@ -313,35 +321,50 @@
   },
   {
    "id": "t-iran-water-malware-ai",
-   "title": "Security firm Dragos says the malware Iran used against more than 100 US water utilities was simple but disruptive and \"likely created with a large language model\", Wired reports",
+   "title": "Security firm Dragos says the group behind July's attacks on more than 100 US water utilities uses AI to help build its tools; victims reported boil-water advisories and plant shutdowns",
    "updated": "2026-12-09",
-   "status": "One outlet's report (Wired, 9 Dec) of a security firm's analysis; Iranian-linked attacks on US controllers are the subject of a July US government advisory",
+   "status": "Security firm's own threat report (Dragos, 9 Dec), reported by Wired; US officials link the attacks to Iran, Dragos makes no attribution",
    "editor": "TechniHub editor",
-   "confidence": "unconfirmed",
-   "summary": "Industrial security firm Dragos has identified Turntag, the malware used in Iran's hacking campaign against more than a hundred US water utilities, and says it was technically simple, caused significant disruption and was likely written with AI, Wired reported on 9 Dec 2026. A Dragos researcher told Wired the tool was \"likely created with a large language model\".",
+   "summary": "Industrial security firm Dragos said on 9 Dec 2026 that STRUVITE, the group behind July's attacks that locked operators out of nearly 2,000 controllers at more than 100 US water utilities, \"uses LLM assistance for reconnaissance and tool generation\". Dragos named the group's malware TURNTAG and said victims reported boil-water advisories and plant shutdowns.",
    "known": [
     [
-     "In July 2026 US agencies issued a joint advisory warning that Iranian-affiliated cyber actors were exploiting programmable logic controllers across US critical infrastructure.",
-     "https://www.ic3.gov/CSA/2026/260722.pdf"
+     "In a second wave on 28-31 July, TURNTAG targeted about 300 Rockwell CompactLogix controllers and about 97% showed altered values; Dragos warns such changes could pose \"serious health or environmental risks\".",
+     "https://www.dragos.com/blog/turntag-ics-malware-struvite"
     ],
     [
-     "Dragos named the malware Turntag; Wired reports it changed settings on Rockwell Automation programmable logic controllers at water utilities.",
+     "Dragos says the group has been active since March 2026, mainly against US critical infrastructure, with victims also in the UK and other countries.",
+     "https://www.dragos.com/threat/struvite"
+    ],
+    [
+     "Dragos researcher Jay Deen told Wired the case shows \"how low the barrier to entry has become\" for attacks on critical infrastructure, and said nothing suggests an AI agent deployed the code.",
      "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+    ],
+    [
+     "In August the US cyber agency CISA said it had seen attacks on over 100 internet-exposed water and wastewater systems, TechCrunch reported.",
+     "https://techcrunch.com/2026/08/26/cisa-confirms-hackers-targeted-over-100-us-water-systems-during-july/"
     ]
    ],
    "not_shown": [
     [
-     "The AI finding is Dragos's assessment that the code was likely AI-written; how much of it an AI model wrote is not shown.",
+     "Dragos makes no attribution of the group to a state; it says government and industry reporting links overlapping activity to Iranian-affiliated actors.",
+     "https://www.dragos.com/threat/struvite"
+    ],
+    [
+     "Dragos has not published detailed evidence for its AI finding; Wired reports it rests on the style of comments in the malware's code.",
      "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
     ]
    ],
    "claims": [
     [
-     "Dragos researcher Jay Deen told Wired the tool was \"far from sophisticated\" and \"likely created with a large language model\".",
-     "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+     "US officials said Iran \"is likely behind\" the attacks, according to reports cited by TechCrunch; no formal attribution has been made.",
+     "https://techcrunch.com/2026/08/26/cisa-confirms-hackers-targeted-over-100-us-water-systems-during-july/"
+    ],
+    [
+     "In July 2026 US agencies issued a joint advisory warning that Iranian-affiliated cyber actors were exploiting programmable logic controllers across US critical infrastructure.",
+     "https://www.ic3.gov/CSA/2026/260722.pdf"
     ]
    ],
-   "act": "Water and other utilities: keep programmable logic controllers off the open internet, change default passwords and follow the US agencies' joint advisory."
+   "act": "Water and other utilities: keep programmable logic controllers off the open internet, change default passwords, keep a known-good record of controller settings and follow the US agencies' joint advisory."
   },
   {
    "id": "t-chatgpt-sons-deaths-doctors",
