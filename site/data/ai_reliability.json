@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09T00:46:00+00:00",
+ "generated_at": "2026-12-09T01:01:11+00:00",
  "services_watched": 48,
  "people_down": null,
  "measured_from": "2026-12-07",
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
  "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents.",
  "highlights": [
-  "Most incidents reported: Fireworks AI, about 46.1 a month (28 since 20 Nov).",
+  "Most incidents reported: Fireworks AI, about 46 a month (28 since 20 Nov).",
   "Longest major incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
   "Fastest typical fix (3+ incidents): Modal, 10 minutes.",
   "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Synthesia, Poe, Windsurf."
@@ -58,12 +58,12 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 111,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 0.7
+    "company_trouble_pct": 0.6
    },
    "reported_30d": {
     "incidents": 26,
@@ -128,7 +128,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 102,
     "down_min": 0,
@@ -198,7 +198,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 151,
+    "checks": 152,
     "answered_pct": 100.0,
     "median_ms": 800,
     "down_min": 0,
@@ -252,7 +252,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 99.35,
     "median_ms": 176,
     "down_min": 0,
@@ -322,7 +322,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 350,
     "down_min": 0,
@@ -376,7 +376,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 113,
     "down_min": 0,
@@ -428,7 +428,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 138,
     "down_min": 0,
@@ -494,9 +494,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
-    "median_ms": 231,
+    "median_ms": 254,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -548,7 +548,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 358,
     "down_min": 0,
@@ -614,7 +614,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 268,
     "down_min": 0,
@@ -668,7 +668,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 968,
     "down_min": 0,
@@ -716,7 +716,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 422,
     "down_min": 0,
@@ -764,9 +764,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
-    "median_ms": 172,
+    "median_ms": 185,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -812,7 +812,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 248,
     "down_min": 0,
@@ -860,7 +860,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 111,
     "down_min": 0,
@@ -920,7 +920,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 115,
     "down_min": 0,
@@ -968,26 +968,26 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 56,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 49.0
+    "company_trouble_pct": 48.7
    },
    "reported_30d": {
     "incidents": 28,
     "major": 0,
-    "per_30d": 46.1,
+    "per_30d": 46.0,
     "since": "2026-11-20",
-    "hours": 10.2,
+    "hours": 25.8,
     "median_fix_min": 16,
     "durations": "company times",
     "longest": {
-     "title": "Service Degradation for\u00a0Kimi K3.1 Pro US",
-     "minutes": 100,
-     "start": "2026-11-24T09:39:28+00:00",
-     "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9",
+     "title": "Service Degradation for\u00a0Qwen 3.8 Max",
+     "minutes": 941,
+     "start": "2026-12-08T09:04:26+00:00",
+     "url": "https://status.fireworks.ai/incidents/01M9AEBA07QD18M2EJZM1Y7XC7",
      "impact": "minor"
     },
     "uniform_label": "minor"
@@ -995,16 +995,16 @@
    "reported_90d": {
     "incidents": 28,
     "major": 0,
-    "per_30d": 46.1,
+    "per_30d": 46.0,
     "since": "2026-11-20",
-    "hours": 10.2,
+    "hours": 25.8,
     "median_fix_min": 16,
     "durations": "company times",
     "longest": {
-     "title": "Service Degradation for\u00a0Kimi K3.1 Pro US",
-     "minutes": 100,
-     "start": "2026-11-24T09:39:28+00:00",
-     "url": "https://status.fireworks.ai/incidents/01M86ESC8TBFTFVQ9KPAWC0SM9",
+     "title": "Service Degradation for\u00a0Qwen 3.8 Max",
+     "minutes": 941,
+     "start": "2026-12-08T09:04:26+00:00",
+     "url": "https://status.fireworks.ai/incidents/01M9AEBA07QD18M2EJZM1Y7XC7",
      "impact": "minor"
     },
     "uniform_label": "minor"
@@ -1034,7 +1034,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 78,
     "down_min": 0,
@@ -1082,7 +1082,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -1143,14 +1143,14 @@
    "status_page": "https://status.openrouter.ai",
    "now": {
     "status": "up",
-    "basis": "our measurement (API answered; no key used)",
+    "basis": "our measurement (real AI reply)",
     "company": null
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
-    "median_ms": 75,
+    "median_ms": 86,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1214,9 +1214,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 144,
+    "checks": 145,
     "answered_pct": 100.0,
-    "median_ms": 144,
+    "median_ms": 150,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1280,7 +1280,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 99.35,
     "median_ms": 222,
     "down_min": 0,
@@ -1334,9 +1334,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
-    "median_ms": 372,
+    "median_ms": 355,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1634,7 +1634,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 262,
     "down_min": 0,
@@ -1700,7 +1700,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 231,
     "down_min": 0,
@@ -1766,9 +1766,9 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
-    "median_ms": 134,
+    "median_ms": 165,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -2143,7 +2143,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 71.9
+    "company_trouble_pct": 72.1
    },
    "reported_30d": {
     "incidents": 7,
@@ -2504,7 +2504,7 @@
    },
    "measured": {
     "days": 3,
-    "checks": 153,
+    "checks": 154,
     "answered_pct": 100.0,
     "median_ms": 185,
     "down_min": 0,
@@ -2623,7 +2623,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 0.7
+    "company_trouble_pct": 0.6
    },
    "reported_30d": {
     "incidents": 14,
@@ -2746,11 +2746,11 @@
     "company_trouble_pct": 0.0
    },
    "reported_30d": {
-    "incidents": 8,
-    "major": 5,
-    "per_30d": 8.0,
+    "incidents": 7,
+    "major": 4,
+    "per_30d": 7.0,
     "since": null,
-    "hours": 51.4,
+    "hours": 34.4,
     "median_fix_min": 122,
     "durations": "company times",
     "longest": {
