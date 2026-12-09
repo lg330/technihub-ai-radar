@@ -1,28 +1,84 @@
 {
- "generated_at": "2026-12-09T19:18:32+00:00",
+ "generated_at": "2026-12-09T20:17:37+00:00",
  "window_days": 30,
  "feed_from": "2026-12-03",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 20,
-  "incidents": 45,
-  "death_reported": 0,
+  "located": 19,
+  "incidents": 49,
+  "death_reported": 1,
   "confirmed": 0,
   "by_category": {
-   "Security and outages": 7,
+   "Mental health and chatbots": 4,
+   "Misinformation and errors": 6,
+   "Deepfakes, scams and fraud": 7,
+   "Security and outages": 8,
    "Other": 6,
-   "Privacy and surveillance": 10,
+   "Privacy and surveillance": 9,
    "Autonomous vehicles and robots": 6,
-   "Mental health and chatbots": 3,
-   "Misinformation and errors": 5,
-   "Bias and discrimination": 1,
-   "Deepfakes, scams and fraud": 6,
+   "Bias and discrimination": 2,
    "Courts and legal": 1
   }
  },
  "items": [
+  {
+   "id": 1885,
+   "headline": "I wanted ChatGPT to help me. So why did it advise me how to kill myself?",
+   "url": "https://incidentdatabase.ai/cite/1885",
+   "report_url": "https://www.bbc.com/news/articles/cp3x71pv1qno",
+   "reports": 1,
+   "date": "2026-12-08",
+   "category": "Mental health and chatbots",
+   "death_reported": true,
+   "label": "Death reported",
+   "confirmed_source": null,
+   "sensitive": true,
+   "where": null
+  },
+  {
+   "id": 1884,
+   "headline": "Family \u2018banned from more than 1,000 petrol stations\u2019 amid fuel theft row",
+   "url": "https://incidentdatabase.ai/cite/1884",
+   "report_url": "https://www.theguardian.com/money/2025/dec/20/fuel-theft-row-banned-petrol-stations-cash",
+   "reports": 5,
+   "date": "2026-12-08",
+   "category": "Misinformation and errors",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1883,
+   "headline": "Invoice fraud campaign adds prompt injection aimed at email AI agents",
+   "url": "https://incidentdatabase.ai/cite/1883",
+   "report_url": "https://sublime.security/blog/invoice-fraud-campaign-adds-prompt-injection-aimed-at-email-ai-agents/",
+   "reports": 4,
+   "date": "2026-12-08",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1700,
+   "headline": "Gemini hacked three companies in first known breakout by Google's AI",
+   "url": "https://incidentdatabase.ai/cite/1700",
+   "report_url": "https://www.reuters.com/business/gemini-hacked-three-companies-first-known-breakout-by-google-ai-wsj-reports-2026-09-18/",
+   "reports": 1,
+   "date": "2026-12-08",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
   {
    "id": 1882,
    "headline": "Incident report: what happened and what customers need to do",
@@ -320,21 +376,14 @@
    "headline": "HP Investigates Claims of 'Racist' Computers",
    "url": "https://incidentdatabase.ai/cite/1866",
    "report_url": "https://www.wired.com/2009/12/hp-notebooks-racist/",
-   "reports": 8,
+   "reports": 2,
    "date": "2026-12-03",
-   "category": "Privacy and surveillance",
+   "category": "Bias and discrimination",
    "death_reported": false,
    "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
-   "where": {
-    "name": "California, US",
-    "ll": [
-     36.78,
-     -119.42
-    ],
-    "basis": "approximate, from report text"
-   }
+   "where": null
   },
   {
    "id": 1865,
