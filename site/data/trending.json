@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:17:41+00:00",
+ "generated_at": "2026-12-10T05:10:00+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,32 +84,9 @@
   }
  ],
  "headlines_24h": 74,
- "headlines_7d_sample": 306,
+ "headlines_7d_sample": 307,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "salary",
-   "count": 3,
-   "prev": 0,
-   "lift": 12.4,
-   "examples": [
-    {
-     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
   {
    "term": "minis",
    "count": 3,
@@ -314,6 +291,29 @@
      "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
      "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
      "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "china",
+   "count": 3,
+   "prev": 16,
+   "lift": 0.7,
+   "examples": [
+    {
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   }

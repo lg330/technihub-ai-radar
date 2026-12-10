@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-10T04:18:15+00:00",
+ "generated_at": "2026-12-10T05:10:33+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1369,
-   "stories_7d": 7778,
+   "stories_24h": 1368,
+   "stories_7d": 7786,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     25
+     26
     ],
     [
      "Anthropic / Claude",
-     25
+     24
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,51 +32,35 @@
      2
     ]
    ],
-   "as_of": "2026-12-10T04:18:15+00:00"
+   "as_of": "2026-12-10T05:10:33+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 136,
+   "samples_in_baseline": 137,
    "sample_seconds": 120,
-   "posts_sampled": 2627,
-   "ai_posts_per_hour": 570,
-   "spikes": {
-    "microsoft": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 2484,
+   "ai_posts_per_hour": 300,
+   "spikes": {},
    "most_mentioned": [
     [
-     "Microsoft Copilot",
-     150
-    ],
-    [
-     "OpenAI / ChatGPT",
-     120
-    ],
-    [
      "Nvidia",
-     120
+     90
     ],
     [
      "Anthropic / Claude",
      90
     ],
     [
-     "xAI / Grok",
-     30
+     "OpenAI / ChatGPT",
+     90
     ],
     [
-     "Google Gemini",
+     "Qwen (Alibaba)",
      30
     ]
    ],
-   "as_of": "2026-12-10T04:18:15+00:00"
+   "as_of": "2026-12-10T05:10:33+00:00"
   },
   "x": {
    "ok": true,
@@ -333,26 +317,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "microsoft",
-   "label": "Microsoft Copilot",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": false,
-   "urgent": false,
-   "score": 5.0
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -361,7 +326,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5004,
+    "stars": 5063,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -375,7 +340,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1159,
+    "stars": 1161,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -389,21 +354,21 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 779,
+    "stars": 780,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 716,
+    "stars": 717,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
    {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 713,
+    "stars": 714,
     "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "created": "2026-12-07"
    },
