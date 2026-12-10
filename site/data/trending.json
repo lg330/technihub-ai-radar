@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:10:00+00:00",
+ "generated_at": "2026-12-10T06:02:39+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 74,
- "headlines_7d_sample": 307,
+ "headlines_24h": 73,
+ "headlines_7d_sample": 308,
  "baseline_note": null,
  "rising": [
   {
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.4,
+   "lift": 12.7,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -114,7 +114,7 @@
    "term": "million",
    "count": 3,
    "prev": 1,
-   "lift": 6.2,
+   "lift": 6.3,
    "examples": [
     {
      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -137,7 +137,7 @@
    "term": "data center",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
@@ -176,29 +176,6 @@
      "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
      "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
      "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "raises",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.5,
-   "examples": [
-    {
-     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-     "domain": "The Guardian"
     }
    ]
   },
@@ -314,6 +291,29 @@
      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
+    }
+   ]
+  },
+  {
+   "term": "jensen",
+   "count": 4,
+   "prev": 26,
+   "lift": 0.6,
+   "examples": [
+    {
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+     "domain": "Wired"
     }
    ]
   }
