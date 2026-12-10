@@ -386,6 +386,14 @@ def rules_page(now):
 def _registry_block():
     """Public on-chain agent registries (ERC-8004), aggregate counts only, from agent_registry.json (TechniHub's own
     reading of the public registries; 10 Dec 2026). Shown only when the file exists."""
+    try:                       # refreshed hourly by the observatory server (public totals only)
+        import urllib.request
+        with urllib.request.urlopen("https://observatory.technihub.net/data/agent_registry.json", timeout=10) as r:
+            live = json.loads(r.read(200_000))
+        if isinstance(live, dict) and isinstance(live.get("chains"), list) and live["chains"]:
+            (DATA / "agent_registry.json").write_text(json.dumps(live))
+    except Exception:
+        pass
     R = load("agent_registry.json", {}) or {}
     rows = R.get("chains") or []
     if not rows: return ""
