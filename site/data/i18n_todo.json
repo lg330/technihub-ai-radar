@@ -4,13 +4,5 @@
 "es",
 "fr"
 ],
-"todo": [
-"F5 says attackers have exploited a flaw in its AI Guardrails and AI Red Team security products; US agency CISA sets a 23 Dec patch deadline",
-"On 9 Dec 2026 F5 said attackers have exploited CVE-2026-144435, a server-side request forgery flaw in its F5 AI Guardrails and AI Red Team products, which companies use to protect and test their AI systems. The flaw lets an attacker with administrator access to the web interface make the system send requests to services on the local network; it only works when a non-default setting is switched on. The US Cybersecurity and Infrastructure Security Agency (CISA) added it to its catalog of known exploited vulnerabilities the same day and gave federal civilian agencies until 23 Dec 2026 to fix it. F5 has not said who the attackers are or how many customers were hit.",
-"Company security advisory (F5, 9 Dec); US CISA known-exploited listing reported by CSO Online and trade press",
-"F5 says the flaw (CVE-2026-144435) has been exploited in the wild; it affects F5 AI Guardrails and AI Red Team versions 10.102.0 up to before 10.160.5.1, and the fix is version 10.160.5.1.",
-"Exploiting it needs authenticated high-level administrator access and the setting CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL changed from its default to True.",
-"F5 says the only mitigation is to remove access for users who are not completely trusted.",
-"F5 says attackers have exploited a flaw in its AI Guardrails and AI Red Team security products; US agency CISA sets a 23 Dec patch deadline (Company security advisory (F5, 9 Dec); US CISA known-exploited listing reported by CSO Online and trade press)"
-]
+"todo": []
 }
