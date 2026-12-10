@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-10T18:12:46+00:00",
+ "generated_at": "2026-12-10T19:18:30+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1315,
-   "stories_7d": 7800,
+   "stories_24h": 1302,
+   "stories_7d": 7813,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     29
+     30
     ],
     [
      "Anthropic / Claude",
-     26
+     27
     ],
     [
      "OpenAI / ChatGPT",
      16
     ],
     [
-     "Google Gemini",
+     "DeepSeek",
      3
     ],
     [
@@ -28,55 +28,39 @@
      3
     ],
     [
-     "DeepSeek",
+     "Google Gemini",
      2
     ]
    ],
-   "as_of": "2026-12-10T18:12:46+00:00"
+   "as_of": "2026-12-10T19:18:30+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 150,
+   "samples_in_baseline": 151,
    "sample_seconds": 120,
-   "posts_sampled": 4090,
+   "posts_sampled": 4455,
    "ai_posts_per_hour": 780,
-   "spikes": {
-    "google": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     270
+     510
     ],
     [
      "Anthropic / Claude",
-     180
+     210
     ],
     [
-     "Google Gemini",
-     150
+     "DeepSeek",
+     30
     ],
     [
      "OpenAI / ChatGPT",
-     90
-    ],
-    [
-     "Qwen (Alibaba)",
-     60
-    ],
-    [
-     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-10T18:12:46+00:00"
+   "as_of": "2026-12-10T19:18:30+00:00"
   },
   "x": {
    "ok": true,
@@ -333,26 +317,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "google",
-   "label": "Google Gemini",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": false,
-   "urgent": false,
-   "score": 5.0
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -361,28 +326,28 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5700,
+    "stars": 5715,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1426,
+    "stars": 1427,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1204,
+    "stars": 1207,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 833,
+    "stars": 837,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
@@ -396,7 +361,7 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 808,
+    "stars": 809,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
@@ -410,7 +375,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 697,
+    "stars": 703,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    }
