@@ -1,82 +1,90 @@
 {
- "generated_at": "2026-12-10T03:17:18+00:00",
+ "generated_at": "2026-12-10T04:18:15+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1371,
-   "stories_7d": 7776,
+   "stories_24h": 1369,
+   "stories_7d": 7778,
    "spikes": {},
    "most_mentioned": [
+    [
+     "Nvidia",
+     25
+    ],
     [
      "Anthropic / Claude",
      25
     ],
     [
-     "Nvidia",
-     23
-    ],
-    [
      "OpenAI / ChatGPT",
-     16
+     17
     ],
     [
      "Google Gemini",
      6
     ],
     [
-     "xAI / Grok",
-     3
+     "Hugging Face",
+     2
     ],
     [
-     "Hugging Face",
+     "xAI / Grok",
      2
     ]
    ],
-   "as_of": "2026-12-10T03:17:18+00:00"
+   "as_of": "2026-12-10T04:18:15+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 135,
-   "sample_seconds": 121,
-   "posts_sampled": 3026,
-   "ai_posts_per_hour": 298,
-   "spikes": {},
+   "samples_in_baseline": 136,
+   "sample_seconds": 120,
+   "posts_sampled": 2627,
+   "ai_posts_per_hour": 570,
+   "spikes": {
+    "microsoft": {
+     "now": 150,
+     "usual": 0,
+     "lift": 5.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
-     "Nvidia",
-     149
-    ],
-    [
-     "Anthropic / Claude",
-     120
+     "Microsoft Copilot",
+     150
     ],
     [
      "OpenAI / ChatGPT",
-     60
+     120
+    ],
+    [
+     "Nvidia",
+     120
+    ],
+    [
+     "Anthropic / Claude",
+     90
+    ],
+    [
+     "xAI / Grok",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-10T03:17:18+00:00"
+   "as_of": "2026-12-10T04:18:15+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {
-    "nvidia+trouble": {
-     "now": 80,
-     "usual": 25,
-     "lift": 3.1,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
+   "spikes": {},
    "down_chatter": {
-    "start": "2026-12-03T01:00:00+00:00",
+    "start": "2026-12-03T05:00:00+00:00",
     "hourly": [
-     0,
-     1,
-     0,
-     2,
      0,
      2,
      1,
@@ -240,105 +248,109 @@
      0,
      4,
      3,
-     1
+     2,
+     2,
+     1,
+     0,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "Nvidia",
-     1333
-    ],
-    [
      "OpenAI / ChatGPT",
-     1207
+     1091
     ],
     [
      "xAI / Grok",
-     1188
+     1009
     ],
     [
      "Anthropic / Claude",
-     683
+     838
+    ],
+    [
+     "Nvidia",
+     805
     ],
     [
      "DeepSeek",
-     68
+     82
     ],
     [
-     "Microsoft Copilot",
-     54
+     "Qwen (Alibaba)",
+     59
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 115004,
-   "mentions_usual_day": 122013,
+   "mentions_24h": 114648,
+   "mentions_usual_day": 121839,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31471,
-     "usual": 31562
+     "h24": 31598,
+     "usual": 31350
     },
     {
      "name": "xAI / Grok",
-     "h24": 29409,
-     "usual": 28116
+     "h24": 28821,
+     "usual": 28091
     },
     {
      "name": "Nvidia",
-     "h24": 22914,
-     "usual": 30980
+     "h24": 23098,
+     "usual": 30957
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 20860,
-     "usual": 22072
+     "h24": 20956,
+     "usual": 22116
     },
     {
      "name": "DeepSeek",
-     "h24": 2639,
-     "usual": 2616
+     "h24": 2634,
+     "usual": 2610
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 2250,
-     "usual": 1876
+     "h24": 2089,
+     "usual": 1905
     },
     {
      "name": "Google Gemini",
-     "h24": 1672,
-     "usual": 1206
+     "h24": 1639,
+     "usual": 1208
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1616,
-     "usual": 1931
+     "h24": 1599,
+     "usual": 1945
     }
    ],
-   "as_of": "2026-12-10T00:18:36+00:00",
-   "requests_today": 25,
+   "as_of": "2026-12-10T04:18:15+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
  "rising": [
   {
-   "key": "nvidia+trouble",
-   "label": "Nvidia · problem reports (outage, leak, breach or legal)",
+   "key": "microsoft",
+   "label": "Microsoft Copilot",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "x": {
-     "now": 80,
-     "usual": 25,
-     "lift": 3.1,
-     "unit": "posts in the last hour",
+    "bluesky": {
+     "now": 150,
+     "usual": 0,
+     "lift": 5.0,
+     "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 3.1,
-   "serious": true,
+   "lift": 5.0,
+   "serious": false,
    "urgent": false,
-   "score": 4.0
+   "score": 5.0
   }
  ],
  "urgent": [],
@@ -349,21 +361,21 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 4917,
+    "stars": 5004,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1417,
+    "stars": 1419,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1156,
+    "stars": 1159,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -377,14 +389,14 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 776,
+    "stars": 779,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 714,
+    "stars": 716,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },

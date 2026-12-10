@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:14:35+00:00",
+ "generated_at": "2026-12-10T04:16:08+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -46,6 +46,17 @@
    ],
    "summary": "Anonyma before 1.5.3 contains a PII redaction bypass vulnerability that allows attackers to evade detection because its detectors match only ASCII characters without NFKC normalization. Attackers can write emails, phone numbers, card numbers or SSNs using fullwidth forms or ideog",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149075"
+  },
+  {
+   "id": "CVE-2026-79757",
+   "keyword": "openai",
+   "published": "2026-12-09T16:16:51.117",
+   "severity": [
+    "HIGH",
+    8.3
+   ],
+   "summary": "OpenAI4S is a pure-standard-library hybrid Code-as-Action scientific research agent. Prior to 0.1.0, the OpenAI4S daemon listens on 127.0.0.1:8760 by default, disables token authentication when running in loopback mode, and protects mutating endpoints only by comparing the Origin",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-79757"
   },
   {
    "id": "CVE-2026-77631",
@@ -181,7 +192,7 @@
   },
   {
    "id": "CVE-2026-146595",
-   "keyword": "anthropic",
+   "keyword": "openai",
    "published": "2026-12-07T15:22:47.680",
    "severity": [
     "HIGH",
@@ -189,6 +200,17 @@
    ],
    "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-tru",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595"
+  },
+  {
+   "id": "CVE-2026-145918",
+   "keyword": "openai",
+   "published": "2026-12-07T02:18:57.363",
+   "severity": [
+    "HIGH",
+    8.8
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin parent dentries in SMB2 CREATE ACL path\n\nsmb2_open() and smb_inherit_dacl() read a child's d_parent without a\ndentry reference. A concurrent SMB request can move the child and\nremove the parent while ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145918"
   },
   {
    "id": "CVE-2026-143658",
@@ -313,6 +335,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037"
   },
   {
+   "id": "CVE-2026-144774",
+   "keyword": "openai",
+   "published": "2026-12-04T17:19:21.867",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A vulnerability was determined in OpenAirInterface oai-cn5g-amf 2.2.2. This impacts the function Nssai::Decode of the file src/common-src/nas/ies/Nssai.cpp of the component NAS. This manipulation causes out-of-bounds read. The attack may be initiated remotely. The exploit has bee",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144774"
+  },
+  {
    "id": "CVE-2026-144770",
    "keyword": "vllm",
    "published": "2026-12-04T17:19:20.657",
@@ -382,33 +415,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: hci_core: Initialize IRK before publication\n\nhci_add_irk() initializes the identity address and address type of a newly\nallocated IRK, publishes it on hdev->identity_resolving_keys, and only then\ninit",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143319"
-  },
-  {
-   "id": "CVE-2026-143270",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:10.770",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: bridge: disable MRP ports before the FDB flush in del_nbp()\n\ndel_nbp() flushes the port's FDB entries before it unregisters the RX\nhandler. For a normal port, br_stp_disable_port() moves the port to\nBR_STAT",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143270"
-  },
-  {
-   "id": "CVE-2026-143265",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:09.873",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack_sip: fix OOB read in ct_sip_parse_transport()\n\nct_sip_parse_transport() compares the value of the \"transport=\" header\nparameter against \"TCP\"/\"UDP\" with strncasecmp(..., 3), but it never\n",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143265"
-  },
-  {
-   "id": "CVE-2026-143263",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:09.523",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nat: zero newrange before filling it in\n\nnf_nat_masquerade_ipv4(), nf_nat_masquerade_ipv6(), netmap_tg4() and\nnetmap_tg6() each build a stack-local struct nf_nat_range2 from the\ncaller-supplied range,",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143263"
   }
  ]
 }

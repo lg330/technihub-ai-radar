@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:16:42+00:00",
+ "generated_at": "2026-12-10T04:17:41+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 18
+   "items": 19
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,38 @@
    "items": 7
   }
  ],
- "headlines_24h": 75,
- "headlines_7d_sample": 304,
+ "headlines_24h": 74,
+ "headlines_7d_sample": 306,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "salary",
+   "count": 3,
+   "prev": 0,
+   "lift": 12.4,
+   "examples": [
+    {
+     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
   {
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.2,
+   "lift": 12.4,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -106,6 +129,29 @@
     {
      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "million",
+   "count": 3,
+   "prev": 1,
+   "lift": 6.2,
+   "examples": [
+    {
+     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "World Mechanics launches with $30 million to to peer inside the AI that powers robots",
+     "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+     "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
      "domain": "TechCrunch"
     }
    ]
@@ -134,33 +180,10 @@
    ]
   },
   {
-   "term": "business",
-   "count": 4,
-   "prev": 3,
-   "lift": 4.1,
-   "examples": [
-    {
-     "title": "Nvidia just issued a slew of new warnings about problems with its business",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia Outlines New Risks to Its Business in Filing",
-     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
-     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
    "term": "chatgpt",
    "count": 5,
    "prev": 7,
-   "lift": 2.5,
+   "lift": 2.6,
    "examples": [
     {
      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -183,7 +206,7 @@
    "term": "raises",
    "count": 3,
    "prev": 4,
-   "lift": 2.4,
+   "lift": 2.5,
    "examples": [
     {
      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
@@ -203,10 +226,33 @@
    ]
   },
   {
+   "term": "business",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.5,
+   "examples": [
+    {
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia Outlines New Risks to Its Business in Filing",
+     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
    "term": "amazon",
    "count": 3,
    "prev": 5,
-   "lift": 2.0,
+   "lift": 2.1,
    "examples": [
     {
      "title": "Amazon trials step-climbing robot delivery dog in Texas",
@@ -229,7 +275,7 @@
    "term": "security",
    "count": 4,
    "prev": 9,
-   "lift": 1.6,
+   "lift": 1.7,
    "examples": [
     {
      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -252,7 +298,7 @@
    "term": "claude",
    "count": 4,
    "prev": 9,
-   "lift": 1.6,
+   "lift": 1.7,
    "examples": [
     {
      "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
@@ -268,52 +314,6 @@
      "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
      "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
      "domain": "ZDNET"
-    }
-   ]
-  },
-  {
-   "term": "china",
-   "count": 4,
-   "prev": 15,
-   "lift": 1.0,
-   "examples": [
-    {
-     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
-  {
-   "term": "ceo",
-   "count": 3,
-   "prev": 14,
-   "lift": 0.8,
-   "examples": [
-    {
-     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-     "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-     "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-     "domain": "CNBC"
     }
    ]
   }
