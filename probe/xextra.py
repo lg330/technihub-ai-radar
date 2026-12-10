@@ -176,7 +176,11 @@ def feed_text(title):
 
 
 # ---------- 5. weekly metrics ----------
+NOW_FILE = ROOT / "state" / "x_metrics_now"   # editor's one-off request: count now (file removed after the count)
+
+
 def metrics_due(state, now):
+    if NOW_FILE.exists(): return True
     return now.weekday() == 0 and now.hour == 6 and state.get("metrics_day") != now.date().isoformat()
 
 

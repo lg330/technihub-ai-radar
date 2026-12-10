@@ -248,7 +248,7 @@ def main(now=None):
             r = _call("GET", f"/users/{me}/tweets?max_results=100&tweet.fields=public_metrics,created_at", token())
             m = {"checked": now.isoformat(), "by_type": xextra.summarise(r.get("data") or [], state["log"])}
             (ROOT / "state" / "x_metrics.json").write_text(json.dumps(m, indent=1))
-            state["metrics_day"] = day; print("x metrics:", json.dumps(m["by_type"])[:300])
+            state["metrics_day"] = day; xextra.NOW_FILE.unlink(missing_ok=True); print("x metrics:", json.dumps(m["by_type"])[:300])
         except Exception as e:
             print("x metrics failed:", type(e).__name__, str(e)[:200])
 
