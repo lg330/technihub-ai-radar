@@ -383,6 +383,37 @@ def rules_page(now):
     return [render("ai-rules", "AI laws and rules: what starts when, by country · rAIdar", "AI rules: what starts when",
                    "Upcoming and recent dates for AI laws and rules (EU AI Act, US federal and state laws, China, UK and more), each with its source.", body, now)]
 
+def _registry_block():
+    """Public on-chain agent registries (ERC-8004), aggregate counts only, from agent_registry.json (TechniHub's own
+    reading of the public registries; 10 Dec 2026). Shown only when the file exists."""
+    R = load("agent_registry.json", {}) or {}
+    rows = R.get("chains") or []
+    if not rows: return ""
+    n = lambda v: "—" if v is None else f"{int(v):,}"
+    t = ("<div class='tw'><table><tr><th>Chain</th><th>Registered agents</th><th>With a readable description</th>"
+         "<th>Declare a web or MCP address</th></tr>" + "".join(
+             f"<tr><td>{e(r.get('chain'))}</td><td>{n(r.get('registered'))}</td><td>{n(r.get('valid'))}</td>"
+             f"<td>{n(r.get('services'))}</td></tr>" for r in rows) + "</table></div>")
+    pay = R.get("accept_payments_base")
+    return ('<h2>Agents registered on public blockchains</h2><p>Agents can register an on-chain ID in the open ERC-8004 '
+            'registry. Most entries are empty or test registrations: only a minority describe what they do.</p>' + t
+            + (f'<p>On Base, <b>{n(pay)}</b> registered agents say they accept agent payments (x402).</p>' if pay else "")
+            + f'<p class="s">Counts from rAIdar\'s own reading of the public registries, {e(R.get("as_of"))}. '
+              'A registration is a claim by its owner, not a verified identity.</p>')
+
+
+def _builder_tools():
+    return ('<h2>For AI agent builders</h2><ul>'
+            '<li><b>rAIdar data for your agent (MCP):</b> <code>https://mcp.technihub.net/mcp</code>, AI service status, '
+            'new models, reliability ranking and AI rules, free, no key.</li>'
+            '<li><b>Agent identity lookup (MCP):</b> <code>https://observatory.technihub.net/identity/mcp</code>, check '
+            'an agent and get a guide to signing your own requests.</li>'
+            '<li><b>Agent-to-agent (A2A):</b> our agent card at <a href="https://observatory.technihub.net/.well-known/'
+            'agent-card.json">observatory.technihub.net/.well-known/agent-card.json</a>.</li>'
+            '<li><b>Sign your agent\'s requests (Web Bot Auth):</b> open-source library for Python and JavaScript, '
+            '<a href="https://github.com/lg330/technihub-agent-observatory">on GitHub</a>.</li></ul>')
+
+
 def agents_page(now):
     A = load("agent_insights.json", {}) or {}
     B = A.get("blocks") or {}
@@ -400,7 +431,8 @@ def agents_page(now):
               'signature, a name that matches their network, a working contact) get the free <b>Recognised by rAIdar</b> '
               'badge and a public page. <a href="https://observatory.technihub.net/agent-check">Run the Agent check</a> · '
               '<a href="https://observatory.technihub.net/agent-check/recognised">See recognised agents</a>. '
-              'The badge confirms identity only, not safety or quality.</p>')
+              'The badge confirms identity only, not safety or quality.</p>'
+            + _registry_block() + _builder_tools())
     return [render("ai-agents", "AI agents and crawlers on the web: who sends them and why · rAIdar", "AI agents on the web this week",
                    "Which companies' AI crawlers and agents are most active on the web, what they crawl for, and how that changed week on week.", body, now, "Dataset")]
 
