@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:04:25+00:00",
+ "generated_at": "2026-12-10T18:04:43+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 19
+   "items": 18
   },
   {
    "outlet": "Engadget",
@@ -83,16 +83,21 @@
    "items": 7
   }
  ],
- "headlines_24h": 67,
- "headlines_7d_sample": 326,
+ "headlines_24h": 63,
+ "headlines_7d_sample": 329,
  "baseline_note": null,
  "rising": [
   {
    "term": "salary",
-   "count": 3,
+   "count": 4,
    "prev": 0,
-   "lift": 14.6,
+   "lift": 20.9,
    "examples": [
+    {
+     "title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
+     "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
+     "domain": "Engadget"
+    },
     {
      "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
      "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
@@ -102,11 +107,6 @@
      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-     "domain": "TechCrunch"
     }
    ]
   },
@@ -114,7 +114,7 @@
    "term": "robots",
    "count": 3,
    "prev": 1,
-   "lift": 7.3,
+   "lift": 7.8,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -134,79 +134,10 @@
    ]
   },
   {
-   "term": "man",
-   "count": 3,
-   "prev": 2,
-   "lift": 4.9,
-   "examples": [
-    {
-     "title": "ChatGPT spots man is having stroke in chat about tech support",
-     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Meet the man who designed Anthropic’s wild corporate structure",
-     "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
-  {
-   "term": "chatgpt",
-   "count": 5,
-   "prev": 7,
-   "lift": 3.0,
-   "examples": [
-    {
-     "title": "ChatGPT spots man is having stroke in chat about tech support",
-     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-     "domain": "The Verge"
-    },
-    {
-     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-     "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "nvidia chips",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.9,
-   "examples": [
-    {
-     "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-     "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
-  {
    "term": "startup",
    "count": 3,
    "prev": 4,
-   "lift": 2.9,
+   "lift": 3.1,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -229,7 +160,7 @@
    "term": "sales",
    "count": 3,
    "prev": 4,
-   "lift": 2.9,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -249,10 +180,33 @@
    ]
   },
   {
+   "term": "huang's",
+   "count": 3,
+   "prev": 4,
+   "lift": 3.1,
+   "examples": [
+    {
+     "title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
+     "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
    "term": "business",
    "count": 3,
    "prev": 4,
-   "lift": 2.9,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
@@ -275,7 +229,7 @@
    "term": "data center",
    "count": 3,
    "prev": 5,
-   "lift": 2.4,
+   "lift": 2.6,
    "examples": [
     {
      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
@@ -295,25 +249,71 @@
    ]
   },
   {
-   "term": "google",
-   "count": 5,
-   "prev": 12,
-   "lift": 1.9,
+   "term": "chatgpt",
+   "count": 4,
+   "prev": 8,
+   "lift": 2.3,
    "examples": [
     {
-     "title": "Instinct brings its AI agent to Google Messages with RCS support",
-     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-     "domain": "TechCrunch"
+     "title": "ChatGPT spots man is having stroke in chat about tech support",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
-     "title": "I wore Google’s trendy new AI glasses for a week",
-     "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
      "domain": "The Verge"
     },
     {
-     "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
-     "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
-     "domain": "Engadget"
+     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+     "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "claude",
+   "count": 3,
+   "prev": 9,
+   "lift": 1.6,
+   "examples": [
+    {
+     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "ceo",
+   "count": 4,
+   "prev": 13,
+   "lift": 1.5,
+   "examples": [
+    {
+     "title": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
+     "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+     "url": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+     "domain": "TechCrunch"
     }
    ]
   }

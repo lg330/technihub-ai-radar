@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:01:06+00:00",
+ "generated_at": "2026-12-10T18:01:35+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -210,6 +210,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373"
   },
   {
+   "id": "CVE-2026-146661",
+   "keyword": "pytorch",
+   "published": "2026-12-07T15:22:54.307",
+   "severity": [
+    "HIGH",
+    8.5
+   ],
+   "summary": "chessimg2pos from 0.2.0 before 0.2.1 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying crafted PyTorch checkpoints loaded with torch.load(weights_only=False). Attackers can embed a pickle __reduce__ gadget in a .pt weights file ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146661"
+  },
+  {
    "id": "CVE-2026-146595",
    "keyword": "openai",
    "published": "2026-12-07T15:22:47.680",
@@ -396,17 +407,6 @@
    ],
    "summary": "Graphify 0.9.70 through 0.9.126 contains a file disclosure vulnerability that allows attackers to read local host files by bypassing include-directive stripping in Fortran preprocessing. Malicious capital-F Fortran files can use #import, #include_next, line splices, comments, or ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-144587"
-  },
-  {
-   "id": "CVE-2026-142652",
-   "keyword": "llm",
-   "published": "2026-12-03T17:18:06.347",
-   "severity": [
-    "HIGH",
-    7.7
-   ],
-   "summary": "Agenta is an open-source LLMOps platform. Prior to 0.122.5, the full-text content filter accepted by POST /api/spans/query passes a user-supplied search term through api/oss/src/dbs/postgres/tracing/utils.py in _handle_fts_field without parameter binding or escaping, allowing an ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142652"
   }
  ]
 }
