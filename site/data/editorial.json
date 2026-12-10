@@ -261,6 +261,58 @@
  },
  "topics": [
   {
+   "id": "t-f5-ai-guardrails-exploited",
+   "title": "F5 says attackers have exploited a flaw in its AI Guardrails and AI Red Team security products; US agency CISA sets a 23 Dec patch deadline",
+   "updated": "2026-12-10",
+   "status": "Company security advisory (F5, 9 Dec); US CISA known-exploited listing reported by CSO Online and trade press",
+   "editor": "TechniHub editor",
+   "urgent": true,
+   "summary": "On 9 Dec 2026 F5 said attackers have exploited CVE-2026-144435, a server-side request forgery flaw in its F5 AI Guardrails and AI Red Team products, which companies use to protect and test their AI systems. The flaw lets an attacker with administrator access to the web interface make the system send requests to services on the local network; it only works when a non-default setting is switched on. The US Cybersecurity and Infrastructure Security Agency (CISA) added it to its catalog of known exploited vulnerabilities the same day and gave federal civilian agencies until 23 Dec 2026 to fix it. F5 has not said who the attackers are or how many customers were hit.",
+   "known": [
+    [
+     "F5 says the flaw (CVE-2026-144435) has been exploited in the wild; it affects F5 AI Guardrails and AI Red Team versions 10.102.0 up to before 10.160.5.1, and the fix is version 10.160.5.1.",
+     "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html"
+    ],
+    [
+     "Exploiting it needs authenticated high-level administrator access and the setting CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL changed from its default to True.",
+     "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html"
+    ],
+    [
+     "F5 says the only mitigation is to remove access for users who are not completely trusted.",
+     "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html"
+    ],
+    [
+     "CISA added the flaw to its Known Exploited Vulnerabilities catalog on 9 Dec, with a 23 Dec 2026 deadline for federal civilian agencies.",
+     "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html"
+    ],
+    [
+     "In the same warning F5 said a critical flaw in BIG-IP Access Policy Manager (CVE-2026-145717, score 9.8) is also being exploited; CISA gave agencies until 12 Dec to fix that one.",
+     "https://bytewire.news/f5-warns-of-critical-big-ip-rce-actively-exploited-cisa-adds-to-kev/"
+    ],
+    [
+     "F5's advisory for the AI Guardrails flaw is K000163962.",
+     "https://my.f5.com/manage/s/article/K000163962"
+    ]
+   ],
+   "not_shown": [
+    [
+     "F5 has not named the attackers, described the attacks or said how many customers were affected.",
+     "https://bytewire.news/f5-warns-of-critical-big-ip-rce-actively-exploited-cisa-adds-to-kev/"
+    ],
+    [
+     "It is not public how attackers got the administrator access the flaw requires.",
+     "https://bytewire.news/f5-warns-of-critical-big-ip-rce-actively-exploited-cisa-adds-to-kev/"
+    ]
+   ],
+   "claims": [
+    [
+     "Italy's national cybersecurity agency ACN also says both F5 flaws are being actively exploited.",
+     "https://bytewire.news/f5-warns-of-critical-big-ip-rce-actively-exploited-cisa-adds-to-kev/"
+    ]
+   ],
+   "act": "If your organisation runs F5 AI Guardrails or AI Red Team, upgrade to 10.160.5.1 and limit administrator access to fully trusted users, as F5 advises."
+  },
+  {
    "id": "t-uk-cma-meta-whatsapp-agents",
    "title": "UK competition watchdog investigates whether Meta is breaking competition law by blocking rival AI agents from WhatsApp",
    "updated": "2026-12-10",
