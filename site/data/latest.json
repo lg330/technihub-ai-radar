@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:01:02+00:00",
+ "generated_at": "2026-12-10T10:15:56+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -17,17 +17,17 @@
     "description": "Partial System Degradation",
     "incidents": [
      {
-      "name": "Elevated errors across ChatGPT web",
+      "name": "Elevated errors with ChatGPT web and Codex Web",
       "impact": "minor",
-      "status": "investigating",
-      "updated": "2026-12-10T10:00:52Z"
+      "status": "identified",
+      "updated": "2026-12-10T10:04:06Z"
      }
     ]
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 97,
+    "latency_ms": 121,
     "error": null,
     "keyless": true
    }
@@ -49,7 +49,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 104,
+    "latency_ms": 171,
     "error": null,
     "keyless": true
    }
@@ -71,7 +71,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 274,
+    "latency_ms": 115,
     "error": null
    }
   },
@@ -88,7 +88,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 960,
+    "latency_ms": 308,
     "error": null
    }
   },
@@ -105,7 +105,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 449,
+    "latency_ms": 396,
     "error": null,
     "keyless": true
    }
