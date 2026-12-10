@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-10T16:03:12+00:00",
+ "generated_at": "2026-12-10T17:04:58+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1324,
-   "stories_7d": 7800,
+   "stories_24h": 1307,
+   "stories_7d": 7816,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     26
+     27
     ],
     [
      "Anthropic / Claude",
-     22
+     25
     ],
     [
      "OpenAI / ChatGPT",
@@ -21,7 +21,7 @@
     ],
     [
      "Google Gemini",
-     5
+     3
     ],
     [
      "Qwen (Alibaba)",
@@ -32,55 +32,47 @@
      2
     ]
    ],
-   "as_of": "2026-12-10T16:03:12+00:00"
+   "as_of": "2026-12-10T17:04:58+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 148,
-   "sample_seconds": 121,
-   "posts_sampled": 4761,
-   "ai_posts_per_hour": 655,
+   "samples_in_baseline": 149,
+   "sample_seconds": 120,
+   "posts_sampled": 4781,
+   "ai_posts_per_hour": 570,
    "spikes": {},
    "most_mentioned": [
     [
-     "Nvidia",
-     238
+     "Anthropic / Claude",
+     240
     ],
     [
-     "Anthropic / Claude",
-     179
+     "Nvidia",
+     150
     ],
     [
      "OpenAI / ChatGPT",
-     89
+     120
     ],
     [
-     "Google Gemini",
-     60
+     "Perplexity",
+     30
     ],
     [
-     "Microsoft Copilot",
-     60
-    ],
-    [
-     "Qwen (Alibaba)",
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-10T16:03:12+00:00"
+   "as_of": "2026-12-10T17:04:58+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-03T14:00:00+00:00",
+    "start": "2026-12-03T18:00:00+00:00",
     "hourly": [
-     1,
-     2,
-     6,
-     14,
      1,
      1,
      1,
@@ -138,7 +130,7 @@
      1,
      4,
      0,
-     1,
+     2,
      3,
      1,
      0,
@@ -240,10 +232,14 @@
      0,
      0,
      17,
-     51,
+     50,
      32,
      8,
      5,
+     3,
+     6,
+     5,
+     0,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -252,76 +248,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1332
+     1778
     ],
     [
      "Anthropic / Claude",
-     1122
-    ],
-    [
-     "Nvidia",
-     961
+     1587
     ],
     [
      "xAI / Grok",
-     903
+     1468
+    ],
+    [
+     "Nvidia",
+     1214
     ],
     [
      "DeepSeek",
-     204
+     152
     ],
     [
-     "Qwen (Alibaba)",
-     102
+     "Microsoft Copilot",
+     132
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 115199,
-   "mentions_usual_day": 120486,
+   "mentions_24h": 117342,
+   "mentions_usual_day": 118548,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31999,
-     "usual": 30707
+     "h24": 31773,
+     "usual": 30589
     },
     {
      "name": "xAI / Grok",
-     "h24": 27801,
-     "usual": 28024
+     "h24": 27444,
+     "usual": 28034
     },
     {
      "name": "Nvidia",
-     "h24": 23745,
-     "usual": 30694
+     "h24": 23816,
+     "usual": 29101
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21485,
-     "usual": 21615
+     "h24": 23754,
+     "usual": 21348
     },
     {
      "name": "DeepSeek",
-     "h24": 2915,
-     "usual": 2625
-    },
-    {
-     "name": "Microsoft Copilot",
-     "h24": 1807,
-     "usual": 1949
+     "h24": 3131,
+     "usual": 2596
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1680,
-     "usual": 1972
+     "h24": 1823,
+     "usual": 1986
+    },
+    {
+     "name": "Microsoft Copilot",
+     "h24": 1755,
+     "usual": 1964
     },
     {
      "name": "Google Gemini",
-     "h24": 1546,
-     "usual": 1225
+     "h24": 1524,
+     "usual": 1247
     }
    ],
-   "as_of": "2026-12-10T13:03:33+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-10T17:04:58+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -334,7 +330,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5661,
+    "stars": 5676,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -348,9 +344,16 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1196,
+    "stars": 1200,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
+   },
+   {
+    "name": "NVlabs/nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "stars": 828,
+    "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
+    "created": "2026-12-04"
    },
    {
     "name": "sarvarbekabdupattoyev/dictator-win",
@@ -360,16 +363,9 @@
     "created": "2026-12-03"
    },
    {
-    "name": "NVlabs/nanolize",
-    "url": "https://github.com/NVlabs/nanolize",
-    "stars": 819,
-    "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
-    "created": "2026-12-04"
-   },
-   {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 806,
+    "stars": 808,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
@@ -383,7 +379,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 671,
+    "stars": 687,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    }

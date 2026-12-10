@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:02:37+00:00",
+ "generated_at": "2026-12-10T17:04:25+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 14
+   "items": 13
   },
   {
    "outlet": "CNBC",
@@ -83,29 +83,29 @@
    "items": 7
   }
  ],
- "headlines_24h": 71,
- "headlines_7d_sample": 323,
+ "headlines_24h": 67,
+ "headlines_7d_sample": 326,
  "baseline_note": null,
  "rising": [
   {
-   "term": "coding",
+   "term": "salary",
    "count": 3,
    "prev": 0,
-   "lift": 13.6,
+   "lift": 14.6,
    "examples": [
     {
-     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-     "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-     "domain": "TechCrunch"
+     "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
-     "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
-     "domain": "ZDNET"
+     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+     "domain": "CNBC"
     },
     {
-     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
      "domain": "TechCrunch"
     }
    ]
@@ -114,7 +114,7 @@
    "term": "robots",
    "count": 3,
    "prev": 1,
-   "lift": 6.8,
+   "lift": 7.3,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -137,17 +137,17 @@
    "term": "man",
    "count": 3,
    "prev": 2,
-   "lift": 4.5,
+   "lift": 4.9,
    "examples": [
-    {
-     "title": "Meet the man who designed Anthropic’s wild corporate structure",
-     "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-     "domain": "The Verge"
-    },
     {
      "title": "ChatGPT spots man is having stroke in chat about tech support",
      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
+    },
+    {
+     "title": "Meet the man who designed Anthropic’s wild corporate structure",
+     "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+     "domain": "The Verge"
     },
     {
      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
@@ -157,56 +157,10 @@
    ]
   },
   {
-   "term": "data center",
-   "count": 4,
-   "prev": 4,
-   "lift": 3.6,
-   "examples": [
-    {
-     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
-     "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "business",
-   "count": 4,
-   "prev": 4,
-   "lift": 3.6,
-   "examples": [
-    {
-     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia Outlines New Risks to Its Business in Filing",
-     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia just issued a slew of new warnings about problems with its business",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "chatgpt",
    "count": 5,
    "prev": 7,
-   "lift": 2.8,
+   "lift": 3.0,
    "examples": [
     {
      "title": "ChatGPT spots man is having stroke in chat about tech support",
@@ -229,7 +183,7 @@
    "term": "nvidia chips",
    "count": 3,
    "prev": 4,
-   "lift": 2.7,
+   "lift": 2.9,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -252,7 +206,7 @@
    "term": "startup",
    "count": 3,
    "prev": 4,
-   "lift": 2.7,
+   "lift": 2.9,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -275,7 +229,7 @@
    "term": "sales",
    "count": 3,
    "prev": 4,
-   "lift": 2.7,
+   "lift": 2.9,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -295,11 +249,62 @@
    ]
   },
   {
-   "term": "google",
-   "count": 4,
-   "prev": 12,
-   "lift": 1.4,
+   "term": "business",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.9,
    "examples": [
+    {
+     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "data center",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.4,
+   "examples": [
+    {
+     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+     "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "google",
+   "count": 5,
+   "prev": 12,
+   "lift": 1.9,
+   "examples": [
+    {
+     "title": "Instinct brings its AI agent to Google Messages with RCS support",
+     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "I wore Google’s trendy new AI glasses for a week",
      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
@@ -309,11 +314,6 @@
      "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
      "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
      "domain": "Engadget"
-    },
-    {
-     "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-     "domain": "TechCrunch"
     }
    ]
   }

@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-10T16:01:02+00:00",
+ "generated_at": "2026-12-10T17:01:06+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-149677",
+   "keyword": "vllm",
+   "published": "2026-12-10T16:17:50.893",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "vLLM 0.25.0 before 0.35.0 contains a resource limit bypass in decode_frames_pynvvideocodec() that undercounts GPU IPC memory pool leases for decoded video frames. Unauthenticated attackers can submit video requests with chosen num_frames via media_io_kwargs to consume two to thre",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149677"
+  },
   {
    "id": "CVE-2026-141125",
    "keyword": "hugging face",
@@ -197,17 +208,6 @@
    ],
    "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373"
-  },
-  {
-   "id": "CVE-2026-146661",
-   "keyword": "pytorch",
-   "published": "2026-12-07T15:22:54.307",
-   "severity": [
-    "HIGH",
-    8.5
-   ],
-   "summary": "chessimg2pos from 0.2.0 before 0.2.1 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying crafted PyTorch checkpoints loaded with torch.load(weights_only=False). Attackers can embed a pickle __reduce__ gadget in a .pt weights file ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146661"
   },
   {
    "id": "CVE-2026-146595",
