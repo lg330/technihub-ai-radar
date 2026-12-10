@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T11:03:25+00:00",
+ "generated_at": "2026-12-10T11:08:59+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
    "stories_24h": 1342,
-   "stories_7d": 7801,
+   "stories_7d": 7803,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,35 +32,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-10T11:03:25+00:00"
+   "as_of": "2026-12-10T11:08:59+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 143,
-   "sample_seconds": 121,
-   "posts_sampled": 2501,
-   "ai_posts_per_hour": 625,
+   "sample_seconds": 120,
+   "posts_sampled": 2653,
+   "ai_posts_per_hour": 540,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     238
+     180
+    ],
+    [
+     "Anthropic / Claude",
+     150
+    ],
+    [
+     "OpenAI / ChatGPT",
+     120
     ],
     [
      "OpenAI / ChatGPT",
      208
     ],
     [
-     "Anthropic / Claude",
-     149
-    ],
-    [
-     "Hugging Face",
+     "Qwen (Alibaba)",
      30
     ]
    ],
-   "as_of": "2026-12-10T11:03:25+00:00"
+   "as_of": "2026-12-10T11:08:59+00:00"
   },
   "x": {
    "ok": true,
@@ -326,7 +330,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5518,
+    "stars": 5523,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -340,7 +344,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1183,
+    "stars": 1184,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -361,7 +365,7 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 762,
+    "stars": 763,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
