@@ -1,7 +1,7 @@
 {
  "_note": "v2 (3 Dec 2026): worldwide. Every item cites its source. 'binding' = law or regulation in force or enacted with a set date; 'executive' = executive order or action; 'guidance' = non-binding; 'draft' = bill or proposal, not law. Mostly secondary sources (law firms, trade bodies); summary only, not legal advice.",
  "checked": "2026-12-03",
- "not_reviewed": "Canada, Australia, Singapore, African Union and others: not yet reviewed.",
+ "not_reviewed": "Canada, Singapore, African Union and others: not yet reviewed. Australia: only the automated-decision transparency rule so far.",
  "jurisdictions": [
   {
    "id": "eu",
@@ -321,6 +321,21 @@
      "status": "draft",
      "date": null,
      "src": "https://www.twobirds.com/en/insights/2025/united-arab-emirates/gcc-navigating-ai-regulations---the-current-landscape"
+    }
+   ]
+  },
+  {
+   "id": "au",
+   "name": "Australia",
+   "lat": -35.28,
+   "lng": 149.13,
+   "items": [
+    {
+     "title": "Privacy Act: organisations covered by the Australian Privacy Principles must now say in their privacy policies when computer programs, including AI, make or help make decisions that could significantly affect people's rights or interests, and what personal information those programs use (APP 1.7-1.9)",
+     "status": "binding",
+     "date": "2026-12-10",
+     "note": "Applies from 10 Dec 2026 (OAIC)",
+     "src": "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making"
     }
    ]
   }
