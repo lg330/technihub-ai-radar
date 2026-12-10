@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:02:48+00:00",
+ "generated_at": "2026-12-10T11:02:48+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 76,
- "headlines_7d_sample": 308,
+ "headlines_24h": 77,
+ "headlines_7d_sample": 307,
  "baseline_note": null,
  "rising": [
   {
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.2,
+   "lift": 12.0,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -114,7 +114,7 @@
    "term": "robots",
    "count": 3,
    "prev": 1,
-   "lift": 6.1,
+   "lift": 6.0,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -137,7 +137,7 @@
    "term": "data center",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
@@ -295,25 +295,25 @@
    ]
   },
   {
-   "term": "security",
+   "term": "claude",
    "count": 4,
    "prev": 9,
    "lift": 1.6,
    "examples": [
     {
-     "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-     "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-     "domain": "The Verge"
+     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+     "domain": "ZDNET"
     },
     {
-     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-     "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-     "domain": "CNBC"
+     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-     "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
+     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+     "domain": "ZDNET"
     }
    ]
   }

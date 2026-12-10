@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:01:12+00:00",
+ "generated_at": "2026-12-10T11:01:08+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -407,14 +407,6 @@
    ],
    "summary": "Improper Restriction of XML External Entity Reference vulnerability in Apache Camel XSLT Saxon component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.\n\n\n\nApache Camel's camel-xslt-saxon XsltSaxonAggregationStr",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-112253"
-  },
-  {
-   "id": "CVE-2026-143400",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:33.960",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio_net: check RX buffer length before DMA sync\n\nAn RX queue that uses the DMA API (rq->use_page_pool_dma, for example\nwith VIRTIO_F_ACCESS_PLATFORM) syncs each received buffer with\npage_pool_dma_sync_for_cpu",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143400"
   }
  ]
 }
