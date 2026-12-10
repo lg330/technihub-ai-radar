@@ -23,6 +23,7 @@ DATA = ROOT / "site" / "data"
 API = "https://api.x.com/2"
 SITE = "radar.technihub.net"
 PER_RUN, PER_DAY, FRESH_H, DIGEST_HOUR_UTC = 2, 12, 6, 12
+NEWS_PER_DAY = 5   # routine news + queue at most 5 a day, so highlights and the digest keep their places (10 Dec fix)
 RESERVE = 3   # the last 3 places of the day are kept for breaking news (chief editor 8 Dec)
 MAX_W = 278
 
@@ -210,9 +211,11 @@ def main(now=None):
     routine = max(0, min(room, PER_DAY - RESERVE - used))       # everything else stops 3 places early
     todo = sorted(imp[:room], key=lambda i: i["when"])
     routine = min(routine, room - len(todo))
-    qnow = queue[:routine]
-    todo += [{"guid": q["id"], "text": q["text"], "kind": "queue"} for q in qnow] + sorted(rest[: max(0, routine - len(qnow))], key=lambda i: i["when"])
-    left = min(routine - len(qnow) - len(rest[: max(0, routine - len(qnow))]), PER_DAY - RESERVE - used - len(todo) - (1 if digest else 0))
+    nd = state.setdefault("news_days", {})
+    newsroom = min(routine, max(0, NEWS_PER_DAY - nd.get(day, 0)))
+    qnow = queue[:newsroom]
+    todo += [{"guid": q["id"], "text": q["text"], "kind": "queue"} for q in qnow] + sorted(rest[: max(0, newsroom - len(qnow))], key=lambda i: i["when"])
+    left = min(routine - len(qnow) - len(rest[: max(0, newsroom - len(qnow))]), PER_DAY - RESERVE - used - len(todo) - (1 if digest else 0))
     hl = None if th else xhighlights.pick(state, now, left)
     if hl: todo.append({"guid": None, "text": hl[2], "hl": hl, "kind": "hl-" + hl[0]})
     for i in todo:
@@ -224,7 +227,9 @@ def main(now=None):
             xhighlights.done(state, i["hl"][0], i["hl"][1], now)
             if first and state["link_days"].get(day, 0) < xextra.LINK_PER_DAY:   # the day's first highlight gets a link reply
                 link_reply(xextra.highlight_link(i["hl"][0], now), pid, "hl-link"); state["hl_link_day"] = day
-        else: state["posted"][i["guid"]] = now.isoformat()
+        else:
+            state["posted"][i["guid"]] = now.isoformat()
+            if not xextra.important(i.get("title", "")): nd[day] = nd.get(day, 0) + 1
         state["days"][day] = state["days"].get(day, 0) + 1
 
     # 5. daily digest, link in the first reply
@@ -252,6 +257,7 @@ def main(now=None):
     keep = (now - dt.timedelta(days=40)).date().isoformat()
     state["days"] = {d: n for d, n in state["days"].items() if d >= keep}
     state["out_days"] = {d: n for d, n in state["out_days"].items() if d >= keep}
+    state["news_days"] = {d: n for d, n in state.get("news_days", {}).items() if d >= keep}
     state["link_days"] = {d: n for d, n in state["link_days"].items() if d >= keep}
     state["log"] = dict(list(state["log"].items())[-400:])
     if not dry: sp.write_text(json.dumps(state, indent=0))
