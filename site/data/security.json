@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:01:02+00:00",
+ "generated_at": "2026-12-10T16:01:02+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -15,7 +15,10 @@
    "id": "CVE-2026-141386",
    "keyword": "openai",
    "published": "2026-12-10T06:17:02.060",
-   "severity": null,
+   "severity": [
+    "LOW",
+    3.8
+   ],
    "summary": "The AI Engine  WordPress plugin before 3.9.9 does not validate the video ID passed to its video helper REST routes before appending it to an OpenAI API URL that carries the site's stored API key, allowing users with the Editor role and above to read and delete arbitrary files and",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141386"
   },

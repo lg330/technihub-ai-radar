@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:02:56+00:00",
+ "generated_at": "2026-12-10T16:02:37+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 68,
- "headlines_7d_sample": 324,
+ "headlines_24h": 71,
+ "headlines_7d_sample": 323,
  "baseline_note": null,
  "rising": [
   {
    "term": "coding",
    "count": 3,
    "prev": 0,
-   "lift": 14.3,
+   "lift": 13.6,
    "examples": [
     {
      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
@@ -114,7 +114,7 @@
    "term": "robots",
    "count": 3,
    "prev": 1,
-   "lift": 7.1,
+   "lift": 6.8,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -134,10 +134,33 @@
    ]
   },
   {
+   "term": "man",
+   "count": 3,
+   "prev": 2,
+   "lift": 4.5,
+   "examples": [
+    {
+     "title": "Meet the man who designed Anthropic’s wild corporate structure",
+     "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+     "domain": "The Verge"
+    },
+    {
+     "title": "ChatGPT spots man is having stroke in chat about tech support",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
    "term": "data center",
    "count": 4,
    "prev": 4,
-   "lift": 3.8,
+   "lift": 3.6,
    "examples": [
     {
      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
@@ -157,10 +180,33 @@
    ]
   },
   {
+   "term": "business",
+   "count": 4,
+   "prev": 4,
+   "lift": 3.6,
+   "examples": [
+    {
+     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia Outlines New Risks to Its Business in Filing",
+     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "chatgpt",
    "count": 5,
    "prev": 7,
-   "lift": 3.0,
+   "lift": 2.8,
    "examples": [
     {
      "title": "ChatGPT spots man is having stroke in chat about tech support",
@@ -183,7 +229,7 @@
    "term": "nvidia chips",
    "count": 3,
    "prev": 4,
-   "lift": 2.9,
+   "lift": 2.7,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -206,7 +252,7 @@
    "term": "startup",
    "count": 3,
    "prev": 4,
-   "lift": 2.9,
+   "lift": 2.7,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -229,7 +275,7 @@
    "term": "sales",
    "count": 3,
    "prev": 4,
-   "lift": 2.9,
+   "lift": 2.7,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -249,33 +295,10 @@
    ]
   },
   {
-   "term": "business",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.9,
-   "examples": [
-    {
-     "title": "Nvidia Outlines New Risks to Its Business in Filing",
-     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia just issued a slew of new warnings about problems with its business",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
-     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
    "term": "google",
    "count": 4,
    "prev": 12,
-   "lift": 1.5,
+   "lift": 1.4,
    "examples": [
     {
      "title": "I wore Google’s trendy new AI glasses for a week",
@@ -291,29 +314,6 @@
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
      "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "claude",
-   "count": 3,
-   "prev": 9,
-   "lift": 1.4,
-   "examples": [
-    {
-     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
-     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
-     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
-     "domain": "ZDNET"
     }
    ]
   }
