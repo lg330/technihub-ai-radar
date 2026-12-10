@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:02:59+00:00",
+ "generated_at": "2026-12-10T13:02:40+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,12 +70,12 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 20
+   "items": 19
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 76,
- "headlines_7d_sample": 310,
+ "headlines_24h": 78,
+ "headlines_7d_sample": 311,
  "baseline_note": null,
  "rising": [
   {
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.2,
+   "lift": 12.0,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "coding",
+   "count": 3,
+   "prev": 0,
+   "lift": 12.0,
+   "examples": [
+    {
+     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+     "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+     "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+     "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "robots",
    "count": 3,
    "prev": 1,
-   "lift": 6.1,
+   "lift": 6.0,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -137,7 +160,7 @@
    "term": "data center",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
@@ -160,7 +183,7 @@
    "term": "chatgpt",
    "count": 6,
    "prev": 7,
-   "lift": 3.1,
+   "lift": 3.0,
    "examples": [
     {
      "title": "ChatGPT spots man is having stroke in chat about tech support",
@@ -291,29 +314,6 @@
      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
      "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "claude",
-   "count": 4,
-   "prev": 9,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
-     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
-     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
-     "domain": "ZDNET"
     }
    ]
   }

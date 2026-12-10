@@ -1,8 +1,16 @@
 {
- "generated_at": "2026-12-10T12:01:10+00:00",
+ "generated_at": "2026-12-10T13:01:06+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-141125",
+   "keyword": "hugging face",
+   "published": "2026-12-10T12:18:30.357",
+   "severity": null,
+   "summary": "In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a media column (such as an Image o",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141125"
+  },
   {
    "id": "CVE-2026-141386",
    "keyword": "openai",
@@ -396,17 +404,6 @@
    ],
    "summary": "Agenta is an open-source LLMOps platform. Prior to 0.122.5, the full-text content filter accepted by POST /api/spans/query passes a user-supplied search term through api/oss/src/dbs/postgres/tracing/utils.py in _handle_fts_field without parameter binding or escaping, allowing an ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142652"
-  },
-  {
-   "id": "CVE-2026-112253",
-   "keyword": "transformers",
-   "published": "2026-12-03T12:18:00.393",
-   "severity": [
-    "HIGH",
-    7.5
-   ],
-   "summary": "Improper Restriction of XML External Entity Reference vulnerability in Apache Camel XSLT Saxon component.\n\n\n\nThis issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.\n\n\n\nApache Camel's camel-xslt-saxon XsltSaxonAggregationStr",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-112253"
   }
  ]
 }
