@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-10T14:01:05+00:00",
+ "generated_at": "2026-12-10T15:01:02+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Increased HTTP Errors in Beirut, Lebanon",
+     "impact": "minor",
+     "status": "identified",
+     "updated": "2026-12-10T14:57:27.599Z"
+    },
     {
      "name": "SSL Certificate Provisioning Delays",
      "impact": "minor",
