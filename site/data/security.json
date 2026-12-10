@@ -1,8 +1,16 @@
 {
- "generated_at": "2026-12-10T06:01:05+00:00",
+ "generated_at": "2026-12-10T07:01:17+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-141386",
+   "keyword": "openai",
+   "published": "2026-12-10T06:17:02.060",
+   "severity": null,
+   "summary": "The AI Engine  WordPress plugin before 3.9.9 does not validate the video ID passed to its video helper REST routes before appending it to an OpenAI API URL that carries the site's stored API key, allowing users with the Editor role and above to read and delete arbitrary files and",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141386"
+  },
   {
    "id": "CVE-2026-65955",
    "keyword": "llm",
@@ -407,14 +415,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio_net: check RX buffer length before DMA sync\n\nAn RX queue that uses the DMA API (rq->use_page_pool_dma, for example\nwith VIRTIO_F_ACCESS_PLATFORM) syncs each received buffer with\npage_pool_dma_sync_for_cpu",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143400"
-  },
-  {
-   "id": "CVE-2026-143319",
-   "keyword": "llm",
-   "published": "2026-12-03T10:18:19.170",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: hci_core: Initialize IRK before publication\n\nhci_add_irk() initializes the identity address and address type of a newly\nallocated IRK, publishes it on hdev->identity_resolving_keys, and only then\ninit",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143319"
   }
  ]
 }
