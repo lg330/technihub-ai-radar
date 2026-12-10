@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:17:33+00:00",
+ "generated_at": "2026-12-10T22:18:53+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 13
+   "items": 12
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 56,
- "headlines_7d_sample": 341,
+ "headlines_24h": 57,
+ "headlines_7d_sample": 342,
  "baseline_note": null,
  "rising": [
   {
    "term": "salary",
-   "count": 4,
-   "prev": 0,
-   "lift": 24.4,
+   "count": 3,
+   "prev": 1,
+   "lift": 9.0,
    "examples": [
     {
      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -111,33 +111,10 @@
    ]
   },
   {
-   "term": "scandal",
-   "count": 3,
-   "prev": 2,
-   "lift": 6.1,
-   "examples": [
-    {
-     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-     "domain": "Wired"
-    }
-   ]
-  },
-  {
    "term": "gemini",
    "count": 4,
    "prev": 3,
-   "lift": 6.1,
+   "lift": 6.0,
    "examples": [
     {
      "title": "Google’s new Gemini transcription models are built right into the app",
@@ -157,10 +134,33 @@
    ]
   },
   {
+   "term": "scandal",
+   "count": 3,
+   "prev": 2,
+   "lift": 6.0,
+   "examples": [
+    {
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+     "domain": "Wired"
+    }
+   ]
+  },
+  {
    "term": "sales",
    "count": 3,
    "prev": 3,
-   "lift": 4.6,
+   "lift": 4.5,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -183,17 +183,17 @@
    "term": "business",
    "count": 4,
    "prev": 5,
-   "lift": 4.1,
+   "lift": 4.0,
    "examples": [
-    {
-     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-     "domain": "Wired"
-    },
     {
      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
      "domain": "The New York Times"
+    },
+    {
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+     "domain": "Wired"
     },
     {
      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
@@ -206,7 +206,7 @@
    "term": "startup",
    "count": 3,
    "prev": 4,
-   "lift": 3.7,
+   "lift": 3.6,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -229,7 +229,7 @@
    "term": "huang's",
    "count": 3,
    "prev": 4,
-   "lift": 3.7,
+   "lift": 3.6,
    "examples": [
     {
      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
@@ -297,9 +297,14 @@
   {
    "term": "chatgpt",
    "count": 4,
-   "prev": 9,
-   "lift": 2.4,
+   "prev": 10,
+   "lift": 2.2,
    "examples": [
+    {
+     "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "domain": "The Verge"
+    },
     {
      "title": "ChatGPT users can book doctor appointments through the app now – how it works",
      "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
@@ -309,11 +314,6 @@
      "title": "ChatGPT spots man is having stroke in chat about tech support",
      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
-    },
-    {
-     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-     "domain": "The Verge"
     }
    ]
   }
