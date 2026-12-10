@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:08:27+00:00",
+ "generated_at": "2026-12-10T12:02:59+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 77,
- "headlines_7d_sample": 307,
+ "headlines_24h": 76,
+ "headlines_7d_sample": 310,
  "baseline_note": null,
  "rising": [
   {
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.0,
+   "lift": 12.2,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -114,7 +114,7 @@
    "term": "robots",
    "count": 3,
    "prev": 1,
-   "lift": 6.0,
+   "lift": 6.1,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -137,7 +137,7 @@
    "term": "data center",
    "count": 4,
    "prev": 3,
-   "lift": 4.0,
+   "lift": 4.1,
    "examples": [
     {
      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
@@ -158,10 +158,15 @@
   },
   {
    "term": "chatgpt",
-   "count": 5,
+   "count": 6,
    "prev": 7,
-   "lift": 2.5,
+   "lift": 3.1,
    "examples": [
+    {
+     "title": "ChatGPT spots man is having stroke in chat about tech support",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
     {
      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
@@ -171,11 +176,6 @@
      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
-     "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
-     "domain": "Engadget"
     }
    ]
   },

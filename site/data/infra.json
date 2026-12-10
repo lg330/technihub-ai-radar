@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-10T11:06:53+00:00",
+ "generated_at": "2026-12-10T12:01:10+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "SSL Certificate Provisioning Delays",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-10T11:53:04.238Z"
+    },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
