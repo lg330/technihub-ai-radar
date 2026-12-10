@@ -1,6 +1,6 @@
 {
  "_note": "Editorial content for the page: countdowns/milestones, risk signals, long-term risk views and per-category advice. Hand-kept and sourced; re-check weekly. Countdowns only for dates already set. Plain text only (the page escapes everything).",
- "checked": "2026-12-03",
+ "checked": "2026-12-10",
  "countdowns": [
   {
    "id": "c1",
@@ -97,16 +97,16 @@
    "id": "l1",
    "kind": "range",
    "title": "First general AI system (Metaculus definition): forecasters' median date",
-   "big": "late 2031",
+   "big": "mid-2030",
    "unit": "median",
    "range": [
     2026,
     2044,
-    2027.45,
-    2042.3,
-    2031.9
+    2028.15,
+    2035.67,
+    2030.5
    ],
-   "foot": "Metaculus community (1,421 forecasters), checked 3 Dec 2026: median 29 Nov 2031; bar shows the middle half of forecasts, Jun 2027 to Apr 2042. Forecasts move often.",
+   "foot": "Metaculus community (about 1,900 forecasters), checked 10 Dec 2026: median 3 Jul 2030 (was 29 Nov 2031 on 3 Dec); bar shows the range the page gives, Feb 2028 to Sep 2035. Forecasts move often.",
    "src": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
   },
   {
@@ -261,6 +261,233 @@
  },
  "topics": [
   {
+   "id": "t-uk-cma-meta-whatsapp-agents",
+   "title": "UK competition watchdog investigates whether Meta is breaking competition law by blocking rival AI agents from WhatsApp",
+   "updated": "2026-12-10",
+   "status": "UK regulator action (Competition and Markets Authority, 9 Dec), reported by AP and Engadget",
+   "editor": "TechniHub editor",
+   "summary": "On 9 Dec 2026 the UK's Competition and Markets Authority (CMA) opened an investigation into whether Meta is abusing a dominant position by blocking rival AI agents from working through WhatsApp, AP reports. CMA chief executive Sarah Cardell said: \"We're concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp\". Meta says there is no reason for the regulator to intervene.",
+   "known": [
+    [
+     "The CMA is investigating whether Meta has broken UK competition law by preventing third-party AI agents from interacting with users on WhatsApp.",
+     "https://abcnews.com/Business/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138791027"
+    ],
+    [
+     "AP reports that when Meta launched its own AI agent, Muse, in the UK in November 2026, it moved to bar several competing agents from WhatsApp.",
+     "https://abcnews.com/Business/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138791027"
+    ],
+    [
+     "While the investigation runs, the CMA may require Meta to let agents built by other companies run on WhatsApp; no such order has been reported.",
+     "https://abcnews.com/Business/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138791027"
+    ],
+    [
+     "Regulators elsewhere, including the European Union, have opened similar investigations into Meta's WhatsApp AI policy.",
+     "https://abcnews.com/Business/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138791027"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No finding has been made; an investigation is not a ruling that Meta broke the law, and no end date has been given.",
+     "https://abcnews.com/Business/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138791027"
+    ]
+   ],
+   "claims": [
+    [
+     "Meta says people have many AI options, available through app stores, operating systems, devices, websites and industry partnerships.",
+     "https://abcnews.com/Business/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138791027"
+    ],
+    [
+     "Engadget reports the UK antitrust investigation concerns Meta blocking third-party AI agents from WhatsApp.",
+     "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+    ]
+   ],
+   "act": "If you build or use an AI agent on WhatsApp in the UK, follow the CMA's case for any interim order that could change access."
+  },
+  {
+   "id": "t-hawley-datacenter-moratorium",
+   "title": "Senator Josh Hawley introduces a bill for a one-year US moratorium on building new AI data centers: \"We need a federal AI data center moratorium\"",
+   "updated": "2026-12-10",
+   "status": "Bill introduced in the US Senate (senator's own announcement, 9 Dec), reported by TechCrunch and Engadget; a proposal, not law",
+   "editor": "TechniHub editor",
+   "summary": "On 9 Dec 2026 US Senator Josh Hawley, a Missouri Republican, introduced the Moratorium on AI Data Centers Act, which would pause construction of new AI data centers and upgrades of existing ones for one year unless a facility meets five conditions, according to his office. Hawley said: \"We need a federal AI data center moratorium until Congress passes a bill of rights\". TechCrunch calls it the first data center moratorium bill from a Republican.",
+   "known": [
+    [
+     "The bill would impose a one-year moratorium on building new AI data centers and upgrading existing ones.",
+     "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
+    ],
+    [
+     "A facility is exempt only if it meets all five conditions: it covers its own electricity, water and other utility costs; pays 150% of market value for land taken by eminent domain; holds local hearings; discloses all tax breaks and subsidies; and does not use non-disclosure agreements to keep residents from reviewing the project.",
+     "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
+    ],
+    [
+     "Hawley says American families \"bear the burden of high utility bills\".",
+     "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The bill has only been introduced; no committee vote or co-sponsors have been reported, and it is not law.",
+     "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    ]
+   ],
+   "claims": [
+    [
+     "TechCrunch reports this is the first data center moratorium bill from a Republican.",
+     "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    ],
+    [
+     "Engadget describes it as a proposed one-year moratorium on AI data center construction.",
+     "https://engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction"
+    ]
+   ],
+   "act": "Follow the bill's progress in the US Senate; it would need to pass both chambers and be signed to take effect."
+  },
+  {
+   "id": "t-warren-ai-executives-jail",
+   "title": "Senator Elizabeth Warren says executives who set loose AI that puts people at risk \"should face serious consequences\", including possible jail time",
+   "updated": "2026-12-10",
+   "status": "Senator's speech at the Council on Foreign Relations (9 Dec), prepared remarks reported by Yahoo Finance and The Guardian",
+   "editor": "TechniHub editor",
+   "summary": "On 9 Dec 2026 US Senator Elizabeth Warren called for possible jail time for executives whose dangerous AI models hurt people, saying in prepared remarks for a Council on Foreign Relations speech that \"the executives who set loose AI that puts people at risk should face serious consequences\", Yahoo Finance reports. She also proposed mandatory safety standards for the most advanced AI models and government inspectors inside the companies that build them.",
+   "known": [
+    [
+     "Warren's prepared remarks said: \"We cannot accept the excuse that AI models did something unexpected\".",
+     "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html"
+    ],
+    [
+     "She proposed mandatory safety standards for the most advanced AI models, the power to block models that fail them, and government inspectors inside the companies that build them.",
+     "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html"
+    ],
+    [
+     "Warren said she is updating a bill she introduced with the late Republican Senator Lindsey Graham to create a federal regulator for Big Tech.",
+     "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html"
+    ],
+    [
+     "On companies that repeatedly break the rules, Warren said: \"Shut them down\".",
+     "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No updated bill text has been published, and these are proposals, not law.",
+     "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html"
+    ]
+   ],
+   "claims": [
+    [
+     "Warren compared AI self-certification to meat safety: \"We don't accept self-certification of the safety of ground beef\".",
+     "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html"
+    ],
+    [
+     "The Guardian reports that Warren suggested jail time for AI executives who \"put people at risk\".",
+     "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time"
+    ]
+   ],
+   "act": "Follow whether Warren's updated Big Tech regulator bill is introduced and what it requires of AI companies."
+  },
+  {
+   "id": "t-pew-ai-views-negative",
+   "title": "Pew survey: Americans' views of AI turned more negative in 2026, with 52% negative about its effect on the environment, up from 25% in 2024",
+   "updated": "2026-12-10",
+   "status": "Pew Research Center survey (published 9 Dec), figures via trade press (Engadget)",
+   "editor": "TechniHub editor",
+   "summary": "A Pew Research Center survey published on 9 Dec 2026 found Americans' views of AI turned more negative between 2024 and 2026, Engadget reports: the share negative about AI's effect on the environment rose from 25% to 52%, and on education from 34% to 51%. Engadget says there was no area in which views of AI had become more positive.",
+   "known": [
+    [
+     "The survey polled more than 5,000 US adults.",
+     "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+    ],
+    [
+     "Negative views of AI's effect on the environment rose from 25% in 2024 to 52% in 2026.",
+     "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+    ],
+    [
+     "Negative views of AI's effect on education rose from 34% to 51%.",
+     "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+    ],
+    [
+     "More than half of respondents expect AI to seriously damage the entertainment industry within 20 years, Engadget reports.",
+     "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+    ],
+    [
+     "Engadget, citing Pew's summary, says much of the shift was driven by the youngest adults.",
+     "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The figures here are as reported by Engadget; the exact survey dates are not given in that report.",
+     "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+    ]
+   ],
+   "claims": [],
+   "act": "Read Pew's full report for the exact question wording before comparing these figures with other polls."
+  },
+  {
+   "id": "t-us-unemployment-ai-attacks",
+   "title": "AI attacks hit at least 17 US states' unemployment systems in six days and at least seven took their portals offline, a state official tells AP",
+   "updated": "2026-12-10",
+   "status": "Associated Press report (9 Dec) based on an unnamed state official; outages and state statements reported by CBS News (10 Dec); no state or federal agency has said AI was used",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "On 9 Dec 2026 the Associated Press reported that artificial intelligence attacks hit at least 17 US states' unemployment systems over six days and that at least seven states took their portals offline, according to a government official in an affected state. The official described spikes in claims filed in the names of dead people and unusual changes to claimants' email and bank details. On 10 Dec CBS News reported that Wisconsin's governor's office said the state took its unemployment portal offline \"to protect claimants' information\", and Maryland Governor Wes Moore said multiple states, including Maryland, are managing outages; neither mentioned AI. The US Labor Department has not commented publicly.",
+   "known": [
+    [
+     "According to the AP's source, the attacks began on Friday 4 Dec and hit at least 17 states' unemployment systems over six days; at least seven states took their portals offline.",
+     "https://www.bostonglobe.com/2026/12/09/business/ai-attacks-hit-state-unemployment-systems/"
+    ],
+    [
+     "The official said attacks varied by state and included spikes in claims filed by people who are dead and an unusual number of changes to claimants' email and banking information.",
+     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
+    ],
+    [
+     "The official said the US Labor Department was told about the attacks at a meeting with states on Wednesday 9 Dec.",
+     "https://www.clickondetroit.com/tech/2026/12/10/ai-attacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/"
+    ],
+    [
+     "On the evening of 9 Dec the AP found unemployment sites down in at least nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin; some posted notices telling claimants to call instead.",
+     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
+    ],
+    [
+     "The Labor Department did not immediately respond to AP's questions.",
+     "https://www.bostonglobe.com/2026/12/09/business/ai-attacks-hit-state-unemployment-systems/"
+    ],
+    [
+     "Wisconsin Governor Tony Evers' office said the state temporarily took its unemployment insurance portal offline to protect claimants' information and that claims were still being processed.",
+     "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+    ],
+    [
+     "Maryland Governor Wes Moore said \"multiple states across the country, including Maryland, are currently managing outages\" and that Maryland is taking every precaution to keep its system secure.",
+     "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+    ],
+    [
+     "Kansas's Department of Labor said its portal was dealing with a \"technical incident\"; unemployment sites in Maryland, Texas, New Jersey, Kansas, Pennsylvania, South Dakota, South Carolina and Wisconsin were down or showed offline notices on the evening of 9 Dec.",
+     "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The AP says it is not clear that all of the sites found offline were down because of attacks.",
+     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
+    ],
+    [
+     "The AI claim still comes from one unnamed official; the states that commented (Wisconsin, Maryland, Kansas) did not mention AI, and no agency has said who is behind the attacks or how much money or data was affected.",
+     "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+    ]
+   ],
+   "claims": [
+    [
+     "Haywood Talcove, CEO of LexisNexis Risk Solutions Government, says the attacks could become more widespread and that government agencies should block AI agents for now.",
+     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
+    ],
+    [
+     "Talcove says infrastructure is being attacked and it will cost taxpayers and people in need a lot of money.",
+     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
+    ]
+   ],
+   "act": "If you claim unemployment benefits in the US, check your state agency's official site or phone line for notices, and report any change to your email or bank details that you did not make."
+  },
+  {
    "id": "t-australia-ai-cyber-attacks",
    "title": "Australia's PM calls for a global response to AI-assisted data breaches as a wave of cyber attacks hits Woolworths, Australia Post and banks",
    "updated": "2026-12-10",
@@ -326,58 +553,6 @@
     ]
    ],
    "act": "If you are a Woolworths, Australia Post or bank customer in Australia, be wary of emails, texts and calls that use your details, and check notices only on the companies' official sites."
-  },
-  {
-   "id": "t-us-unemployment-ai-attacks",
-   "title": "AI attacks hit at least 17 US states' unemployment systems in six days and at least seven took their portals offline, a state official tells AP",
-   "updated": "2026-12-10",
-   "status": "Associated Press report (9 Dec), based on an unnamed state official; Labor Department had not responded",
-   "editor": "TechniHub editor",
-   "confidence": "unconfirmed",
-   "summary": "On 9 Dec 2026 the Associated Press reported that artificial intelligence attacks hit at least 17 US states' unemployment systems over six days and that at least seven states took their portals offline, according to a government official in an affected state. The official described spikes in claims filed in the names of dead people and unusual changes to claimants' email and bank details; the US Labor Department did not immediately respond to AP.",
-   "known": [
-    [
-     "According to the AP's source, the attacks began on Friday 4 Dec and hit at least 17 states' unemployment systems over six days; at least seven states took their portals offline.",
-     "https://www.bostonglobe.com/2026/12/09/business/ai-attacks-hit-state-unemployment-systems/"
-    ],
-    [
-     "The official said attacks varied by state and included spikes in claims filed by people who are dead and an unusual number of changes to claimants' email and banking information.",
-     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
-    ],
-    [
-     "The official said the US Labor Department was told about the attacks at a meeting with states on Wednesday 9 Dec.",
-     "https://www.clickondetroit.com/tech/2026/12/10/ai-attacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/"
-    ],
-    [
-     "On the evening of 9 Dec the AP found unemployment sites down in at least nine states: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin; some posted notices telling claimants to call instead.",
-     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
-    ],
-    [
-     "The Labor Department did not immediately respond to AP's questions.",
-     "https://www.bostonglobe.com/2026/12/09/business/ai-attacks-hit-state-unemployment-systems/"
-    ]
-   ],
-   "not_shown": [
-    [
-     "The AP says it is not clear that all of the sites found offline were down because of attacks.",
-     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
-    ],
-    [
-     "No state or federal agency has publicly confirmed the attacks or said who is behind them, how AI was used, or how much money or data was affected.",
-     "https://www.bostonglobe.com/2026/12/09/business/ai-attacks-hit-state-unemployment-systems/"
-    ]
-   ],
-   "claims": [
-    [
-     "Haywood Talcove, CEO of LexisNexis Risk Solutions Government, says the attacks could become more widespread and that government agencies should block AI agents for now.",
-     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
-    ],
-    [
-     "Talcove says infrastructure is being attacked and it will cost taxpayers and people in need a lot of money.",
-     "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
-    ]
-   ],
-   "act": "If you claim unemployment benefits in the US, check your state agency's official site or phone line for notices, and report any change to your email or bank details that you did not make."
   },
   {
    "id": "t-nvidia-china-chips",
@@ -2034,7 +2209,7 @@
   "note": "Open-weights models can be downloaded and run by anyone (each listed with a Hugging Face link). Same index as the main list, so scores compare directly. Numbers 9 and 10 are tied at 18."
  },
  "agents_web": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-10",
   "who": {
    "title": "Which AI agents are browsing",
    "period": "October 2026",
