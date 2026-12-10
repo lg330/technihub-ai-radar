@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:17:44+00:00",
+ "generated_at": "2026-12-10T00:17:39+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 6
+   "items": 7
   }
  ],
- "headlines_24h": 73,
- "headlines_7d_sample": 303,
+ "headlines_24h": 74,
+ "headlines_7d_sample": 304,
  "baseline_note": null,
  "rising": [
   {
    "term": "shooter",
    "count": 3,
    "prev": 0,
-   "lift": 12.5,
+   "lift": 12.3,
    "examples": [
     {
      "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
@@ -114,7 +114,7 @@
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.5,
+   "lift": 12.3,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -135,10 +135,15 @@
   },
   {
    "term": "data center",
-   "count": 3,
+   "count": 4,
    "prev": 3,
-   "lift": 3.1,
+   "lift": 4.1,
    "examples": [
+    {
+     "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+     "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+     "domain": "Engadget"
+    },
     {
      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
@@ -148,11 +153,6 @@
      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "New Data Center Demos an Energy-Saving Mode",
-     "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-     "domain": "IEEE Spectrum"
     }
    ]
   },
@@ -229,7 +229,7 @@
    "term": "security",
    "count": 4,
    "prev": 9,
-   "lift": 1.7,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -252,7 +252,7 @@
    "term": "claude",
    "count": 4,
    "prev": 9,
-   "lift": 1.7,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",

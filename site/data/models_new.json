@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09T23:20:44+00:00",
+ "generated_at": "2026-12-10T00:21:14+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
  "models_listed": 433,
- "new_7d": 7,
- "new_14d": 13,
+ "new_7d": 5,
+ "new_14d": 12,
  "free_models": 6,
  "open_weight_share_pct": 41,
  "median_price_in": 0.5,
@@ -321,26 +321,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl"
-  },
-  {
-   "id": "inclusionai/ling-3.2-air",
-   "name": "Ling 3.2 Air",
-   "maker": "inclusionAI",
-   "org": "inclusionai",
-   "added": "2026-11-25",
-   "in": 0.5,
-   "out": 1.0,
-   "free": false,
-   "context": 262144,
-   "open": true,
-   "inputs": [
-    "text",
-    "image"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/inclusionai/ling-3.2-air"
   }
  ],
  "newest_by_company": [
@@ -438,8 +418,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-10-17",
-   "in": 0.045,
-   "out": 0.25,
+   "in": 0.02,
+   "out": 0.2,
    "free": false,
    "context": 1048576,
    "open": true,
