@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:03:14+00:00",
+ "generated_at": "2026-12-10T09:02:40+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,7 +83,7 @@
    "items": 7
   }
  ],
- "headlines_24h": 75,
+ "headlines_24h": 76,
  "headlines_7d_sample": 308,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.3,
+   "lift": 12.2,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -111,15 +111,15 @@
    ]
   },
   {
-   "term": "million",
+   "term": "robots",
    "count": 3,
    "prev": 1,
-   "lift": 6.2,
+   "lift": 6.1,
    "examples": [
     {
-     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-     "domain": "CNBC"
+     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+     "domain": "Wired"
     },
     {
      "title": "World Mechanics launches with $30 million to to peer inside the AI that powers robots",
@@ -160,7 +160,7 @@
    "term": "chatgpt",
    "count": 5,
    "prev": 7,
-   "lift": 2.6,
+   "lift": 2.5,
    "examples": [
     {
      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -183,7 +183,7 @@
    "term": "nvidia chips",
    "count": 3,
    "prev": 4,
-   "lift": 2.5,
+   "lift": 2.4,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -203,10 +203,33 @@
    ]
   },
   {
+   "term": "startup",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.4,
+   "examples": [
+    {
+     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Former product chief at X launches trust infrastructure startup called Foil",
+     "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+     "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "sales",
    "count": 3,
    "prev": 4,
-   "lift": 2.5,
+   "lift": 2.4,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -229,17 +252,17 @@
    "term": "business",
    "count": 3,
    "prev": 4,
-   "lift": 2.5,
+   "lift": 2.4,
    "examples": [
-    {
-     "title": "Nvidia just issued a slew of new warnings about problems with its business",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-     "domain": "TechCrunch"
-    },
     {
      "title": "Nvidia Outlines New Risks to Its Business in Filing",
      "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
      "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "domain": "TechCrunch"
     },
     {
      "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
@@ -252,7 +275,7 @@
    "term": "amazon",
    "count": 3,
    "prev": 5,
-   "lift": 2.1,
+   "lift": 2.0,
    "examples": [
     {
      "title": "Amazon trials step-climbing robot delivery dog in Texas",
@@ -291,29 +314,6 @@
      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
-    }
-   ]
-  },
-  {
-   "term": "claude",
-   "count": 4,
-   "prev": 9,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
-     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
-     "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
-     "domain": "ZDNET"
     }
    ]
   }
