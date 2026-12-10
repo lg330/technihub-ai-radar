@@ -17,8 +17,8 @@
   ],
   "mistral": [
    "Mistral AI",
-   "up",
-   "our measurement"
+   "degraded",
+   "our measurement, slow (> 3000 ms)"
   ],
   "deepseek": [
    "DeepSeek",
@@ -52,11 +52,6 @@
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-42330"
   ],
-  "CVE-2026-79757": [
-   "openai",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-79757"
-  ],
   "CVE-2026-77631": [
    "model context protocol",
    "CRITICAL",
@@ -83,14 +78,9 @@
    "https://nvd.nist.gov/vuln/detail/CVE-2026-146661"
   ],
   "CVE-2026-146595": [
-   "openai",
+   "anthropic",
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-146595"
-  ],
-  "CVE-2026-145918": [
-   "openai",
-   "HIGH",
-   "https://nvd.nist.gov/vuln/detail/CVE-2026-145918"
   ],
   "CVE-2026-145808": [
    "transformers",
@@ -131,6 +121,11 @@
    "transformers",
    "HIGH",
    "https://nvd.nist.gov/vuln/detail/CVE-2026-112253"
+  ],
+  "CVE-2026-143270": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-143270"
   ]
  },
  "harm": {
@@ -480,7 +475,7 @@
  ],
  "agents": [
   "2026-12-10",
-  87496
+  87503
  ],
  "retired": [
   "Anthropic claude-opus-4-1-20250805",
