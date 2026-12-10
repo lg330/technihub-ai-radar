@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:22:35+00:00",
+ "generated_at": "2026-12-10T23:16:00+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -57,6 +57,28 @@
    ],
    "summary": "MLflow  PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-134004"
+  },
+  {
+   "id": "CVE-2026-134002",
+   "keyword": "tensorflow",
+   "published": "2026-12-10T19:20:34.903",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a m",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-134002"
+  },
+  {
+   "id": "CVE-2026-134001",
+   "keyword": "tensorflow",
+   "published": "2026-12-10T19:20:34.690",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a m",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-134001"
   },
   {
    "id": "CVE-2026-133998",
@@ -414,22 +436,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/xe/dma-buf: Validate BOs on export to charge the exporter\n\nxe_gem_prime_export() calls ttm_bo_setup_export() to make sure the\nexporter is charged for the memory backing an exported BO. However,\nthat only pop",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143658"
-  },
-  {
-   "id": "CVE-2026-143620",
-   "keyword": "llm",
-   "published": "2026-12-07T02:18:33.590",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: hci_qca: clear qca_memdump when discarding dump packets\n\nqca_controller_memdump() frees qca_memdump when a memdump packet with a\nnon-zero sequence number arrives while QCA_MEMDUMP_COLLECTION is not\nse",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143620"
-  },
-  {
-   "id": "CVE-2026-143582",
-   "keyword": "llm",
-   "published": "2026-12-07T02:18:29.160",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: llsec: reject secured frames with security level 0\n\nmac802154_llsec_decrypt() handles every received frame that has the\nSecurity Enabled bit set.  The security level is taken from the\nauxiliary securi",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143582"
   }
  ]
 }
