@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T00:18:36+00:00",
+ "generated_at": "2026-12-10T01:11:00+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1348,
-   "stories_7d": 7765,
+   "stories_24h": 1363,
+   "stories_7d": 7760,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "Nvidia",
-     20
+     23
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,51 +32,35 @@
      1
     ]
    ],
-   "as_of": "2026-12-10T00:18:36+00:00"
+   "as_of": "2026-12-10T01:11:00+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 132,
-   "sample_seconds": 122,
-   "posts_sampled": 3831,
-   "ai_posts_per_hour": 679,
-   "spikes": {
-    "nvidia+legal": {
-     "now": 89,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "samples_in_baseline": 133,
+   "sample_seconds": 120,
+   "posts_sampled": 3789,
+   "ai_posts_per_hour": 720,
+   "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     295
-    ],
-    [
-     "OpenAI / ChatGPT",
-     177
-    ],
-    [
-     "Google Gemini",
-     89
-    ],
-    [
-     "Hugging Face",
-     59
-    ],
-    [
-     "xAI / Grok",
-     30
+     360
     ],
     [
      "Anthropic / Claude",
-     30
+     150
+    ],
+    [
+     "OpenAI / ChatGPT",
+     150
+    ],
+    [
+     "Qwen (Alibaba)",
+     60
     ]
    ],
-   "as_of": "2026-12-10T00:18:36+00:00"
+   "as_of": "2026-12-10T01:11:00+00:00"
   },
   "x": {
    "ok": true,
@@ -359,24 +343,6 @@
    "serious": true,
    "urgent": false,
    "score": 4.0
-  },
-  {
-   "key": "nvidia+legal",
-   "label": "Nvidia · legal action",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 89,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": true,
-   "urgent": false,
-   "score": 3.9
   }
  ],
  "urgent": [],
@@ -387,7 +353,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 4680,
+    "stars": 4730,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -415,7 +381,7 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 773,
+    "stars": 774,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
@@ -429,7 +395,7 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 703,
+    "stars": 706,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
