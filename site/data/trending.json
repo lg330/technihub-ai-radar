@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:17:46+00:00",
+ "generated_at": "2026-12-10T21:17:33+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 60,
- "headlines_7d_sample": 336,
+ "headlines_24h": 56,
+ "headlines_7d_sample": 341,
  "baseline_note": null,
  "rising": [
   {
    "term": "salary",
    "count": 4,
    "prev": 0,
-   "lift": 22.4,
+   "lift": 24.4,
    "examples": [
     {
      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -111,25 +111,25 @@
    ]
   },
   {
-   "term": "robots",
+   "term": "scandal",
    "count": 3,
-   "prev": 1,
-   "lift": 8.4,
+   "prev": 2,
+   "lift": 6.1,
    "examples": [
     {
-     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
      "domain": "Wired"
     },
     {
-     "title": "World Mechanics launches with $30 million to to peer inside the AI that powers robots",
-     "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-     "domain": "TechCrunch"
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
-     "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-     "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-     "domain": "TechCrunch"
+     "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+     "domain": "Wired"
     }
    ]
   },
@@ -137,7 +137,7 @@
    "term": "gemini",
    "count": 4,
    "prev": 3,
-   "lift": 5.6,
+   "lift": 6.1,
    "examples": [
     {
      "title": "Google’s new Gemini transcription models are built right into the app",
@@ -160,7 +160,7 @@
    "term": "sales",
    "count": 3,
    "prev": 3,
-   "lift": 4.2,
+   "lift": 4.6,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -180,10 +180,33 @@
    ]
   },
   {
+   "term": "business",
+   "count": 4,
+   "prev": 5,
+   "lift": 4.1,
+   "examples": [
+    {
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+     "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "startup",
    "count": 3,
    "prev": 4,
-   "lift": 3.4,
+   "lift": 3.7,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -206,7 +229,7 @@
    "term": "huang's",
    "count": 3,
    "prev": 4,
-   "lift": 3.4,
+   "lift": 3.7,
    "examples": [
     {
      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
@@ -226,79 +249,10 @@
    ]
   },
   {
-   "term": "chatgpt",
-   "count": 5,
-   "prev": 8,
-   "lift": 3.1,
-   "examples": [
-    {
-     "title": "ChatGPT users can book doctor appointments through the app now – how it works",
-     "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "ChatGPT spots man is having stroke in chat about tech support",
-     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "data center",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.8,
-   "examples": [
-    {
-     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
-     "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "business",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.8,
-   "examples": [
-    {
-     "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-     "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia just issued a slew of new warnings about problems with its business",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "app",
    "count": 3,
    "prev": 5,
-   "lift": 2.8,
+   "lift": 3.0,
    "examples": [
     {
      "title": "Google’s new Gemini transcription models are built right into the app",
@@ -314,6 +268,52 @@
      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "google",
+   "count": 6,
+   "prev": 13,
+   "lift": 2.6,
+   "examples": [
+    {
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
+     "url": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "chatgpt",
+   "count": 4,
+   "prev": 9,
+   "lift": 2.4,
+   "examples": [
+    {
+     "title": "ChatGPT users can book doctor appointments through the app now – how it works",
+     "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "ChatGPT spots man is having stroke in chat about tech support",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+     "domain": "The Verge"
     }
    ]
   }

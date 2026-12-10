@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T20:18:21+00:00",
+ "generated_at": "2026-12-10T21:18:08+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1269,
-   "stories_7d": 7840,
+   "stories_24h": 1273,
+   "stories_7d": 7841,
    "spikes": {
     "deepseek+deal": {
      "now": 3,
@@ -15,17 +15,17 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 176
+       "points": 257
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
        "url": "https://news.ycombinator.com/item?id=50836838",
-       "points": 5
+       "points": 8
       },
       {
        "title": "DeepSeek weighs $250B IPO valuation, filing by early February",
        "url": "https://news.ycombinator.com/item?id=50843240",
-       "points": 2
+       "points": 5
       }
      ]
     }
@@ -37,11 +37,11 @@
     ],
     [
      "Anthropic / Claude",
-     27
+     28
     ],
     [
      "OpenAI / ChatGPT",
-     15
+     16
     ],
     [
      "DeepSeek",
@@ -56,47 +56,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-10T20:18:21+00:00"
+   "as_of": "2026-12-10T21:18:08+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 152,
-   "sample_seconds": 72,
-   "posts_sampled": 2153,
-   "ai_posts_per_hour": 300,
+   "samples_in_baseline": 153,
+   "sample_seconds": 120,
+   "posts_sampled": 4243,
+   "ai_posts_per_hour": 540,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     150
-    ],
-    [
-     "Anthropic / Claude",
-     50
+     300
     ],
     [
      "OpenAI / ChatGPT",
-     50
+     120
     ],
     [
-     "xAI / Grok",
-     50
+     "Anthropic / Claude",
+     60
+    ],
+    [
+     "Microsoft Copilot",
+     60
     ]
    ],
-   "as_of": "2026-12-10T20:18:21+00:00"
+   "as_of": "2026-12-10T21:18:08+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-03T18:00:00+00:00",
+    "start": "2026-12-03T22:00:00+00:00",
     "hourly": [
-     1,
-     1,
-     1,
-     1,
      2,
      0,
      0,
@@ -150,7 +146,7 @@
      1,
      4,
      0,
-     2,
+     1,
      3,
      1,
      0,
@@ -258,9 +254,13 @@
      5,
      3,
      6,
-     5,
+     4,
      0,
-     0
+     2,
+     1,
+     3,
+     2,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -268,76 +268,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1778
-    ],
-    [
-     "Anthropic / Claude",
-     1587
-    ],
-    [
-     "xAI / Grok",
-     1468
+     1607
     ],
     [
      "Nvidia",
-     1214
+     1474
+    ],
+    [
+     "xAI / Grok",
+     1438
+    ],
+    [
+     "Anthropic / Claude",
+     1291
     ],
     [
      "DeepSeek",
-     152
+     124
     ],
     [
      "Microsoft Copilot",
-     132
+     89
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 117342,
-   "mentions_usual_day": 118548,
+   "mentions_24h": 122310,
+   "mentions_usual_day": 117501,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31773,
-     "usual": 30589
+     "h24": 32745,
+     "usual": 30700
     },
     {
      "name": "xAI / Grok",
-     "h24": 27444,
-     "usual": 28034
+     "h24": 27070,
+     "usual": 28240
     },
     {
      "name": "Nvidia",
-     "h24": 23816,
-     "usual": 29101
+     "h24": 25844,
+     "usual": 27753
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 23754,
-     "usual": 21348
+     "h24": 25715,
+     "usual": 21218
     },
     {
      "name": "DeepSeek",
-     "h24": 3131,
-     "usual": 2596
+     "h24": 3317,
+     "usual": 2607
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1823,
-     "usual": 1986
+     "h24": 1868,
+     "usual": 2013
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1755,
-     "usual": 1964
+     "h24": 1831,
+     "usual": 1993
     },
     {
      "name": "Google Gemini",
-     "h24": 1524,
-     "usual": 1247
+     "h24": 1537,
+     "usual": 1274
     }
    ],
-   "as_of": "2026-12-10T17:04:58+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-10T21:18:08+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
@@ -356,17 +356,17 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 176
+       "points": 257
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
        "url": "https://news.ycombinator.com/item?id=50836838",
-       "points": 5
+       "points": 8
       },
       {
        "title": "DeepSeek weighs $250B IPO valuation, filing by early February",
        "url": "https://news.ycombinator.com/item?id=50843240",
-       "points": 2
+       "points": 5
       }
      ]
     }
@@ -385,28 +385,28 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5725,
+    "stars": 5737,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1427,
+    "stars": 1428,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1208,
+    "stars": 1210,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 841,
+    "stars": 846,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
@@ -425,18 +425,18 @@
     "created": "2026-12-04"
    },
    {
+    "name": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 715,
+    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "created": "2026-12-08"
+   },
+   {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
     "stars": 714,
     "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "created": "2026-12-07"
-   },
-   {
-    "name": "erkamyaman/sleepytoken",
-    "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 710,
-    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "created": "2026-12-08"
    }
   ]
  },
