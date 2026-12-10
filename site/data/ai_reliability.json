@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:07:56+00:00",
+ "generated_at": "2026-12-10T18:15:16+00:00",
  "services_watched": 48,
  "people_down": {
   "start": "2026-12-03T18:00:00+00:00",
@@ -241,13 +241,13 @@
   "app": {
    "name": "AI apps (voice, image, video, writing)",
    "services": 16,
-   "incidents_90d": 147,
-   "major_90d": 50
+   "incidents_90d": 148,
+   "major_90d": 51
   },
   "code": {
    "name": "AI coding tools",
    "services": 5,
-   "incidents_90d": 113,
+   "incidents_90d": 114,
    "major_90d": 36
   },
   "infra": {
@@ -1298,7 +1298,7 @@
     "days": 4,
     "checks": 338,
     "answered_pct": 100.0,
-    "median_ms": 159,
+    "median_ms": 158,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -2598,9 +2598,9 @@
    "feed": "statuspage",
    "status_page": "https://www.notion-status.com",
    "now": {
-    "status": "up",
+    "status": "down",
     "basis": "provider statement",
-    "company": "none"
+    "company": "major"
    },
    "measured": {
     "days": 4,
@@ -2609,12 +2609,12 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 0.0
+    "company_trouble_pct": 0.3
    },
    "reported_30d": {
-    "incidents": 7,
-    "major": 1,
-    "per_30d": 7.0,
+    "incidents": 8,
+    "major": 2,
+    "per_30d": 8.0,
     "since": null,
     "hours": 37.0,
     "median_fix_min": 128,
@@ -2629,9 +2629,9 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 27,
-    "major": 4,
-    "per_30d": 9.6,
+    "incidents": 28,
+    "major": 5,
+    "per_30d": 9.9,
     "since": "2026-09-16",
     "hours": 640.5,
     "median_fix_min": 186,
@@ -2646,13 +2646,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Intermittent image and file loading failures",
-    "start": "2026-12-09T17:29:56+00:00",
-    "minutes": 0,
-    "impact": "none",
-    "url": "https://www.notion-status.com/incidents/01M9DXNKVMWN1ERRDB7AQJ2MBG"
+    "title": "File downloads unavailable in Notion MCP",
+    "start": "2026-12-10T18:02:43+00:00",
+    "minutes": null,
+    "impact": "major",
+    "url": "https://www.notion-status.com/incidents/01M9GHYBXV9KXXNGWGZBZN0YVA"
    },
-   "history_items": 27,
+   "history_items": 28,
    "history_from": "2026-09-16T23:58:51+00:00",
    "retirement_notice": null
   },
@@ -2760,9 +2760,9 @@
    "feed": "statuspage",
    "status_page": "https://www.githubstatus.com",
    "now": {
-    "status": "up",
+    "status": "degraded",
     "basis": "provider statement",
-    "company": "none"
+    "company": "minor"
    },
    "measured": {
     "days": 4,
@@ -2771,12 +2771,12 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 0.0
+    "company_trouble_pct": 0.3
    },
    "reported_30d": {
-    "incidents": 8,
+    "incidents": 9,
     "major": 2,
-    "per_30d": 8.0,
+    "per_30d": 9.0,
     "since": null,
     "hours": 4.3,
     "median_fix_min": 32,
@@ -2791,9 +2791,9 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 13,
+    "incidents": 14,
     "major": 4,
-    "per_30d": 8.2,
+    "per_30d": 8.8,
     "since": "2026-10-23",
     "hours": 8.3,
     "median_fix_min": 34,
@@ -2808,13 +2808,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Disruption with some GitHub services",
-    "start": "2026-12-03T11:29:40+00:00",
-    "minutes": 28,
-    "impact": "critical",
-    "url": "https://stspg.io/44r0zc0cdyxh"
+    "title": "Incident with Copilot",
+    "start": "2026-12-10T18:01:50+00:00",
+    "minutes": null,
+    "impact": "minor",
+    "url": "https://stspg.io/1c77lncpsvrs"
    },
-   "history_items": 13,
+   "history_items": 14,
    "history_from": "2026-10-23T23:41:54+00:00",
    "retirement_notice": null
   },

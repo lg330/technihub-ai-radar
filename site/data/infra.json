@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:01:35+00:00",
+ "generated_at": "2026-12-10T18:09:05+00:00",
  "cloud": [
   {
    "id": "cloudflare",
@@ -10,7 +10,7 @@
      "name": "Increased HTTP Errors in a few locations in the Middle East and Africa",
      "impact": "minor",
      "status": "identified",
-     "updated": "2026-12-10T16:48:03.356Z"
+     "updated": "2026-12-10T18:07:37.418Z"
     },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -23,8 +23,15 @@
   {
    "id": "github",
    "name": "GitHub",
-   "status": "none",
-   "incidents": []
+   "status": "minor",
+   "incidents": [
+    {
+     "name": "Incident with Copilot",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-10T18:08:02.956Z"
+    }
+   ]
   },
   {
    "id": "gcp",
