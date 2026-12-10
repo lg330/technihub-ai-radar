@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:17:48+00:00",
+ "generated_at": "2026-12-10T20:17:46+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,23 +75,23 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 17
+   "items": 16
   },
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 6
+   "items": 7
   }
  ],
- "headlines_24h": 62,
- "headlines_7d_sample": 334,
+ "headlines_24h": 60,
+ "headlines_7d_sample": 336,
  "baseline_note": null,
  "rising": [
   {
    "term": "salary",
    "count": 4,
    "prev": 0,
-   "lift": 21.5,
+   "lift": 22.4,
    "examples": [
     {
      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -114,7 +114,7 @@
    "term": "robots",
    "count": 3,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 8.4,
    "examples": [
     {
      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
@@ -134,33 +134,33 @@
    ]
   },
   {
-   "term": "startup",
-   "count": 3,
-   "prev": 4,
-   "lift": 3.2,
+   "term": "gemini",
+   "count": 4,
+   "prev": 3,
+   "lift": 5.6,
    "examples": [
     {
-     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-     "domain": "Wired"
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "domain": "The Verge"
     },
     {
-     "title": "Former product chief at X launches trust infrastructure startup called Foil",
-     "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+     "title": "Gemini in Chrome can now automatically apply saved AI skills",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
      "domain": "TechCrunch"
     },
     {
-     "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-     "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-     "domain": "TechCrunch"
+     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+     "domain": "Ars Technica"
     }
    ]
   },
   {
    "term": "sales",
    "count": 3,
-   "prev": 4,
-   "lift": 3.2,
+   "prev": 3,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -180,10 +180,33 @@
    ]
   },
   {
+   "term": "startup",
+   "count": 3,
+   "prev": 4,
+   "lift": 3.4,
+   "examples": [
+    {
+     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Former product chief at X launches trust infrastructure startup called Foil",
+     "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+     "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "huang's",
    "count": 3,
    "prev": 4,
-   "lift": 3.2,
+   "lift": 3.4,
    "examples": [
     {
      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
@@ -203,56 +226,10 @@
    ]
   },
   {
-   "term": "gemini",
-   "count": 3,
-   "prev": 4,
-   "lift": 3.2,
-   "examples": [
-    {
-     "title": "Gemini in Chrome can now automatically apply saved AI skills",
-     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
-     "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
-     "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "business",
-   "count": 3,
-   "prev": 4,
-   "lift": 3.2,
-   "examples": [
-    {
-     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia just issued a slew of new warnings about problems with its business",
-     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
-     "url": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
    "term": "chatgpt",
    "count": 5,
    "prev": 8,
-   "lift": 3.0,
+   "lift": 3.1,
    "examples": [
     {
      "title": "ChatGPT users can book doctor appointments through the app now – how it works",
@@ -275,7 +252,7 @@
    "term": "data center",
    "count": 3,
    "prev": 5,
-   "lift": 2.7,
+   "lift": 2.8,
    "examples": [
     {
      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
@@ -295,25 +272,48 @@
    ]
   },
   {
-   "term": "china",
-   "count": 5,
-   "prev": 17,
-   "lift": 1.5,
+   "term": "business",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.8,
    "examples": [
     {
-     "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-     "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+     "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+     "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
      "domain": "The New York Times"
     },
     {
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-     "domain": "Wired"
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "app",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.8,
+   "examples": [
+    {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "domain": "The Verge"
+    },
+    {
+     "title": "ChatGPT users can book doctor appointments through the app now – how it works",
+     "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+     "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+     "domain": "TechCrunch"
     }
    ]
   }
