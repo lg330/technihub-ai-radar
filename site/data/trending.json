@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:18:53+00:00",
+ "generated_at": "2026-12-10T22:24:09+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 57,
- "headlines_7d_sample": 342,
+ "headlines_24h": 55,
+ "headlines_7d_sample": 343,
  "baseline_note": null,
  "rising": [
   {
    "term": "salary",
    "count": 3,
    "prev": 1,
-   "lift": 9.0,
+   "lift": 9.4,
    "examples": [
     {
      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -114,7 +114,7 @@
    "term": "gemini",
    "count": 4,
    "prev": 3,
-   "lift": 6.0,
+   "lift": 6.2,
    "examples": [
     {
      "title": "Google’s new Gemini transcription models are built right into the app",
@@ -137,7 +137,7 @@
    "term": "scandal",
    "count": 3,
    "prev": 2,
-   "lift": 6.0,
+   "lift": 6.2,
    "examples": [
     {
      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
@@ -160,7 +160,7 @@
    "term": "sales",
    "count": 3,
    "prev": 3,
-   "lift": 4.5,
+   "lift": 4.7,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -183,7 +183,7 @@
    "term": "business",
    "count": 4,
    "prev": 5,
-   "lift": 4.0,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
@@ -198,29 +198,6 @@
     {
      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "startup",
-   "count": 3,
-   "prev": 4,
-   "lift": 3.6,
-   "examples": [
-    {
-     "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Former product chief at X launches trust infrastructure startup called Foil",
-     "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-     "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
      "domain": "TechCrunch"
     }
    ]
@@ -252,7 +229,7 @@
    "term": "app",
    "count": 3,
    "prev": 5,
-   "lift": 3.0,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Google’s new Gemini transcription models are built right into the app",
@@ -275,7 +252,7 @@
    "term": "google",
    "count": 6,
    "prev": 13,
-   "lift": 2.6,
+   "lift": 2.7,
    "examples": [
     {
      "title": "Google engineer resigns over ‘reckless pace of AI development’",
@@ -296,9 +273,9 @@
   },
   {
    "term": "chatgpt",
-   "count": 4,
+   "count": 3,
    "prev": 10,
-   "lift": 2.2,
+   "lift": 1.7,
    "examples": [
     {
      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -313,6 +290,29 @@
     {
      "title": "ChatGPT spots man is having stroke in chat about tech support",
      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
+   "term": "china",
+   "count": 5,
+   "prev": 18,
+   "lift": 1.6,
+   "examples": [
+    {
+     "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+     "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+     "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
     }
    ]
