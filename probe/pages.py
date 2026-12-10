@@ -397,7 +397,11 @@ def _registry_block():
     R = load("agent_registry.json", {}) or {}
     rows = R.get("chains") or []
     if not rows: return ""
-    n = lambda v: "—" if v is None else f"{int(v):,}"
+    def n(v):
+        try:
+            return f"{int(v):,}"
+        except (TypeError, ValueError):
+            return "—"
     t = ("<div class='tw'><table><tr><th>Chain</th><th>Registered agents</th><th>With a readable description</th>"
          "<th>Declare a web or MCP address</th></tr>" + "".join(
              f"<tr><td>{e(r.get('chain'))}</td><td>{n(r.get('registered'))}</td><td>{n(r.get('valid'))}</td>"
