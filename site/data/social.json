@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-10T07:08:51+00:00",
+ "generated_at": "2026-12-10T08:03:43+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1366,
-   "stories_7d": 7783,
+   "stories_24h": 1373,
+   "stories_7d": 7784,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     27
+     26
     ],
     [
      "Anthropic / Claude",
-     25
+     26
     ],
     [
      "OpenAI / ChatGPT",
-     16
+     17
     ],
     [
      "Google Gemini",
@@ -32,27 +32,23 @@
      2
     ]
    ],
-   "as_of": "2026-12-10T07:08:51+00:00"
+   "as_of": "2026-12-10T08:03:43+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 139,
+   "samples_in_baseline": 140,
    "sample_seconds": 120,
-   "posts_sampled": 2416,
-   "ai_posts_per_hour": 360,
+   "posts_sampled": 2162,
+   "ai_posts_per_hour": 180,
    "spikes": {},
    "most_mentioned": [
     [
-     "Nvidia",
-     150
-    ],
-    [
      "Anthropic / Claude",
-     90
+     60
     ],
     [
-     "Google Gemini",
+     "Nvidia",
      60
     ],
     [
@@ -60,11 +56,11 @@
      30
     ],
     [
-     "Mistral AI",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-10T07:08:51+00:00"
+   "as_of": "2026-12-10T08:03:43+00:00"
   },
   "x": {
    "ok": true,
@@ -330,7 +326,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5227,
+    "stars": 5303,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -344,7 +340,7 @@
    {
     "name": "EL4CTEO/rust-blender-mcp",
     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-    "stars": 1167,
+    "stars": 1170,
     "about": "Blender MCP, in Rust. 20x faster tool calls.",
     "created": "2026-12-03"
    },
@@ -358,14 +354,14 @@
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 786,
+    "stars": 789,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 731,
+    "stars": 739,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
@@ -379,7 +375,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 596,
+    "stars": 601,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    }
@@ -390,127 +386,127 @@
   "papers_sampled": 1500,
   "rising": [
    {
-    "term": "experience",
+    "term": "devices",
     "count": 6,
-    "lift": 6.6,
+    "lift": 7.5,
     "examples": [
      {
-      "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
-      "url": "http://arxiv.org/abs/2612.13513v1"
+      "title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+      "url": "http://arxiv.org/abs/2612.15217v1"
      },
      {
-      "title": "Learning to Act from Unified Visual Experience",
-      "url": "http://arxiv.org/abs/2612.13253v1"
+      "title": "SAGE-Net: Surrounding context Aware Gender and Age Estimation Network for Mobile Devices",
+      "url": "http://arxiv.org/abs/2612.15203v1"
      }
     ]
    },
    {
-    "term": "schema",
+    "term": "spiking",
     "count": 5,
-    "lift": 5.5,
+    "lift": 6.3,
     "examples": [
      {
-      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "url": "http://arxiv.org/abs/2612.13658v1"
+      "title": "RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition",
+      "url": "http://arxiv.org/abs/2612.15153v1"
      },
      {
-      "title": "When Negative Triples Aren't Completely False: A Schema Injection Approach for Link Prediction",
-      "url": "http://arxiv.org/abs/2612.13369v1"
+      "title": "Federated Learning with Locally Learned Spiking Neural Networks",
+      "url": "http://arxiv.org/abs/2612.14881v1"
      }
     ]
    },
    {
-    "term": "in-context",
-    "count": 8,
-    "lift": 4.4,
+    "term": "ranking",
+    "count": 5,
+    "lift": 6.3,
     "examples": [
      {
-      "title": "LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning",
-      "url": "http://arxiv.org/abs/2612.12709v1"
+      "title": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
+      "url": "http://arxiv.org/abs/2612.14272v1"
      },
      {
-      "title": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
-      "url": "http://arxiv.org/abs/2612.12704v1"
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "url": "http://arxiv.org/abs/2612.14239v1"
      }
     ]
    },
    {
-    "term": "evolution",
-    "count": 8,
-    "lift": 4.4,
+    "term": "intent",
+    "count": 5,
+    "lift": 6.3,
     "examples": [
      {
-      "title": "LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution",
-      "url": "http://arxiv.org/abs/2612.13521v1"
+      "title": "Multimodal Intent Modeling in Visual Analytics: Channels, Context, and Interpretation Before and After LLMs",
+      "url": "http://arxiv.org/abs/2612.14499v1"
      },
      {
-      "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
-      "url": "http://arxiv.org/abs/2612.13341v1"
+      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+      "url": "http://arxiv.org/abs/2612.14080v1"
      }
     ]
    },
    {
-    "term": "unlocking",
+    "term": "sequence",
     "count": 4,
-    "lift": 4.4,
+    "lift": 5.0,
     "examples": [
      {
-      "title": "Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets",
-      "url": "http://arxiv.org/abs/2612.13190v1"
+      "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
+      "url": "http://arxiv.org/abs/2612.15360v1"
      },
      {
-      "title": "Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities",
-      "url": "http://arxiv.org/abs/2612.12438v1"
+      "title": "Variance-Aware Sequence Policy Optimization",
+      "url": "http://arxiv.org/abs/2612.14253v1"
      }
     ]
    },
    {
-    "term": "mistakes",
+    "term": "separation",
     "count": 4,
-    "lift": 4.4,
+    "lift": 5.0,
     "examples": [
      {
-      "title": "Learning Which Mistakes Matter: Topology- and Repair-Aware Neural Large Neighborhood Search for Mixed-Integer Programming",
-      "url": "http://arxiv.org/abs/2612.13129v1"
+      "title": "Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs",
+      "url": "http://arxiv.org/abs/2612.15180v1"
      },
      {
-      "title": "Measuring the Mistakes: Evaluating Code Hallucinations in LLMs",
-      "url": "http://arxiv.org/abs/2612.12651v1"
+      "title": "IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment",
+      "url": "http://arxiv.org/abs/2612.14316v1"
      }
     ]
    },
    {
-    "term": "evolving",
+    "term": "separating",
     "count": 4,
-    "lift": 4.4,
+    "lift": 5.0,
     "examples": [
      {
-      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
-      "url": "http://arxiv.org/abs/2612.12514v1"
+      "title": "Separating Ambiguity from Ignorance: Explaining Data Influence by Uncertainty Reduction",
+      "url": "http://arxiv.org/abs/2612.15174v1"
      },
      {
-      "title": "CookLab: Benchmarking Multimodal Perception of Evolving Physical and Chemical Processes",
-      "url": "http://arxiv.org/abs/2612.12352v1"
+      "title": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
+      "url": "http://arxiv.org/abs/2612.14134v1"
      }
     ]
    },
    {
-    "term": "algorithm",
+    "term": "moe",
     "count": 4,
-    "lift": 4.4,
+    "lift": 5.0,
     "examples": [
      {
-      "title": "ClipVR-MGDA: Optimal Stochastic Algorithm for Generalized-Smooth Multi-Objective Optimization",
-      "url": "http://arxiv.org/abs/2612.12134v1"
+      "title": "Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading",
+      "url": "http://arxiv.org/abs/2612.14885v1"
      },
      {
-      "title": "A supervised learning filter for column selection in column generation-and-enumeration algorithm",
-      "url": "http://arxiv.org/abs/2612.11297v1"
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "http://arxiv.org/abs/2612.13878v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-09T11:18:34+00:00"
+  "fetched_at": "2026-12-10T08:03:43+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",

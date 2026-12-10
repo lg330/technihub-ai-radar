@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:08:27+00:00",
+ "generated_at": "2026-12-10T08:03:14+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,7 +83,7 @@
    "items": 7
   }
  ],
- "headlines_24h": 74,
+ "headlines_24h": 75,
  "headlines_7d_sample": 308,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "minis",
    "count": 3,
    "prev": 0,
-   "lift": 12.5,
+   "lift": 12.3,
    "examples": [
     {
      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -137,7 +137,7 @@
    "term": "data center",
    "count": 4,
    "prev": 3,
-   "lift": 4.2,
+   "lift": 4.1,
    "examples": [
     {
      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
@@ -176,6 +176,52 @@
      "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
      "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
      "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "nvidia chips",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.5,
+   "examples": [
+    {
+     "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+     "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
+   "term": "sales",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.5,
+   "examples": [
+    {
+     "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+     "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "TSMC’s November sales jump as AI chip demand stays strong",
+     "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+     "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+     "domain": "CNBC"
     }
    ]
   },
@@ -229,7 +275,7 @@
    "term": "security",
    "count": 4,
    "prev": 9,
-   "lift": 1.7,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -252,7 +298,7 @@
    "term": "claude",
    "count": 4,
    "prev": 9,
-   "lift": 1.7,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
@@ -268,52 +314,6 @@
      "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
      "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
      "domain": "ZDNET"
-    }
-   ]
-  },
-  {
-   "term": "china",
-   "count": 3,
-   "prev": 16,
-   "lift": 0.7,
-   "examples": [
-    {
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-     "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
-  {
-   "term": "jensen",
-   "count": 4,
-   "prev": 26,
-   "lift": 0.6,
-   "examples": [
-    {
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-     "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-     "domain": "Wired"
     }
    ]
   }
