@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:18:09+00:00",
+ "generated_at": "2026-12-11T18:17:42+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,61 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 50,
- "headlines_7d_sample": 330,
+ "headlines_24h": 45,
+ "headlines_7d_sample": 328,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "salary",
-   "count": 3,
-   "prev": 1,
-   "lift": 9.9,
-   "examples": [
-    {
-     "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-     "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
-     "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
-     "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "gemini",
-   "count": 3,
-   "prev": 4,
-   "lift": 4.0,
-   "examples": [
-    {
-     "title": "Google’s new Gemini transcription models are built right into the app",
-     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Gemini in Chrome can now automatically apply saved AI skills",
-     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-     "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-     "domain": "Ars Technica"
-    }
-   ]
-  },
   {
    "term": "chip",
    "count": 5,
    "prev": 8,
-   "lift": 3.7,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -157,36 +111,13 @@
    ]
   },
   {
-   "term": "app",
-   "count": 3,
-   "prev": 5,
-   "lift": 3.3,
-   "examples": [
-    {
-     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Google’s new Gemini transcription models are built right into the app",
-     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-     "domain": "The Verge"
-    },
-    {
-     "title": "ChatGPT users can book doctor appointments through the app now – how it works",
-     "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
    "term": "business",
    "count": 3,
    "prev": 6,
-   "lift": 2.8,
+   "lift": 3.1,
    "examples": [
     {
-     "title": "Microsoft issues emergency security patch to business users after ‘active exploitation’",
+     "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
      "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
      "domain": "ZDNET"
     },
@@ -205,8 +136,8 @@
   {
    "term": "google",
    "count": 3,
-   "prev": 16,
-   "lift": 1.2,
+   "prev": 15,
+   "lift": 1.4,
    "examples": [
     {
      "title": "Google engineer resigns over ‘reckless pace of AI development’",
@@ -229,7 +160,7 @@
    "term": "china",
    "count": 3,
    "prev": 17,
-   "lift": 1.1,
+   "lift": 1.2,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",

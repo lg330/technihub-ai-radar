@@ -1,82 +1,70 @@
 {
- "generated_at": "2026-12-11T17:18:42+00:00",
+ "generated_at": "2026-12-11T18:18:20+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1291,
-   "stories_7d": 7900,
+   "stories_24h": 1276,
+   "stories_7d": 7880,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     26
-    ],
-    [
-     "Nvidia",
-     15
+     25
     ],
     [
      "OpenAI / ChatGPT",
-     13
+     14
     ],
     [
-     "Google Gemini",
-     3
+     "Nvidia",
+     14
     ],
     [
      "Qwen (Alibaba)",
      3
     ],
     [
-     "Hugging Face",
+     "Google Gemini",
+     3
+    ],
+    [
+     "DeepSeek",
      2
     ]
    ],
-   "as_of": "2026-12-11T17:18:42+00:00"
+   "as_of": "2026-12-11T18:18:20+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 173,
+   "samples_in_baseline": 174,
    "sample_seconds": 120,
-   "posts_sampled": 4887,
-   "ai_posts_per_hour": 900,
-   "spikes": {
-    "openai": {
-     "now": 480,
-     "usual": 120,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4189,
+   "ai_posts_per_hour": 570,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     480
+     210
     ],
     [
      "Anthropic / Claude",
-     150
-    ],
-    [
-     "Google Gemini",
-     90
+     180
     ],
     [
      "Nvidia",
-     90
+     120
     ],
     [
-     "xAI / Grok",
+     "Google Gemini",
      30
     ],
     [
-     "Qwen (Alibaba)",
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-11T17:18:42+00:00"
+   "as_of": "2026-12-11T18:18:20+00:00"
   },
   "x": {
    "ok": true,
@@ -333,26 +321,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 480,
-     "usual": 120,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.2,
-   "serious": false,
-   "urgent": false,
-   "score": 3.2
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -361,7 +330,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6175,
+    "stars": 6182,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -375,7 +344,7 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 947,
+    "stars": 948,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
@@ -389,7 +358,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 816,
+    "stars": 826,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -403,14 +372,14 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 535,
+    "stars": 561,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 382,
+    "stars": 383,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
