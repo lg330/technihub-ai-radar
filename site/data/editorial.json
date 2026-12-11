@@ -261,121 +261,153 @@
  },
  "topics": [
   {
-   "id": "t-time-amodei-poty",
-   "title": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year, saying AI \"could cure cancer - and could also wipe us all out\"",
+   "id": "t-anthropic-risk-update",
+   "title": "Anthropic raises its risk rating for AI speeding up AI research from \"low\" to \"uncertain\", saying models have started making some improvements \"on their own from start to finish\"",
    "updated": "2026-12-11",
-   "status": "Time magazine announcement (10 Dec 2026), reported by Euronews and ABC News",
+   "status": "Company's own risk update (10 Dec 2026)",
    "editor": "TechniHub editor",
-   "summary": "Time magazine on 10 Dec 2026 named Anthropic chief executive Dario Amodei its 2026 Person of the Year \"for pioneering a new form of intelligence\", Euronews reports, quoting Time as saying AI \"could cure cancer - and could also wipe us all out\". Time editor-in-chief Sam Jacobs called Amodei \"the author of this dizzying moment\", ABC News reports. The title recognises who most influenced the year's events and is not an honour, Euronews notes.",
+   "summary": "Anthropic said on 10 Dec 2026 that it \"can no longer confidently say\" the risk from AI accelerating AI research is low, and now rates it \"uncertain\", up from \"low\" in its August 2026 Risk Report. The company says it has \"not fully automated AI R&D\", but has started to see some cases where models develop an improvement \"on their own from start to finish\", good enough to be used directly in production. It rates catastrophic risk from misalignment \"low\" but says that risk has increased since August, because its current best model, called \"Model 7\" and used internally, is substantially more capable than the models its August report covered. Anthropic says a central reason for the change is security, and that it has delayed pretraining its next frontier model until January.",
    "known": [
     [
-     "Anthropic listed on Nasdaq on 19 Nov 2026 at $111.50 a share; ABC News says the stock has risen nearly 24% since.",
-     "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+     "Anthropic says it has delayed pretraining for its next frontier model until January and will delay it further if it is not satisfied with progress.",
+     "https://www.anthropic.com/news/risk-report-updates"
     ],
     [
-     "Euronews reports that Amodei delayed Anthropic's next-generation models in November for safety and security reasons, and that in December Anthropic restricted Claude's use to stop it breaking encryption.",
-     "https://www.euronews.com/2026/12/10/time-names-anthropic-ceo-dario-amodei-as-2026s-person-of-the-year"
+     "Anthropic says it is experimenting with a 14-day waiting period before using new frontier models for capabilities research, a rule it says may be revised.",
+     "https://www.anthropic.com/news/risk-report-updates"
     ],
     [
-     "ABC News says Amodei has warned publicly about catastrophic risks from AI while also promoting its potential benefits.",
-     "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+     "Anthropic says it trains and runs its most capable models in highly restricted computing clusters designed to make model weights much harder to steal.",
+     "https://www.anthropic.com/news/risk-report-updates"
+    ],
+    [
+     "Anthropic says its Responsible Scaling Officer must approve risk assessments before each substantially more powerful training run or deployment.",
+     "https://www.anthropic.com/news/risk-report-updates"
     ]
    ],
    "not_shown": [
     [
-     "Euronews describes reactions to the choice as \"mixed\" without giving details.",
-     "https://www.euronews.com/2026/12/10/time-names-anthropic-ceo-dario-amodei-as-2026s-person-of-the-year"
-    ]
-   ],
-   "claims": [],
-   "act": "Read Time's own essay for its full reasoning, and weigh it alongside the risks the magazine itself names."
-  },
-  {
-   "id": "t-google-engineer-resigns",
-   "title": "Google engineer of 14 years resigns, saying Google \"broke its promise\" not to build AI for autonomous weapons and warning of the \"reckless pace\" of AI development",
-   "updated": "2026-12-11",
-   "status": "His own public resignation letter and TechCrunch (10 Dec 2026); no response from Google reported",
-   "editor": "TechniHub editor",
-   "summary": "Jeff Klingner, a Google software engineer for 14 years, resigned publicly on 10 Dec 2026, saying the company \"broke its promise not to develop AI for autonomous weapons\" and that he is \"alarmed at the reckless pace of AI development at Google and other frontier labs\", TechCrunch reports. In his resignation letter he writes: \"When AI is used to improve AI, things move faster than we can handle.\" He says Google is taking part in \"the crazy race to create self-improving AIs\" and urges others at frontier AI companies to resign or use their influence to make AI safer.",
-   "known": [
-    [
-     "Google dropped its 2018 pledge not to build AI for weapons when it published new AI principles in 2025, TechCrunch reports.",
-     "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+     "The update describes the internal deployment of Model 7 and does not say whether or when it will be released to the public.",
+     "https://www.anthropic.com/news/risk-report-updates"
     ],
     [
-     "Google signed a contract earlier in 2026 to supply the Pentagon with AI, TechCrunch reports.",
-     "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-    ],
-    [
-     "Klingner worked on Google Translate and says years of trying to steer research towards safety through Google's internal AI safety group made no important difference.",
-     "https://whyileftgoogle.ai"
-    ]
-   ],
-   "not_shown": [
-    [
-     "TechCrunch asked Google for comment; no response from Google has been reported.",
-     "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+     "The update does not name any outside reviewer of its new risk ratings.",
+     "https://www.anthropic.com/news/risk-report-updates"
     ]
    ],
    "claims": [
     [
-     "Klingner says Google's 2026 Pentagon contract provides AI to the military without a limit on its use in lethal autonomous weapons.",
-     "https://whyileftgoogle.ai"
+     "Anthropic: \"we can no longer confidently say that the risk is low\" for AI-accelerated research.",
+     "https://www.anthropic.com/news/risk-report-updates"
     ],
     [
-     "Klingner says he saw heavy internal investment in AI-assisted coding, with the most computing and best models going to Gemini research teams.",
-     "https://whyileftgoogle.ai"
+     "Anthropic: catastrophic risk from misalignment is \"low\" but has increased since August.",
+     "https://www.anthropic.com/news/risk-report-updates"
+    ],
+    [
+     "ActuIA reports the update as Anthropic saying Model 7 crosses its automated research threshold, \"though uncertainty remains\".",
+     "https://www.actuia.com/en/news/anthropic-says-its-internal-model-7-crosses-its-automated-rd-threshold/"
     ]
    ],
-   "act": "Read his letter in full and watch for Google's response."
+   "act": "Read Anthropic's update itself, and watch whether other AI labs publish comparable risk ratings for the models they use internally."
   },
   {
-   "id": "t-cia-ai-firms-china-intel",
-   "title": "CIA is sharing top-secret intelligence on China's AI programmes with leading US AI companies, Washington Post reports; China expresses \"serious concern\"",
+   "id": "t-gates-weekly-cyberattacks",
+   "title": "Bill Gates warns cyberattacks will be \"happening every week\" as AI spreads, and says he would be \"stunned\" by any week without a significant one",
    "updated": "2026-12-11",
-   "status": "One newspaper's report (The Washington Post, 8 Dec) citing one current and two former US officials, via trade press (TechSpot, Security Boulevard); CIA declined to comment; China's foreign ministry statement (9 Dec, SCMP)",
+   "status": "His own public remarks (Axios AI+ Summit, 3 Dec 2026; CNBC, 11 Dec 2026)",
    "editor": "TechniHub editor",
-   "confidence": "unconfirmed",
-   "summary": "The CIA is sharing top-secret intelligence and analysis on China's AI programmes with leading US AI companies, The Washington Post reported on 8 Dec 2026, citing one current and two former US officials; the briefings reportedly go to OpenAI, Anthropic, Google, Meta and xAI. The arrangement departs from a long-standing US policy against passing foreign commercial secrets to private US companies, according to the reports. On 9 Dec China's foreign ministry spokeswoman Mao Ning said China \"expresses serious concern over this\".",
+   "summary": "Microsoft co-founder Bill Gates said cyberattacks will be \"happening every week\" as AI proliferates, CNBC reported on 11 Dec 2026, repeating a warning he gave at Axios' AI+ Summit in San Francisco on 3 Dec. There he said he would be \"stunned\" if any week in the next several years passed without a significant cyber event that makes the news, Axios reports. Gates warned that AI advances are outpacing what governments and society can handle, and called an \"off switch\" for AI systems that protect power grids and financial networks a misconception, since shutting them down could itself be devastating, Axios reports.",
    "known": [
     [
-     "China's foreign ministry said on 9 Dec it had noted the reports and expressed serious concern.",
-     "https://scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms"
+     "Gates said the world is moving towards relying on AI to monitor cyber threats and protect systems such as financial networks and power grids, Axios reports.",
+     "https://axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks"
     ],
     [
-     "A 2022 executive order by President Biden called collecting such intelligence to give US companies a commercial edge \"not a legitimate objective\".",
-     "https://securityboulevard.com/2026/12/cia-shares-top-secret-intelligence-on-china-with-leading-u-s-ai-firms-upending-decades-old-policy-report/"
+     "Gates wants government action and bipartisan coordination to keep AI from spiralling out of control, Axios reports.",
+     "https://axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks"
+    ],
+    [
+     "CNBC's 11 Dec headline quotes Gates saying cyberattacks will be \"happening every week\" as AI proliferates.",
+     "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
     ]
    ],
    "not_shown": [
     [
-     "The Post could not confirm which companies actually take part or how detailed the material is.",
-     "https://techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html"
-    ],
-    [
-     "The CIA declined to comment and did not explain how the sharing fits the 2022 order; the companies declined to comment or did not respond.",
-     "https://securityboulevard.com/2026/12/cia-shares-top-secret-intelligence-on-china-with-leading-u-s-ai-firms-upending-decades-old-policy-report/"
+     "Axios does not report Gates linking his forecast to any specific attack or attacker.",
+     "https://axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks"
     ]
    ],
    "claims": [
     [
-     "One former official told the Post the CIA set up a new internal unit to run the briefings; the current official said Congress has been notified.",
-     "https://techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html"
+     "Gates wrote in an August memo that \"AI will either be the greatest equalizer ever invented, or the worst source of injustice\", Axios reports.",
+     "https://axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks"
     ],
     [
-     "The current official said it is open to debate whether the briefings give the companies an edge, according to the Post.",
-     "https://techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html"
+     "Axios says Gates, long a tech optimist, called AI risks \"real but manageable\" three years ago and has sounded the alarm more often in 2026.",
+     "https://axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks"
     ]
    ],
-   "act": "Watch for an on-record statement from the CIA, the companies or Congress's intelligence committees."
+   "act": "Plan for frequent major incidents: keep offline backups, rehearse incident response and patch AI-related software quickly."
+  },
+  {
+   "id": "t-openai-query-energy-water",
+   "title": "OpenAI says a median ChatGPT query uses 0.33 Wh of electricity, while the average query uses 2.9 Wh, almost nine times as much",
+   "updated": "2026-12-11",
+   "status": "Company's own study (9 Dec 2026); no independent review mentioned",
+   "editor": "TechniHub editor",
+   "summary": "OpenAI said on 9 Dec 2026 that the median ChatGPT or Codex query in July 2026 used 0.33 watt-hours of electricity and 0.002 millilitres of water at the data centre, while the average query used 2.9 Wh and 0.97 mL. Counting the water used to generate the electricity at its US sites, the average query used 11 mL of water and emitted 1.5 g of CO2-equivalent. The figures leave out model training, API traffic, building data centres and making chips, and cover just over a quarter of OpenAI's inference capacity over one month.",
+   "known": [
+    [
+     "The estimates come from anonymised request metadata (token counts, plan type, serving site) and data-centre records, and each query includes all its steps, web searches, images and audio, plus cooling.",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    ],
+    [
+     "OpenAI gives one training figure: about 2.43 Wh per query so far for one recent flagship model.",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    ],
+    [
+     "OpenAI says heavy jobs, such as a Codex task selecting a drug candidate from lab data, use far more power than a typical query.",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    ],
+    [
+     "The 90th-percentile query used 2.7 Wh and 1.0 mL of water at the data centre.",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "OpenAI does not mention any independent review or audit of the figures.",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    ],
+    [
+     "Water for electricity and emissions figures cover US sites only, and the data covers a single month.",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    ],
+    [
+     "Training, API traffic, data-centre construction and chip manufacturing are not in the headline figures.",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    ]
+   ],
+   "claims": [
+    [
+     "OpenAI says the median figures should not be added together.",
+     "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    ]
+   ],
+   "act": "When estimating your organisation's AI footprint, use averages rather than medians and count training and hardware separately."
   },
   {
    "id": "t-nvidia-china-chips",
-   "title": "House Intelligence Democrat Jim Himes calls the Nvidia CEO case \"a counterintelligence catastrophe\" after a classified hearing; Huang says Nvidia will keep ownership of systems it supplies to regional cloud providers",
-   "updated": "2026-12-10",
-   "status": "Classified House Intelligence hearing (lawmakers' statements, Reuters, Courthouse News), Huang's written statement, nvidia's quarterly SEC filing (primary), unsealed federal indictment (charges, not a conviction), released House transcripts, Senate testimony, Megaspeed's statement and news reports",
-   "summary": "Representative Jim Himes, the top Democrat on the House Intelligence Committee, said after a nearly three-hour classified hearing with Nvidia chief executive Jensen Huang on 10 Dec 2026: \"From start to finish, this is a counterintelligence catastrophe\", calling it \"a massive failure on the part of the government\" to protect one of the country's most sensitive assets, Reuters reports. Himes said there was \"no question\" Huang had put national security at risk, Courthouse News reports. In a written statement Huang said Nvidia will keep ownership of the complete systems it supplies to regional cloud providers for their useful life, verify each GPU's location with its Fleet Intelligence tool and inspect them periodically: \"A cloud provider cannot resell systems it does not own.\" He called his affair with a former Megaspeed executive \"a serious personal mistake\" that \"reflected poor judgment about security\", Reuters reports. Committee chairman Rick Crawford said the session was an improvement on Huang's earlier appearances but his testimony was still unsatisfactory, and Representative Jason Crow said Huang should be removed as chief executive, Courthouse News reports; Huang left without commenting. Nvidia said in its delayed quarterly report, filed with the SEC on 9 Dec 2026, that the SEC, the US Justice and Commerce Departments and multiple state authorities are investigating matters including Megaspeed, export-control compliance, chief executive Jensen Huang's relationships and Nvidia's internal controls, board decisions and public disclosures. The filing says potential fines and penalties over deliveries of controlled products in Taiwan to one customer \"are reasonably possible and could be material\". It says the board accepted Huang's resignation in November \"after considering Mr. Huang's lack of candor\" about his relationships; after he was reinstated he agreed to a $1 base salary and forfeited unvested equity worth about $189 million, Fortune reports. The filing lists eight shareholder lawsuits filed since November. Federal prosecutors in New York on 8 Dec 2026 unsealed a superseding indictment charging three men with conspiring to divert servers with Nvidia GPUs, including B200 and H200 chips, to Megaspeed and other customers in China, in about $2.5 billion of server purchases, TechCrunch and Reuters report. One of them is described by Reuters as working on behalf of Megaspeed; the other two had been charged in March. Megaspeed denied on 9 Dec 2026 that the newly charged man works for it: chief executive James Tan Yong Pong said he \"is not, and has never been, an employee of the company\", AFP reports, while AFP says the updated indictment explicitly ties Megaspeed to the alleged conspiracy. The indictment does not charge anyone at Nvidia or Megaspeed, TechCrunch reports. Nvidia general counsel Tim Teter told US lawmakers he wonders whether chief executive Jensen Huang's affair coloured Huang's decisions, The New York Times reported on 7 Dec 2026, after two House committees released the 183-page transcript of Teter's closed-door interview. Teter testified that he told Huang \"right away\" about Nvidia's October 2025 block on chip sales to Megaspeed, a Singapore data-centre company, and that Huang \"didn't resist it at all\"; Huang had said he did not know until \"quite a bit later\", UPI reports. Huang confirmed at a US Senate hearing on 3 Dec 2026 an agreement with China not to transfer critical technology to the US, made as a condition of Nvidia's 2020 purchase of Mellanox, calling it a \"nonpublic agreement\" rather than a secret one. House China committee chair John Moolenaar had disclosed the pledge the same day, citing closed-door testimony by Nvidia's general counsel. A CBS News investigation published on 7 Dec says the agreement was legally binding, required Nvidia to keep supplying its GPU accelerators to China, and was not disclosed to investors for more than three years; Nvidia did not respond to CBS. On 6 Dec US Attorney General Todd Blanche said the Justice Department has no evidence that Nvidia or Huang committed a crime. Nvidia had told the SEC on 4 Dec that the report would be late, after its board began an investigation into Huang's relationship with a former Megaspeed executive and possible export-control violations.",
+   "title": "After a classified hearing, Rep. Jim Himes calls the Nvidia CEO case \"a counterintelligence catastrophe\" and Republican Pat Fallon says \"I don't think he should be CEO\"",
+   "updated": "2026-12-11",
+   "status": "Classified House Intelligence hearing (lawmakers' statements via Reuters, Courthouse News, TNW, CNBC), Huang's written statement, nvidia's quarterly SEC filing (primary), unsealed federal indictment (charges, not a conviction), released House transcripts, Senate testimony, Megaspeed's statement and news reports",
+   "summary": "Republican Representative Pat Fallon said after Nvidia chief executive Jensen Huang's classified House Intelligence Committee hearing on 10 Dec 2026: \"I'm saddened by his answers. I don't think he should be CEO\", and Democrat Josh Gottheimer said Huang was focused on \"cash over country\", TNW and CNBC report. Representative Jim Himes, the top Democrat on the House Intelligence Committee, said after a nearly three-hour classified hearing with Nvidia chief executive Jensen Huang on 10 Dec 2026: \"From start to finish, this is a counterintelligence catastrophe\", calling it \"a massive failure on the part of the government\" to protect one of the country's most sensitive assets, Reuters reports. Himes said there was \"no question\" Huang had put national security at risk, Courthouse News reports. In a written statement Huang said Nvidia will keep ownership of the complete systems it supplies to regional cloud providers for their useful life, verify each GPU's location with its Fleet Intelligence tool and inspect them periodically: \"A cloud provider cannot resell systems it does not own.\" He called his affair with a former Megaspeed executive \"a serious personal mistake\" that \"reflected poor judgment about security\", Reuters reports. Committee chairman Rick Crawford said the session was an improvement on Huang's earlier appearances but his testimony was still unsatisfactory, and Representative Jason Crow said Huang should be removed as chief executive, Courthouse News reports; Huang left without commenting. Nvidia said in its delayed quarterly report, filed with the SEC on 9 Dec 2026, that the SEC, the US Justice and Commerce Departments and multiple state authorities are investigating matters including Megaspeed, export-control compliance, chief executive Jensen Huang's relationships and Nvidia's internal controls, board decisions and public disclosures. The filing says potential fines and penalties over deliveries of controlled products in Taiwan to one customer \"are reasonably possible and could be material\". It says the board accepted Huang's resignation in November \"after considering Mr. Huang's lack of candor\" about his relationships; after he was reinstated he agreed to a $1 base salary and forfeited unvested equity worth about $189 million, Fortune reports. The filing lists eight shareholder lawsuits filed since November. Federal prosecutors in New York on 8 Dec 2026 unsealed a superseding indictment charging three men with conspiring to divert servers with Nvidia GPUs, including B200 and H200 chips, to Megaspeed and other customers in China, in about $2.5 billion of server purchases, TechCrunch and Reuters report. One of them is described by Reuters as working on behalf of Megaspeed; the other two had been charged in March. Megaspeed denied on 9 Dec 2026 that the newly charged man works for it: chief executive James Tan Yong Pong said he \"is not, and has never been, an employee of the company\", AFP reports, while AFP says the updated indictment explicitly ties Megaspeed to the alleged conspiracy. The indictment does not charge anyone at Nvidia or Megaspeed, TechCrunch reports. Nvidia general counsel Tim Teter told US lawmakers he wonders whether chief executive Jensen Huang's affair coloured Huang's decisions, The New York Times reported on 7 Dec 2026, after two House committees released the 183-page transcript of Teter's closed-door interview. Teter testified that he told Huang \"right away\" about Nvidia's October 2025 block on chip sales to Megaspeed, a Singapore data-centre company, and that Huang \"didn't resist it at all\"; Huang had said he did not know until \"quite a bit later\", UPI reports. Huang confirmed at a US Senate hearing on 3 Dec 2026 an agreement with China not to transfer critical technology to the US, made as a condition of Nvidia's 2020 purchase of Mellanox, calling it a \"nonpublic agreement\" rather than a secret one. House China committee chair John Moolenaar had disclosed the pledge the same day, citing closed-door testimony by Nvidia's general counsel. A CBS News investigation published on 7 Dec says the agreement was legally binding, required Nvidia to keep supplying its GPU accelerators to China, and was not disclosed to investors for more than three years; Nvidia did not respond to CBS. On 6 Dec US Attorney General Todd Blanche said the Justice Department has no evidence that Nvidia or Huang committed a crime. Nvidia had told the SEC on 4 Dec that the report would be late, after its board began an investigation into Huang's relationship with a former Megaspeed executive and possible export-control violations.",
    "known": [
+    [
+     "Nvidia shares fell more than 5% on 10 Dec, the day of the hearing, TNW reports.",
+     "https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer"
+    ],
     [
      "Huang appeared before the House Intelligence Committee in a classified session of nearly three hours on 10 Dec 2026, his third appearance on Capitol Hill over the matter, Reuters reports.",
      "https://gvwire.com/2026/12/10/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe/"
@@ -521,6 +553,22 @@
    ],
    "claims": [
     [
+     "Representative Pat Fallon said: \"I'm saddened by his answers. I don't think he should be CEO\", TNW reports.",
+     "https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer"
+    ],
+    [
+     "Representative Josh Gottheimer called Huang's testimony \"unsatisfying, to say the least\" and said Huang was focused on \"cash over country\".",
+     "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+    ],
+    [
+     "Himes said supply-chain protections are \"about as leaky as it can get\", and Republican Dan Crenshaw said \"I'm not less concerned\", TNW reports.",
+     "https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer"
+    ],
+    [
+     "An Nvidia spokesman declined to comment on Gottheimer's remarks, TNW reports.",
+     "https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer"
+    ],
+    [
      "Representative Jim Himes, the committee's top Democrat, said: \"From start to finish, this is a counterintelligence catastrophe\", describing the government's handling of Huang's security status.",
      "https://www.courthousenews.com/counterintelligence-catastrophe-house-lawmakers-say-nvidia-ceo-testimony-unsatisfactory/"
     ],
@@ -635,6 +683,115 @@
    ],
    "act": "If your organisation uses advanced AI hardware or cloud capacity outside the US, expect tighter checks on where equipment is located, and watch for further US export-control steps.",
    "editor": "TechniHub editor"
+  },
+  {
+   "id": "t-time-amodei-poty",
+   "title": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year, saying AI \"could cure cancer - and could also wipe us all out\"",
+   "updated": "2026-12-11",
+   "status": "Time magazine announcement (10 Dec 2026), reported by Euronews and ABC News",
+   "editor": "TechniHub editor",
+   "summary": "Time magazine on 10 Dec 2026 named Anthropic chief executive Dario Amodei its 2026 Person of the Year \"for pioneering a new form of intelligence\", Euronews reports, quoting Time as saying AI \"could cure cancer - and could also wipe us all out\". Time editor-in-chief Sam Jacobs called Amodei \"the author of this dizzying moment\", ABC News reports. The title recognises who most influenced the year's events and is not an honour, Euronews notes.",
+   "known": [
+    [
+     "Anthropic listed on Nasdaq on 19 Nov 2026 at $111.50 a share; ABC News says the stock has risen nearly 24% since.",
+     "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+    ],
+    [
+     "Euronews reports that Amodei delayed Anthropic's next-generation models in November for safety and security reasons, and that in December Anthropic restricted Claude's use to stop it breaking encryption.",
+     "https://www.euronews.com/2026/12/10/time-names-anthropic-ceo-dario-amodei-as-2026s-person-of-the-year"
+    ],
+    [
+     "ABC News says Amodei has warned publicly about catastrophic risks from AI while also promoting its potential benefits.",
+     "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Euronews describes reactions to the choice as \"mixed\" without giving details.",
+     "https://www.euronews.com/2026/12/10/time-names-anthropic-ceo-dario-amodei-as-2026s-person-of-the-year"
+    ]
+   ],
+   "claims": [],
+   "act": "Read Time's own essay for its full reasoning, and weigh it alongside the risks the magazine itself names."
+  },
+  {
+   "id": "t-google-engineer-resigns",
+   "title": "Google engineer of 14 years resigns, saying Google \"broke its promise\" not to build AI for autonomous weapons and warning of the \"reckless pace\" of AI development",
+   "updated": "2026-12-11",
+   "status": "His own public resignation letter and TechCrunch (10 Dec 2026); no response from Google reported",
+   "editor": "TechniHub editor",
+   "summary": "Jeff Klingner, a Google software engineer for 14 years, resigned publicly on 10 Dec 2026, saying the company \"broke its promise not to develop AI for autonomous weapons\" and that he is \"alarmed at the reckless pace of AI development at Google and other frontier labs\", TechCrunch reports. In his resignation letter he writes: \"When AI is used to improve AI, things move faster than we can handle.\" He says Google is taking part in \"the crazy race to create self-improving AIs\" and urges others at frontier AI companies to resign or use their influence to make AI safer.",
+   "known": [
+    [
+     "Google dropped its 2018 pledge not to build AI for weapons when it published new AI principles in 2025, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    ],
+    [
+     "Google signed a contract earlier in 2026 to supply the Pentagon with AI, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    ],
+    [
+     "Klingner worked on Google Translate and says years of trying to steer research towards safety through Google's internal AI safety group made no important difference.",
+     "https://whyileftgoogle.ai"
+    ]
+   ],
+   "not_shown": [
+    [
+     "TechCrunch asked Google for comment; no response from Google has been reported.",
+     "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    ]
+   ],
+   "claims": [
+    [
+     "Klingner says Google's 2026 Pentagon contract provides AI to the military without a limit on its use in lethal autonomous weapons.",
+     "https://whyileftgoogle.ai"
+    ],
+    [
+     "Klingner says he saw heavy internal investment in AI-assisted coding, with the most computing and best models going to Gemini research teams.",
+     "https://whyileftgoogle.ai"
+    ]
+   ],
+   "act": "Read his letter in full and watch for Google's response."
+  },
+  {
+   "id": "t-cia-ai-firms-china-intel",
+   "title": "CIA is sharing top-secret intelligence on China's AI programmes with leading US AI companies, Washington Post reports; China expresses \"serious concern\"",
+   "updated": "2026-12-11",
+   "status": "One newspaper's report (The Washington Post, 8 Dec) citing one current and two former US officials, via trade press (TechSpot, Security Boulevard); CIA declined to comment; China's foreign ministry statement (9 Dec, SCMP)",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "The CIA is sharing top-secret intelligence and analysis on China's AI programmes with leading US AI companies, The Washington Post reported on 8 Dec 2026, citing one current and two former US officials; the briefings reportedly go to OpenAI, Anthropic, Google, Meta and xAI. The arrangement departs from a long-standing US policy against passing foreign commercial secrets to private US companies, according to the reports. On 9 Dec China's foreign ministry spokeswoman Mao Ning said China \"expresses serious concern over this\".",
+   "known": [
+    [
+     "China's foreign ministry said on 9 Dec it had noted the reports and expressed serious concern.",
+     "https://scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms"
+    ],
+    [
+     "A 2022 executive order by President Biden called collecting such intelligence to give US companies a commercial edge \"not a legitimate objective\".",
+     "https://securityboulevard.com/2026/12/cia-shares-top-secret-intelligence-on-china-with-leading-u-s-ai-firms-upending-decades-old-policy-report/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The Post could not confirm which companies actually take part or how detailed the material is.",
+     "https://techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html"
+    ],
+    [
+     "The CIA declined to comment and did not explain how the sharing fits the 2022 order; the companies declined to comment or did not respond.",
+     "https://securityboulevard.com/2026/12/cia-shares-top-secret-intelligence-on-china-with-leading-u-s-ai-firms-upending-decades-old-policy-report/"
+    ]
+   ],
+   "claims": [
+    [
+     "One former official told the Post the CIA set up a new internal unit to run the briefings; the current official said Congress has been notified.",
+     "https://techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html"
+    ],
+    [
+     "The current official said it is open to debate whether the briefings give the companies an edge, according to the Post.",
+     "https://techspot.com/news/114884-cia-now-briefing-openai-anthropic-google-china-ai.html"
+    ]
+   ],
+   "act": "Watch for an on-record statement from the CIA, the companies or Congress's intelligence committees."
   },
   {
    "id": "t-uk-chatbots-online-safety",
