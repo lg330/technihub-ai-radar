@@ -1,27 +1,23 @@
 {
- "generated_at": "2026-12-11T12:19:53+00:00",
+ "generated_at": "2026-12-11T13:18:10+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1278,
-   "stories_7d": 7898,
+   "stories_24h": 1270,
+   "stories_7d": 7907,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     24
+     27
     ],
     [
      "Nvidia",
-     17
+     16
     ],
     [
      "OpenAI / ChatGPT",
-     12
-    ],
-    [
-     "Qwen (Alibaba)",
-     4
+     13
     ],
     [
      "Hugging Face",
@@ -30,22 +26,26 @@
     [
      "DeepSeek",
      2
+    ],
+    [
+     "Qwen (Alibaba)",
+     2
     ]
    ],
-   "as_of": "2026-12-11T12:19:53+00:00"
+   "as_of": "2026-12-11T13:18:10+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 168,
+   "samples_in_baseline": 169,
    "sample_seconds": 120,
-   "posts_sampled": 2811,
-   "ai_posts_per_hour": 810,
+   "posts_sampled": 3256,
+   "ai_posts_per_hour": 1080,
    "spikes": {
     "openai": {
-     "now": 450,
+     "now": 480,
      "usual": 119,
-     "lift": 3.0,
+     "lift": 3.2,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
@@ -53,42 +53,38 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     450
+     480
     ],
     [
      "Anthropic / Claude",
-     150
+     300
     ],
     [
      "Nvidia",
-     90
+     210
     ],
     [
-     "Microsoft Copilot",
-     60
-    ],
-    [
-     "DeepSeek",
+     "xAI / Grok",
      30
     ],
     [
      "Google Gemini",
      30
+    ],
+    [
+     "Microsoft Copilot",
+     30
     ]
    ],
-   "as_of": "2026-12-11T12:19:53+00:00"
+   "as_of": "2026-12-11T13:18:10+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-04T10:00:00+00:00",
+    "start": "2026-12-04T14:00:00+00:00",
     "hourly": [
-     0,
-     0,
-     2,
-     2,
      0,
      0,
      4,
@@ -252,6 +248,10 @@
      2,
      4,
      1,
+     2,
+     2,
+     0,
+     1,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -260,76 +260,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1149
+     1424
     ],
     [
      "Anthropic / Claude",
-     913
+     1037
     ],
     [
      "xAI / Grok",
-     825
+     1002
     ],
     [
      "Nvidia",
-     582
+     765
     ],
     [
      "DeepSeek",
-     99
+     105
     ],
     [
      "Qwen (Alibaba)",
-     88
+     73
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 130643,
-   "mentions_usual_day": 116077,
+   "mentions_24h": 129706,
+   "mentions_usual_day": 115235,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 38601,
-     "usual": 30878
+     "h24": 38629,
+     "usual": 30679
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 28610,
-     "usual": 20887
+     "h24": 28584,
+     "usual": 20825
     },
     {
      "name": "xAI / Grok",
-     "h24": 28022,
-     "usual": 28481
+     "h24": 28008,
+     "usual": 28382
     },
     {
      "name": "Nvidia",
-     "h24": 23886,
-     "usual": 26403
+     "h24": 23523,
+     "usual": 25907
     },
     {
      "name": "DeepSeek",
-     "h24": 3589,
-     "usual": 2549
+     "h24": 3237,
+     "usual": 2585
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 2112,
-     "usual": 1870
+     "h24": 2032,
+     "usual": 1837
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1866,
-     "usual": 1994
+     "h24": 1854,
+     "usual": 1995
     },
     {
      "name": "Google Gemini",
-     "h24": 1507,
-     "usual": 1304
+     "h24": 1488,
+     "usual": 1308
     }
    ],
-   "as_of": "2026-12-11T09:19:57+00:00",
-   "requests_today": 75,
+   "as_of": "2026-12-11T13:18:10+00:00",
+   "requests_today": 100,
    "daily_cap": 150
   }
  },
@@ -340,17 +340,17 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "bluesky": {
-     "now": 450,
+     "now": 480,
      "usual": 119,
-     "lift": 3.0,
+     "lift": 3.2,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 3.0,
+   "lift": 3.2,
    "serious": false,
    "urgent": false,
-   "score": 3.0
+   "score": 3.2
   }
  ],
  "urgent": [],
@@ -361,7 +361,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6073,
+    "stars": 6091,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -375,21 +375,21 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 934,
+    "stars": 936,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 823,
+    "stars": 825,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 784,
+    "stars": 787,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -403,14 +403,14 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 396,
+    "stars": 427,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 371,
+    "stars": 374,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
