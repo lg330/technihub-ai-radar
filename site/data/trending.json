@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:17:31+00:00",
+ "generated_at": "2026-12-11T23:17:32+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,84 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 37,
- "headlines_7d_sample": 329,
+ "headlines_24h": 38,
+ "headlines_7d_sample": 327,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "stock",
-   "count": 3,
-   "prev": 0,
-   "lift": 26.7,
-   "examples": [
-    {
-     "title": "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps",
-     "url": "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Nvidia’s stock gives back its Huang bump entirely",
-     "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-     "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "chip",
-   "count": 3,
-   "prev": 9,
-   "lift": 2.7,
-   "examples": [
-    {
-     "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-     "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "jensen huang",
-   "count": 6,
-   "prev": 22,
-   "lift": 2.3,
-   "examples": [
-    {
-     "title": "Jensen Huang had another bad day in Congress",
-     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-     "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
   {
    "term": "data",
    "count": 3,
    "prev": 12,
-   "lift": 2.1,
+   "lift": 2.0,
    "examples": [
     {
      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -176,6 +107,29 @@
      "title": "After outcry, Chamberlain decides it doesn’t own your data",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "huang",
+   "count": 7,
+   "prev": 32,
+   "lift": 1.8,
+   "examples": [
+    {
+     "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+     "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Jensen Huang had another bad day in Congress",
+     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+     "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+     "domain": "CNBC"
     }
    ]
   }
