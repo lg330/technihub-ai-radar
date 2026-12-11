@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T15:19:06+00:00",
+ "generated_at": "2026-12-11T16:19:10+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1290,
-   "stories_7d": 7908,
+   "stories_24h": 1280,
+   "stories_7d": 7899,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,11 +13,15 @@
     ],
     [
      "Nvidia",
-     15
+     16
     ],
     [
      "OpenAI / ChatGPT",
-     12
+     13
+    ],
+    [
+     "Google Gemini",
+     3
     ],
     [
      "Qwen (Alibaba)",
@@ -26,45 +30,45 @@
     [
      "Hugging Face",
      2
-    ],
-    [
-     "DeepSeek",
-     2
     ]
    ],
-   "as_of": "2026-12-11T15:19:06+00:00"
+   "as_of": "2026-12-11T16:19:10+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 171,
+   "samples_in_baseline": 172,
    "sample_seconds": 120,
-   "posts_sampled": 4461,
-   "ai_posts_per_hour": 840,
+   "posts_sampled": 4545,
+   "ai_posts_per_hour": 630,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     420
-    ],
-    [
-     "Anthropic / Claude",
-     210
+     270
     ],
     [
      "Nvidia",
+     150
+    ],
+    [
+     "Anthropic / Claude",
      120
     ],
     [
+     "xAI / Grok",
+     30
+    ],
+    [
      "Google Gemini",
-     60
+     30
     ],
     [
      "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-11T15:19:06+00:00"
+   "as_of": "2026-12-11T16:19:10+00:00"
   },
   "x": {
    "ok": true,
@@ -330,7 +334,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6135,
+    "stars": 6154,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -344,21 +348,21 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 940,
+    "stars": 943,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 828,
+    "stars": 830,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 799,
+    "stars": 803,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -372,14 +376,14 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 491,
+    "stars": 518,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 380,
+    "stars": 381,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
