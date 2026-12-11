@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T08:23:31+00:00",
+ "generated_at": "2026-12-11T09:19:57+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1243,
-   "stories_7d": 7928,
+   "stories_24h": 1261,
+   "stories_7d": 7912,
    "spikes": {
     "deepseek+deal": {
      "now": 3,
@@ -15,17 +15,17 @@
       {
        "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 341
+       "points": 348
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
        "url": "https://news.ycombinator.com/item?id=50836838",
-       "points": 9
+       "points": 42
       },
       {
        "title": "DeepSeek weighs $250B IPO valuation, filing by early February",
        "url": "https://news.ycombinator.com/item?id=50843240",
-       "points": 6
+       "points": 7
       }
      ]
     }
@@ -33,14 +33,14 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     26
-    ],
-    [
-     "OpenAI / ChatGPT",
-     15
+     24
     ],
     [
      "Nvidia",
+     16
+    ],
+    [
+     "OpenAI / ChatGPT",
      15
     ],
     [
@@ -56,43 +56,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-11T08:23:31+00:00"
+   "as_of": "2026-12-11T09:19:57+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 164,
+   "samples_in_baseline": 165,
    "sample_seconds": 120,
-   "posts_sampled": 2350,
-   "ai_posts_per_hour": 300,
+   "posts_sampled": 2217,
+   "ai_posts_per_hour": 780,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     150
+     330
     ],
     [
      "Nvidia",
-     90
+     210
     ],
     [
      "Anthropic / Claude",
+     180
+    ],
+    [
+     "Google Gemini",
      60
     ]
    ],
-   "as_of": "2026-12-11T08:23:31+00:00"
+   "as_of": "2026-12-11T09:19:57+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-04T06:00:00+00:00",
+    "start": "2026-12-04T10:00:00+00:00",
     "hourly": [
-     2,
-     1,
-     1,
-     0,
      0,
      0,
      2,
@@ -256,6 +256,10 @@
      4,
      0,
      4,
+     3,
+     2,
+     4,
+     1,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -264,76 +268,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1737
-    ],
-    [
-     "xAI / Grok",
-     1021
+     1149
     ],
     [
      "Anthropic / Claude",
-     968
+     913
+    ],
+    [
+     "xAI / Grok",
+     825
     ],
     [
      "Nvidia",
-     735
+     582
     ],
     [
      "DeepSeek",
-     123
+     99
     ],
     [
-     "Google Gemini",
-     64
+     "Qwen (Alibaba)",
+     88
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 129246,
-   "mentions_usual_day": 116464,
+   "mentions_24h": 130643,
+   "mentions_usual_day": 116077,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 37828,
-     "usual": 30956
-    },
-    {
-     "name": "xAI / Grok",
-     "h24": 27947,
-     "usual": 28437
+     "h24": 38601,
+     "usual": 30878
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 27914,
-     "usual": 20909
+     "h24": 28610,
+     "usual": 20887
+    },
+    {
+     "name": "xAI / Grok",
+     "h24": 28022,
+     "usual": 28481
     },
     {
      "name": "Nvidia",
-     "h24": 24221,
-     "usual": 26668
+     "h24": 23886,
+     "usual": 26403
     },
     {
      "name": "DeepSeek",
-     "h24": 3499,
-     "usual": 2565
+     "h24": 3589,
+     "usual": 2549
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 2027,
-     "usual": 1926
+     "h24": 2112,
+     "usual": 1870
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1837,
-     "usual": 1999
+     "h24": 1866,
+     "usual": 1994
     },
     {
      "name": "Google Gemini",
-     "h24": 1535,
-     "usual": 1297
+     "h24": 1507,
+     "usual": 1304
     }
    ],
-   "as_of": "2026-12-11T05:18:15+00:00",
-   "requests_today": 50,
+   "as_of": "2026-12-11T09:19:57+00:00",
+   "requests_today": 75,
    "daily_cap": 150
   }
  },
@@ -352,17 +356,17 @@
       {
        "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 341
+       "points": 348
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
        "url": "https://news.ycombinator.com/item?id=50836838",
-       "points": 9
+       "points": 42
       },
       {
        "title": "DeepSeek weighs $250B IPO valuation, filing by early February",
        "url": "https://news.ycombinator.com/item?id=50843240",
-       "points": 6
+       "points": 7
       }
      ]
     }
@@ -381,7 +385,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5985,
+    "stars": 6004,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -395,21 +399,21 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 918,
+    "stars": 925,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 818,
+    "stars": 820,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 766,
+    "stars": 769,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
