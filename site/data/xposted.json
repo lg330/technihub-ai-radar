@@ -216,13 +216,16 @@
 "2131177439967719933": "news",
 "2131177440836038786": "news",
 "2131182465809351018": "news",
-"2131182466623058081": "news"
+"2131182466623058081": "news",
+"2131190193667309909": "outage",
+"2131190194913120703": "outage-link"
 },
 "out_days": {
 "2026-12-07": 4,
 "2026-12-08": 1,
 "2026-12-09": 6,
-"2026-12-10": 3
+"2026-12-10": 3,
+"2026-12-11": 1
 },
 "out": {
 "watch:notion|File downloads unavailable in Notion MCP": {
@@ -236,6 +239,18 @@ null,
 ],
 "at": "2026-12-10T18:15:19.228135+00:00",
 "id": "2131090399158538603"
+},
+"anthropic|Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode": {
+"v": [
+"anthropic",
+"Claude",
+"Anthropic",
+"Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+true,
+"major"
+],
+"at": "2026-12-11T00:51:52.015335+00:00",
+"id": "2131190193667309909"
 }
 },
 "link_days": {
@@ -243,7 +258,8 @@ null,
 "2026-12-07": 3,
 "2026-12-08": 1,
 "2026-12-09": 1,
-"2026-12-10": 2
+"2026-12-10": 2,
+"2026-12-11": 1
 },
 "no_media_until": "2026-12-07T18:01:06.497963+00:00",
 "hl_link_day": "2026-12-06",
