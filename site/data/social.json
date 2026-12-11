@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T06:22:29+00:00",
+ "generated_at": "2026-12-11T07:18:11+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1249,
-   "stories_7d": 7908,
+   "stories_24h": 1250,
+   "stories_7d": 7916,
    "spikes": {
     "deepseek+deal": {
      "now": 3,
@@ -15,7 +15,7 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 339
+       "points": 340
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -36,19 +36,19 @@
      28
     ],
     [
-     "Nvidia",
-     17
-    ],
-    [
      "OpenAI / ChatGPT",
      17
     ],
     [
-     "Qwen (Alibaba)",
-     4
+     "Nvidia",
+     16
     ],
     [
      "DeepSeek",
+     4
+    ],
+    [
+     "Qwen (Alibaba)",
      4
     ],
     [
@@ -56,31 +56,35 @@
      2
     ]
    ],
-   "as_of": "2026-12-11T06:22:29+00:00"
+   "as_of": "2026-12-11T07:18:11+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 162,
-   "sample_seconds": 121,
-   "posts_sampled": 2136,
-   "ai_posts_per_hour": 595,
+   "samples_in_baseline": 163,
+   "sample_seconds": 120,
+   "posts_sampled": 2047,
+   "ai_posts_per_hour": 540,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     387
-    ],
-    [
-     "Nvidia",
-     119
+     330
     ],
     [
      "Anthropic / Claude",
-     89
+     150
+    ],
+    [
+     "Nvidia",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-11T06:22:29+00:00"
+   "as_of": "2026-12-11T07:18:11+00:00"
   },
   "x": {
    "ok": true,
@@ -352,7 +356,7 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 339
+       "points": 340
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -381,7 +385,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5943,
+    "stars": 5960,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -395,7 +399,7 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 904,
+    "stars": 910,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
@@ -409,7 +413,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 761,
+    "stars": 762,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -423,7 +427,7 @@
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 360,
+    "stars": 363,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    },
