@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T03:18:06+00:00",
+ "generated_at": "2026-12-11T04:18:12+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1259,
-   "stories_7d": 7897,
+   "stories_24h": 1257,
+   "stories_7d": 7891,
    "spikes": {
     "deepseek+deal": {
      "now": 3,
@@ -15,7 +15,7 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 335
+       "points": 338
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -37,11 +37,11 @@
     ],
     [
      "Nvidia",
-     22
+     20
     ],
     [
      "OpenAI / ChatGPT",
-     17
+     16
     ],
     [
      "DeepSeek",
@@ -56,35 +56,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-11T03:18:06+00:00"
+   "as_of": "2026-12-11T04:18:12+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 159,
+   "samples_in_baseline": 160,
    "sample_seconds": 120,
-   "posts_sampled": 4413,
-   "ai_posts_per_hour": 540,
-   "spikes": {},
+   "posts_sampled": 4430,
+   "ai_posts_per_hour": 810,
+   "spikes": {
+    "openai": {
+     "now": 600,
+     "usual": 104,
+     "lift": 4.5,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     300
+     600
     ],
     [
      "Nvidia",
-     120
-    ],
-    [
-     "Anthropic / Claude",
      90
     ],
     [
-     "Google Gemini",
-     30
+     "Anthropic / Claude",
+     60
+    ],
+    [
+     "xAI / Grok",
+     60
     ]
    ],
-   "as_of": "2026-12-11T03:18:06+00:00"
+   "as_of": "2026-12-11T04:18:12+00:00"
   },
   "x": {
    "ok": true,
@@ -343,6 +351,24 @@
  },
  "rising": [
   {
+   "key": "openai",
+   "label": "OpenAI / ChatGPT",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 600,
+     "usual": 104,
+     "lift": 4.5,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 4.5,
+   "serious": false,
+   "urgent": false,
+   "score": 4.5
+  },
+  {
    "key": "deepseek+deal",
    "label": "DeepSeek · deal or funding",
    "status": "Rising chatter, not confirmed",
@@ -356,7 +382,7 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 335
+       "points": 338
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -385,7 +411,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5879,
+    "stars": 5898,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -399,7 +425,7 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 885,
+    "stars": 890,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
@@ -413,14 +439,14 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 739,
+    "stars": 744,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-    "stars": 714,
+    "stars": 715,
     "about": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "created": "2026-12-07"
    },
@@ -434,7 +460,7 @@
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 354,
+    "stars": 355,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
@@ -445,9 +471,24 @@
   "papers_sampled": 1500,
   "rising": [
    {
+    "term": "reliable",
+    "count": 6,
+    "lift": 6.1,
+    "examples": [
+     {
+      "title": "Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis",
+      "url": "http://arxiv.org/abs/2612.16685v1"
+     },
+     {
+      "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
+      "url": "http://arxiv.org/abs/2612.16337v1"
+     }
+    ]
+   },
+   {
     "term": "devices",
     "count": 6,
-    "lift": 7.5,
+    "lift": 6.1,
     "examples": [
      {
       "title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
@@ -460,112 +501,97 @@
     ]
    },
    {
-    "term": "spiking",
+    "term": "multi-task",
     "count": 5,
-    "lift": 6.3,
+    "lift": 5.1,
     "examples": [
      {
-      "title": "RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition",
-      "url": "http://arxiv.org/abs/2612.15153v1"
+      "title": "CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation",
+      "url": "http://arxiv.org/abs/2612.16581v1"
      },
      {
-      "title": "Federated Learning with Locally Learned Spiking Neural Networks",
-      "url": "http://arxiv.org/abs/2612.14881v1"
+      "title": "Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts",
+      "url": "http://arxiv.org/abs/2612.16455v1"
      }
     ]
    },
    {
-    "term": "ranking",
+    "term": "mobile",
     "count": 5,
-    "lift": 6.3,
+    "lift": 5.1,
     "examples": [
      {
-      "title": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
-      "url": "http://arxiv.org/abs/2612.14272v1"
+      "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+      "url": "http://arxiv.org/abs/2612.16912v1"
      },
      {
-      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
-      "url": "http://arxiv.org/abs/2612.14239v1"
+      "title": "TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting",
+      "url": "http://arxiv.org/abs/2612.16676v1"
      }
     ]
    },
    {
-    "term": "intent",
-    "count": 5,
-    "lift": 6.3,
+    "term": "representation",
+    "count": 14,
+    "lift": 4.8,
     "examples": [
      {
-      "title": "Multimodal Intent Modeling in Visual Analytics: Channels, Context, and Interpretation Before and After LLMs",
-      "url": "http://arxiv.org/abs/2612.14499v1"
+      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+      "url": "http://arxiv.org/abs/2612.17231v1"
      },
      {
-      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
-      "url": "http://arxiv.org/abs/2612.14080v1"
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "url": "http://arxiv.org/abs/2612.16508v1"
      }
     ]
    },
    {
-    "term": "sequence",
+    "term": "semantic",
+    "count": 12,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "url": "http://arxiv.org/abs/2612.17084v1"
+     },
+     {
+      "title": "TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs",
+      "url": "http://arxiv.org/abs/2612.16821v1"
+     }
+    ]
+   },
+   {
+    "term": "low",
     "count": 4,
-    "lift": 5.0,
+    "lift": 4.1,
     "examples": [
      {
-      "title": "PRESAGE: Early Pathogen Detection via Interpretable Neural Sequence Modeling on Multi-Modal Agricultural IoT Data",
-      "url": "http://arxiv.org/abs/2612.15360v1"
+      "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
+      "url": "http://arxiv.org/abs/2612.16738v1"
      },
      {
-      "title": "Variance-Aware Sequence Policy Optimization",
-      "url": "http://arxiv.org/abs/2612.14253v1"
+      "title": "Covariance Weighting and the Low Cross-Run Linkability of Motor EEG Decoder Scores, with Cross-Day Tests",
+      "url": "http://arxiv.org/abs/2612.16291v1"
      }
     ]
    },
    {
-    "term": "separation",
+    "term": "fuzzy",
     "count": 4,
-    "lift": 5.0,
+    "lift": 4.1,
     "examples": [
      {
-      "title": "Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs",
-      "url": "http://arxiv.org/abs/2612.15180v1"
+      "title": "A New Fuzzy Local Regression Model for Multivariate Electricity Load Forecasting Across Multiple Horizons",
+      "url": "http://arxiv.org/abs/2612.16734v1"
      },
      {
-      "title": "IntentSep: Semantic Intent-Guided Speech Separation with Contrastive Alignment",
-      "url": "http://arxiv.org/abs/2612.14316v1"
-     }
-    ]
-   },
-   {
-    "term": "separating",
-    "count": 4,
-    "lift": 5.0,
-    "examples": [
-     {
-      "title": "Separating Ambiguity from Ignorance: Explaining Data Influence by Uncertainty Reduction",
-      "url": "http://arxiv.org/abs/2612.15174v1"
-     },
-     {
-      "title": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
-      "url": "http://arxiv.org/abs/2612.14134v1"
-     }
-    ]
-   },
-   {
-    "term": "moe",
-    "count": 4,
-    "lift": 5.0,
-    "examples": [
-     {
-      "title": "Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading",
-      "url": "http://arxiv.org/abs/2612.14885v1"
-     },
-     {
-      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-      "url": "http://arxiv.org/abs/2612.13878v1"
+      "title": "Adaptive Fusion of Fuzzy and Crisp Regimes for Renewable-Energy Forecasting: A Neutrosophic Random Forest Framework",
+      "url": "http://arxiv.org/abs/2612.16700v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-10T08:03:43+00:00"
+  "fetched_at": "2026-12-11T04:18:12+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
