@@ -1,28 +1,147 @@
 {
- "generated_at": "2026-12-11T21:17:35+00:00",
+ "generated_at": "2026-12-11T22:17:30+00:00",
  "window_days": 30,
  "feed_from": "2026-12-03",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 19,
-  "incidents": 49,
-  "death_reported": 1,
+  "located": 24,
+  "incidents": 55,
+  "death_reported": 2,
   "confirmed": 0,
   "by_category": {
+   "Deepfakes, scams and fraud": 8,
+   "Courts and legal": 2,
+   "Autonomous vehicles and robots": 7,
+   "Security and outages": 9,
+   "Other": 7,
+   "Misinformation and errors": 7,
    "Mental health and chatbots": 4,
-   "Misinformation and errors": 6,
-   "Deepfakes, scams and fraud": 7,
-   "Security and outages": 8,
-   "Other": 6,
    "Privacy and surveillance": 9,
-   "Autonomous vehicles and robots": 6,
-   "Bias and discrimination": 2,
-   "Courts and legal": 1
+   "Bias and discrimination": 2
   }
  },
  "items": [
+  {
+   "id": 1891,
+   "headline": "Court Tosses \u200b\u200bSentence After A.I. Video of Victim \u2018Forgiving\u2019 His Killer Is Played",
+   "url": "https://incidentdatabase.ai/cite/1891",
+   "report_url": "https://www.nytimes.com/2026/10/04/us/manslaughter-conviction-overturned-ai-video-statement.html",
+   "reports": 5,
+   "date": "2026-12-11",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": true,
+   "label": "Death reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Arizona, US",
+    "ll": [
+     34.2,
+     -111.7
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1890,
+   "headline": "Airbnb, Inc. v. Tillman (D. Kan.) \u2014 Memorandum and Order (Dkt. 130)",
+   "url": "https://incidentdatabase.ai/cite/1890",
+   "report_url": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2025cv2702-130=",
+   "reports": 5,
+   "date": "2026-12-11",
+   "category": "Courts and legal",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1889,
+   "headline": "Nearly 30 self-driving Waymo vehicles line up outside NW Miami-Dade home; homeowner seeks answers",
+   "url": "https://incidentdatabase.ai/cite/1889",
+   "report_url": "https://wsvn.com/news/local/miami-dade/waymo-vehicles-block-nw-miami-dade-driveway/",
+   "reports": 5,
+   "date": "2026-12-10",
+   "category": "Autonomous vehicles and robots",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Florida, US",
+    "ll": [
+     27.8,
+     -81.7
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1888,
+   "headline": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says",
+   "url": "https://incidentdatabase.ai/cite/1888",
+   "report_url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+   "reports": 8,
+   "date": "2026-12-10",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Texas, US",
+    "ll": [
+     31.0,
+     -99.9
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1887,
+   "headline": "East Windsor teacher used AI to turn photos of real kids into child pornography, police say",
+   "url": "https://incidentdatabase.ai/cite/1887",
+   "report_url": "https://www.ctinsider.com/news/article/farmington-csam-east-windsor-teacher-gold-thomas-22572187.php",
+   "reports": 4,
+   "date": "2026-12-10",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1886,
+   "headline": "Lenitamae Laverne Smith v. Lily Berger Pettyjohn",
+   "url": "https://incidentdatabase.ai/cite/1886",
+   "report_url": "https://flcourts-media.flcourts.gov/content/download/2499258/opinion/Opinion_2026-1436.pdf",
+   "reports": 2,
+   "date": "2026-12-09",
+   "category": "Misinformation and errors",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Florida, US",
+    "ll": [
+     27.8,
+     -81.7
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
   {
    "id": 1885,
    "headline": "I wanted ChatGPT to help me. So why did it advise me how to kill myself?",
@@ -464,7 +583,7 @@
    "headline": "GU Faced \u2018Aggressive,\u2019 AI-Driven Cyberattack This Fall, Officials Say",
    "url": "https://incidentdatabase.ai/cite/1861",
    "report_url": "https://thehoya.com/news/gu-faced-aggressive-ai-driven-cyberattack-this-fall-officials-say/",
-   "reports": 2,
+   "reports": 1,
    "date": "2026-12-03",
    "category": "Security and outages",
    "death_reported": false,

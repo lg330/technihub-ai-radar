@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:17:36+00:00",
+ "generated_at": "2026-12-11T22:17:31+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   {
    "outlet": "TechCrunch",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 39,
- "headlines_7d_sample": 330,
+ "headlines_24h": 37,
+ "headlines_7d_sample": 329,
  "baseline_note": null,
  "rising": [
   {
    "term": "stock",
    "count": 3,
    "prev": 0,
-   "lift": 25.4,
+   "lift": 26.7,
    "examples": [
     {
      "title": "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps",
@@ -112,9 +112,9 @@
   },
   {
    "term": "chip",
-   "count": 5,
-   "prev": 7,
-   "lift": 5.3,
+   "count": 3,
+   "prev": 9,
+   "lift": 2.7,
    "examples": [
     {
      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -134,10 +134,33 @@
    ]
   },
   {
+   "term": "jensen huang",
+   "count": 6,
+   "prev": 22,
+   "lift": 2.3,
+   "examples": [
+    {
+     "title": "Jensen Huang had another bad day in Congress",
+     "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+     "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
+     "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
    "term": "data",
    "count": 3,
    "prev": 12,
-   "lift": 2.0,
+   "lift": 2.1,
    "examples": [
     {
      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -153,29 +176,6 @@
      "title": "After outcry, Chamberlain decides it doesn’t own your data",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
      "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "china",
-   "count": 3,
-   "prev": 17,
-   "lift": 1.4,
-   "examples": [
-    {
-     "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-     "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
-     "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
-     "domain": "Engadget"
     }
    ]
   }
