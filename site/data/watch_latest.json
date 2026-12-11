@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:45:56+00:00",
+ "generated_at": "2026-12-11T21:51:34+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 106,
+    "latency_ms": 122,
     "ai_failed": null,
     "ai_note": null
    },
@@ -31,7 +31,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 93,
+    "latency_ms": 163,
     "ai_failed": null,
     "ai_note": null
    },
@@ -49,7 +49,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 732,
+    "latency_ms": 381,
     "ai_failed": null,
     "ai_note": null
    },
@@ -67,7 +67,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 169,
+    "latency_ms": 203,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -85,7 +85,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 349,
+    "latency_ms": 312,
     "ai_failed": null,
     "ai_note": null
    },
@@ -103,7 +103,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 90,
+    "latency_ms": 91,
     "ai_failed": null,
     "ai_note": null
    },
@@ -128,7 +128,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 171,
+    "latency_ms": 172,
     "ai_failed": null,
     "ai_note": null
    },
@@ -146,7 +146,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 258,
+    "latency_ms": 273,
     "ai_failed": null,
     "ai_note": null
    },
@@ -164,7 +164,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 333,
+    "latency_ms": 233,
     "ai_failed": null,
     "ai_note": null
    },
@@ -182,7 +182,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 197,
+    "latency_ms": 202,
     "ai_failed": null,
     "ai_note": null
    },
@@ -200,7 +200,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 1008,
+    "latency_ms": 596,
     "ai_failed": null,
     "ai_note": null
    },
@@ -218,7 +218,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 567,
+    "latency_ms": 414,
     "ai_failed": null,
     "ai_note": null
    },
@@ -236,7 +236,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 337,
+    "latency_ms": 210,
     "ai_failed": null,
     "ai_note": null
    },
@@ -254,7 +254,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 1057,
+    "latency_ms": 730,
     "ai_failed": null,
     "ai_note": null
    },
@@ -272,7 +272,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 156,
+    "latency_ms": 104,
     "ai_failed": null,
     "ai_note": null
    },
@@ -290,7 +290,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 184,
+    "latency_ms": 141,
     "ai_failed": null,
     "ai_note": null
    },
@@ -308,7 +308,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 115,
+    "latency_ms": 57,
     "ai_failed": null,
     "ai_note": null
    },
@@ -326,7 +326,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 203,
+    "latency_ms": 118,
     "ai_failed": null,
     "ai_note": null
    },
@@ -344,7 +344,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 171,
+    "latency_ms": 125,
     "ai_failed": null,
     "ai_note": null
    },
@@ -362,7 +362,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 122,
+    "latency_ms": 90,
     "ai_failed": null,
     "ai_note": null
    },
@@ -374,13 +374,13 @@
    "name": "Cerebras",
    "cat": "cloud",
    "status": "up",
-   "basis": "our measurement (API answered; no key used)",
+   "basis": "provider statement",
    "company": "none",
    "incidents": [],
    "api": {
-    "state": "ok",
-    "http": 403,
-    "latency_ms": 200,
+    "state": "probe_issue",
+    "http": 429,
+    "latency_ms": null,
     "ai_failed": null,
     "ai_note": null
    },
@@ -398,7 +398,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 407,
+    "latency_ms": 92,
     "ai_failed": null,
     "ai_note": null
    },
@@ -416,7 +416,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 335,
+    "latency_ms": 375,
     "ai_failed": null,
     "ai_note": null
    },
@@ -489,7 +489,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 335,
+    "latency_ms": 93,
     "ai_failed": null,
     "ai_note": null
    },
@@ -507,7 +507,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 264,
+    "latency_ms": 238,
     "ai_failed": null,
     "ai_note": null
    },
@@ -525,7 +525,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 328,
+    "latency_ms": 147,
     "ai_failed": null,
     "ai_note": null
    },
@@ -675,7 +675,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 151,
+    "latency_ms": 285,
     "ai_failed": null,
     "ai_note": null
    },
