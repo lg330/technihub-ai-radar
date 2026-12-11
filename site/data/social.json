@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T02:18:24+00:00",
+ "generated_at": "2026-12-11T03:18:06+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1250,
-   "stories_7d": 7894,
+   "stories_24h": 1259,
+   "stories_7d": 7897,
    "spikes": {
     "deepseek+deal": {
      "now": 3,
@@ -15,7 +15,7 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 332
+       "points": 335
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -37,11 +37,11 @@
     ],
     [
      "Nvidia",
-     19
+     22
     ],
     [
      "OpenAI / ChatGPT",
-     16
+     17
     ],
     [
      "DeepSeek",
@@ -52,55 +52,39 @@
      3
     ],
     [
-     "Hugging Face",
-     3
+     "Google Gemini",
+     2
     ]
    ],
-   "as_of": "2026-12-11T02:18:24+00:00"
+   "as_of": "2026-12-11T03:18:06+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 158,
-   "sample_seconds": 121,
-   "posts_sampled": 4363,
-   "ai_posts_per_hour": 1428,
-   "spikes": {
-    "openai": {
-     "now": 1041,
-     "usual": 90,
-     "lift": 8.7,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "samples_in_baseline": 159,
+   "sample_seconds": 120,
+   "posts_sampled": 4413,
+   "ai_posts_per_hour": 540,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1041
+     300
     ],
     [
      "Nvidia",
-     208
-    ],
-    [
-     "Microsoft Copilot",
-     60
+     120
     ],
     [
      "Anthropic / Claude",
-     30
+     90
     ],
     [
-     "DeepSeek",
-     30
-    ],
-    [
-     "xAI / Grok",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-11T02:18:24+00:00"
+   "as_of": "2026-12-11T03:18:06+00:00"
   },
   "x": {
    "ok": true,
@@ -359,24 +343,6 @@
  },
  "rising": [
   {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 1041,
-     "usual": 90,
-     "lift": 8.7,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 8.7,
-   "serious": false,
-   "urgent": false,
-   "score": 8.7
-  },
-  {
    "key": "deepseek+deal",
    "label": "DeepSeek · deal or funding",
    "status": "Rising chatter, not confirmed",
@@ -390,7 +356,7 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 332
+       "points": 335
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -419,7 +385,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5847,
+    "stars": 5879,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -433,21 +399,21 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 879,
+    "stars": 885,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 812,
+    "stars": 815,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 732,
+    "stars": 739,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -468,7 +434,7 @@
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 350,
+    "stars": 354,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }

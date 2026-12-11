@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:17:47+00:00",
+ "generated_at": "2026-12-11T03:17:34+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "outlet": "TechCrunch",
@@ -84,7 +84,7 @@
   }
  ],
  "headlines_24h": 52,
- "headlines_7d_sample": 348,
+ "headlines_7d_sample": 346,
  "baseline_note": null,
  "rising": [
   {
@@ -251,9 +251,14 @@
   {
    "term": "china",
    "count": 6,
-   "prev": 18,
-   "lift": 2.1,
+   "prev": 17,
+   "lift": 2.2,
    "examples": [
+    {
+     "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+     "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+     "domain": "CNBC"
+    },
     {
      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
@@ -263,11 +268,6 @@
      "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
      "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
      "domain": "Engadget"
-    },
-    {
-     "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-     "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-     "domain": "The New York Times"
     }
    ]
   },
