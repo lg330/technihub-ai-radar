@@ -1,35 +1,11 @@
 {
- "generated_at": "2026-12-11T11:19:32+00:00",
+ "generated_at": "2026-12-11T12:19:53+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1271,
-   "stories_7d": 7907,
-   "spikes": {
-    "deepseek+deal": {
-     "now": 3,
-     "usual": 0.0,
-     "lift": 3.0,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-       "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 348
-      },
-      {
-       "title": "DeepSeek weighs $250B IPO, filing by February",
-       "url": "https://news.ycombinator.com/item?id=50836838",
-       "points": 113
-      },
-      {
-       "title": "DeepSeek weighs $250B IPO valuation, filing by early February",
-       "url": "https://news.ycombinator.com/item?id=50843240",
-       "points": 6
-      }
-     ]
-    }
-   },
+   "stories_24h": 1278,
+   "stories_7d": 7898,
+   "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
@@ -37,54 +13,70 @@
     ],
     [
      "Nvidia",
-     16
+     17
     ],
     [
      "OpenAI / ChatGPT",
-     14
+     12
     ],
     [
      "Qwen (Alibaba)",
      4
     ],
     [
-     "DeepSeek",
-     3
+     "Hugging Face",
+     2
     ],
     [
-     "Hugging Face",
+     "DeepSeek",
      2
     ]
    ],
-   "as_of": "2026-12-11T11:19:32+00:00"
+   "as_of": "2026-12-11T12:19:53+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 167,
+   "samples_in_baseline": 168,
    "sample_seconds": 120,
-   "posts_sampled": 2788,
-   "ai_posts_per_hour": 450,
-   "spikes": {},
+   "posts_sampled": 2811,
+   "ai_posts_per_hour": 810,
+   "spikes": {
+    "openai": {
+     "now": 450,
+     "usual": 119,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
+    [
+     "OpenAI / ChatGPT",
+     450
+    ],
     [
      "Anthropic / Claude",
      150
     ],
     [
      "Nvidia",
-     150
+     90
     ],
     [
-     "OpenAI / ChatGPT",
-     120
+     "Microsoft Copilot",
+     60
     ],
     [
-     "xAI / Grok",
+     "DeepSeek",
+     30
+    ],
+    [
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-11T11:19:32+00:00"
+   "as_of": "2026-12-11T12:19:53+00:00"
   },
   "x": {
    "ok": true,
@@ -343,32 +335,16 @@
  },
  "rising": [
   {
-   "key": "deepseek+deal",
-   "label": "DeepSeek · deal or funding",
+   "key": "openai",
+   "label": "OpenAI / ChatGPT",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "hacker_news": {
-     "now": 3,
-     "usual": 0.0,
+    "bluesky": {
+     "now": 450,
+     "usual": 119,
      "lift": 3.0,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-       "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 348
-      },
-      {
-       "title": "DeepSeek weighs $250B IPO, filing by February",
-       "url": "https://news.ycombinator.com/item?id=50836838",
-       "points": 113
-      },
-      {
-       "title": "DeepSeek weighs $250B IPO valuation, filing by early February",
-       "url": "https://news.ycombinator.com/item?id=50843240",
-       "points": 6
-      }
-     ]
+     "unit": "posts per hour (estimate)",
+     "examples": []
     }
    },
    "lift": 3.0,
@@ -385,35 +361,35 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6047,
+    "stars": 6073,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1430,
+    "stars": 1432,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 933,
+    "stars": 934,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 822,
+    "stars": 823,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 777,
+    "stars": 784,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -427,14 +403,14 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 381,
+    "stars": 396,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 368,
+    "stars": 371,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
