@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:17:42+00:00",
+ "generated_at": "2026-12-11T19:17:32+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,41 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 3
+   "items": 2
   }
  ],
- "headlines_24h": 45,
- "headlines_7d_sample": 328,
+ "headlines_24h": 44,
+ "headlines_7d_sample": 330,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "stock",
+   "count": 3,
+   "prev": 0,
+   "lift": 22.5,
+   "examples": [
+    {
+     "title": "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps",
+     "url": "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Nvidia’s stock gives back its Huang bump entirely",
+     "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+     "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
   {
    "term": "chip",
    "count": 5,
    "prev": 8,
-   "lift": 4.0,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -114,7 +137,7 @@
    "term": "business",
    "count": 3,
    "prev": 6,
-   "lift": 3.1,
+   "lift": 3.2,
    "examples": [
     {
      "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",

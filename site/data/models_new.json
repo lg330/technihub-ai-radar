@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-11T18:20:51+00:00",
+ "generated_at": "2026-12-11T19:20:40+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 423,
- "new_7d": 4,
- "new_14d": 11,
+ "models_listed": 425,
+ "new_7d": 6,
+ "new_14d": 13,
  "free_models": 6,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
- "median_price_out": 1.95,
+ "median_price_out": 1.96,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -77,6 +77,48 @@
   }
  ],
  "new": [
+  {
+   "id": "openai/gpt-6.3-astra:batch",
+   "name": "GPT-6.3 Astra (batch)",
+   "maker": "OpenAI",
+   "org": "openai",
+   "added": "2026-12-11",
+   "in": 4.0,
+   "out": 20.0,
+   "free": false,
+   "context": 1050000,
+   "open": false,
+   "inputs": [
+    "file",
+    "image",
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/openai/gpt-6.3-astra:batch"
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "name": "GPT-6.3 Astra",
+   "maker": "OpenAI",
+   "org": "openai",
+   "added": "2026-12-11",
+   "in": 8.0,
+   "out": 40.0,
+   "free": false,
+   "context": 1050000,
+   "open": false,
+   "inputs": [
+    "file",
+    "image",
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/openai/gpt-6.3-astra"
+  },
   {
    "id": "meta/muse-ember-1.1:free",
    "name": "Muse Ember 1.1 (free)",
@@ -305,11 +347,11 @@
  ],
  "newest_by_company": [
   {
-   "id": "openai/gpt-6.2-astra-pro",
-   "name": "GPT-6.2 Astra Pro",
+   "id": "openai/gpt-6.3-astra",
+   "name": "GPT-6.3 Astra",
    "maker": "OpenAI",
    "org": "openai",
-   "added": "2026-11-17",
+   "added": "2026-12-11",
    "in": 8.0,
    "out": 40.0,
    "free": false,
@@ -323,7 +365,7 @@
    "outputs": [
     "text"
    ],
-   "url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+   "url": "https://openrouter.ai/openai/gpt-6.3-astra",
    "company": "OpenAI"
   },
   {
