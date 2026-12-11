@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-11T13:18:10+00:00",
+ "generated_at": "2026-12-11T14:18:28+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1270,
-   "stories_7d": 7907,
+   "stories_24h": 1289,
+   "stories_7d": 7900,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     27
+     28
     ],
     [
      "Nvidia",
-     16
+     15
     ],
     [
      "OpenAI / ChatGPT",
-     13
+     12
     ],
     [
      "Hugging Face",
@@ -28,55 +28,47 @@
      2
     ],
     [
-     "Qwen (Alibaba)",
+     "Microsoft Copilot",
      2
     ]
    ],
-   "as_of": "2026-12-11T13:18:10+00:00"
+   "as_of": "2026-12-11T14:18:28+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 169,
+   "samples_in_baseline": 170,
    "sample_seconds": 120,
-   "posts_sampled": 3256,
-   "ai_posts_per_hour": 1080,
-   "spikes": {
-    "openai": {
-     "now": 480,
-     "usual": 119,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4101,
+   "ai_posts_per_hour": 720,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     480
-    ],
-    [
-     "Anthropic / Claude",
-     300
+     270
     ],
     [
      "Nvidia",
-     210
-    ],
-    [
-     "xAI / Grok",
-     30
+     150
     ],
     [
      "Google Gemini",
-     30
+     90
     ],
     [
      "Microsoft Copilot",
+     90
+    ],
+    [
+     "Anthropic / Claude",
+     90
+    ],
+    [
+     "Hugging Face",
      30
     ]
    ],
-   "as_of": "2026-12-11T13:18:10+00:00"
+   "as_of": "2026-12-11T14:18:28+00:00"
   },
   "x": {
    "ok": true,
@@ -333,26 +325,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 480,
-     "usual": 119,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.2,
-   "serious": false,
-   "urgent": false,
-   "score": 3.2
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -361,35 +334,35 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6091,
+    "stars": 6109,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1432,
+    "stars": 1433,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 936,
+    "stars": 940,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 825,
+    "stars": 826,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 787,
+    "stars": 791,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -403,14 +376,14 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 427,
+    "stars": 464,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 374,
+    "stars": 378,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
