@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:16:11+00:00",
+ "generated_at": "2026-12-11T06:22:01+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,7 +84,7 @@
   }
  ],
  "headlines_24h": 51,
- "headlines_7d_sample": 346,
+ "headlines_7d_sample": 347,
  "baseline_note": null,
  "rising": [
   {
@@ -180,6 +180,29 @@
    ]
   },
   {
+   "term": "google",
+   "count": 6,
+   "prev": 13,
+   "lift": 2.9,
+   "examples": [
+    {
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
+     "url": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "business",
    "count": 3,
    "prev": 6,
@@ -203,24 +226,24 @@
    ]
   },
   {
-   "term": "google",
-   "count": 6,
-   "prev": 13,
-   "lift": 2.9,
+   "term": "chip",
+   "count": 4,
+   "prev": 9,
+   "lift": 2.7,
    "examples": [
     {
-     "title": "Google engineer resigns over ‘reckless pace of AI development’",
-     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-     "domain": "TechCrunch"
+     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+     "domain": "Wired"
     },
     {
-     "title": "Google’s 2026 Year in Search is here – A certain video game topped the charts",
-     "url": "https://www.zdnet.com/business/google-2026-year-in-search-news/",
-     "domain": "ZDNET"
+     "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+     "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Google’s new Gemini transcription models are built right into the app",
-     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
      "domain": "The Verge"
     }
    ]
