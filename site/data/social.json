@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T04:18:12+00:00",
+ "generated_at": "2026-12-11T05:18:15+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1257,
-   "stories_7d": 7891,
+   "stories_24h": 1249,
+   "stories_7d": 7906,
    "spikes": {
     "deepseek+deal": {
      "now": 3,
@@ -15,7 +15,7 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 338
+       "points": 339
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -33,15 +33,15 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     26
+     28
     ],
     [
      "Nvidia",
-     20
+     19
     ],
     [
      "OpenAI / ChatGPT",
-     16
+     17
     ],
     [
      "DeepSeek",
@@ -56,55 +56,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-11T04:18:12+00:00"
+   "as_of": "2026-12-11T05:18:15+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 160,
+   "samples_in_baseline": 161,
    "sample_seconds": 120,
-   "posts_sampled": 4430,
-   "ai_posts_per_hour": 810,
-   "spikes": {
-    "openai": {
-     "now": 600,
-     "usual": 104,
-     "lift": 4.5,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 2906,
+   "ai_posts_per_hour": 390,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     600
-    ],
-    [
-     "Nvidia",
-     90
+     300
     ],
     [
      "Anthropic / Claude",
      60
     ],
     [
-     "xAI / Grok",
-     60
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-11T04:18:12+00:00"
+   "as_of": "2026-12-11T05:18:15+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-04T02:00:00+00:00",
+    "start": "2026-12-04T06:00:00+00:00",
     "hourly": [
-     1,
-     1,
-     1,
-     2,
      2,
      1,
      1,
@@ -150,7 +134,7 @@
      1,
      4,
      0,
-     2,
+     1,
      3,
      1,
      0,
@@ -268,6 +252,10 @@
      1,
      1,
      4,
+     0,
+     4,
+     0,
+     4,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -275,99 +263,81 @@
    },
    "most_mentioned": [
     [
+     "OpenAI / ChatGPT",
+     1737
+    ],
+    [
      "xAI / Grok",
-     1234
+     1021
     ],
     [
      "Anthropic / Claude",
-     1133
+     968
     ],
     [
      "Nvidia",
-     1045
-    ],
-    [
-     "OpenAI / ChatGPT",
-     974
+     735
     ],
     [
      "DeepSeek",
-     113
+     123
     ],
     [
-     "Qwen (Alibaba)",
-     73
+     "Google Gemini",
+     64
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 122161,
-   "mentions_usual_day": 116962,
+   "mentions_24h": 129246,
+   "mentions_usual_day": 116464,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31830,
-     "usual": 30967
+     "h24": 37828,
+     "usual": 30956
     },
     {
      "name": "xAI / Grok",
-     "h24": 27710,
-     "usual": 28313
+     "h24": 27947,
+     "usual": 28437
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 26968,
-     "usual": 20937
+     "h24": 27914,
+     "usual": 20909
     },
     {
      "name": "Nvidia",
-     "h24": 24532,
-     "usual": 27153
+     "h24": 24221,
+     "usual": 26668
     },
     {
      "name": "DeepSeek",
-     "h24": 3416,
-     "usual": 2580
+     "h24": 3499,
+     "usual": 2565
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1980,
-     "usual": 2021
+     "h24": 2027,
+     "usual": 1926
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1831,
-     "usual": 1994
+     "h24": 1837,
+     "usual": 1999
     },
     {
      "name": "Google Gemini",
-     "h24": 1524,
-     "usual": 1280
+     "h24": 1535,
+     "usual": 1297
     }
    ],
-   "as_of": "2026-12-11T01:18:38+00:00",
-   "requests_today": 25,
+   "as_of": "2026-12-11T05:18:15+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
  "rising": [
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 600,
-     "usual": 104,
-     "lift": 4.5,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 4.5,
-   "serious": false,
-   "urgent": false,
-   "score": 4.5
-  },
   {
    "key": "deepseek+deal",
    "label": "DeepSeek · deal or funding",
@@ -382,7 +352,7 @@
       {
        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
        "url": "https://news.ycombinator.com/item?id=50842707",
-       "points": 338
+       "points": 339
       },
       {
        "title": "DeepSeek weighs $250B IPO, filing by February",
@@ -411,7 +381,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 5898,
+    "stars": 5912,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -425,21 +395,21 @@
    {
     "name": "NVlabs/nanolize",
     "url": "https://github.com/NVlabs/nanolize",
-    "stars": 890,
+    "stars": 897,
     "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
     "created": "2026-12-04"
    },
    {
     "name": "aporiafox/AI-Xue",
     "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 815,
+    "stars": 816,
     "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "created": "2026-12-04"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 744,
+    "stars": 753,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -453,14 +423,14 @@
    {
     "name": "d3xvn/pawn",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 358,
+    "stars": 359,
     "about": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "created": "2026-12-06"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 355,
+    "stars": 358,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }

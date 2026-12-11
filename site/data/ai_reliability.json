@@ -1,13 +1,9 @@
 {
- "generated_at": "2026-12-11T05:01:01+00:00",
+ "generated_at": "2026-12-11T05:20:49+00:00",
  "services_watched": 48,
  "people_down": {
-  "start": "2026-12-04T02:00:00+00:00",
+  "start": "2026-12-04T06:00:00+00:00",
   "hourly": [
-   1,
-   1,
-   1,
-   2,
    2,
    1,
    1,
@@ -53,7 +49,7 @@
    1,
    4,
    0,
-   2,
+   1,
    3,
    1,
    0,
@@ -170,6 +166,10 @@
    2,
    1,
    1,
+   4,
+   0,
+   4,
+   0,
    4
   ],
   "usual_per_hour": 2,
@@ -231,7 +231,7 @@
   "model": {
    "name": "AI model makers",
    "services": 13,
-   "incidents_90d": 225,
+   "incidents_90d": 227,
    "major_90d": 95
   },
   "cloud": {
@@ -274,7 +274,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 115,
     "down_min": 0,
@@ -282,9 +282,9 @@
     "company_trouble_pct": 1.3
    },
    "reported_30d": {
-    "incidents": 26,
+    "incidents": 27,
     "major": 4,
-    "per_30d": 26.0,
+    "per_30d": 27.0,
     "since": null,
     "hours": 268.9,
     "median_fix_min": 84,
@@ -299,9 +299,9 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 27,
+    "incidents": 28,
     "major": 4,
-    "per_30d": 26.1,
+    "per_30d": 27.1,
     "since": "2026-11-10",
     "hours": 271.2,
     "median_fix_min": 100,
@@ -316,13 +316,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Elevated errors with ChatGPT web and Codex Web",
-    "start": "2026-12-10T09:32:04+00:00",
-    "minutes": 69,
-    "impact": "minor",
-    "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN"
+    "title": "Elevated errors with Codex and ChatGPT conversations",
+    "start": "2026-12-11T04:31:26+00:00",
+    "minutes": null,
+    "impact": "none",
+    "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
    },
-   "history_items": 27,
+   "history_items": 28,
    "history_from": "2026-11-10T04:42:21+00:00",
    "retirement_notice": {
     "models": 10,
@@ -344,7 +344,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 102,
     "down_min": 0,
@@ -414,7 +414,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 386,
+    "checks": 387,
     "answered_pct": 100.0,
     "median_ms": 652,
     "down_min": 0,
@@ -468,12 +468,12 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
-    "answered_pct": 99.48,
+    "checks": 389,
+    "answered_pct": 99.49,
     "median_ms": 176,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 3.4
+    "company_trouble_pct": 3.3
    },
    "reported_30d": {
     "incidents": 8,
@@ -538,7 +538,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 350,
     "down_min": 0,
@@ -546,9 +546,9 @@
     "company_trouble_pct": null
    },
    "reported_30d": {
-    "incidents": 5,
+    "incidents": 6,
     "major": 1,
-    "per_30d": 5.0,
+    "per_30d": 6.0,
     "since": null,
     "hours": 0.0,
     "median_fix_min": null,
@@ -557,9 +557,9 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 21,
+    "incidents": 22,
     "major": 6,
-    "per_30d": 7.2,
+    "per_30d": 7.5,
     "since": "2026-09-14",
     "hours": 0.0,
     "median_fix_min": null,
@@ -568,13 +568,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "\u641c\u7d22\u670d\u52a1\u5f02\u5e38\uff08Search Service Error\uff09",
-    "start": "2026-12-04T23:09:03+00:00",
+    "title": "DeepSeek \u7f51\u9875/API \u6027\u80fd\u4e0b\u964d\uff08DeepSeek Web/API Degraded Performance\uff09",
+    "start": "2026-12-11T04:32:34+00:00",
     "minutes": null,
     "impact": "minor",
-    "url": "https://status.deepseek.com/incidents/7341763777072"
+    "url": "https://status.deepseek.com/incidents/7369300194456"
    },
-   "history_items": 21,
+   "history_items": 22,
    "history_from": "2026-09-14T18:30:00+00:00",
    "retirement_notice": null
   },
@@ -592,7 +592,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 113,
     "down_min": 0,
@@ -644,7 +644,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 146,
     "down_min": 0,
@@ -710,7 +710,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 240,
     "down_min": 0,
@@ -764,7 +764,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 356,
     "down_min": 0,
@@ -791,7 +791,7 @@
    "reported_90d": {
     "incidents": 50,
     "major": 50,
-    "per_30d": 21.7,
+    "per_30d": 21.6,
     "since": "2026-10-02",
     "hours": 60.9,
     "median_fix_min": 31,
@@ -830,7 +830,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 240,
     "down_min": 0,
@@ -884,7 +884,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 904,
     "down_min": 0,
@@ -932,7 +932,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 435,
     "down_min": 0,
@@ -980,7 +980,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 185,
     "down_min": 0,
@@ -1028,7 +1028,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 248,
     "down_min": 0,
@@ -1076,9 +1076,9 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
-    "median_ms": 114,
+    "median_ms": 115,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1136,7 +1136,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 121,
     "down_min": 0,
@@ -1184,7 +1184,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 59,
     "down_min": 0,
@@ -1250,7 +1250,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 78,
     "down_min": 0,
@@ -1298,7 +1298,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -1364,7 +1364,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 75,
     "down_min": 0,
@@ -1430,9 +1430,9 @@
    },
    "measured": {
     "days": 5,
-    "checks": 369,
+    "checks": 370,
     "answered_pct": 99.73,
-    "median_ms": 144,
+    "median_ms": 142,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1496,7 +1496,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 99.74,
     "median_ms": 226,
     "down_min": 0,
@@ -1550,7 +1550,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 357,
     "down_min": 0,
@@ -1850,7 +1850,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 278,
     "down_min": 0,
@@ -1916,7 +1916,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 231,
     "down_min": 0,
@@ -1982,7 +1982,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -2623,22 +2623,22 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 12.4
+    "company_trouble_pct": 12.3
    },
    "reported_30d": {
     "incidents": 7,
     "major": 1,
     "per_30d": 7.0,
     "since": null,
-    "hours": 34.6,
-    "median_fix_min": 116,
+    "hours": 45.0,
+    "median_fix_min": 228,
     "durations": "company times",
     "longest": {
-     "title": "Issues with outlook connections",
-     "minutes": 1505,
-     "start": "2026-11-12T20:06:39+00:00",
-     "url": "https://www.notion-status.com/incidents/01M78NX55B86FBTY90PH64KV7R",
-     "impact": "minor"
+     "title": "File downloads unavailable in Notion MCP",
+     "minutes": 622,
+     "start": "2026-12-10T18:02:43+00:00",
+     "url": "https://www.notion-status.com/incidents/01M9GHYBXV9KXXNGWGZBZN0YVA",
+     "impact": "major"
     },
     "uniform_label": null
    },
@@ -2647,8 +2647,8 @@
     "major": 5,
     "per_30d": 9.9,
     "since": "2026-09-16",
-    "hours": 640.5,
-    "median_fix_min": 186,
+    "hours": 650.9,
+    "median_fix_min": 202,
     "durations": "company times",
     "longest": {
      "title": "Unable to install connections created by other workspace members",
@@ -2662,7 +2662,7 @@
    "last_incident": {
     "title": "File downloads unavailable in Notion MCP",
     "start": "2026-12-10T18:02:43+00:00",
-    "minutes": null,
+    "minutes": 622,
     "impact": "major",
     "url": "https://www.notion-status.com/incidents/01M9GHYBXV9KXXNGWGZBZN0YVA"
    },
@@ -2732,7 +2732,7 @@
    },
    "measured": {
     "days": 5,
-    "checks": 388,
+    "checks": 389,
     "answered_pct": 100.0,
     "median_ms": 187,
     "down_min": 0,
