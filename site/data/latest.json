@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:00:56+00:00",
+ "generated_at": "2026-12-11T13:02:47+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -15,19 +15,12 @@
    "status_page": {
     "indicator": "none",
     "description": "All Systems Operational",
-    "incidents": [
-     {
-      "name": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
-      "impact": "minor",
-      "status": "monitoring",
-      "updated": "2026-12-11T12:46:53Z"
-     }
-    ]
+    "incidents": []
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 112,
+    "latency_ms": 131,
     "error": null,
     "keyless": true
    }
@@ -49,7 +42,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 78,
+    "latency_ms": 88,
     "error": null,
     "keyless": true
    }
@@ -71,7 +64,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 161,
+    "latency_ms": 228,
     "error": null
    }
   },
@@ -88,7 +81,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 343,
+    "latency_ms": 293,
     "error": null
    }
   },
@@ -105,7 +98,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 443,
+    "latency_ms": 686,
     "error": null,
     "keyless": true
    }
