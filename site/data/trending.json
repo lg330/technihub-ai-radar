@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T07:17:38+00:00",
+ "generated_at": "2026-12-11T08:17:53+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,7 +84,7 @@
   }
  ],
  "headlines_24h": 51,
- "headlines_7d_sample": 347,
+ "headlines_7d_sample": 348,
  "baseline_note": null,
  "rising": [
   {
@@ -158,10 +158,15 @@
   },
   {
    "term": "app",
-   "count": 3,
+   "count": 4,
    "prev": 5,
-   "lift": 3.4,
+   "lift": 4.5,
    "examples": [
+    {
+     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "Google’s new Gemini transcription models are built right into the app",
      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
@@ -171,10 +176,28 @@
      "title": "ChatGPT users can book doctor appointments through the app now – how it works",
      "url": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
      "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "business",
+   "count": 3,
+   "prev": 6,
+   "lift": 2.9,
+   "examples": [
+    {
+     "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+     "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-     "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
      "domain": "TechCrunch"
     }
    ]
@@ -203,29 +226,6 @@
    ]
   },
   {
-   "term": "business",
-   "count": 3,
-   "prev": 6,
-   "lift": 2.9,
-   "examples": [
-    {
-     "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-     "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "chip",
    "count": 4,
    "prev": 9,
@@ -250,9 +250,9 @@
   },
   {
    "term": "china",
-   "count": 6,
-   "prev": 17,
-   "lift": 2.3,
+   "count": 5,
+   "prev": 18,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
