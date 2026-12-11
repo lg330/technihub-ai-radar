@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:17:54+00:00",
+ "generated_at": "2026-12-11T11:18:44+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 50,
- "headlines_7d_sample": 348,
+ "headlines_24h": 52,
+ "headlines_7d_sample": 344,
  "baseline_note": null,
  "rising": [
   {
    "term": "salary",
    "count": 3,
    "prev": 1,
-   "lift": 10.4,
+   "lift": 9.9,
    "examples": [
     {
      "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
@@ -114,7 +114,7 @@
    "term": "gemini",
    "count": 4,
    "prev": 3,
-   "lift": 7.0,
+   "lift": 6.6,
    "examples": [
     {
      "title": "Google’s new Gemini transcription models are built right into the app",
@@ -137,7 +137,7 @@
    "term": "app",
    "count": 4,
    "prev": 5,
-   "lift": 4.6,
+   "lift": 4.4,
    "examples": [
     {
      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -157,25 +157,25 @@
    ]
   },
   {
-   "term": "business",
-   "count": 3,
-   "prev": 6,
-   "lift": 3.0,
+   "term": "chip",
+   "count": 5,
+   "prev": 9,
+   "lift": 3.3,
    "examples": [
+    {
+     "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+     "domain": "Wired"
+    },
     {
      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-     "domain": "TechCrunch"
     }
    ]
   },
@@ -183,7 +183,7 @@
    "term": "google",
    "count": 6,
    "prev": 13,
-   "lift": 3.0,
+   "lift": 2.8,
    "examples": [
     {
      "title": "Google engineer resigns over ‘reckless pace of AI development’",
@@ -203,25 +203,25 @@
    ]
   },
   {
-   "term": "chip",
-   "count": 4,
-   "prev": 9,
+   "term": "business",
+   "count": 3,
+   "prev": 6,
    "lift": 2.8,
    "examples": [
-    {
-     "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-     "domain": "Wired"
-    },
     {
      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
      "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
      "domain": "The New York Times"
     },
     {
-     "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-     "domain": "The Verge"
+     "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+     "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -252,7 +252,7 @@
    "term": "china",
    "count": 4,
    "prev": 19,
-   "lift": 1.4,
+   "lift": 1.3,
    "examples": [
     {
      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
@@ -274,7 +274,7 @@
   {
    "term": "anthropic",
    "count": 4,
-   "prev": 21,
+   "prev": 20,
    "lift": 1.3,
    "examples": [
     {

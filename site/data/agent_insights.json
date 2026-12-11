@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:19:35+00:00",
+ "generated_at": "2026-12-11T11:19:07+00:00",
  "window": "4 Dec to 10 Dec 2026",
  "previous_window": "27 Nov to 3 Dec",
  "blocks": {
@@ -131,38 +131,38 @@
    [
     "Mixed Purpose",
     45.68,
-    null,
-    null
+    45.1,
+    0.58
    ],
    [
     "Training",
     42.33,
-    null,
-    null
+    42.8,
+    -0.47
    ],
    [
     "Search",
     11.07,
-    null,
-    null
+    10.98,
+    0.09
    ],
    [
     "User Action",
     0.55,
-    null,
-    null
+    0.74,
+    -0.19
    ],
    [
     "Undeclared",
     0.36,
-    null,
-    null
+    0.39,
+    -0.03
    ]
   ],
   "industry": [
    [
     "Retail",
-    36.64
+    36.65
    ],
    [
     "Computer Software",
@@ -212,7 +212,7 @@
    ],
    [
     "3xx",
-    8.99
+    9.0
    ],
    [
     "5xx",
@@ -266,32 +266,8 @@
    ]
   ]
  },
- "flags": [
-  {
-   "block": "purpose",
-   "name": "Mixed Purpose",
-   "now": 45.68,
-   "before": null,
-   "text": "Mixed Purpose appears with 45.68% of AI bot traffic by purpose this week, not listed the week before"
-  },
-  {
-   "block": "purpose",
-   "name": "Training",
-   "now": 42.33,
-   "before": null,
-   "text": "Training appears with 42.33% of AI bot traffic by purpose this week, not listed the week before"
-  },
-  {
-   "block": "purpose",
-   "name": "Search",
-   "now": 11.07,
-   "before": null,
-   "text": "Search appears with 11.07% of AI bot traffic by purpose this week, not listed the week before"
-  }
- ],
- "missing": [
-  "purpose_prev: TimeoutError"
- ],
+ "flags": [],
+ "missing": [],
  "caveat": "Shares of sampled requests on Cloudflare's network, not counts of agents. Week on week = the last 7 full days against the 7 before.",
  "credit": "Cloudflare Radar (third-party data), radar.cloudflare.com/ai-insights"
 }
