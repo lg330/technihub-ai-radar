@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:46:05+00:00",
+ "generated_at": "2026-12-12T17:01:02+00:00",
  "services_watched": 48,
  "people_down": {
   "start": "2026-12-05T14:00:00+00:00",
@@ -224,7 +224,7 @@
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
  "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents.",
  "highlights": [
-  "Most incidents reported: Fireworks AI, about 39.7 a month (29 since 20 Nov).",
+  "Most incidents reported: Fireworks AI, about 41.1 a month (30 since 20 Nov).",
   "Longest major incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
   "Fastest typical fix (3+ incidents): Modal, 11 minutes.",
   "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Synthesia, Poe, Windsurf."
@@ -239,13 +239,13 @@
   "cloud": {
    "name": "AI model clouds (inference)",
    "services": 13,
-   "incidents_90d": 93,
+   "incidents_90d": 94,
    "major_90d": 18
   },
   "app": {
    "name": "AI apps (voice, image, video, writing)",
    "services": 16,
-   "incidents_90d": 150,
+   "incidents_90d": 151,
    "major_90d": 52
   },
   "code": {
@@ -276,7 +276,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 113,
     "down_min": 0,
@@ -346,7 +346,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 100,
     "down_min": 0,
@@ -416,9 +416,9 @@
    },
    "measured": {
     "days": 6,
-    "checks": 550,
+    "checks": 551,
     "answered_pct": 100.0,
-    "median_ms": 605,
+    "median_ms": 604,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -470,7 +470,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 99.64,
     "median_ms": 172,
     "down_min": 0,
@@ -540,7 +540,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 346,
     "down_min": 0,
@@ -594,7 +594,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 108,
     "down_min": 0,
@@ -646,7 +646,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 146,
     "down_min": 0,
@@ -712,7 +712,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 248,
     "down_min": 0,
@@ -766,7 +766,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 99.82,
     "median_ms": 356,
     "down_min": 0,
@@ -832,7 +832,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 246,
     "down_min": 0,
@@ -886,7 +886,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 939,
     "down_min": 0,
@@ -934,7 +934,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 432,
     "down_min": 0,
@@ -982,9 +982,9 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
-    "median_ms": 183,
+    "median_ms": 182,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1030,7 +1030,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 249,
     "down_min": 0,
@@ -1078,7 +1078,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 114,
     "down_min": 0,
@@ -1138,7 +1138,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 120,
     "down_min": 0,
@@ -1186,19 +1186,19 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 60,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 13.8
+    "company_trouble_pct": 13.7
    },
    "reported_30d": {
-    "incidents": 29,
+    "incidents": 30,
     "major": 0,
-    "per_30d": 39.7,
+    "per_30d": 41.1,
     "since": "2026-11-20",
-    "hours": 25.9,
+    "hours": 26.2,
     "median_fix_min": 16,
     "durations": "company times",
     "longest": {
@@ -1211,11 +1211,11 @@
     "uniform_label": "minor"
    },
    "reported_90d": {
-    "incidents": 29,
+    "incidents": 30,
     "major": 0,
-    "per_30d": 39.7,
+    "per_30d": 41.1,
     "since": "2026-11-20",
-    "hours": 25.9,
+    "hours": 26.2,
     "median_fix_min": 16,
     "durations": "company times",
     "longest": {
@@ -1229,12 +1229,12 @@
    },
    "last_incident": {
     "title": "Service Degradation for\u00a0DeepSeek V4.1 Flash 1017 Flex",
-    "start": "2026-12-10T01:03:26+00:00",
-    "minutes": 4,
+    "start": "2026-12-12T16:22:25+00:00",
+    "minutes": 21,
     "impact": "minor",
-    "url": "https://status.fireworks.ai/incidents/01M9EQM04RYG2D3EGZP772FK0A"
+    "url": "https://status.fireworks.ai/incidents/01M9NH04YY8RWE0AH8QZ95EYJT"
    },
-   "history_items": 29,
+   "history_items": 30,
    "history_from": "2026-11-20T19:07:29+00:00",
    "retirement_notice": null
   },
@@ -1252,7 +1252,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 77,
     "down_min": 0,
@@ -1300,7 +1300,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -1366,7 +1366,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 76,
     "down_min": 0,
@@ -1432,9 +1432,9 @@
    },
    "measured": {
     "days": 6,
-    "checks": 524,
+    "checks": 525,
     "answered_pct": 99.81,
-    "median_ms": 139,
+    "median_ms": 138,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1498,9 +1498,9 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 99.82,
-    "median_ms": 226,
+    "median_ms": 225,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1552,7 +1552,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 358,
     "down_min": 0,
@@ -1852,12 +1852,12 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 286,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 16.9
+    "company_trouble_pct": 17.0
    },
    "reported_30d": {
     "incidents": 10,
@@ -1918,7 +1918,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 228,
     "down_min": 0,
@@ -1984,7 +1984,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 153,
     "down_min": 0,
@@ -2241,12 +2241,12 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 2.7
+    "company_trouble_pct": 2.9
    },
    "reported_30d": {
-    "incidents": 7,
+    "incidents": 8,
     "major": 1,
-    "per_30d": 7.0,
+    "per_30d": 8.0,
     "since": null,
     "hours": 13.0,
     "median_fix_min": 81,
@@ -2261,9 +2261,9 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 11,
+    "incidents": 12,
     "major": 2,
-    "per_30d": 3.7,
+    "per_30d": 4.0,
     "since": null,
     "hours": 48.4,
     "median_fix_min": 81,
@@ -2278,13 +2278,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Workflows impaired",
-    "start": "2026-12-09T18:09:44+00:00",
-    "minutes": 185,
-    "impact": "critical",
-    "url": "https://status.heygen.com/incidents/01M9DZYG6KEKAAPHRTMNQF5ABP"
+    "title": "Avatar Creation Degraded Service",
+    "start": "2026-12-12T16:32:58+00:00",
+    "minutes": null,
+    "impact": "minor",
+    "url": "https://status.heygen.com/incidents/01M9NHKEXJWFGTHPHX11JGWC2Q"
    },
-   "history_items": 26,
+   "history_items": 27,
    "history_from": "2026-04-13T15:48:15+00:00",
    "retirement_notice": null
   },
@@ -2361,7 +2361,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 72.6
+    "company_trouble_pct": 72.5
    },
    "reported_30d": {
     "incidents": 7,
@@ -2734,7 +2734,7 @@
    },
    "measured": {
     "days": 6,
-    "checks": 552,
+    "checks": 553,
     "answered_pct": 100.0,
     "median_ms": 188,
     "down_min": 0,
