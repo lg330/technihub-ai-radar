@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-12T17:18:04+00:00",
+ "generated_at": "2026-12-12T18:18:09+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 849,
-   "stories_7d": 7999,
+   "stories_24h": 847,
+   "stories_7d": 7981,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     20
+     21
     ],
     [
      "Anthropic / Claude",
-     11
+     10
     ],
     [
      "Nvidia",
@@ -26,41 +26,49 @@
     [
      "xAI / Grok",
      2
+    ],
+    [
+     "Qwen (Alibaba)",
+     1
     ]
    ],
-   "as_of": "2026-12-12T17:18:04+00:00"
+   "as_of": "2026-12-12T18:18:09+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 197,
+   "samples_in_baseline": 198,
    "sample_seconds": 120,
-   "posts_sampled": 3893,
-   "ai_posts_per_hour": 510,
-   "spikes": {},
+   "posts_sampled": 3767,
+   "ai_posts_per_hour": 900,
+   "spikes": {
+    "openai": {
+     "now": 450,
+     "usual": 120,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
+     "OpenAI / ChatGPT",
+     450
+    ],
+    [
      "Anthropic / Claude",
-     150
+     270
     ],
     [
      "Nvidia",
      120
     ],
     [
-     "OpenAI / ChatGPT",
-     120
-    ],
-    [
-     "xAI / Grok",
-     90
-    ],
-    [
-     "DeepSeek",
-     30
+     "Google Gemini",
+     60
     ]
    ],
-   "as_of": "2026-12-12T17:18:04+00:00"
+   "as_of": "2026-12-12T18:18:09+00:00"
   },
   "x": {
    "ok": true,
@@ -317,7 +325,26 @@
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "openai",
+   "label": "OpenAI / ChatGPT",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 450,
+     "usual": 120,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 3.0,
+   "serious": false,
+   "urgent": false,
+   "score": 3.0
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -326,7 +353,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6439,
+    "stars": 6447,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -340,21 +367,21 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1038,
+    "stars": 1046,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 985,
+    "stars": 1008,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 739,
+    "stars": 762,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
@@ -368,7 +395,7 @@
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 460,
+    "stars": 463,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    },

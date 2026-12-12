@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:17:30+00:00",
+ "generated_at": "2026-12-12T18:17:33+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,12 +80,36 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 3
+   "items": 2
   }
  ],
- "headlines_24h": 24,
- "headlines_7d_sample": 320,
+ "headlines_24h": 25,
+ "headlines_7d_sample": 318,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "openai",
+   "count": 4,
+   "prev": 19,
+   "lift": 2.5,
+   "examples": [
+    {
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "OpenAI’s new water and power numbers are missing the big picture",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "domain": "The Verge"
+    },
+    {
+     "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+     "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+     "domain": "CNBC"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }
