@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-12T04:18:00+00:00",
+ "generated_at": "2026-12-12T05:18:04+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1158,
-   "stories_7d": 7876,
+   "stories_24h": 1144,
+   "stories_7d": 7882,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     21
+     19
     ],
     [
      "OpenAI / ChatGPT",
-     20
+     18
     ],
     [
      "Nvidia",
@@ -32,47 +32,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-12T04:18:00+00:00"
+   "as_of": "2026-12-12T05:18:04+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 184,
+   "samples_in_baseline": 185,
    "sample_seconds": 120,
-   "posts_sampled": 2567,
-   "ai_posts_per_hour": 450,
+   "posts_sampled": 2819,
+   "ai_posts_per_hour": 240,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     210
+     150
     ],
     [
      "Nvidia",
-     120
+     60
     ],
     [
      "Anthropic / Claude",
-     90
-    ],
-    [
-     "Perplexity",
      30
     ]
    ],
-   "as_of": "2026-12-12T04:18:00+00:00"
+   "as_of": "2026-12-12T05:18:04+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-05T02:00:00+00:00",
+    "start": "2026-12-05T06:00:00+00:00",
     "hourly": [
-     0,
-     1,
-     1,
-     0,
      1,
      0,
      3,
@@ -94,7 +86,7 @@
      1,
      4,
      0,
-     2,
+     1,
      3,
      1,
      0,
@@ -229,12 +221,16 @@
      2,
      3,
      2,
-     3,
+     2,
      1,
      1,
      1,
      1,
      0,
+     0,
+     0,
+     0,
+     1,
      0,
      0
     ],
@@ -244,76 +240,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1631
+     1454
     ],
     [
      "xAI / Grok",
-     1017
+     842
     ],
     [
      "Anthropic / Claude",
-     761
+     794
     ],
     [
      "Nvidia",
-     550
+     360
     ],
     [
      "DeepSeek",
-     75
+     81
     ],
     [
      "Qwen (Alibaba)",
-     57
+     47
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 129160,
-   "mentions_usual_day": 114028,
+   "mentions_24h": 121822,
+   "mentions_usual_day": 115390,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 46648,
-     "usual": 30442
+     "h24": 42602,
+     "usual": 31480
     },
     {
      "name": "xAI / Grok",
-     "h24": 27032,
-     "usual": 28477
+     "h24": 26402,
+     "usual": 28541
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 26815,
-     "usual": 21442
+     "h24": 25822,
+     "usual": 21792
     },
     {
      "name": "Nvidia",
-     "h24": 19374,
-     "usual": 24061
+     "h24": 18037,
+     "usual": 23909
     },
     {
      "name": "DeepSeek",
-     "h24": 2732,
-     "usual": 2669
+     "h24": 2646,
+     "usual": 2696
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1788,
-     "usual": 1790
+     "h24": 1746,
+     "usual": 1784
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1563,
-     "usual": 2008
+     "h24": 1532,
+     "usual": 2006
     },
     {
      "name": "Google Gemini",
-     "h24": 1229,
-     "usual": 1356
+     "h24": 1162,
+     "usual": 1372
     }
    ],
-   "as_of": "2026-12-12T01:18:06+00:00",
-   "requests_today": 25,
+   "as_of": "2026-12-12T05:18:04+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
@@ -326,28 +322,28 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6258,
+    "stars": 6269,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1434,
+    "stars": 1435,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 957,
+    "stars": 960,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 747,
+    "stars": 756,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -361,7 +357,7 @@
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 393,
+    "stars": 395,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    },
@@ -375,7 +371,7 @@
    {
     "name": "ThinkOffApp/tensorfold-iphone",
     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-    "stars": 296,
+    "stars": 298,
     "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
     "created": "2026-12-08"
    }
