@@ -261,6 +261,128 @@
  },
  "topics": [
   {
+   "id": "t-colossus2-nox-from-space",
+   "title": "MIT study finds SpaceX's Colossus 2 AI data centre emitted smog-forming nitrogen oxides at about 19 times the expected rate, in pollution detectable from space",
+   "updated": "2026-12-12",
+   "status": "Peer-reviewed study in PNAS by MIT and Carbon Mapper researchers (MIT, 9 Dec 2026); Fast Company; SpaceX disputes the estimates",
+   "editor": "TechniHub editor",
+   "summary": "A study by MIT and Carbon Mapper researchers in the Proceedings of the National Academy of Sciences, announced by MIT on 9 Dec 2026, estimates that SpaceX's Colossus 2 AI data centre in the Memphis area emitted on average about 870 kg of nitrogen oxides (NOx) an hour from August 2025 to August 2026, about 19 times the expected rate for turbines with standard emissions controls, peaking at 1,250 kg an hour in August 2026. The researchers measured the pollution from space with NASA's TEMPO satellite and report \"a strong increase in average concentrations of nitrogen oxide\" around the site after it began operating in January 2026, Fast Company reports. MIT says NOx contributes to smog, ozone and acid rain and can cause \"serious respiratory and cardiovascular effects\". SpaceX says the figures come from a \"complex chain of estimation techniques\" and that it \"continues to meet or exceed EPA standards\".",
+   "known": [
+    [
+     "As of July 2026 only 14 of the site's 69 gas turbines had selective catalytic reduction emissions controls installed, MIT says.",
+     "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+    ],
+    [
+     "The paper, \"Quantifying AI data center nitrogen oxide (NOx) emissions from space\", was led by MIT aeronautics and astronautics researchers with the emissions-tracking nonprofit Carbon Mapper.",
+     "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+    ],
+    [
+     "Colossus 2 is currently estimated to be the largest US data centre by power capacity, at 1,246 megawatts, Fast Company reports.",
+     "https://fastcompany.com/91655608/spacex-data-center-air-pollution-in-space-mit-study"
+    ],
+    [
+     "Mississippi's environmental regulator counted 69 turbines at the site by July, more than double the number the company had publicly acknowledged, Scientific American reports.",
+     "https://www.scientificamerican.com/article/spacexais-colossus-data-center-is-fueling-a-massive-backlash/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The 19-times figure compares the emissions with the expected rate for turbines with standard emissions controls, not with a permit limit.",
+     "https://fastcompany.com/91655608/spacex-data-center-air-pollution-in-space-mit-study"
+    ],
+    [
+     "The satellite observations are \"relatively coarse\" (about 4 square km); the team averaged hourly data over two-week periods and calibrated its method against in-stack measurements at seven other US power plants, not at this site.",
+     "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+    ]
+   ],
+   "claims": [
+    [
+     "MIT: NOx can cause \"serious respiratory and cardiovascular effects\".",
+     "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+    ],
+    [
+     "SpaceX, on its SpaceXMidSouth account on 9 Dec: the emissions figures are estimates from a \"complex chain of estimation techniques\", and local air quality \"continues to meet or exceed EPA standards\".",
+     "https://teslanorth.com/2026/12/09/spacex-colossus-2-pollution-study-response/"
+    ]
+   ],
+   "act": "Read the MIT summary of the study and SpaceX's response; residents near the site can follow local air-quality readings from their health department or the US EPA's AirNow service."
+  },
+  {
+   "id": "t-anthropic-economists-2028",
+   "title": "Economists in a paper published by Anthropic see a \"better than even chance\" that AI will be \"vastly more capable than the best humans at most cognitive tasks\" by the end of 2028",
+   "updated": "2026-12-12",
+   "status": "Research paper published by Anthropic (10 Dec 2026); the six authors say the views are their own, not necessarily Anthropic's",
+   "editor": "TechniHub editor",
+   "summary": "Six economists writing in a paper published by Anthropic on 10 Dec 2026 say their \"subjective guess is that, absent further efforts to pace AI progress, there is a better than even chance\" that by the end of 2028 AI will be \"vastly more capable than the best humans at most cognitive tasks\". Across 219 modelled scenarios, \"the majority\" put the Anthropic Epoch Capabilities Index (AECI) above 300 by the end of December 2028, more than 110 points above the current frontier and roughly double the pace of the past two years. The authors include Charles I. Jones and Anton Korinek, and say their views do not necessarily represent Anthropic's.",
+   "known": [
+    [
+     "The model tracks four forces: more researchers and computing power, ideas getting harder to find, a feedback loop in which better AI does more AI research, and \"weak links\" such as research taste that can hold progress back.",
+     "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    ],
+    [
+     "The index passes 300 by the end of 2028 in 44% of the constant-elasticity scenarios, 94% of the rising-elasticity scenarios and one of three uneven-progress scenarios, according to the paper's chart.",
+     "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    ],
+    [
+     "The paper came out the same day Anthropic raised its own risk rating for AI speeding up AI research from \"low\" to \"uncertain\".",
+     "https://www.anthropic.com/news/risk-report-updates"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The authors say the index may not measure real-world outcomes well, and that experiments, cures and regulatory approval still take time.",
+     "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    ],
+    [
+     "The scenarios assume no measures to pace AI progress; the paper notes Anthropic has delayed pretraining its next frontier model.",
+     "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    ]
+   ],
+   "claims": [
+    [
+     "The authors: a \"better than even chance\" that AI is vastly more capable than the best humans at most cognitive tasks by the end of 2028, absent efforts to pace progress.",
+     "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    ]
+   ],
+   "act": "Read the paper's assumptions and scenario chart before quoting its headline figure, and compare it with other published AI forecasts."
+  },
+  {
+   "id": "t-goldman-junior-hiring-ai",
+   "title": "Goldman Sachs weighs cutting junior investment-banking hiring by at least 10% as AI tools raise productivity, Bloomberg reports",
+   "updated": "2026-12-12",
+   "status": "One outlet's report (Bloomberg, 11 Dec, citing people with knowledge of the matter), relayed by the New York Post; Goldman says it has not substantially changed summer hiring",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "Goldman Sachs is discussing \"a reduction of at least 10% in annual junior recruitment for investment banking\" because AI tools it rolled out to staff have raised productivity, Bloomberg reported on 11 Dec 2026, citing people with knowledge of the matter. The cuts would come from fewer hires from other firms and fewer places in the 2028 summer intern programme, in advisory and financing teams rather than trading; the plans are \"still in flux\" and likely depend on next year's dealmaking. A Goldman spokesperson said \"we haven't made substantial changes to the trajectory of our summer hiring across the firm\".",
+   "known": [
+    [
+     "Goldman welcomed about 2,500 summer interns in 2026, down from about 2,600 in 2025, the New York Post reports.",
+     "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html"
+    ],
+    [
+     "Goldman uses AI from Anthropic, OpenAI, Alphabet and Microsoft, and junior bankers use a startup tool called Rogo, the New York Post reports.",
+     "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No final decision has been made, and the reports give no number of roles affected.",
+     "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html"
+    ],
+    [
+     "Goldman has not confirmed the 10% figure; its spokesperson's comment does not directly address junior banker hiring.",
+     "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html"
+    ]
+   ],
+   "claims": [
+    [
+     "Goldman spokesperson: the summer analyst programme \"will always be a major source of talent for our firm\".",
+     "https://uk.finance.yahoo.com/news/goldman-eyes-junior-banker-hiring-124506456.html"
+    ]
+   ],
+   "act": "If you are applying for 2028 banking internships, check banks' own announcements of class sizes rather than reports alone."
+  },
+  {
    "id": "t-nspm19-super-intelligence-cyber",
    "title": "Trump orders federal agencies to use \"Super Intelligence\" tools to find and fix cyber weaknesses, saying federal systems are \"increasingly vulnerable to cyberattack\"",
    "updated": "2026-12-11",
@@ -319,9 +441,8 @@
    "id": "t-us-unemployment-ai-attacks",
    "title": "Maryland declares a state of emergency over \"AI-driven\" attacks on its unemployment system; AP reports attacks hit at least 17 US states",
    "updated": "2026-12-11",
-   "status": "Maryland governor's emergency declaration and statements (11 Dec, via AP, NBC Washington, Fox Baltimore, Fox 5 DC); Associated Press reports (9-10 Dec); the Labor Department inspector general's statement confirms an investigation but does not itself mention AI; state statements reported by CBS News and AP",
+   "status": "Maryland governor's emergency declaration and statements (11 Dec, via AP, NBC Washington, Fox Baltimore, Fox 5 DC); Associated Press reports (9-10 Dec); the Washington Post, citing a Labor Department call, also reports at least 17 states affected; the Labor Department inspector general confirms an investigation",
    "editor": "TechniHub editor",
-   "confidence": "unconfirmed",
    "summary": "Maryland Governor Wes Moore declared a state of emergency on 11 Dec 2026 over what he called \"coordinated, AI-driven cybersecurity incidents targeting our unemployment insurance system\", NBC Washington reports; the AP says Maryland is the first US state to declare an emergency over the attacks that shut government web portals in states across the country over the past week. The order activates the Maryland National Guard and directs a \"whole-of-government\" response, Fox Baltimore reports; the state's BEACON unemployment portal, which serves \"hundreds of thousands of claimants and employers\", stays offline and claimants cannot recertify or file new claims while it is down. An artificial intelligence-assisted cyberattack that hit unemployment insurance websites in at least 17 US states over the past week is being investigated with a \"whole-of-government response\", the US Labor Department's Office of Inspector General said late on 9 Dec 2026, the Associated Press reports. At least seven states took their websites down. An official in an affected state told AP the attacks began on Friday 4 Dec and included spikes in claims filed in the names of dead people and unusual changes to claimants' email and bank details. Texas's Workforce Commission says it is working with state cyber crimes investigators, Wisconsin took its portal offline \"to protect claimants' information\", and Maryland's site notice changed from \"emergency maintenance\" to \"a cybersecurity incident\".",
    "known": [
     [
@@ -361,6 +482,10 @@
      "https://www.bostonglobe.com/2026/12/09/business/ai-attacks-hit-state-unemployment-systems/"
     ],
     [
+     "The Washington Post, citing a Labor Department call, also reported at least 17 states affected and seven with systems offline, Raw Story reports.",
+     "https://www.rawstory.com/cyberattack-new-critical-safety-report/"
+    ],
+    [
      "The official said attacks varied by state and included spikes in claims filed by people who are dead and an unusual number of changes to claimants' email and banking information.",
      "https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says"
     ],
@@ -395,7 +520,7 @@
      "https://www.ksat.com/business/2026/12/10/us-labor-department-says-its-investigating-ai-assisted-attacks-that-hit-state-unemployment-systems/"
     ],
     [
-     "The inspector general's statement, as quoted by AP, does not say AI was used; the AI-assisted description comes from AP's reporting and its unnamed state source. No agency has said who is behind the attacks or how much money or data was affected.",
+     "The inspector general's statement, as quoted by AP, does not say AI was used; Maryland's governor calls the attacks \"AI-driven\". No agency has said who is behind the attacks or how much money or data was affected.",
      "https://www.ksat.com/business/2026/12/10/us-labor-department-says-its-investigating-ai-assisted-attacks-that-hit-state-unemployment-systems/"
     ]
    ],
@@ -2942,11 +3067,12 @@
    "court": "US federal court, New York (In re OpenAI Copyright Litigation, 25-md-03143)",
    "about": "Whether training ChatGPT on news articles, and answers that repeat them, break copyright.",
    "status": "active",
-   "latest": "Both sides asked the judge in September 2026 to rule on fair use before any trial; the US Justice Department backed OpenAI on 1 Sep 2026. No trial date set.",
-   "next": "2026-12-11",
-   "next_what": "OpenAI's response due to the news outlets' new motion on ChatGPT answers (their reply due 18 Dec)",
+   "latest": "On 11 Dec 2026 OpenAI filed its opposition to the news outlets' motion asking the judge to rule, without a trial, that ChatGPT's answers, including answers built from search results, infringed their copyrights. OpenAI says the outlets cite 24 conversations out of more than 100 million produced, 15 of them involving third-party plugins or custom GPTs, and that its use is fair use; the outlets say their 20-million-conversation sample understates the copying. Both sides had asked the judge in September 2026 to rule on fair use; the US Justice Department backed OpenAI. No ruling and no trial date yet.",
+   "next": "2026-12-18",
+   "next_what": "News outlets' reply due on their motion on ChatGPT answers",
    "src": "https://ailawsuittracker.com/ai-copyright-lawsuits/",
-   "src2": "https://news.bloomberglaw.com/ip-law/trump-administration-backs-openai-in-ny-times-copyright-suit"
+   "src2": "https://news.bloomberglaw.com/ip-law/trump-administration-backs-openai-in-ny-times-copyright-suit",
+   "src3": "https://wisevoter.com/world/us/2026/12/12/openai-disputes-publishers-chatgpt-copyright-claims"
   },
   {
    "id": "k-nyt-spacexsi",
@@ -3089,7 +3215,7 @@
    "src": "https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time"
   }
  ],
- "cases_checked": "2026-12-11",
+ "cases_checked": "2026-12-12",
  "usage_note": "How many people use AI, and what employers say it does to jobs. Company figures are the company's own claims; surveys and job-cut counts are independent.",
  "usage": [
   {
