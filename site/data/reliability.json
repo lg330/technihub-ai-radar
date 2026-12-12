@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:31:00+00:00",
+ "generated_at": "2026-12-12T11:46:00+00:00",
  "source": "rAIdar's own checks every 15 minutes (one US cloud data centre)",
  "method": "Every 15 minutes we send each service a small test request from one US cloud data centre. Answered: the share of those checks the service answered. Typical answer: the middle answer time, network distance included. Company reported a problem: the share of checks made while the company's own status page showed a problem of any size. Checks with no reading are left out. The ranking uses only what we measure (answered share, then speed); company-reported problems are shown but not ranked, because companies differ in how openly they report small issues. This tests whether a service is available, not how good its answers are.",
  "this_month": {
@@ -15,7 +15,7 @@
     "days": 10,
     "answered_pct": 100.0,
     "down_checks": 0,
-    "trouble_pct": 9.1,
+    "trouble_pct": 8.9,
     "median_ms": 102,
     "rank": 1
    },
@@ -27,7 +27,7 @@
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 121,
+    "median_ms": 120,
     "rank": 2
    },
    {
@@ -49,7 +49,7 @@
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.1,
-    "median_ms": 422,
+    "median_ms": 421,
     "rank": 4
    },
    {
