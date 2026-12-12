@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:16:01+00:00",
+ "generated_at": "2026-12-12T10:16:03+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -13,17 +13,6 @@
    ],
    "summary": "Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-account token_uri URLs only once. Authenticated workspace users can set token_uri to an allowed host that redirects or rebind",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261"
-  },
-  {
-   "id": "CVE-2026-149964",
-   "keyword": "openai",
-   "published": "2026-12-11T00:17:16.797",
-   "severity": [
-    "MEDIUM",
-    6.0
-   ],
-   "summary": "GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELE",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149964"
   },
   {
    "id": "CVE-2026-85273",
@@ -60,7 +49,7 @@
   },
   {
    "id": "CVE-2026-145787",
-   "keyword": "openai",
+   "keyword": "anthropic",
    "published": "2026-12-10T19:21:07.763",
    "severity": [
     "LOW",
@@ -103,6 +92,116 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-134001"
   },
   {
+   "id": "CVE-2026-133998",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:34.103",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a ma",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-133998"
+  },
+  {
+   "id": "CVE-2026-131837",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:27.010",
+   "severity": [
+    "HIGH",
+    8.1
+   ],
+   "summary": "llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability.\n\nThe specific",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131837"
+  },
+  {
+   "id": "CVE-2026-131836",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:26.513",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131836"
+  },
+  {
+   "id": "CVE-2026-131835",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:26.107",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131835"
+  },
+  {
+   "id": "CVE-2026-131834",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:25.660",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp Multimodal  GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the tar",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131834"
+  },
+  {
+   "id": "CVE-2026-131833",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:25.227",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131833"
+  },
+  {
+   "id": "CVE-2026-131832",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:24.760",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131832"
+  },
+  {
+   "id": "CVE-2026-131831",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:24.190",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability. This vulnerability allows remote attackers to cause a denial of service on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131831"
+  },
+  {
+   "id": "CVE-2026-131830",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:23.713",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "llama.cpp  GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability. This vulnerability allows remote attackers to create a denial-of-service condition on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131830"
+  },
+  {
+   "id": "CVE-2026-131828",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:23.227",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131828"
+  },
+  {
    "id": "CVE-2026-149677",
    "keyword": "vllm",
    "published": "2026-12-10T16:17:50.893",
@@ -120,17 +219,6 @@
    "severity": null,
    "summary": "In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a media column (such as an Image o",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141125"
-  },
-  {
-   "id": "CVE-2026-141386",
-   "keyword": "openai",
-   "published": "2026-12-10T06:17:02.060",
-   "severity": [
-    "LOW",
-    3.8
-   ],
-   "summary": "The AI Engine  WordPress plugin before 3.9.9 does not validate the video ID passed to its video helper REST routes before appending it to an OpenAI API URL that carries the site's stored API key, allowing users with the Editor role and above to read and delete arbitrary files and",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141386"
   },
   {
    "id": "CVE-2026-65955",
@@ -175,17 +263,6 @@
    ],
    "summary": "Anonyma before 1.5.3 contains a PII redaction bypass vulnerability that allows attackers to evade detection because its detectors match only ASCII characters without NFKC normalization. Attackers can write emails, phone numbers, card numbers or SSNs using fullwidth forms or ideog",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149075"
-  },
-  {
-   "id": "CVE-2026-79757",
-   "keyword": "openai",
-   "published": "2026-12-09T16:16:51.117",
-   "severity": [
-    "HIGH",
-    8.3
-   ],
-   "summary": "OpenAI4S is a pure-standard-library hybrid Code-as-Action scientific research agent. Prior to 0.1.0, the OpenAI4S daemon listens on 127.0.0.1:8760 by default, disables token authentication when running in loopback mode, and protects mutating endpoints only by comparing the Origin",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-79757"
   },
   {
    "id": "CVE-2026-77631",
@@ -321,7 +398,7 @@
   },
   {
    "id": "CVE-2026-146595",
-   "keyword": "openai",
+   "keyword": "anthropic",
    "published": "2026-12-07T15:22:47.680",
    "severity": [
     "HIGH",
@@ -329,17 +406,6 @@
    ],
    "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-tru",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595"
-  },
-  {
-   "id": "CVE-2026-145918",
-   "keyword": "openai",
-   "published": "2026-12-07T02:18:57.363",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin parent dentries in SMB2 CREATE ACL path\n\nsmb2_open() and smb_inherit_dacl() read a child's d_parent without a\ndentry reference. A concurrent SMB request can move the child and\nremove the parent while ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145918"
   },
   {
    "id": "CVE-2026-143658",
@@ -364,44 +430,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: llsec: reject secured frames with security level 0\n\nmac802154_llsec_decrypt() handles every received frame that has the\nSecurity Enabled bit set.  The security level is taken from the\nauxiliary securi",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143582"
-  },
-  {
-   "id": "CVE-2026-143581",
-   "keyword": "llm",
-   "published": "2026-12-07T02:18:29.043",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmaple_tree: fix rcu reader NULL dereference after the tree is emptied\n\nPatch series \"maple_tree fixes for 7.3\", v2.\n\nTwo bugs found by an LLM review, and one problem Lorenzo Stoakes\nreported off list.\n\nAn RCU re",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143581"
-  },
-  {
-   "id": "CVE-2026-143519",
-   "keyword": "llm",
-   "published": "2026-12-07T02:18:21.383",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: usb: smsc75xx: reject frames without a full header and FCS\n\nsmsc75xx_rx_fixup() takes the frame length from the RX command word\nsupplied by the device and strips the FCS by using \"size - 4\" for the\nallocati",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143519"
-  },
-  {
-   "id": "CVE-2026-145808",
-   "keyword": "transformers",
-   "published": "2026-12-06T19:16:56.627",
-   "severity": [
-    "HIGH",
-    8.7
-   ],
-   "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808"
-  },
-  {
-   "id": "CVE-2026-145672",
-   "keyword": "llm",
-   "published": "2026-12-06T01:18:30.943",
-   "severity": [
-    "CRITICAL",
-    10.0
-   ],
-   "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes con",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672"
   }
  ]
 }
