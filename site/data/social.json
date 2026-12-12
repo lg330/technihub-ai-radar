@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T08:18:07+00:00",
+ "generated_at": "2026-12-12T09:18:48+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1109,
-   "stories_7d": 7894,
+   "stories_24h": 1083,
+   "stories_7d": 7910,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,23 +32,23 @@
      2
     ]
    ],
-   "as_of": "2026-12-12T08:18:07+00:00"
+   "as_of": "2026-12-12T09:18:48+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 188,
+   "samples_in_baseline": 189,
    "sample_seconds": 120,
-   "posts_sampled": 1815,
-   "ai_posts_per_hour": 240,
+   "posts_sampled": 2011,
+   "ai_posts_per_hour": 330,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     90
+     "Anthropic / Claude",
+     180
     ],
     [
-     "Anthropic / Claude",
+     "OpenAI / ChatGPT",
      90
     ],
     [
@@ -56,23 +56,19 @@
      30
     ],
     [
-     "xAI / Grok",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-12T08:18:07+00:00"
+   "as_of": "2026-12-12T09:18:48+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-05T06:00:00+00:00",
+    "start": "2026-12-05T10:00:00+00:00",
     "hourly": [
-     1,
-     0,
-     3,
-     0,
      0,
      1,
      0,
@@ -236,7 +232,11 @@
      0,
      1,
      0,
-     0
+     0,
+     2,
+     1,
+     2,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -244,76 +244,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1454
+     1249
     ],
     [
      "xAI / Grok",
-     842
+     684
     ],
     [
      "Anthropic / Claude",
-     794
+     633
     ],
     [
      "Nvidia",
-     360
+     307
     ],
     [
      "DeepSeek",
-     81
+     86
     ],
     [
      "Qwen (Alibaba)",
-     47
+     48
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 121822,
-   "mentions_usual_day": 115390,
+   "mentions_24h": 119160,
+   "mentions_usual_day": 115711,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 42602,
-     "usual": 31480
+     "h24": 42802,
+     "usual": 31651
     },
     {
      "name": "xAI / Grok",
-     "h24": 26402,
-     "usual": 28541
+     "h24": 26099,
+     "usual": 28528
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 25822,
-     "usual": 21792
+     "h24": 24743,
+     "usual": 22010
     },
     {
      "name": "Nvidia",
-     "h24": 18037,
-     "usual": 23909
+     "h24": 16956,
+     "usual": 23817
     },
     {
      "name": "DeepSeek",
-     "h24": 2646,
-     "usual": 2696
+     "h24": 2510,
+     "usual": 2717
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1746,
-     "usual": 1784
+     "h24": 1641,
+     "usual": 1780
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1532,
-     "usual": 2006
+     "h24": 1470,
+     "usual": 2010
     },
     {
      "name": "Google Gemini",
-     "h24": 1162,
-     "usual": 1372
+     "h24": 1109,
+     "usual": 1371
     }
    ],
-   "as_of": "2026-12-12T05:18:04+00:00",
-   "requests_today": 50,
+   "as_of": "2026-12-12T09:18:48+00:00",
+   "requests_today": 75,
    "daily_cap": 150
   }
  },
@@ -326,7 +326,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6308,
+    "stars": 6325,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -340,14 +340,14 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 979,
+    "stars": 987,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 806,
+    "stars": 833,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -361,14 +361,14 @@
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 441,
+    "stars": 477,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 403,
+    "stars": 407,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    },
