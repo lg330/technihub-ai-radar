@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:16:03+00:00",
+ "generated_at": "2026-12-12T11:15:58+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -13,6 +13,17 @@
    ],
    "summary": "Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-account token_uri URLs only once. Authenticated workspace users can set token_uri to an allowed host that redirects or rebind",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261"
+  },
+  {
+   "id": "CVE-2026-149964",
+   "keyword": "openai",
+   "published": "2026-12-11T00:17:16.797",
+   "severity": [
+    "MEDIUM",
+    6.0
+   ],
+   "summary": "GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELE",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149964"
   },
   {
    "id": "CVE-2026-85273",
@@ -49,7 +60,7 @@
   },
   {
    "id": "CVE-2026-145787",
-   "keyword": "anthropic",
+   "keyword": "openai",
    "published": "2026-12-10T19:21:07.763",
    "severity": [
     "LOW",
@@ -221,6 +232,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141125"
   },
   {
+   "id": "CVE-2026-141386",
+   "keyword": "openai",
+   "published": "2026-12-10T06:17:02.060",
+   "severity": [
+    "LOW",
+    3.8
+   ],
+   "summary": "The AI Engine  WordPress plugin before 3.9.9 does not validate the video ID passed to its video helper REST routes before appending it to an OpenAI API URL that carries the site's stored API key, allowing users with the Editor role and above to read and delete arbitrary files and",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141386"
+  },
+  {
    "id": "CVE-2026-65955",
    "keyword": "llm",
    "published": "2026-12-09T20:26:10.020",
@@ -263,6 +285,17 @@
    ],
    "summary": "Anonyma before 1.5.3 contains a PII redaction bypass vulnerability that allows attackers to evade detection because its detectors match only ASCII characters without NFKC normalization. Attackers can write emails, phone numbers, card numbers or SSNs using fullwidth forms or ideog",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149075"
+  },
+  {
+   "id": "CVE-2026-79757",
+   "keyword": "openai",
+   "published": "2026-12-09T16:16:51.117",
+   "severity": [
+    "HIGH",
+    8.3
+   ],
+   "summary": "OpenAI4S is a pure-standard-library hybrid Code-as-Action scientific research agent. Prior to 0.1.0, the OpenAI4S daemon listens on 127.0.0.1:8760 by default, disables token authentication when running in loopback mode, and protects mutating endpoints only by comparing the Origin",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-79757"
   },
   {
    "id": "CVE-2026-77631",
@@ -398,7 +431,7 @@
   },
   {
    "id": "CVE-2026-146595",
-   "keyword": "anthropic",
+   "keyword": "openai",
    "published": "2026-12-07T15:22:47.680",
    "severity": [
     "HIGH",
@@ -406,30 +439,6 @@
    ],
    "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-tru",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595"
-  },
-  {
-   "id": "CVE-2026-143658",
-   "keyword": "llm",
-   "published": "2026-12-07T02:18:37.910",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/xe/dma-buf: Validate BOs on export to charge the exporter\n\nxe_gem_prime_export() calls ttm_bo_setup_export() to make sure the\nexporter is charged for the memory backing an exported BO. However,\nthat only pop",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143658"
-  },
-  {
-   "id": "CVE-2026-143620",
-   "keyword": "llm",
-   "published": "2026-12-07T02:18:33.590",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: hci_qca: clear qca_memdump when discarding dump packets\n\nqca_controller_memdump() frees qca_memdump when a memdump packet with a\nnon-zero sequence number arrives while QCA_MEMDUMP_COLLECTION is not\nse",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143620"
-  },
-  {
-   "id": "CVE-2026-143582",
-   "keyword": "llm",
-   "published": "2026-12-07T02:18:29.160",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: llsec: reject secured frames with security level 0\n\nmac802154_llsec_decrypt() handles every received frame that has the\nSecurity Enabled bit set.  The security level is taken from the\nauxiliary securi",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143582"
   }
  ]
 }
