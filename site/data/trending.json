@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T13:17:36+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-12T14:17:58+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "outlet": "ZDNET",
@@ -75,7 +74,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 16
+   "items": 15
   },
   {
    "outlet": "Engadget",
@@ -83,37 +82,14 @@
    "items": 2
   }
  ],
- "headlines_24h": 28,
- "headlines_7d_sample": 324,
+ "headlines_24h": 29,
+ "headlines_7d_sample": 319,
  "baseline_note": null,
  "rising": [
   {
-   "term": "cyber-attacks",
-   "count": 3,
-   "prev": 2,
-   "lift": 11.6,
-   "examples": [
-    {
-     "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-     "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-     "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
-     "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "jensen huang",
    "count": 3,
-   "prev": 20,
+   "prev": 19,
    "lift": 1.7,
    "examples": [
     {
