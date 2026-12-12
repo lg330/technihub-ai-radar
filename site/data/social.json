@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T16:17:40+00:00",
+ "generated_at": "2026-12-12T16:22:46+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 884,
+   "stories_24h": 886,
    "stories_7d": 7976,
    "spikes": {},
    "most_mentioned": [
@@ -28,35 +28,35 @@
      2
     ]
    ],
-   "as_of": "2026-12-12T16:17:40+00:00"
+   "as_of": "2026-12-12T16:22:46+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 196,
    "sample_seconds": 120,
-   "posts_sampled": 3514,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 3770,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     210
-    ],
-    [
-     "Nvidia",
-     90
+     150
     ],
     [
      "OpenAI / ChatGPT",
+     120
+    ],
+    [
+     "Nvidia",
      60
     ],
     [
-     "xAI / Grok",
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-12T16:17:40+00:00"
+   "as_of": "2026-12-12T16:22:46+00:00"
   },
   "x": {
    "ok": true,
@@ -348,6 +348,13 @@
     "created": "2026-12-09"
    },
    {
+    "name": "51bodila/awesome-chatgpt-trading",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "stars": 717,
+    "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
+    "created": "2026-12-11"
+   },
+   {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
     "stars": 716,
@@ -355,23 +362,16 @@
     "created": "2026-12-07"
    },
    {
-    "name": "51bodila/awesome-chatgpt-trading",
-    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 711,
-    "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
-    "created": "2026-12-11"
-   },
-   {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 455,
+    "stars": 456,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    },
    {
     "name": "d3xvn/pawn",
     "url": "https://github.com/d3xvn/pawn",
-    "stars": 366,
+    "stars": 367,
     "about": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "created": "2026-12-06"
    }
