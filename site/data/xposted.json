@@ -276,16 +276,31 @@
 "2131680819005575171": "news",
 "2131736113702375432": "news",
 "2131781400319680593": "news",
-"2131864420204617847": "fixed"
+"2131864420204617847": "fixed",
+"2131868203970404718": "outage"
 },
 "out_days": {
 "2026-12-07": 4,
 "2026-12-08": 1,
 "2026-12-09": 6,
 "2026-12-10": 3,
-"2026-12-11": 3
+"2026-12-11": 3,
+"2026-12-12": 1
 },
-"out": {},
+"out": {
+"watch:deepgram|Voice Agent third-party provider instability (Google)": {
+"v": [
+"deepgram",
+"Deepgram",
+"Deepgram",
+"Voice Agent third-party provider instability (Google)",
+null,
+"major"
+],
+"at": "2026-12-12T21:46:02.378373+00:00",
+"id": "2131868203970404718"
+}
+},
 "link_days": {
 "2026-12-06": 1,
 "2026-12-07": 3,
