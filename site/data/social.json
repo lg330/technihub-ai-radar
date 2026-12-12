@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-12T18:18:09+00:00",
+ "generated_at": "2026-12-12T19:18:05+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 847,
-   "stories_7d": 7981,
+   "stories_24h": 824,
+   "stories_7d": 7979,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     21
+     20
     ],
     [
      "Anthropic / Claude",
-     10
+     9
     ],
     [
      "Nvidia",
@@ -32,43 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-12T18:18:09+00:00"
+   "as_of": "2026-12-12T19:18:05+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 198,
+   "samples_in_baseline": 199,
    "sample_seconds": 120,
-   "posts_sampled": 3767,
-   "ai_posts_per_hour": 900,
-   "spikes": {
-    "openai": {
-     "now": 450,
-     "usual": 120,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4047,
+   "ai_posts_per_hour": 360,
+   "spikes": {},
    "most_mentioned": [
-    [
-     "OpenAI / ChatGPT",
-     450
-    ],
-    [
-     "Anthropic / Claude",
-     270
-    ],
     [
      "Nvidia",
      120
     ],
     [
-     "Google Gemini",
+     "OpenAI / ChatGPT",
+     90
+    ],
+    [
+     "xAI / Grok",
      60
+    ],
+    [
+     "Anthropic / Claude",
+     60
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-12T18:18:09+00:00"
+   "as_of": "2026-12-12T19:18:05+00:00"
   },
   "x": {
    "ok": true,
@@ -325,26 +321,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 450,
-     "usual": 120,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": false,
-   "urgent": false,
-   "score": 3.0
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -353,7 +330,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6447,
+    "stars": 6452,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -367,21 +344,21 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1046,
+    "stars": 1050,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1008,
+    "stars": 1016,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 762,
+    "stars": 785,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
@@ -395,16 +372,16 @@
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 463,
+    "stars": 469,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    },
    {
-    "name": "d3xvn/pawn",
-    "url": "https://github.com/d3xvn/pawn",
-    "stars": 369,
-    "about": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-    "created": "2026-12-06"
+    "name": "hejingzhouai/geminidock",
+    "url": "https://github.com/hejingzhouai/geminidock",
+    "stars": 378,
+    "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
+    "created": "2026-12-12"
    }
   ]
  },
