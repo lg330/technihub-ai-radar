@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T23:18:05+00:00",
+ "generated_at": "2026-12-12T00:18:50+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1235,
-   "stories_7d": 7884,
+   "stories_24h": 1217,
+   "stories_7d": 7880,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     19
+     22
     ],
     [
      "Nvidia",
@@ -32,31 +32,31 @@
      2
     ]
    ],
-   "as_of": "2026-12-11T23:18:05+00:00"
+   "as_of": "2026-12-12T00:18:50+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 179,
+   "samples_in_baseline": 180,
    "sample_seconds": 120,
-   "posts_sampled": 4202,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 3949,
+   "ai_posts_per_hour": 450,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     180
+     210
     ],
     [
      "Nvidia",
-     120
+     180
     ],
     [
      "Anthropic / Claude",
-     90
+     60
     ]
    ],
-   "as_of": "2026-12-11T23:18:05+00:00"
+   "as_of": "2026-12-12T00:18:50+00:00"
   },
   "x": {
    "ok": true,
@@ -317,12 +317,12 @@
  "urgent": [],
  "github": {
   "ok": true,
-  "since": "2026-12-04",
+  "since": "2026-12-05",
   "repos": [
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6210,
+    "stars": 6216,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -334,25 +334,11 @@
     "created": "2026-12-07"
    },
    {
-    "name": "NVlabs/nanolize",
-    "url": "https://github.com/NVlabs/nanolize",
-    "stars": 960,
-    "about": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuT",
-    "created": "2026-12-04"
-   },
-   {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 907,
+    "stars": 927,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
-   },
-   {
-    "name": "aporiafox/AI-Xue",
-    "url": "https://github.com/aporiafox/AI-Xue",
-    "stars": 839,
-    "about": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
-    "created": "2026-12-04"
    },
    {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
@@ -364,7 +350,7 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 666,
+    "stars": 677,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -374,6 +360,20 @@
     "stars": 386,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
+   },
+   {
+    "name": "d3xvn/pawn",
+    "url": "https://github.com/d3xvn/pawn",
+    "stars": 363,
+    "about": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+    "created": "2026-12-06"
+   },
+   {
+    "name": "ThinkOffApp/tensorfold-iphone",
+    "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+    "stars": 282,
+    "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
+    "created": "2026-12-08"
    }
   ]
  },
@@ -382,127 +382,127 @@
   "papers_sampled": 1500,
   "rising": [
    {
-    "term": "reliable",
+    "term": "reward",
     "count": 6,
-    "lift": 6.1,
+    "lift": 6.2,
     "examples": [
      {
-      "title": "Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis",
-      "url": "http://arxiv.org/abs/2612.16685v1"
+      "title": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
+      "url": "http://arxiv.org/abs/2612.16829v1"
      },
      {
-      "title": "ADAPT: Aggregate, Defer, and Align for Reliable Phenotype Screening under Treatment and Experiment Shift",
-      "url": "http://arxiv.org/abs/2612.16337v1"
+      "title": "CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models",
+      "url": "http://arxiv.org/abs/2612.16783v1"
      }
     ]
    },
    {
-    "term": "devices",
-    "count": 6,
-    "lift": 6.1,
-    "examples": [
-     {
-      "title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
-      "url": "http://arxiv.org/abs/2612.15217v1"
-     },
-     {
-      "title": "SAGE-Net: Surrounding context Aware Gender and Age Estimation Network for Mobile Devices",
-      "url": "http://arxiv.org/abs/2612.15203v1"
-     }
-    ]
-   },
-   {
-    "term": "multi-task",
-    "count": 5,
-    "lift": 5.1,
-    "examples": [
-     {
-      "title": "CDO: Conditioning Deformation Operators for Adaptive Multi-Task Trajectory Generation",
-      "url": "http://arxiv.org/abs/2612.16581v1"
-     },
-     {
-      "title": "Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts",
-      "url": "http://arxiv.org/abs/2612.16455v1"
-     }
-    ]
-   },
-   {
-    "term": "mobile",
-    "count": 5,
-    "lift": 5.1,
-    "examples": [
-     {
-      "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
-      "url": "http://arxiv.org/abs/2612.16912v1"
-     },
-     {
-      "title": "TFPP-LLM: Temporal-Frequency Poly-Scale Patching for LLM-Based Topology-Agnostic Mobile Traffic Forecasting",
-      "url": "http://arxiv.org/abs/2612.16676v1"
-     }
-    ]
-   },
-   {
-    "term": "representation",
-    "count": 14,
-    "lift": 4.8,
+    "term": "plans",
+    "count": 4,
+    "lift": 6.2,
     "examples": [
      {
       "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
       "url": "http://arxiv.org/abs/2612.17231v1"
      },
      {
-      "title": "Flow Model Post-Training as Representation Distribution Matching",
-      "url": "http://arxiv.org/abs/2612.16508v1"
-     }
-    ]
-   },
-   {
-    "term": "semantic",
-    "count": 12,
-    "lift": 4.1,
-    "examples": [
-     {
-      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
-      "url": "http://arxiv.org/abs/2612.17084v1"
-     },
-     {
-      "title": "TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs",
-      "url": "http://arxiv.org/abs/2612.16821v1"
-     }
-    ]
-   },
-   {
-    "term": "low",
-    "count": 4,
-    "lift": 4.1,
-    "examples": [
-     {
       "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
       "url": "http://arxiv.org/abs/2612.16738v1"
-     },
-     {
-      "title": "Covariance Weighting and the Low Cross-Run Linkability of Motor EEG Decoder Scores, with Cross-Day Tests",
-      "url": "http://arxiv.org/abs/2612.16291v1"
      }
     ]
    },
    {
-    "term": "fuzzy",
+    "term": "black-box",
+    "count": 4,
+    "lift": 6.2,
+    "examples": [
+     {
+      "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+      "url": "http://arxiv.org/abs/2612.16837v1"
+     },
+     {
+      "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+      "url": "http://arxiv.org/abs/2612.16786v1"
+     }
+    ]
+   },
+   {
+    "term": "reliable",
+    "count": 5,
+    "lift": 5.1,
+    "examples": [
+     {
+      "title": "A reliable AI-powered Kaplan-Meier estimator",
+      "url": "http://arxiv.org/abs/2612.17321v1"
+     },
+     {
+      "title": "Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis",
+      "url": "http://arxiv.org/abs/2612.16685v1"
+     }
+    ]
+   },
+   {
+    "term": "perspective",
     "count": 4,
     "lift": 4.1,
     "examples": [
      {
-      "title": "A New Fuzzy Local Regression Model for Multivariate Electricity Load Forecasting Across Multiple Horizons",
-      "url": "http://arxiv.org/abs/2612.16734v1"
+      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+      "url": "http://arxiv.org/abs/2612.17306v1"
      },
      {
-      "title": "Adaptive Fusion of Fuzzy and Crisp Regimes for Renewable-Energy Forecasting: A Neutrosophic Random Forest Framework",
-      "url": "http://arxiv.org/abs/2612.16700v1"
+      "title": "Managing AI risk: an insurance perspective",
+      "url": "http://arxiv.org/abs/2612.17089v1"
+     }
+    ]
+   },
+   {
+    "term": "mitigation",
+    "count": 4,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation",
+      "url": "http://arxiv.org/abs/2612.16828v1"
+     },
+     {
+      "title": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
+      "url": "http://arxiv.org/abs/2612.16740v1"
+     }
+    ]
+   },
+   {
+    "term": "failure",
+    "count": 4,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "Length Generalisation Failure in Differentiable Stacks",
+      "url": "http://arxiv.org/abs/2612.16736v1"
+     },
+     {
+      "title": "Failure Channel Exclusion is All Network Pruning Methods Need",
+      "url": "http://arxiv.org/abs/2612.16624v1"
+     }
+    ]
+   },
+   {
+    "term": "correctness",
+    "count": 4,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
+      "url": "http://arxiv.org/abs/2612.16829v1"
+     },
+     {
+      "title": "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models",
+      "url": "http://arxiv.org/abs/2612.16238v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-11T04:18:12+00:00"
+  "fetched_at": "2026-12-12T00:18:50+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
