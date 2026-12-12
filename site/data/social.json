@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-12T20:18:11+00:00",
+ "generated_at": "2026-12-12T21:18:01+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 818,
-   "stories_7d": 7956,
+   "stories_24h": 817,
+   "stories_7d": 7940,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     19
+     20
     ],
     [
      "Anthropic / Claude",
-     9
+     8
     ],
     [
      "Nvidia",
@@ -32,49 +32,45 @@
      1
     ]
    ],
-   "as_of": "2026-12-12T20:18:11+00:00"
+   "as_of": "2026-12-12T21:18:01+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 200,
-   "sample_seconds": 120,
-   "posts_sampled": 3617,
-   "ai_posts_per_hour": 210,
+   "samples_in_baseline": 201,
+   "sample_seconds": 121,
+   "posts_sampled": 3739,
+   "ai_posts_per_hour": 238,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     150
+     149
     ],
     [
      "Anthropic / Claude",
-     30
+     60
     ],
     [
-     "Nvidia",
+     "Qwen (Alibaba)",
      30
     ]
    ],
-   "as_of": "2026-12-12T20:18:11+00:00"
+   "as_of": "2026-12-12T21:18:01+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-05T18:00:00+00:00",
+    "start": "2026-12-05T22:00:00+00:00",
     "hourly": [
-     1,
-     2,
-     2,
-     1,
      2,
      2,
      1,
      4,
      0,
-     1,
+     2,
      3,
      1,
      0,
@@ -227,12 +223,16 @@
      1,
      3,
      2,
-     2,
-     2,
      1,
      2,
      1,
-     1
+     2,
+     1,
+     1,
+     2,
+     2,
+     3,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -240,76 +240,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1887
+     1499
     ],
     [
      "xAI / Grok",
-     1246
+     1418
     ],
     [
      "Anthropic / Claude",
-     1058
+     796
     ],
     [
      "Nvidia",
-     564
+     515
     ],
     [
      "DeepSeek",
-     106
+     73
     ],
     [
-     "Qwen (Alibaba)",
-     71
+     "Microsoft Copilot",
+     56
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 110973,
-   "mentions_usual_day": 115929,
+   "mentions_24h": 101916,
+   "mentions_usual_day": 116659,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 42673,
-     "usual": 31849
+     "h24": 38501,
+     "usual": 32450
     },
     {
      "name": "xAI / Grok",
-     "h24": 24967,
-     "usual": 28333
+     "h24": 24553,
+     "usual": 28397
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21931,
-     "usual": 22367
+     "h24": 19794,
+     "usual": 22437
     },
     {
      "name": "Nvidia",
-     "h24": 13655,
-     "usual": 23631
+     "h24": 11721,
+     "usual": 23590
     },
     {
      "name": "DeepSeek",
-     "h24": 2315,
-     "usual": 2752
+     "h24": 2227,
+     "usual": 2768
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1496,
-     "usual": 1762
+     "h24": 1374,
+     "usual": 1766
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1289,
-     "usual": 2009
+     "h24": 1209,
+     "usual": 2014
     },
     {
      "name": "Google Gemini",
-     "h24": 959,
-     "usual": 1376
+     "h24": 916,
+     "usual": 1372
     }
    ],
-   "as_of": "2026-12-12T17:18:04+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-12T21:18:01+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
@@ -322,7 +322,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6459,
+    "stars": 6464,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -336,21 +336,21 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1053,
+    "stars": 1055,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1027,
+    "stars": 1039,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 799,
+    "stars": 812,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
@@ -364,14 +364,14 @@
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 470,
+    "stars": 471,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 384,
+    "stars": 393,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    }
@@ -380,129 +380,8 @@
  "arxiv": {
   "ok": true,
   "papers_sampled": 1500,
-  "rising": [
-   {
-    "term": "reward",
-    "count": 6,
-    "lift": 6.2,
-    "examples": [
-     {
-      "title": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
-      "url": "http://arxiv.org/abs/2612.16829v1"
-     },
-     {
-      "title": "CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models",
-      "url": "http://arxiv.org/abs/2612.16783v1"
-     }
-    ]
-   },
-   {
-    "term": "plans",
-    "count": 4,
-    "lift": 6.2,
-    "examples": [
-     {
-      "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
-      "url": "http://arxiv.org/abs/2612.17231v1"
-     },
-     {
-      "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
-      "url": "http://arxiv.org/abs/2612.16738v1"
-     }
-    ]
-   },
-   {
-    "term": "black-box",
-    "count": 4,
-    "lift": 6.2,
-    "examples": [
-     {
-      "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
-      "url": "http://arxiv.org/abs/2612.16837v1"
-     },
-     {
-      "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
-      "url": "http://arxiv.org/abs/2612.16786v1"
-     }
-    ]
-   },
-   {
-    "term": "reliable",
-    "count": 5,
-    "lift": 5.1,
-    "examples": [
-     {
-      "title": "A reliable AI-powered Kaplan-Meier estimator",
-      "url": "http://arxiv.org/abs/2612.17321v1"
-     },
-     {
-      "title": "Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis",
-      "url": "http://arxiv.org/abs/2612.16685v1"
-     }
-    ]
-   },
-   {
-    "term": "perspective",
-    "count": 4,
-    "lift": 4.1,
-    "examples": [
-     {
-      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
-      "url": "http://arxiv.org/abs/2612.17306v1"
-     },
-     {
-      "title": "Managing AI risk: an insurance perspective",
-      "url": "http://arxiv.org/abs/2612.17089v1"
-     }
-    ]
-   },
-   {
-    "term": "mitigation",
-    "count": 4,
-    "lift": 4.1,
-    "examples": [
-     {
-      "title": "CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation",
-      "url": "http://arxiv.org/abs/2612.16828v1"
-     },
-     {
-      "title": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
-      "url": "http://arxiv.org/abs/2612.16740v1"
-     }
-    ]
-   },
-   {
-    "term": "failure",
-    "count": 4,
-    "lift": 4.1,
-    "examples": [
-     {
-      "title": "Length Generalisation Failure in Differentiable Stacks",
-      "url": "http://arxiv.org/abs/2612.16736v1"
-     },
-     {
-      "title": "Failure Channel Exclusion is All Network Pruning Methods Need",
-      "url": "http://arxiv.org/abs/2612.16624v1"
-     }
-    ]
-   },
-   {
-    "term": "correctness",
-    "count": 4,
-    "lift": 4.1,
-    "examples": [
-     {
-      "title": "What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness",
-      "url": "http://arxiv.org/abs/2612.16829v1"
-     },
-     {
-      "title": "When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models",
-      "url": "http://arxiv.org/abs/2612.16238v1"
-     }
-    ]
-   }
-  ],
-  "fetched_at": "2026-12-12T00:18:50+00:00"
+  "rising": [],
+  "fetched_at": "2026-12-12T21:18:01+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
