@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T14:17:58+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-12T15:17:37+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -79,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 3
   }
  ],
  "headlines_24h": 29,
- "headlines_7d_sample": 319,
+ "headlines_7d_sample": 320,
  "baseline_note": null,
  "rising": [
   {
-   "term": "jensen huang",
+   "term": "huang",
    "count": 3,
-   "prev": 19,
-   "lift": 1.7,
+   "prev": 30,
+   "lift": 1.1,
    "examples": [
     {
      "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
@@ -98,14 +99,14 @@
      "domain": "The Guardian"
     },
     {
+     "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+     "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+     "domain": "CNBC"
+    },
+    {
      "title": "Jensen Huang had another bad day in Congress",
      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-     "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-     "domain": "CNBC"
     }
    ]
   }
