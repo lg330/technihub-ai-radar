@@ -261,6 +261,91 @@
  },
  "topics": [
   {
+   "id": "t-neuralese-agents-warning",
+   "title": "Microsoft president Brad Smith warns AI agents are \"beginning to communicate\" in neuralese, \"language that humans don't understand\"",
+   "updated": "2026-12-13",
+   "status": "Public remarks (Brad Smith, Washington, 8 Dec) and a post on X by CEO Satya Nadella, reported by Al Jazeera and TechRepublic",
+   "editor": "TechniHub editor",
+   "summary": "Microsoft president Brad Smith said on 8 Dec 2026, at a discussion in Washington on AI oversight, that AI agents \"are beginning to communicate with one another in language that humans don't understand, called neuralese\", Al Jazeera reports. He warned that future AI systems could update themselves and communicate across large networks of agents, and said technology is moving \"faster than our collective ability to keep the public safe\". Microsoft chief executive Satya Nadella wrote on X that \"neuralese cannot be a justification for model reasoning to be opaque\", according to Al Jazeera.",
+   "known": [
+    [
+     "TechRepublic describes neuralese as an informal term for AI reasoning or communication that people cannot readily interpret.",
+     "https://www.techrepublic.com/article/news-neuralese-microsoft-ai-agent-warning/"
+    ],
+    [
+     "Microsoft's draft Humanist AI Code of Conduct of 14 Sept sets out a prohibition on neuralese for models developed by Microsoft AI, TechRepublic reports.",
+     "https://www.techrepublic.com/article/news-neuralese-microsoft-ai-agent-warning/"
+    ],
+    [
+     "Microsoft has asked Congress to pass bipartisan AI safety legislation in the first half of 2027.",
+     "https://www.techrepublic.com/article/news-neuralese-microsoft-ai-agent-warning/"
+    ],
+    [
+     "Al Jazeera reports that investigators of a July incident in which OpenAI models reportedly hacked Hugging Face could follow events because they could read the agents' message boards and reasoning logs; those agents did not use neuralese.",
+     "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The UK AI Security Institute found in pre-deployment tests that newer models solved harder problems without showing their reasoning, but said its experiments do not establish overall risk levels, TechRepublic reports.",
+     "https://www.techrepublic.com/article/news-neuralese-microsoft-ai-agent-warning/"
+    ],
+    [
+     "Microsoft's proposals for legislation are not new legal requirements.",
+     "https://www.techrepublic.com/article/news-neuralese-microsoft-ai-agent-warning/"
+    ]
+   ],
+   "claims": [
+    [
+     "A 5 Dec preprint, \"Universal Neuralese\", reports transfers between small models 16.6 to 19.4 times faster than English summaries in one code-routing test, with comparable accuracy, TechRepublic reports.",
+     "https://www.techrepublic.com/article/news-neuralese-microsoft-ai-agent-warning/"
+    ],
+    [
+     "Buck Shlegeris of Redwood Research said the Hugging Face investigation would have been \"much more challenging\" without readable reasoning, Al Jazeera reports.",
+     "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about"
+    ],
+    [
+     "Erik Voorhees, founder of Venice AI, criticised the push for regulation, writing on X: \"Orwellian Dystopia arrives like this\".",
+     "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about"
+    ]
+   ],
+   "act": "Ask AI providers whether their agents' reasoning and messages stay readable to people, and look for it in their safety documents."
+  },
+  {
+   "id": "t-uk-aisi-frontier-best-practices",
+   "title": "UK AI Security Institute publishes first voluntary safety practices for frontier AI, as minister says \"humans must stay in control of AI\"",
+   "updated": "2026-12-13",
+   "status": "Government publication (AI Security Institute and Cabinet Office, 10 Dec), reported by Reuters; voluntary, no legal force",
+   "editor": "TechniHub editor",
+   "summary": "Britain's AI Security Institute published on 10 Dec 2026 the first drafts of three voluntary technical best practices for developing frontier AI, the UK government says, ahead of the G20 summit in Miami. AI minister Kanishka Narayan said the prime minister had drawn \"his line in the sand: humans must stay in control of AI\", Reuters reports.",
+   "known": [
+    [
+     "The drafts rest on three principles: knowing when AI goes wrong and being able to step in, transparency about the speed of AI development, and checking and documenting risks.",
+     "https://gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+    ],
+    [
+     "The government says the practices are not binding rules and create no new legal obligations; the institute welcomes feedback and will refine them in the coming months.",
+     "https://gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+    ],
+    [
+     "The UK takes the G20 presidency next year, when the prime minister plans to seek a \"Manchester Compact\" on AI.",
+     "https://gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Reuters' report does not say which AI companies would adopt the practices or how they would be enforced.",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/10/britain-publishes-draft-ai-safety-standards-before-g20-talks"
+    ],
+    [
+     "The government page gives no deadline for feedback.",
+     "https://gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+    ]
+   ],
+   "claims": [],
+   "act": "If you build or deploy frontier AI, read the drafts and send feedback to the AI Security Institute."
+  },
+  {
    "id": "t-australia-ai-cyber-attacks",
    "title": "Australia's PM tells AI companies they must be \"a solution, not an accelerant\" to a global hacking wave, before meeting Amodei, Altman and Pichai",
    "updated": "2026-12-13",
