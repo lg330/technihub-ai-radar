@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-13T14:21:52+00:00",
+ "generated_at": "2026-12-13T15:18:18+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 812,
-   "stories_7d": 7910,
+   "stories_24h": 813,
+   "stories_7d": 7907,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     14
+     15
     ],
     [
      "Anthropic / Claude",
-     11
+     10
     ],
     [
      "Nvidia",
@@ -28,27 +28,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-13T14:21:52+00:00"
+   "as_of": "2026-12-13T15:18:18+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 218,
+   "samples_in_baseline": 219,
    "sample_seconds": 120,
-   "posts_sampled": 3108,
-   "ai_posts_per_hour": 120,
+   "posts_sampled": 4054,
+   "ai_posts_per_hour": 420,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     120
+     270
+    ],
+    [
+     "Nvidia",
+     60
     ],
     [
      "Anthropic / Claude",
      30
+    ],
+    [
+     "Qwen (Alibaba)",
+     30
+    ],
+    [
+     "Microsoft Copilot",
+     30
     ]
    ],
-   "as_of": "2026-12-13T14:21:52+00:00"
+   "as_of": "2026-12-13T15:18:18+00:00"
   },
   "x": {
    "ok": true,
@@ -314,7 +326,7 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6871,
+    "stars": 6900,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
@@ -328,21 +340,21 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1178,
+    "stars": 1190,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1147,
+    "stars": 1156,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 959,
+    "stars": 965,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
@@ -356,14 +368,14 @@
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 648,
+    "stars": 658,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 543,
+    "stars": 566,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
