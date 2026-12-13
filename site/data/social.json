@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T16:18:08+00:00",
+ "generated_at": "2026-12-13T17:18:07+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 825,
-   "stories_7d": 7915,
+   "stories_24h": 812,
+   "stories_7d": 7930,
    "spikes": {},
    "most_mentioned": [
     [
@@ -16,11 +16,11 @@
      10
     ],
     [
-     "Nvidia",
-     4
+     "Qwen (Alibaba)",
+     3
     ],
     [
-     "Qwen (Alibaba)",
+     "Nvidia",
      3
     ],
     [
@@ -28,47 +28,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-13T16:18:08+00:00"
+   "as_of": "2026-12-13T17:18:07+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 220,
-   "sample_seconds": 120,
-   "posts_sampled": 4058,
-   "ai_posts_per_hour": 240,
+   "samples_in_baseline": 221,
+   "sample_seconds": 121,
+   "posts_sampled": 5033,
+   "ai_posts_per_hour": 208,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     90
+     "Nvidia",
+     119
     ],
     [
-     "Nvidia",
-     60
+     "Anthropic / Claude",
+     30
+    ],
+    [
+     "Qwen (Alibaba)",
+     30
     ],
     [
      "OpenAI / ChatGPT",
-     60
-    ],
-    [
-     "Meta AI / Llama",
      30
     ]
    ],
-   "as_of": "2026-12-13T16:18:08+00:00"
+   "as_of": "2026-12-13T17:18:07+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-06T14:00:00+00:00",
+    "start": "2026-12-06T18:00:00+00:00",
     "hourly": [
-     1,
-     0,
-     4,
-     1,
      1,
      0,
      2,
@@ -207,7 +203,7 @@
      1,
      3,
      2,
-     1,
+     2,
      2,
      1,
      2,
@@ -232,6 +228,10 @@
      2,
      0,
      2,
+     3,
+     1,
+     1,
+     2,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -240,76 +240,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1259
+     1644
     ],
     [
      "xAI / Grok",
-     855
+     1285
     ],
     [
      "Anthropic / Claude",
-     612
+     888
     ],
     [
      "Nvidia",
-     316
+     524
     ],
     [
      "DeepSeek",
-     104
+     111
     ],
     [
      "Qwen (Alibaba)",
-     52
+     71
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 89735,
-   "mentions_usual_day": 117423,
+   "mentions_24h": 87639,
+   "mentions_usual_day": 117223,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31431,
-     "usual": 33840
+     "h24": 30660,
+     "usual": 34058
     },
     {
      "name": "xAI / Grok",
-     "h24": 24887,
-     "usual": 28138
+     "h24": 24742,
+     "usual": 28026
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 16821,
-     "usual": 22618
+     "h24": 16060,
+     "usual": 22685
     },
     {
      "name": "Nvidia",
-     "h24": 9722,
-     "usual": 23076
+     "h24": 9299,
+     "usual": 22717
     },
     {
      "name": "DeepSeek",
-     "h24": 2161,
+     "h24": 2198,
      "usual": 2766
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1314,
-     "usual": 1743
+     "h24": 1313,
+     "usual": 1732
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1123,
-     "usual": 1990
+     "h24": 1156,
+     "usual": 1977
     },
     {
      "name": "Google Gemini",
-     "h24": 822,
-     "usual": 1349
+     "h24": 797,
+     "usual": 1342
     }
    ],
-   "as_of": "2026-12-13T13:18:05+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-13T17:18:07+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -322,35 +322,35 @@
    {
     "name": "HKUDS/Game-Anything",
     "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 6921,
+    "stars": 6942,
     "about": "Game-Anything: Play Games. Learn Anything",
     "created": "2026-12-06"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1439,
+    "stars": 1440,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1200,
+    "stars": 1209,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1174,
+    "stars": 1182,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 967,
+    "stars": 968,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
@@ -364,14 +364,14 @@
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 665,
+    "stars": 670,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 570,
+    "stars": 573,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
@@ -381,7 +381,7 @@
   "ok": true,
   "papers_sampled": 1500,
   "rising": [],
-  "fetched_at": "2026-12-12T21:18:01+00:00"
+  "fetched_at": "2026-12-13T17:18:07+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",

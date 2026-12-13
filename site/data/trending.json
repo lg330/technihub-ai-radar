@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T16:17:38+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-13T17:17:33+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 16,
- "headlines_7d_sample": 304,
+ "headlines_24h": 17,
+ "headlines_7d_sample": 303,
  "baseline_note": null,
  "rising": [
   {
    "term": "video",
    "count": 3,
    "prev": 2,
-   "lift": 19.0,
+   "lift": 17.8,
    "examples": [
     {
      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
@@ -106,6 +107,29 @@
      "title": "Researchers derailed AI cyberattacks with video games",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 3,
+   "prev": 46,
+   "lift": 1.1,
+   "examples": [
+    {
+     "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+     "url": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+     "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "What 'Ti' means on an NVIDIA graphics card",
+     "url": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
+     "domain": "Engadget"
     }
    ]
   }
