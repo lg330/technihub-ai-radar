@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T15:17:50+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-13T16:17:38+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -80,12 +79,36 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 1
   }
  ],
- "headlines_24h": 14,
- "headlines_7d_sample": 306,
+ "headlines_24h": 16,
+ "headlines_7d_sample": 304,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "video",
+   "count": 3,
+   "prev": 2,
+   "lift": 19.0,
+   "examples": [
+    {
+     "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
+     "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Researchers derailed AI cyberattacks with video games",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "domain": "The Verge"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }

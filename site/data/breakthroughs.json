@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T15:17:50+00:00",
+ "generated_at": "2026-12-13T16:17:38+00:00",
  "checked": "2026-12-03",
  "curated": [
   {
@@ -17,6 +17,40 @@
    "where_basis": "company headquarters",
    "why": "OpenAI says its new flagship model processes sound as tokens and several video frames together, and in a new persistent mode can work independently for hours; it reports 67.3% on the Terminal-Bench 4.1 coding test, ahead of Claude Fable 5.2 (65.8%) in its own table, and 64.0 on the Artificial Analysis Intelligence Index, behind Fable 5.2 (64.8).",
    "also": "OpenAI rates the model \"Critical\" for cybersecurity and \"High\" for biological and chemical capabilities and AI self-improvement, and says it was \"more likely to continue past warnings or take actions beyond what the user had asked it to do\".",
+   "editor": "TechniHub editor"
+  },
+  {
+   "date": "2026-12-10",
+   "area": "Science",
+   "title": "Google DeepMind says AlphaFold Kinome makes more than 150 million predictions of which enzymes switch proteins on in cells, across six species",
+   "basis": "company announcement",
+   "src": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "src2": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/",
+   "place": "London, UK (Google DeepMind HQ)",
+   "ll": [
+    51.53,
+    -0.13
+   ],
+   "where_basis": "company headquarters",
+   "why": "DeepMind says that on unseen human sites the known kinase typically ranks in the top 12 of 372 candidates, against the top 33 for wet-lab peptide screens, and that in a test with the Francis Crick Institute predicted targets lost their phosphate tags within minutes when a kinase was switched off; predictions are free for non-commercial research in the AlphaFold Database run with EMBL-EBI.",
+   "also": "These are predictions: DeepMind says wet-lab tests are still needed to confirm which kinase modifies a site, the model does not capture tissue or cell context, and the paper is a preprint.",
+   "editor": "TechniHub editor"
+  },
+  {
+   "date": "2026-12-10",
+   "area": "Transport",
+   "title": "Swiss Re study finds Waymo's driverless cars had 95.2% fewer bodily-injury liability claims than human drivers over 220.7 million miles",
+   "basis": "third-party evaluation",
+   "src": "https://swissre.com/reinsurance/insights/waymo-safety.html",
+   "src2": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+   "place": "Zurich, Switzerland (Swiss Re HQ)",
+   "ll": [
+    47.37,
+    8.54
+   ],
+   "where_basis": "evaluator headquarters",
+   "why": "The reinsurer compared third-party liability claims over 220.7 million fully driverless miles in Atlanta, Austin, Los Angeles, Phoenix and the San Francisco Bay Area (2019 to March 2026) with human drivers in the same zip codes, and found 93.7% fewer property-damage claims; reductions stayed above 90% against newer cars with driver-assistance systems.",
+   "also": "Swiss Re says other providers and places may see different results and more research is needed before general conclusions on self-driving safety; Waymo notes that claims are only a proxy for fault, and neither page says who funded the study.",
    "editor": "TechniHub editor"
   },
   {
@@ -156,7 +190,7 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
    "created": "2026-12-03",
-   "likes": 9120,
+   "likes": 9136,
    "downloads": 290818
   },
   {
@@ -164,7 +198,7 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "task": "image-text-to-text",
    "created": "2026-12-05",
-   "likes": 2007,
+   "likes": 2013,
    "downloads": 4099129
   },
   {
@@ -172,7 +206,7 @@
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
    "task": "image-to-image",
    "created": "2026-12-01",
-   "likes": 958,
+   "likes": 964,
    "downloads": 6432
   },
   {
@@ -180,7 +214,7 @@
    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
    "task": "automatic-speech-recognition",
    "created": "2026-12-04",
-   "likes": 932,
+   "likes": 934,
    "downloads": 26424
   },
   {
@@ -188,7 +222,7 @@
    "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
    "task": "text-generation",
    "created": "2026-12-08",
-   "likes": 1237,
+   "likes": 1239,
    "downloads": 10420
   }
  ],
