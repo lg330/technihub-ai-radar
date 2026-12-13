@@ -1,28 +1,70 @@
 {
- "generated_at": "2026-12-13T18:17:36+00:00",
+ "generated_at": "2026-12-13T19:17:34+00:00",
  "window_days": 30,
- "feed_from": "2026-12-03",
+ "feed_from": "2026-12-05",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 24,
-  "incidents": 55,
+  "located": 26,
+  "incidents": 57,
   "death_reported": 2,
   "confirmed": 0,
   "by_category": {
+   "Privacy and surveillance": 10,
+   "Mental health and chatbots": 5,
    "Deepfakes, scams and fraud": 8,
    "Courts and legal": 2,
    "Autonomous vehicles and robots": 7,
    "Security and outages": 9,
    "Other": 7,
    "Misinformation and errors": 7,
-   "Mental health and chatbots": 4,
-   "Privacy and surveillance": 9,
    "Bias and discrimination": 2
   }
  },
  "items": [
+  {
+   "id": 1892,
+   "headline": "Interac statement on data security incident: payment and verification services not affected",
+   "url": "https://incidentdatabase.ai/cite/1892",
+   "report_url": "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/",
+   "reports": 6,
+   "date": "2026-12-13",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Canada",
+    "ll": [
+     56.1,
+     -106.3
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1701,
+   "headline": "Letter from Senators Mark R. Warner, Jack Reed, and Christopher A. Coons Requesting an Investigation into AI-Enabled Targeting Errors",
+   "url": "https://incidentdatabase.ai/cite/1701",
+   "report_url": "https://www.warner.senate.gov/wp-content/uploads/2026/09/Warner-Reed-Coons-to-Hegseth-Clayton-re-AI-targeting-09.19.2026.pdf",
+   "reports": 11,
+   "date": "2026-12-13",
+   "category": "Mental health and chatbots",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "China",
+    "ll": [
+     35.9,
+     104.2
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
   {
    "id": 1891,
    "headline": "Court Tosses \u200b\u200bSentence After A.I. Video of Victim \u2018Forgiving\u2019 His Killer Is Played",
@@ -444,7 +486,7 @@
    "headline": "Persio Maldonado's image used in AI-made video to promote a pyramid-scheme platform",
    "url": "https://incidentdatabase.ai/cite/1869",
    "report_url": "https://elnuevodiario.com.do/utilizan-imagen-de-persio-maldonado-en-video-creado-con-ia-para-promocionar-plataforma-piramidal/",
-   "reports": 6,
+   "reports": 3,
    "date": "2026-12-05",
    "category": "Other",
    "death_reported": false,
