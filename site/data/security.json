@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:18:32+00:00",
+ "generated_at": "2026-12-13T11:15:57+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -46,17 +46,6 @@
    ],
    "summary": "OpenLore analyzes source repositories and generates OpenSpec specifications. Prior to 2.1.8, the openlore generate command sends raw analyzed-repository content to the Stage-3 extraction call, accepts an attacker-influenced ExtractedService.domain value, and passes it through Ope",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-87001"
-  },
-  {
-   "id": "CVE-2026-67532",
-   "keyword": "model context protocol",
-   "published": "2026-12-10T19:21:56.670",
-   "severity": [
-    "HIGH",
-    8.1
-   ],
-   "summary": "FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532"
   },
   {
    "id": "CVE-2026-145787",
@@ -298,17 +287,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-79757"
   },
   {
-   "id": "CVE-2026-77631",
-   "keyword": "model context protocol",
-   "published": "2026-12-08T22:19:39.310",
-   "severity": [
-    "CRITICAL",
-    9.3
-   ],
-   "summary": "SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the create_table tool passed user-supplied SQL to validateCreateTableQuery, which verified that the text started with CREATE TABLE but did ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631"
-  },
-  {
    "id": "CVE-2026-147571",
    "keyword": "llm",
    "published": "2026-12-08T18:24:18.100",
@@ -331,17 +309,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146995"
   },
   {
-   "id": "CVE-2026-129298",
-   "keyword": "model context protocol",
-   "published": "2026-12-07T21:17:44.343",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "mcp-searxng is a Model Context Protocol server that gives AI assistants web search and URL-reading capabilities through SearXNG. Prior to 1.12.0, credentials embedded in SEARXNG_URL are included without redaction in stderr when the STDIO server starts and in MCP notifications/mes",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-129298"
-  },
-  {
    "id": "CVE-2026-77304",
    "keyword": "llm",
    "published": "2026-12-07T20:18:11.607",
@@ -353,52 +320,8 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304"
   },
   {
-   "id": "CVE-2026-67534",
-   "keyword": "model context protocol",
-   "published": "2026-12-07T20:18:11.440",
-   "severity": [
-    "HIGH",
-    8.4
-   ],
-   "summary": "FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP). Prior to 1.5.7, frontmcp install <source> reads a fetched package's *.manifest.json without validating its name and bundle fields. In libs/cli/src/commands/package/install.ts, the unvalidated name is p",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-67534"
-  },
-  {
-   "id": "CVE-2026-67533",
-   "keyword": "model context protocol",
-   "published": "2026-12-07T20:18:11.237",
-   "severity": [
-    "MEDIUM",
-    5.9
-   ],
-   "summary": "FrontMCP is a TypeScript-first framework for the Model Context Protocol (MCP). Prior to 1.5.6, the OpenAPI adapter's OpenApiSpecPoller.doFetch() in libs/adapters/src/openapi/openapi-spec-poller.ts uses raw fetch() to repeatedly request a spec URL, bypassing the safeFetch and asse",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-67533"
-  },
-  {
-   "id": "CVE-2026-77245",
-   "keyword": "model context protocol",
-   "published": "2026-12-07T16:18:26.350",
-   "severity": [
-    "HIGH",
-    8.7
-   ],
-   "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts a URL that is fetched server-side without validation. An attacker controlling t",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245"
-  },
-  {
-   "id": "CVE-2026-145477",
-   "keyword": "model context protocol",
-   "published": "2026-12-07T16:18:03.713",
-   "severity": [
-    "MEDIUM",
-    6.9
-   ],
-   "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, content written to Confluence comments/pages is not sanitized before storage. An attacker can inject JavaScript via an AI agent session that creates/updat",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477"
-  },
-  {
    "id": "CVE-2026-145476",
-   "keyword": "model context protocol",
+   "keyword": "llm",
    "published": "2026-12-07T16:18:03.570",
    "severity": [
     "MEDIUM",
@@ -406,17 +329,6 @@
    ],
    "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, Jira Query Language (JQL) strings are constructed by concatenating user-supplied input without parameterization. An attacker who can influence the JQL que",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145476"
-  },
-  {
-   "id": "CVE-2026-145373",
-   "keyword": "model context protocol",
-   "published": "2026-12-07T16:18:03.413",
-   "severity": [
-    "HIGH",
-    8.7
-   ],
-   "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373"
   },
   {
    "id": "CVE-2026-146661",
@@ -439,6 +351,68 @@
    ],
    "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-tru",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595"
+  },
+  {
+   "id": "CVE-2026-145918",
+   "keyword": "openai",
+   "published": "2026-12-07T02:18:57.363",
+   "severity": [
+    "HIGH",
+    8.8
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: pin parent dentries in SMB2 CREATE ACL path\n\nsmb2_open() and smb_inherit_dacl() read a child's d_parent without a\ndentry reference. A concurrent SMB request can move the child and\nremove the parent while ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145918"
+  },
+  {
+   "id": "CVE-2026-143658",
+   "keyword": "llm",
+   "published": "2026-12-07T02:18:37.910",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/xe/dma-buf: Validate BOs on export to charge the exporter\n\nxe_gem_prime_export() calls ttm_bo_setup_export() to make sure the\nexporter is charged for the memory backing an exported BO. However,\nthat only pop",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143658"
+  },
+  {
+   "id": "CVE-2026-143620",
+   "keyword": "llm",
+   "published": "2026-12-07T02:18:33.590",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: hci_qca: clear qca_memdump when discarding dump packets\n\nqca_controller_memdump() frees qca_memdump when a memdump packet with a\nnon-zero sequence number arrives while QCA_MEMDUMP_COLLECTION is not\nse",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143620"
+  },
+  {
+   "id": "CVE-2026-143582",
+   "keyword": "llm",
+   "published": "2026-12-07T02:18:29.160",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: llsec: reject secured frames with security level 0\n\nmac802154_llsec_decrypt() handles every received frame that has the\nSecurity Enabled bit set.  The security level is taken from the\nauxiliary securi",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143582"
+  },
+  {
+   "id": "CVE-2026-143581",
+   "keyword": "llm",
+   "published": "2026-12-07T02:18:29.043",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmaple_tree: fix rcu reader NULL dereference after the tree is emptied\n\nPatch series \"maple_tree fixes for 7.3\", v2.\n\nTwo bugs found by an LLM review, and one problem Lorenzo Stoakes\nreported off list.\n\nAn RCU re",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143581"
+  },
+  {
+   "id": "CVE-2026-143519",
+   "keyword": "llm",
+   "published": "2026-12-07T02:18:21.383",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: usb: smsc75xx: reject frames without a full header and FCS\n\nsmsc75xx_rx_fixup() takes the frame length from the RX command word\nsupplied by the device and strips the FCS by using \"size - 4\" for the\nallocati",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-143519"
+  },
+  {
+   "id": "CVE-2026-145808",
+   "keyword": "transformers",
+   "published": "2026-12-06T19:16:56.627",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808"
   }
  ]
 }
