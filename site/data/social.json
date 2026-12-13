@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T21:03:40+00:00",
+ "generated_at": "2026-12-13T21:08:50+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 800,
-   "stories_7d": 7947,
+   "stories_24h": 804,
+   "stories_7d": 7946,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     13
+     12
     ],
     [
      "Nvidia",
@@ -28,47 +28,47 @@
      1
     ]
    ],
-   "as_of": "2026-12-13T21:03:40+00:00"
+   "as_of": "2026-12-13T21:08:50+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 225,
    "sample_seconds": 120,
-   "posts_sampled": 4964,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 4382,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
+     "Nvidia",
      150
     ],
     [
-     "Google Gemini",
-     120
+     "OpenAI / ChatGPT",
+     60
     ],
     [
-     "Anthropic / Claude",
-     90
+     "xAI / Grok",
+     30
     ],
     [
      "Microsoft Copilot",
      30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-13T21:03:40+00:00"
+   "as_of": "2026-12-13T21:08:50+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-06T18:00:00+00:00",
+    "start": "2026-12-06T22:00:00+00:00",
     "hourly": [
-     1,
-     0,
-     2,
-     1,
      1,
      2,
      2,
@@ -232,7 +232,11 @@
      1,
      1,
      2,
-     0
+     3,
+     3,
+     1,
+     2,
+     2
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -240,76 +244,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1644
+     1225
     ],
     [
      "xAI / Grok",
-     1285
+     1222
     ],
     [
      "Anthropic / Claude",
-     888
+     658
     ],
     [
      "Nvidia",
-     524
+     473
     ],
     [
      "DeepSeek",
-     111
+     78
     ],
     [
-     "Qwen (Alibaba)",
-     71
+     "Microsoft Copilot",
+     72
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 87639,
-   "mentions_usual_day": 117223,
+   "mentions_24h": 84668,
+   "mentions_usual_day": 117207,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 30660,
-     "usual": 34058
+     "h24": 29406,
+     "usual": 34276
     },
     {
      "name": "xAI / Grok",
-     "h24": 24742,
-     "usual": 28026
+     "h24": 23757,
+     "usual": 28072
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 16060,
-     "usual": 22685
+     "h24": 15501,
+     "usual": 22747
     },
     {
      "name": "Nvidia",
-     "h24": 9299,
-     "usual": 22717
+     "h24": 9106,
+     "usual": 22386
     },
     {
      "name": "DeepSeek",
-     "h24": 2198,
-     "usual": 2766
+     "h24": 2177,
+     "usual": 2763
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1313,
-     "usual": 1732
+     "h24": 1381,
+     "usual": 1721
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1156,
-     "usual": 1977
+     "h24": 1166,
+     "usual": 1970
     },
     {
      "name": "Google Gemini",
-     "h24": 797,
-     "usual": 1342
+     "h24": 793,
+     "usual": 1343
     }
    ],
-   "as_of": "2026-12-13T17:18:07+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-13T21:08:50+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
