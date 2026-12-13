@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T10:15:21+00:00",
+ "generated_at": "2026-12-13T10:20:34+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 825,
-   "stories_7d": 7898,
+   "stories_24h": 824,
+   "stories_7d": 7899,
    "spikes": {},
    "most_mentioned": [
     [
@@ -28,23 +28,31 @@
      1
     ]
    ],
-   "as_of": "2026-12-13T10:15:21+00:00"
+   "as_of": "2026-12-13T10:20:34+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 214,
-   "sample_seconds": 121,
-   "posts_sampled": 2113,
-   "ai_posts_per_hour": 89,
+   "sample_seconds": 120,
+   "posts_sampled": 2237,
+   "ai_posts_per_hour": 330,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     89
+     180
+    ],
+    [
+     "Anthropic / Claude",
+     120
+    ],
+    [
+     "Nvidia",
+     30
     ]
    ],
-   "as_of": "2026-12-13T10:15:21+00:00"
+   "as_of": "2026-12-13T10:20:34+00:00"
   },
   "x": {
    "ok": true,
@@ -331,7 +339,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1121,
+    "stars": 1122,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -359,7 +367,7 @@
    {
     "name": "mingzi206-gh/GemBridge",
     "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 507,
+    "stars": 508,
     "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
     "created": "2026-12-06"
    }
