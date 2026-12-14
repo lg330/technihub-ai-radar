@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:02:45+00:00",
+ "generated_at": "2026-12-14T19:58:38+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,16 +83,21 @@
    "items": 2
   }
  ],
- "headlines_24h": 47,
- "headlines_7d_sample": 306,
+ "headlines_24h": 49,
+ "headlines_7d_sample": 305,
  "baseline_note": null,
  "rising": [
   {
    "term": "apple",
-   "count": 6,
-   "prev": 2,
-   "lift": 13.0,
+   "count": 7,
+   "prev": 1,
+   "lift": 21.8,
    "examples": [
+    {
+     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
      "url": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
@@ -102,11 +107,29 @@
      "title": "Apple just launched a revamped Health app – here’s what’s new",
      "url": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
      "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "computer",
+   "count": 3,
+   "prev": 0,
+   "lift": 18.7,
+   "examples": [
+    {
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Apple’s iOS 27.3 update expands Siri AI",
-     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
      "domain": "The Verge"
+    },
+    {
+     "title": "ChatGPT can now use your computer while you tell it what to do",
+     "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+     "domain": "Engadget"
     }
    ]
   },
@@ -114,7 +137,7 @@
    "term": "g20",
    "count": 3,
    "prev": 1,
-   "lift": 9.8,
+   "lift": 9.3,
    "examples": [
     {
      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
@@ -137,17 +160,17 @@
    "term": "gemini",
    "count": 6,
    "prev": 7,
-   "lift": 4.9,
+   "lift": 4.7,
    "examples": [
-    {
-     "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-     "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-     "domain": "Engadget"
-    },
     {
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
      "domain": "CNBC"
+    },
+    {
+     "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+     "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+     "domain": "Engadget"
     },
     {
      "title": "Google Takes on Meta’s Muse With Gemini Agent",
@@ -160,7 +183,7 @@
    "term": "getting",
    "count": 3,
    "prev": 4,
-   "lift": 3.9,
+   "lift": 3.7,
    "examples": [
     {
      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
@@ -180,33 +203,10 @@
    ]
   },
   {
-   "term": "openai",
-   "count": 3,
-   "prev": 13,
-   "lift": 1.4,
-   "examples": [
-    {
-     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-     "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "data",
    "count": 3,
-   "prev": 13,
-   "lift": 1.4,
+   "prev": 11,
+   "lift": 1.6,
    "examples": [
     {
      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
@@ -229,7 +229,7 @@
    "term": "anthropic",
    "count": 3,
    "prev": 13,
-   "lift": 1.4,
+   "lift": 1.3,
    "examples": [
     {
      "title": "Oracle and Anthropic divide the tech trade",
