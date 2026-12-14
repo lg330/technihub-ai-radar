@@ -261,6 +261,69 @@
  },
  "topics": [
   {
+   "id": "t-nemesiis-ai-hack-us-government",
+   "title": "Hackers using an AI agent backdoored 81 US government servers through a Microsoft flaw, security firm Infrawatch says; Reuters reports NASA, Energy Department and Patent Office among those hit",
+   "updated": "2026-12-14",
+   "status": "Security firm Infrawatch's research (11 Dec) and a Reuters report based on data it reviewed (14 Dec), via trade press; US agency CISA lists the flaw as actively exploited",
+   "editor": "TechniHub editor",
+   "summary": "Hackers planted web-shell backdoors on 81 US government servers on 9 and 10 Dec 2026, exploiting a Microsoft flaw patched on 8 Dec, and almost certainly used the AI attack framework ARTEX or a fork of it, UK security firm Infrawatch said on 11 Dec. Reuters reported on 14 Dec, citing data it reviewed, that NASA, the Department of Energy and the US Patent Office were among the bodies hit, along with nearly 80 other federal, state and local government agencies. Infrawatch says the actor gained full SYSTEM-level control of 31 servers, and that the AI agent ran at least 928 tasks in about 13 hours. SecurityWeek reports the 81 servers belong to 65 government entities: seven federal agencies, three US courts, 10 state agencies and 45 municipal bodies. The flaw, called NemesIIS (CVE-2026-142748, severity 9.8), allows unauthenticated remote code execution on IIS web servers running older ASP.NET versions; CISA added it to its list of actively exploited flaws on 9 Dec.",
+   "known": [
+    [
+     "Infrawatch says working web shells were placed on 81 US government servers between 9 and 10 Dec 2026, with full SYSTEM-level control on 31 of them.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "Microsoft published the patch on 8 Dec; Infrawatch saw the first exploit attempt at 07:28 UTC on 9 Dec and estimates the time from patch to access was likely 23 hours.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "Infrawatch says the AI agent ran at least 928 tasks in about 13 hours and that a language model customised off-the-shelf exploit code.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "CISA added NemesIIS to its Known Exploited Vulnerabilities catalog on 9 Dec and on 12 Dec flagged it as used in ransomware attacks, SecurityWeek reports.",
+     "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+    ],
+    [
+     "Huntress counted at least 3,395 servers at 3,066 organisations hit through the flaw as of 12 Dec, and Censys counted 554,431 ASP.NET services on unpatched builds on 11 Dec, SecurityWeek reports.",
+     "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+    ],
+    [
+     "The Patent Office confirmed a \"very limited\" breach; the Energy Department said it was looking into the reports and had secured its systems, according to the Reuters reporting relayed by Cybersecurity News.",
+     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Infrawatch does not name a specific hacking group; it describes the actor as Chinese-speaking based on clues in its tools and files.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "The 81 count covers only servers in the attacker's own register; Infrawatch says other compromises may exist, and it does not say what the attacker did with most of the access.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "Reuters could not immediately establish how severe the intrusions were, and NASA said it does not generally comment on specific vulnerability reports, according to the reports.",
+     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+    ]
+   ],
+   "claims": [
+    [
+     "Infrawatch says it found the evidence in a publicly readable folder on the attackers' staging server, including the web-shell register, access keys and scripts.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "Reuters reported that the hackers' data indicated they had stolen NASA credentials and mailbox files, according to Cybersecurity News.",
+     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+    ],
+    [
+     "Infrawatch shared its findings with CISA, and CNN reported that US officials were investigating, the Arab Times reports.",
+     "https://www.arabtimesonline.com/news/chinese-speaking-hackers-use-ai-to-breach-81-us-government-servers-researchers-say/"
+    ]
+   ],
+   "act": "Organisations running Microsoft IIS with ASP.NET: apply Microsoft's 8 Dec patch now, check each server for web shells, and block the exploit at the network edge until patched, as security firms advise."
+  },
+  {
    "id": "t-us-ndaa-ai-chip-curbs",
    "title": "US House blocks debate on the defence bill that would write AI chip export curbs into law, 224-197; Dutch PM calls the bill's ASML rules \"extremely unwise\"",
    "updated": "2026-12-14",
