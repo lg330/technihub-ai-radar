@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-14T17:02:30+00:00",
+ "generated_at": "2026-12-14T17:07:52+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1028,
-   "stories_7d": 7974,
+   "stories_24h": 1032,
+   "stories_7d": 7973,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     25
+     26
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,23 +32,16 @@
      1
     ]
    ],
-   "as_of": "2026-12-14T17:02:30+00:00"
+   "as_of": "2026-12-14T17:07:52+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 245,
    "sample_seconds": 120,
-   "posts_sampled": 4944,
+   "posts_sampled": 4659,
    "ai_posts_per_hour": 930,
    "spikes": {
-    "anthropic": {
-     "now": 360,
-     "usual": 90,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
     "google": {
      "now": 150,
      "usual": 0,
@@ -60,7 +53,11 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     360
+     270
+    ],
+    [
+     "Nvidia",
+     180
     ],
     [
      "OpenAI / ChatGPT",
@@ -71,22 +68,26 @@
      150
     ],
     [
-     "Nvidia",
-     90
+     "Google Gemini",
+     150
     ],
     [
      "xAI / Grok",
-     30
+     90
+    ],
+    [
+     "DeepSeek",
+     60
     ]
    ],
-   "as_of": "2026-12-14T17:02:30+00:00"
+   "as_of": "2026-12-14T17:07:52+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {
     "deepseek": {
-     "now": 690,
+     "now": 689,
      "usual": 103,
      "lift": 6.6,
      "unit": "posts in the last hour",
@@ -271,23 +272,23 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     2106
+     2099
     ],
     [
      "xAI / Grok",
-     1461
+     1459
     ],
     [
      "Anthropic / Claude",
-     1325
+     1323
     ],
     [
      "Nvidia",
-     777
+     776
     ],
     [
      "DeepSeek",
-     690
+     689
     ],
     [
      "Microsoft Copilot",
@@ -295,32 +296,32 @@
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 98133,
+   "mentions_24h": 98114,
    "mentions_usual_day": 112789,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 29632,
+     "h24": 29623,
      "usual": 34076
     },
     {
      "name": "xAI / Grok",
-     "h24": 25699,
+     "h24": 25697,
      "usual": 27373
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 19266,
+     "h24": 19261,
      "usual": 21799
     },
     {
      "name": "Nvidia",
-     "h24": 11747,
+     "h24": 11746,
      "usual": 20208
     },
     {
      "name": "DeepSeek",
-     "h24": 6133,
+     "h24": 6132,
      "usual": 2667
     },
     {
@@ -330,7 +331,7 @@
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1531,
+     "h24": 1530,
      "usual": 1646
     },
     {
@@ -339,7 +340,7 @@
      "usual": 935
     }
    ],
-   "as_of": "2026-12-14T17:02:30+00:00",
+   "as_of": "2026-12-14T17:07:52+00:00",
    "requests_today": 125,
    "daily_cap": 150
   }
@@ -351,7 +352,7 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "x": {
-     "now": 690,
+     "now": 689,
      "usual": 103,
      "lift": 6.6,
      "unit": "posts in the last hour",
@@ -380,24 +381,6 @@
    "serious": false,
    "urgent": false,
    "score": 5.0
-  },
-  {
-   "key": "anthropic",
-   "label": "Anthropic / Claude",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 360,
-     "usual": 90,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": false,
-   "urgent": false,
-   "score": 3.0
   }
  ],
  "urgent": [],
@@ -408,7 +391,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1497,
+    "stars": 1500,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
