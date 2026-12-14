@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:16:06+00:00",
+ "generated_at": "2026-12-14T14:30:58+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,14 +13,14 @@
     {
      "name": "Elevated error rates in ChatGPT, Codex",
      "impact": "minor",
-     "status": "monitoring",
-     "updated": "2026-12-13T21:56:13Z"
+     "status": "identified",
+     "updated": "2026-12-14T14:21:27Z"
     }
    ],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 138,
+    "latency_ms": 118,
     "ai_failed": null,
     "ai_note": null
    },
@@ -38,7 +38,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 106,
+    "latency_ms": 124,
     "ai_failed": null,
     "ai_note": null
    },
@@ -50,18 +50,18 @@
    "name": "Google (Gemini)",
    "cat": "model",
    "status": "up",
-   "basis": "our measurement (real AI reply)",
+   "basis": "our measurement (API answered; no key used)",
    "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
-    "http": 200,
-    "latency_ms": 780,
-    "ai_failed": null,
-    "ai_note": null
+    "http": 403,
+    "latency_ms": 72,
+    "ai_failed": "fail",
+    "ai_note": "HTTP 503"
    },
-   "check": "AI reply (real request)",
-   "model": "gemini-3.1-flash-lite"
+   "check": "front door (no key)",
+   "model": null
   },
   {
    "id": "mistral",
@@ -81,7 +81,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 195,
+    "latency_ms": 166,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -99,7 +99,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 276,
+    "latency_ms": 361,
     "ai_failed": null,
     "ai_note": null
    },
@@ -117,7 +117,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 69,
+    "latency_ms": 102,
     "ai_failed": null,
     "ai_note": null
    },
@@ -142,7 +142,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 135,
+    "latency_ms": 192,
     "ai_failed": null,
     "ai_note": null
    },
@@ -178,7 +178,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 389,
+    "latency_ms": 327,
     "ai_failed": null,
     "ai_note": null
    },
@@ -196,7 +196,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 135,
+    "latency_ms": 197,
     "ai_failed": null,
     "ai_note": null
    },
@@ -214,7 +214,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 630,
+    "latency_ms": 1084,
     "ai_failed": null,
     "ai_note": null
    },
@@ -232,7 +232,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 654,
+    "latency_ms": 408,
     "ai_failed": null,
     "ai_note": null
    },
@@ -250,7 +250,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 146,
+    "latency_ms": 297,
     "ai_failed": null,
     "ai_note": null
    },
@@ -268,7 +268,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 172,
+    "latency_ms": 358,
     "ai_failed": null,
     "ai_note": null
    },
@@ -286,7 +286,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 43,
+    "latency_ms": 142,
     "ai_failed": null,
     "ai_note": null
    },
@@ -304,7 +304,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 40,
+    "latency_ms": 160,
     "ai_failed": null,
     "ai_note": null
    },
@@ -322,7 +322,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 15,
+    "latency_ms": 126,
     "ai_failed": null,
     "ai_note": null
    },
@@ -340,7 +340,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 65,
+    "latency_ms": 143,
     "ai_failed": null,
     "ai_note": null
    },
@@ -358,7 +358,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 147,
+    "latency_ms": 186,
     "ai_failed": null,
     "ai_note": null
    },
@@ -376,7 +376,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 60,
+    "latency_ms": 78,
     "ai_failed": null,
     "ai_note": null
    },
@@ -394,7 +394,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 126,
+    "latency_ms": 234,
     "ai_failed": null,
     "ai_note": null
    },
@@ -412,7 +412,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 232,
+    "latency_ms": 374,
     "ai_failed": null,
     "ai_note": null
    },
@@ -430,7 +430,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 265,
+    "latency_ms": 445,
     "ai_failed": null,
     "ai_note": null
    },
@@ -503,7 +503,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 453,
+    "latency_ms": 182,
     "ai_failed": null,
     "ai_note": null
    },
@@ -521,7 +521,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 178,
+    "latency_ms": 360,
     "ai_failed": null,
     "ai_note": null
    },
@@ -539,7 +539,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 52,
+    "latency_ms": 355,
     "ai_failed": null,
     "ai_note": null
    },
@@ -646,10 +646,17 @@
    "id": "otter",
    "name": "Otter.ai",
    "cat": "app",
-   "status": "up",
+   "status": "down",
    "basis": "provider statement",
-   "company": "none",
-   "incidents": [],
+   "company": "critical",
+   "incidents": [
+    {
+     "name": "Otter Website Down",
+     "impact": "critical",
+     "status": "investigating",
+     "updated": "2026-12-14T14:28:57Z"
+    }
+   ],
    "api": null,
    "check": null,
    "model": null
@@ -696,7 +703,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 245,
+    "latency_ms": 152,
     "ai_failed": null,
     "ai_note": null
    },
