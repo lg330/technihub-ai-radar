@@ -1,6 +1,6 @@
 {
  "_note": "Model graveyard: retired and retiring AI models, copied from each provider's official deprecation page (provider statements). Dates are the provider's own; partner clouds (Bedrock, Vertex, Azure) can differ. Re-check every week in the improvement session; Mistral, Google, xAI and Cohere added 7 Dec 2026 ('history' = already retired, kept for notice statistics; Google and Cohere publish no announcement dates). DeepSeek next. 'retires' null = date not yet announced.",
- "checked": "2026-12-07",
+ "checked": "2026-12-14",
  "sources": {
   "Anthropic": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
   "OpenAI": "https://developers.openai.com/api/docs/deprecations",
@@ -108,6 +108,13 @@
    "announced": "2026-11-23",
    "retires": "2027-01-22",
    "replacement": "claude-opus-5-5"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-5.5-cyber-preview",
+   "announced": "2026-11-05",
+   "retires": "2027-02-01",
+   "replacement": "most capable cyber model available"
   },
   {
    "provider": "OpenAI",
