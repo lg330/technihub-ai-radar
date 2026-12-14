@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:02:35+00:00",
+ "generated_at": "2026-12-14T19:02:45+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,41 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 1
+   "items": 2
   }
  ],
- "headlines_24h": 37,
- "headlines_7d_sample": 304,
+ "headlines_24h": 47,
+ "headlines_7d_sample": 306,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "apple",
+   "count": 6,
+   "prev": 2,
+   "lift": 13.0,
+   "examples": [
+    {
+     "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
+     "url": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Apple just launched a revamped Health app – here’s what’s new",
+     "url": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "domain": "The Verge"
+    }
+   ]
+  },
   {
    "term": "g20",
    "count": 3,
    "prev": 1,
-   "lift": 12.3,
+   "lift": 9.8,
    "examples": [
     {
      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
@@ -112,10 +135,15 @@
   },
   {
    "term": "gemini",
-   "count": 5,
+   "count": 6,
    "prev": 7,
-   "lift": 5.1,
+   "lift": 4.9,
    "examples": [
+    {
+     "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+     "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+     "domain": "Engadget"
+    },
     {
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
@@ -125,11 +153,6 @@
      "title": "Google Takes on Meta’s Muse With Gemini Agent",
      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
      "domain": "Wired"
-    },
-    {
-     "title": "The free Gemini Agent begins rolling out in Gemini app today",
-     "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-     "domain": "Ars Technica"
     }
    ]
   },
@@ -137,7 +160,7 @@
    "term": "getting",
    "count": 3,
    "prev": 4,
-   "lift": 4.9,
+   "lift": 3.9,
    "examples": [
     {
      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
@@ -157,10 +180,33 @@
    ]
   },
   {
+   "term": "openai",
+   "count": 3,
+   "prev": 13,
+   "lift": 1.4,
+   "examples": [
+    {
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+     "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
    "term": "data",
    "count": 3,
    "prev": 13,
-   "lift": 1.8,
+   "lift": 1.4,
    "examples": [
     {
      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
@@ -183,7 +229,7 @@
    "term": "anthropic",
    "count": 3,
    "prev": 13,
-   "lift": 1.8,
+   "lift": 1.4,
    "examples": [
     {
      "title": "Oracle and Anthropic divide the tech trade",

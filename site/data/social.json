@@ -1,11 +1,35 @@
 {
- "generated_at": "2026-12-14T18:03:05+00:00",
+ "generated_at": "2026-12-14T19:03:21+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1077,
-   "stories_7d": 7972,
-   "spikes": {},
+   "stories_24h": 1121,
+   "stories_7d": 7979,
+   "spikes": {
+    "deepseek": {
+     "now": 6,
+     "usual": 0.7,
+     "lift": 3.5,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://news.ycombinator.com/item?id=50889013",
+       "points": 1410
+      },
+      {
+       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+       "url": "https://news.ycombinator.com/item?id=50890044",
+       "points": 103
+      },
+      {
+       "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+       "url": "https://news.ycombinator.com/item?id=50888693",
+       "points": 72
+      }
+     ]
+    }
+   },
    "most_mentioned": [
     [
      "Anthropic / Claude",
@@ -13,62 +37,66 @@
     ],
     [
      "OpenAI / ChatGPT",
-     13
+     17
+    ],
+    [
+     "Google Gemini",
+     8
     ],
     [
      "Nvidia",
      7
     ],
     [
-     "Google Gemini",
-     6
-    ],
-    [
      "DeepSeek",
-     5
+     6
     ],
     [
      "Microsoft Copilot",
      1
     ]
    ],
-   "as_of": "2026-12-14T18:03:05+00:00"
+   "as_of": "2026-12-14T19:03:21+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 246,
+   "samples_in_baseline": 247,
    "sample_seconds": 120,
-   "posts_sampled": 4974,
-   "ai_posts_per_hour": 720,
-   "spikes": {},
+   "posts_sampled": 4927,
+   "ai_posts_per_hour": 1110,
+   "spikes": {
+    "openai": {
+     "now": 660,
+     "usual": 120,
+     "lift": 4.4,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     240
+     660
     ],
     [
      "Anthropic / Claude",
-     240
+     180
     ],
     [
-     "xAI / Grok",
-     90
+     "Google Gemini",
+     120
     ],
     [
      "Nvidia",
-     60
+     120
     ],
     [
-     "DeepSeek",
-     30
-    ],
-    [
-     "Microsoft Copilot",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-14T18:03:05+00:00"
+   "as_of": "2026-12-14T19:03:21+00:00"
   },
   "x": {
    "ok": true,
@@ -339,6 +367,29 @@
    "label": "DeepSeek",
    "status": "Rising chatter, not confirmed",
    "platforms": {
+    "hacker_news": {
+     "now": 6,
+     "usual": 0.7,
+     "lift": 3.5,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://news.ycombinator.com/item?id=50889013",
+       "points": 1410
+      },
+      {
+       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+       "url": "https://news.ycombinator.com/item?id=50890044",
+       "points": 103
+      },
+      {
+       "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+       "url": "https://news.ycombinator.com/item?id=50888693",
+       "points": 72
+      }
+     ]
+    },
     "x": {
      "now": 689,
      "usual": 103,
@@ -349,11 +400,71 @@
    },
    "lift": 6.6,
    "serious": false,
+   "urgent": true,
+   "score": 9.9
+  },
+  {
+   "key": "openai",
+   "label": "OpenAI / ChatGPT",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 660,
+     "usual": 120,
+     "lift": 4.4,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 4.4,
+   "serious": false,
    "urgent": false,
-   "score": 6.6
+   "score": 4.4
   }
  ],
- "urgent": [],
+ "urgent": [
+  {
+   "key": "deepseek",
+   "label": "DeepSeek",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "hacker_news": {
+     "now": 6,
+     "usual": 0.7,
+     "lift": 3.5,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://news.ycombinator.com/item?id=50889013",
+       "points": 1410
+      },
+      {
+       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+       "url": "https://news.ycombinator.com/item?id=50890044",
+       "points": 103
+      },
+      {
+       "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+       "url": "https://news.ycombinator.com/item?id=50888693",
+       "points": 72
+      }
+     ]
+    },
+    "x": {
+     "now": 689,
+     "usual": 103,
+     "lift": 6.6,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 6.6,
+   "serious": false,
+   "urgent": true,
+   "score": 9.9
+  }
+ ],
  "github": {
   "ok": true,
   "since": "2026-12-07",
@@ -361,7 +472,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1515,
+    "stars": 1526,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -375,14 +486,14 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1307,
+    "stars": 1310,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1037,
+    "stars": 1039,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
@@ -403,14 +514,14 @@
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 642,
+    "stars": 649,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "ThinkOffApp/tensorfold-iphone",
     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-    "stars": 402,
+    "stars": 403,
     "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
     "created": "2026-12-08"
    }
