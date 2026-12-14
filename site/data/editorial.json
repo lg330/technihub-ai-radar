@@ -261,6 +261,61 @@
  },
  "topics": [
   {
+   "id": "t-vite-flaw-ai-coding-credentials",
+   "title": "Attackers exploit critical Vite flaw to steal Claude Code, Codex and Antigravity logins, security firm Lupovis says; US agency CISA lists the flaw as actively exploited",
+   "updated": "2026-12-14",
+   "status": "US agency listing (CISA Known Exploited Vulnerabilities, 11 Dec) and security firm Lupovis's research, reported by The Hacker News, CSO Online and Security Affairs",
+   "editor": "TechniHub editor",
+   "summary": "Attackers are exploiting a critical flaw in the Vite web development server (CVE-2026-140097, severity 9.1 of 10) to plant an implant that steals login tokens for AI coding tools including Anthropic's Claude Code, OpenAI's Codex and Google's Antigravity and Gemini CLI, threat intelligence firm Lupovis says, as reported by The Hacker News and CSO Online on 14 Dec 2026. The US Cybersecurity and Infrastructure Security Agency (CISA) added the flaw to its Known Exploited Vulnerabilities catalog on 11 Dec and gave federal agencies until 14 Dec to fix it. Lupovis found three versions of the implant within seven hours on 12 Dec and tracked 48 attacker addresses across 39 networks in 20 countries. Besides AI tool logins, the implant tries to gain root access, plants an SSH key, takes the victim's private key and collects cloud, Docker, Kubernetes and .env configuration files. The flaw affects Vite development servers reachable from a network (started with --host or server.host).",
+   "known": [
+    [
+     "CVE-2026-140097 is a critical (CVSS 9.1) flaw in Vite's development server that lets unauthenticated attackers run code and read sensitive files.",
+     "https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
+    ],
+    [
+     "CISA added the flaw to its Known Exploited Vulnerabilities catalog on 11 Dec 2026, with a federal remediation deadline of 14 Dec.",
+     "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html"
+    ],
+    [
+     "Lupovis found three implant versions within seven hours on 12 Dec and a pool of 48 relay addresses across 39 networks in 20 countries.",
+     "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html"
+    ],
+    [
+     "The implant targets credentials for Claude Code (including the macOS Keychain copy), OpenAI Codex, Google Antigravity, Gemini CLI, OpenCode, OpenClaw and Hermes, plus AI API relay configurations.",
+     "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    ],
+    [
+     "It also escalates to root through passwordless sudo or the Docker socket, plants an SSH key and harvests AWS, Kubernetes, Supabase, Firebase, Cloudflare Workers and .env files.",
+     "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "How many developers or companies had credentials stolen is not reported.",
+     "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html"
+    ],
+    [
+     "No statement from Anthropic, OpenAI or Google on the campaign is reported.",
+     "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    ],
+    [
+     "The reports do not list which Vite version numbers contain the fix; CSO points to GitHub advisory GHSA-p4f5-76q4-ffq7.",
+     "https://csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html"
+    ]
+   ],
+   "claims": [
+    [
+     "Lupovis says the implant has no separate command server: results come back inside the attacker's own requests.",
+     "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    ],
+    [
+     "Security Affairs says production builds deployed as ordinary files are not the main exposure; the risk is dev servers left reachable from a network.",
+     "https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
+    ]
+   ],
+   "act": "If you run a Vite development server reachable from a network, update Vite to a patched release (advisory GHSA-p4f5-76q4-ffq7), stop exposing the dev server, and consider rotating AI tool and cloud credentials stored on any machine that was exposed."
+  },
+  {
    "id": "t-australia-ai-cyber-attacks",
    "title": "Albanese says he \"very explicitly\" discussed access to frontier AI models with the Anthropic, OpenAI and Google bosses; Altman says OpenAI found \"no evidence\" linking its models to the Australian hacks",
    "updated": "2026-12-14",
