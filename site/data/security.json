@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-14T22:01:01+00:00",
+ "generated_at": "2026-12-14T23:01:02+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-151927",
+   "keyword": "llm",
+   "published": "2026-12-14T22:19:27.947",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server's container and PID namespace, allowing agent shell code to read server secrets and signing keys. Attackers achieving shell execution through prompt injection can read /proc/<server-pid>/environ and /",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151927"
+  },
+  {
+   "id": "CVE-2026-151891",
+   "keyword": "llm",
+   "published": "2026-12-14T22:19:22.353",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability that allows authenticated operators to bypass the model-URL guard by saving LLM profiles with internal base_url values. Agent task completions via providerForProfile and applyLLM POST to the unvalidate",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151891"
+  },
   {
    "id": "CVE-2026-151245",
    "keyword": "vllm",
@@ -134,6 +156,116 @@
    ],
    "summary": "MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a m",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-134001"
+  },
+  {
+   "id": "CVE-2026-133998",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:34.103",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a ma",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-133998"
+  },
+  {
+   "id": "CVE-2026-131837",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:27.010",
+   "severity": [
+    "HIGH",
+    8.1
+   ],
+   "summary": "llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability.\n\nThe specific",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131837"
+  },
+  {
+   "id": "CVE-2026-131836",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:26.513",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131836"
+  },
+  {
+   "id": "CVE-2026-131835",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:26.107",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131835"
+  },
+  {
+   "id": "CVE-2026-131834",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:25.660",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp Multimodal  GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the tar",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131834"
+  },
+  {
+   "id": "CVE-2026-131833",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:25.227",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131833"
+  },
+  {
+   "id": "CVE-2026-131832",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:24.760",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131832"
+  },
+  {
+   "id": "CVE-2026-131831",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:24.190",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability. This vulnerability allows remote attackers to cause a denial of service on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131831"
+  },
+  {
+   "id": "CVE-2026-131830",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:23.713",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "llama.cpp  GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability. This vulnerability allows remote attackers to create a denial-of-service condition on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131830"
+  },
+  {
+   "id": "CVE-2026-131828",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:23.227",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131828"
   },
   {
    "id": "CVE-2026-149677",
