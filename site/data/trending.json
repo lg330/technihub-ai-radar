@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T00:02:34+00:00",
+ "generated_at": "2026-12-14T01:02:37+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,8 +84,32 @@
   }
  ],
  "headlines_24h": 15,
- "headlines_7d_sample": 302,
+ "headlines_7d_sample": 303,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "leaders",
+   "count": 3,
+   "prev": 0,
+   "lift": 60.6,
+   "examples": [
+    {
+     "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+     "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
+     "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+     "domain": "The Guardian"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }
