@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T19:59:10+00:00",
+ "generated_at": "2026-12-14T20:04:15+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1128,
-   "stories_7d": 7966,
+   "stories_24h": 1131,
+   "stories_7d": 7963,
    "spikes": {
     "deepseek": {
      "now": 6,
@@ -15,12 +15,12 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 1495
+       "points": 1512
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 115
+       "points": 116
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
@@ -56,72 +56,47 @@
      2
     ]
    ],
-   "as_of": "2026-12-14T19:59:10+00:00"
+   "as_of": "2026-12-14T20:04:15+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 248,
    "sample_seconds": 121,
-   "posts_sampled": 5980,
-   "ai_posts_per_hour": 1755,
+   "posts_sampled": 4564,
+   "ai_posts_per_hour": 833,
    "spikes": {
-    "openai": {
-     "now": 595,
-     "usual": 120,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "deepseek": {
-     "now": 179,
+    "openai+launch": {
+     "now": 89,
      "usual": 0,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "google": {
-     "now": 149,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "xai": {
-     "now": 268,
-     "usual": 0,
-     "lift": 9.0,
+     "lift": 3.0,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     595
-    ],
-    [
      "Anthropic / Claude",
      298
     ],
     [
-     "xAI / Grok",
+     "OpenAI / ChatGPT",
      268
-    ],
-    [
-     "DeepSeek",
-     179
     ],
     [
      "Nvidia",
      149
     ],
     [
-     "Google Gemini",
-     149
+     "Microsoft Copilot",
+     60
+    ],
+    [
+     "xAI / Grok",
+     60
     ]
    ],
-   "as_of": "2026-12-14T19:59:10+00:00"
+   "as_of": "2026-12-14T20:04:15+00:00"
   },
   "x": {
    "ok": true,
@@ -401,12 +376,12 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 1495
+       "points": 1512
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 115
+       "points": 116
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
@@ -436,58 +411,22 @@
    "score": 9.9
   },
   {
-   "key": "xai",
-   "label": "xAI / Grok",
+   "key": "openai+launch",
+   "label": "OpenAI / ChatGPT · launch or release",
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "bluesky": {
-     "now": 268,
+     "now": 89,
      "usual": 0,
-     "lift": 9.0,
+     "lift": 3.0,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 9.0,
+   "lift": 3.0,
    "serious": false,
    "urgent": false,
-   "score": 9.0
-  },
-  {
-   "key": "google",
-   "label": "Google Gemini",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 149,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": false,
-   "urgent": false,
-   "score": 5.0
-  },
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 595,
-     "usual": 120,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 4.0,
-   "serious": false,
-   "urgent": false,
-   "score": 4.0
+   "score": 3.0
   }
  ],
  "urgent": [
@@ -505,12 +444,12 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 1495
+       "points": 1512
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 115
+       "points": 116
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
@@ -596,7 +535,7 @@
    {
     "name": "ThinkOffApp/tensorfold-iphone",
     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-    "stars": 403,
+    "stars": 404,
     "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
     "created": "2026-12-08"
    }

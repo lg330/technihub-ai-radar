@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:01:40+00:00",
+ "generated_at": "2026-12-14T20:06:46+00:00",
  "services_watched": 48,
  "people_down": {
   "start": "2026-12-07T18:00:00+00:00",
@@ -445,14 +445,14 @@
    "feed": "statuspage",
    "status_page": "https://status.mistral.ai",
    "now": {
-    "status": "up",
-    "basis": "our measurement (API answered; no key used)",
+    "status": "degraded",
+    "basis": "our measurement, unconfirmed (one failed check)",
     "company": "none"
    },
    "measured": {
     "days": 8,
     "checks": 785,
-    "answered_pct": 99.75,
+    "answered_pct": 99.62,
     "median_ms": 172,
     "down_min": 0,
     "unreported_min": 0,
@@ -1336,7 +1336,7 @@
    "status_page": "https://status.openrouter.ai",
    "now": {
     "status": "up",
-    "basis": "our measurement (API answered; no key used)",
+    "basis": "our measurement (real AI reply)",
     "company": null
    },
    "measured": {
@@ -1409,7 +1409,7 @@
     "days": 8,
     "checks": 740,
     "answered_pct": 99.86,
-    "median_ms": 147,
+    "median_ms": 145,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1529,7 +1529,7 @@
     "days": 8,
     "checks": 785,
     "answered_pct": 100.0,
-    "median_ms": 360,
+    "median_ms": 358,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
