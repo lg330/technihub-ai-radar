@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T05:02:31+00:00",
+ "generated_at": "2026-12-14T06:02:41+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,9 +83,33 @@
    "items": 1
   }
  ],
- "headlines_24h": 17,
- "headlines_7d_sample": 304,
+ "headlines_24h": 19,
+ "headlines_7d_sample": 302,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "anthropic",
+   "count": 3,
+   "prev": 13,
+   "lift": 3.4,
+   "examples": [
+    {
+     "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Anthropic boss says 'we don't know how' AI models work",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+     "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+     "domain": "CNBC"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }
