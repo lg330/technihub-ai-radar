@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:02:38+00:00",
+ "generated_at": "2026-12-14T16:03:02+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,38 @@
    "items": 1
   }
  ],
- "headlines_24h": 29,
- "headlines_7d_sample": 302,
+ "headlines_24h": 31,
+ "headlines_7d_sample": 304,
  "baseline_note": null,
  "rising": [
   {
+   "term": "data",
+   "count": 3,
+   "prev": 13,
+   "lift": 2.1,
+   "examples": [
+    {
+     "title": "UK must build more data centres to support AI, says ex-PM Blair",
+     "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+     "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+     "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+     "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
    "term": "anthropic",
-   "count": 4,
-   "prev": 12,
-   "lift": 3.2,
+   "count": 3,
+   "prev": 13,
+   "lift": 2.1,
    "examples": [
     {
      "title": "Oracle and Anthropic divide the tech trade",

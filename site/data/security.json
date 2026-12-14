@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-14T15:01:03+00:00",
+ "generated_at": "2026-12-14T16:01:09+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-151508",
+   "keyword": "vllm",
+   "published": "2026-12-14T15:18:08.360",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "vLLM 0.17.1 before 0.34.0 contains a denial of service vulnerability in Model Runner V1 (MRV1) because the scheduler pads grammar-rejected speculative draft-token slots with -1 instead of removing them, and these values reach the worker draft and attention paths. Remote attackers",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151508"
+  },
+  {
+   "id": "CVE-2026-151506",
+   "keyword": "vllm",
+   "published": "2026-12-14T15:18:08.150",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "vLLM from 0.26.0 before 0.34.0 contains a regular expression denial of service vulnerability in the sanitize_message() path-redaction regex used by the validation-error handler. Remote attackers can submit crafted invalid input that triggers excessive regex backtracking, synchron",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151506"
+  },
   {
    "id": "CVE-2026-150261",
    "keyword": "llm",
@@ -417,28 +439,6 @@
    ],
    "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373"
-  },
-  {
-   "id": "CVE-2026-146661",
-   "keyword": "pytorch",
-   "published": "2026-12-07T15:22:54.307",
-   "severity": [
-    "HIGH",
-    8.5
-   ],
-   "summary": "chessimg2pos from 0.2.0 before 0.2.1 contains an insecure deserialization vulnerability that allows attackers to execute code by supplying crafted PyTorch checkpoints loaded with torch.load(weights_only=False). Attackers can embed a pickle __reduce__ gadget in a .pt weights file ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146661"
-  },
-  {
-   "id": "CVE-2026-146595",
-   "keyword": "openai",
-   "published": "2026-12-07T15:22:47.680",
-   "severity": [
-    "HIGH",
-    7.1
-   ],
-   "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-tru",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595"
   }
  ]
 }
