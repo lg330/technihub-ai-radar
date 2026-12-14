@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T16:03:02+00:00",
+ "generated_at": "2026-12-14T17:01:52+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,25 +83,48 @@
    "items": 1
   }
  ],
- "headlines_24h": 31,
- "headlines_7d_sample": 304,
+ "headlines_24h": 34,
+ "headlines_7d_sample": 303,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "g20",
+   "count": 3,
+   "prev": 1,
+   "lift": 13.4,
+   "examples": [
+    {
+     "title": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+     "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+     "domain": "The Guardian"
+    }
+   ]
+  },
   {
    "term": "data",
    "count": 3,
    "prev": 13,
-   "lift": 2.1,
+   "lift": 1.9,
    "examples": [
-    {
-     "title": "UK must build more data centres to support AI, says ex-PM Blair",
-     "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
     {
      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
      "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
      "domain": "The New York Times"
+    },
+    {
+     "title": "UK must build more data centres to support AI, says ex-PM Blair",
+     "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
@@ -114,7 +137,7 @@
    "term": "anthropic",
    "count": 3,
    "prev": 13,
-   "lift": 2.1,
+   "lift": 1.9,
    "examples": [
     {
      "title": "Oracle and Anthropic divide the tech trade",
