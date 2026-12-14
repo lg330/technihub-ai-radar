@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:46:25+00:00",
+ "generated_at": "2026-12-14T15:05:49+00:00",
  "services_watched": 48,
  "people_down": {
   "start": "2026-12-07T14:00:00+00:00",
@@ -214,8 +214,8 @@
   "model": {
    "name": "AI model makers",
    "services": 13,
-   "incidents_90d": 223,
-   "major_90d": 93
+   "incidents_90d": 224,
+   "major_90d": 94
   },
   "cloud": {
    "name": "AI model clouds (inference)",
@@ -226,8 +226,8 @@
   "app": {
    "name": "AI apps (voice, image, video, writing)",
    "services": 16,
-   "incidents_90d": 148,
-   "major_90d": 49
+   "incidents_90d": 149,
+   "major_90d": 50
   },
   "code": {
    "name": "AI coding tools",
@@ -257,12 +257,12 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 114,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 11.2
+    "company_trouble_pct": 11.3
    },
    "reported_30d": {
     "incidents": 22,
@@ -327,7 +327,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 100,
     "down_min": 0,
@@ -397,7 +397,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 760,
+    "checks": 761,
     "answered_pct": 100.0,
     "median_ms": 610,
     "down_min": 0,
@@ -451,20 +451,20 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 99.74,
-    "median_ms": 172,
+    "median_ms": 174,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 2.0
    },
    "reported_30d": {
-    "incidents": 7,
-    "major": 1,
-    "per_30d": 7.0,
+    "incidents": 8,
+    "major": 2,
+    "per_30d": 8.0,
     "since": null,
-    "hours": 180.3,
-    "median_fix_min": 94,
+    "hours": 180.9,
+    "median_fix_min": 92,
     "durations": "company times",
     "longest": {
      "title": "Vibe intermittently unavailable",
@@ -476,12 +476,12 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 25,
-    "major": 7,
-    "per_30d": 8.3,
+    "incidents": 26,
+    "major": 8,
+    "per_30d": 8.7,
     "since": null,
-    "hours": 269.4,
-    "median_fix_min": 74,
+    "hours": 270.0,
+    "median_fix_min": 73,
     "durations": "company times",
     "longest": {
      "title": "Elevated error rate on some of our services",
@@ -493,13 +493,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Latency regression resolved",
-    "start": "2026-12-09T19:45:15+00:00",
-    "minutes": 1269,
-    "impact": "minor",
-    "url": "https://status.mistral.ai/incidents/c98f0978-bea6-4f0a-8916-d98c859c0d77"
+    "title": "Vibe web is degraded",
+    "start": "2026-12-14T14:01:55+00:00",
+    "minutes": 33,
+    "impact": "critical",
+    "url": "https://status.mistral.ai/incidents/1b9de1a8-6911-4d0c-87ec-f4793b04ce9a"
    },
-   "history_items": 52,
+   "history_items": 53,
    "history_from": "2026-02-18T17:54:57+00:00",
    "retirement_notice": {
     "models": 27,
@@ -521,7 +521,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 342,
     "down_min": 0,
@@ -575,7 +575,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 110,
     "down_min": 0,
@@ -627,7 +627,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 150,
     "down_min": 0,
@@ -693,7 +693,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 250,
     "down_min": 0,
@@ -747,7 +747,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 99.87,
     "median_ms": 356,
     "down_min": 0,
@@ -813,7 +813,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 241,
     "down_min": 0,
@@ -867,9 +867,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
-    "median_ms": 942,
+    "median_ms": 935,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -915,7 +915,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 432,
     "down_min": 0,
@@ -963,9 +963,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
-    "median_ms": 177,
+    "median_ms": 178,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1011,7 +1011,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 249,
     "down_min": 0,
@@ -1059,7 +1059,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 116,
     "down_min": 0,
@@ -1119,9 +1119,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
-    "median_ms": 121,
+    "median_ms": 122,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1167,7 +1167,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 60,
     "down_min": 0,
@@ -1233,7 +1233,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 78,
     "down_min": 0,
@@ -1281,7 +1281,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 761,
+    "checks": 762,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -1336,12 +1336,12 @@
    "status_page": "https://status.openrouter.ai",
    "now": {
     "status": "up",
-    "basis": "our measurement (API answered; no key used)",
+    "basis": "our measurement (real AI reply)",
     "company": null
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 78,
     "down_min": 0,
@@ -1407,9 +1407,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 717,
+    "checks": 718,
     "answered_pct": 99.86,
-    "median_ms": 141,
+    "median_ms": 144,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1473,7 +1473,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 99.74,
     "median_ms": 221,
     "down_min": 0,
@@ -1527,7 +1527,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 360,
     "down_min": 0,
@@ -1827,12 +1827,12 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 286,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 39.7
+    "company_trouble_pct": 39.8
    },
    "reported_30d": {
     "incidents": 10,
@@ -1893,7 +1893,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 230,
     "down_min": 0,
@@ -1959,7 +1959,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -2528,12 +2528,12 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 0.3
+    "company_trouble_pct": 0.4
    },
    "reported_30d": {
-    "incidents": 2,
-    "major": 1,
-    "per_30d": 2.0,
+    "incidents": 3,
+    "major": 2,
+    "per_30d": 3.0,
     "since": null,
     "hours": 27.2,
     "median_fix_min": 818,
@@ -2548,9 +2548,9 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 6,
-    "major": 3,
-    "per_30d": 2.0,
+    "incidents": 7,
+    "major": 4,
+    "per_30d": 2.3,
     "since": null,
     "hours": 33.7,
     "median_fix_min": 169,
@@ -2565,13 +2565,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Some users encountering error when logging in",
-    "start": "2026-12-07T13:35:53+00:00",
-    "minutes": 559,
-    "impact": "minor",
-    "url": "https://status.otter.ai/incidents/01M98BFKVPE6S3HAGJTNPKQ324"
+    "title": "Otter Website Down",
+    "start": "2026-12-14T14:28:41+00:00",
+    "minutes": null,
+    "impact": "critical",
+    "url": "https://status.otter.ai/incidents/01M9TF9AXGVN6AX9FAAYFW0XMB"
    },
-   "history_items": 25,
+   "history_items": 26,
    "history_from": "2026-01-21T20:15:00+00:00",
    "retirement_notice": null
   },
@@ -2594,7 +2594,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 8.9
+    "company_trouble_pct": 9.0
    },
    "reported_30d": {
     "incidents": 7,
@@ -2703,7 +2703,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 762,
+    "checks": 763,
     "answered_pct": 100.0,
     "median_ms": 186,
     "down_min": 0,
@@ -3074,7 +3074,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 10.1
+    "company_trouble_pct": 10.2
    },
    "reported_30d": {
     "incidents": 3,
