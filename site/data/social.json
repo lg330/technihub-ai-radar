@@ -1,23 +1,27 @@
 {
- "generated_at": "2026-12-14T12:03:24+00:00",
+ "generated_at": "2026-12-14T13:03:36+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 893,
-   "stories_7d": 7962,
+   "stories_24h": 915,
+   "stories_7d": 7966,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     18
+     19
     ],
     [
      "OpenAI / ChatGPT",
-     13
+     14
     ],
     [
      "Nvidia",
      4
+    ],
+    [
+     "DeepSeek",
+     3
     ],
     [
      "Qwen (Alibaba)",
@@ -28,47 +32,55 @@
      2
     ]
    ],
-   "as_of": "2026-12-14T12:03:24+00:00"
+   "as_of": "2026-12-14T13:03:36+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 240,
-   "sample_seconds": 120,
-   "posts_sampled": 2920,
-   "ai_posts_per_hour": 330,
+   "samples_in_baseline": 241,
+   "sample_seconds": 121,
+   "posts_sampled": 3673,
+   "ai_posts_per_hour": 625,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     210
+     298
     ],
     [
      "Anthropic / Claude",
-     60
+     208
     ],
     [
      "Nvidia",
-     30
+     60
     ],
     [
      "DeepSeek",
      30
+    ],
+    [
+     "Hugging Face",
+     30
     ]
    ],
-   "as_of": "2026-12-14T12:03:24+00:00"
+   "as_of": "2026-12-14T13:03:36+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {},
+   "spikes": {
+    "deepseek": {
+     "now": 1008,
+     "usual": 104,
+     "lift": 9.6,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
    "down_chatter": {
-    "start": "2026-12-07T10:00:00+00:00",
+    "start": "2026-12-07T14:00:00+00:00",
     "hourly": [
-     4,
-     1,
-     5,
-     2,
      3,
      1,
      6,
@@ -187,7 +199,7 @@
      1,
      3,
      2,
-     1,
+     2,
      2,
      1,
      2,
@@ -200,7 +212,7 @@
      0,
      2,
      6,
-     3,
+     2,
      0,
      1,
      2,
@@ -232,6 +244,10 @@
      7,
      4,
      2,
+     4,
+     1,
+     1,
+     0,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -240,80 +256,99 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1064
-    ],
-    [
-     "xAI / Grok",
-     694
+     1264
     ],
     [
      "Anthropic / Claude",
-     669
-    ],
-    [
-     "Nvidia",
-     310
+     1103
     ],
     [
      "DeepSeek",
-     80
+     1008
     ],
     [
-     "Qwen (Alibaba)",
-     60
+     "xAI / Grok",
+     987
+    ],
+    [
+     "Nvidia",
+     756
+    ],
+    [
+     "Hugging Face",
+     70
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 85723,
-   "mentions_usual_day": 115684,
+   "mentions_24h": 89411,
+   "mentions_usual_day": 114697,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 28950,
-     "usual": 34374
+     "h24": 29105,
+     "usual": 34266
     },
     {
      "name": "xAI / Grok",
-     "h24": 24453,
-     "usual": 27933
+     "h24": 24850,
+     "usual": 27776
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 16170,
-     "usual": 22346
+     "h24": 17252,
+     "usual": 22107
     },
     {
      "name": "Nvidia",
-     "h24": 9016,
-     "usual": 21500
+     "h24": 9742,
+     "usual": 21074
     },
     {
      "name": "DeepSeek",
-     "h24": 2184,
-     "usual": 2703
+     "h24": 3270,
+     "usual": 2688
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1398,
-     "usual": 1689
+     "h24": 1463,
+     "usual": 1672
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1264,
-     "usual": 1916
+     "h24": 1326,
+     "usual": 1893
     },
     {
      "name": "Google Gemini",
-     "h24": 816,
-     "usual": 1316
+     "h24": 828,
+     "usual": 1312
     }
    ],
-   "as_of": "2026-12-14T09:03:09+00:00",
-   "requests_today": 75,
+   "as_of": "2026-12-14T13:03:36+00:00",
+   "requests_today": 100,
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "deepseek",
+   "label": "DeepSeek",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 1008,
+     "usual": 104,
+     "lift": 9.6,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 9.6,
+   "serious": false,
+   "urgent": false,
+   "score": 9.6
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -329,28 +364,28 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1368,
+    "stars": 1393,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1281,
+    "stars": 1284,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1025,
+    "stars": 1027,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 743,
+    "stars": 746,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
@@ -364,7 +399,7 @@
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 601,
+    "stars": 610,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
