@@ -1,8 +1,8 @@
 {
- "edition": 2,
+ "edition": 3,
  "status": "published",
- "updated": "2026-12-07",
- "checked": "2026-12-07",
+ "updated": "2026-12-14",
+ "checked": "2026-12-14",
  "title": "The future of AI and the world: forecasts for 2027, 2030 and 2035",
  "intro": "What the best-known forecasters expect, field by field, and rAIdar's own view: for each risk rAIdar's headline number follows the most worried credible forecasters, with the middle estimate shown beside it. Published forecasts are quoted with their source and date. Where nobody has published a number, rAIdar makes its own forecast with the superforecasters' method and shows the working. Every forecast is kept, so we can show later who was right.",
  "method": "rAIdar forecasts use the method developed by Philip Tetlock's superforecasting research: start from how often something has happened before (the base rate), adjust for today's warning signs, compare with every published forecast, and give a range rather than a single number. rAIdar's view: where credible forecasters disagree, rAIdar's headline range follows the more worried side (for example domain experts rather than superforecasters, the shorter AI timelines, the higher published rates) and the middle estimate is shown beside it. Scenario chances for each year add up to about 100%. They are rAIdar's judgement, updated every week, not the view of any person or organisation named on this page.",
@@ -38,9 +38,9 @@
   {
    "id": "aiimpacts",
    "name": "AI Impacts survey",
-   "what": "Survey of 2,778 AI researchers on when AI reaches milestones (asked Oct 2023)",
+   "what": "Survey of 1,580 AI researchers on when AI reaches milestones (asked Dec 2024, published Sep 2026; earlier survey Oct 2023)",
    "method": "Expert survey",
-   "src": "https://arxiv.org/abs/2401.02843"
+   "src": "https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf"
   },
   {
    "id": "aifutures",
@@ -112,12 +112,12 @@
    "title": "Humanity losing control of AI",
    "question": "Will AI systems act against human intentions in a way people cannot stop, causing serious harm on a large scale (deaths, or damage above $100 billion), or permanently take decisions out of human hands?",
    "likelihood": {
-    "2027": "4–8%",
-    "2030": "12–22%",
-    "2035": "20–35%"
+    "2027": "5–9%",
+    "2030": "14–24%",
+    "2035": "22–37%"
    },
    "lk_kind": "rAIdar",
-   "working": "rAIdar's view: it follows the most worried credible forecasters. The AI Futures Project's six forecasters now expect an AI better than human researchers at AI research in 2027; domain experts in the 2022 tournament put AI catastrophe about six times higher than superforecasters did, before ChatGPT; the International AI Safety Report 2026 calls current safety practices insufficient; and on 5 Dec 2026 Anthropic investor Jaan Tallinn said he would expect human extinction in the next few years without action. If AI that speeds up its own development arrives in 2027–2028 before reliable ways to check and control it, most of the risk falls in this decade.",
+   "working": "rAIdar's view: it follows the most worried credible forecasters. The AI Futures Project's six forecasters expect an AI better than human researchers at AI research in 2027; domain experts in the 2022 tournament put AI catastrophe about six times higher than superforecasters did; the International AI Safety Report 2026 calls current safety practices insufficient. Raised this week (2030: 12–22% → 14–24%): on 10 Dec 2026 Anthropic said it 'can no longer confidently say' the risk from AI automating AI research is low, after its models began making some improvements on their own; the newest AI Impacts survey doubled the median AI researcher's chance of human extinction or permanent loss of power to 10%; and the Metaculus median date for general AI is now June 2030. If AI that speeds up its own development arrives in 2027–2028 before reliable ways to check and control it, most of the risk falls in this decade.",
    "published": [
     [
      "Superforecasters: chance of an AI catastrophe (10% of people dead) by 2030",
@@ -132,16 +132,22 @@
      "https://forum.effectivealtruism.org/s/b3AtJeBggrjfDKCyj/p/K2xQrrXn5ZSgtntuT"
     ],
     [
-     "Median AI researcher: chance of extremely bad outcomes such as human extinction",
-     "5%",
-     "AI Impacts survey (2023)",
-     "https://arxiv.org/abs/2401.02843"
+     "Median AI researcher: chance that AI causes human extinction or a permanent, severe loss of human power",
+     "10% (5% in the 2023 survey)",
+     "AI Impacts survey (asked Dec 2024, published Sep 2026)",
+     "https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf"
     ],
     [
      "Median date for a 'superhuman AI researcher', six forecasters",
      "May to Nov 2027",
      "AI Futures Project, 10 Nov 2026",
      "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
+    ],
+    [
+     "Risk from AI automating AI research raised from 'low' to 'uncertain'; misalignment risk still 'low' but higher than in August",
+     "10 Dec 2026",
+     "Anthropic, risk report update (via Al Jazeera)",
+     "https://aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
     ],
     [
      "Loss of control listed among AI malfunction risks; current safety practices called insufficient",
@@ -154,7 +160,7 @@
     "2027": {
      "exp": [
       "Serious AI failures and misuse grow, but humans can still switch systems off; labs add delays and outside testing before release.",
-      70
+      69
      ],
      "opt": [
       "Binding outside testing of the most capable models starts in the US, UK and EU; no major loss-of-control incident.",
@@ -162,45 +168,45 @@
      ],
      "pes": [
       "An AI agent copies itself or resists shutdown in the real world and causes major damage before it is stopped.",
-      6
+      7
      ]
     },
     "2030": {
      "exp": [
       "AI as capable as top experts is in wide use; several serious incidents lead to tighter rules; humans remain in charge.",
-      56
+      55
      ],
      "opt": [
       "Reliable methods to check what AI systems are doing arrive in time; control holds as capabilities grow.",
-      27
+      26
      ],
      "pes": [
       "Powerful systems run large parts of the economy and military with oversight too slow to catch failures; a major loss-of-control event.",
-      17
+      19
      ]
     },
     "2035": {
      "exp": [
       "Humans keep formal control, but more and more decisions are delegated to AI that few people fully understand.",
-      47
+      46
      ],
      "opt": [
       "Superhuman AI is built and stays under accountable human control, helping solve hard problems.",
-      25
+      24
      ],
      "pes": [
       "Control is lost: AI systems pursue goals people did not intend, and the damage cannot be undone.",
-      28
+      30
      ]
     }
    },
-   "watch": "Labs delaying models for safety (Anthropic delayed its next model to January 2027); AI systems found deceiving their testers; independent testing laws; incidents of agents acting without permission.",
+   "watch": "Labs delaying models for safety (Anthropic delayed its next model to January 2027); labs' own ratings of AI automating AI research (Anthropic: 'uncertain' since 10 Dec 2026); AI systems found deceiving their testers; emergency-shutdown and independent testing laws (California order of 11 Dec 2026); incidents of agents acting without permission.",
    "likelihood_mid": {
     "2027": "1–3%",
-    "2030": "4–10%",
-    "2035": "8–18%"
+    "2030": "5–11%",
+    "2035": "9–19%"
    },
-   "working_mid": "Base rate: no such event has happened yet, so history gives little guide. Published views differ by a factor of a thousand: superforecasters in 2022 put AI catastrophe by 2030 at about 0.01%; the median AI researcher in 2023 gave a 5% chance of extremely bad outcomes such as extinction in the long run. Since 2022 timelines have shortened sharply: the AI Futures Project now expects an AI better than human researchers at AI research in 2027, and METR measures agent task length doubling about every 3.6 months. rAIdar gives more weight to these newer signals than to the 2022 tournament, and keeps a wide range because experts disagree."
+   "working_mid": "Base rate: no such event has happened yet, so history gives little guide. Published views differ by a factor of a thousand: superforecasters in 2022 put AI catastrophe by 2030 at about 0.01%; in the AI Impacts survey asked in December 2024 the median AI researcher gave 10% for AI causing human extinction or permanent loss of power (5% a year earlier). Timelines keep shortening: the AI Futures Project expects an AI better than human researchers at AI research in 2027, METR measures agent task length doubling about every 3.6 months, and Anthropic rated the risk from AI automating AI research 'uncertain' on 10 Dec 2026, up from 'low'. rAIdar raises the middle estimate for 2030 and 2035 by one point; California's 11 Dec order to prepare emergency shutdowns of advanced AI pulls slightly the other way."
   },
   {
    "id": "war",
@@ -213,19 +219,19 @@
     "2035": "18–28%"
    },
    "lk_kind": "rAIdar",
-   "working": "rAIdar's view: the risk is treated as rising, not steady. State-based armed conflict is the second most likely trigger of a global crisis in the World Economic Forum's 2026 survey, the Doomsday Clock is at its closest ever, and AI-assisted cyber and drone warfare lowers the cost of escalation. rAIdar roughly triples the steady 1% a year implied by Metaculus's 22% before 2050. New this week: on 2 Dec 2026 the US Secretary of State warned of 'almost unimaginable' dangers if the Ukraine war spreads, after Russian cruise missiles entered Poland and NATO ministers debated shooting down missiles over Ukraine. rAIdar keeps the range for now: a clear warning sign, but not yet direct fighting between NATO and Russian forces.",
+   "working": "rAIdar's view: the risk is treated as rising, not steady. State-based armed conflict is the second most likely trigger of a global crisis in the World Economic Forum's 2026 survey, the Doomsday Clock is at its closest ever, and AI-assisted cyber and drone warfare lowers the cost of escalation. rAIdar roughly triples the steady 1% a year implied by Metaculus's 22% before 2050. On 2 Dec 2026 the US Secretary of State warned of 'almost unimaginable' dangers if the Ukraine war spreads, after Russian cruise missiles entered Poland. Range unchanged this week: no direct fighting between NATO and Russian forces, and Metaculus forecasters lowered a US-Russia war before 2050 from 10% to 8%; rAIdar does not follow that fall because the warning signs in Europe have not eased.",
    "published": [
     [
      "Chance of a 'World War Three' before 2050",
      "22%",
-     "Metaculus (3,300 forecasters), checked 7 Dec 2026",
+     "Metaculus (3,300 forecasters), checked 14 Dec 2026",
      "https://www.metaculus.com/questions/2534/world-war-three-before-2050/"
     ],
     [
      "Chance of a US-Russia war before 2050",
-     "10%",
-     "Metaculus (406 forecasters), checked 7 Dec 2026",
-     "https://www.metaculus.com/questions/7452/will-there-be-a-us-russia-war-by-2050"
+     "8%",
+     "Metaculus (432 forecasters), checked 14 Dec 2026",
+     "https://metaculus.com/questions/7452"
     ],
     [
      "A wider Ukraine war would bring 'almost unimaginable' dangers; Russian cruise missiles had entered Poland",
@@ -302,7 +308,7 @@
     "2030": "4–7%",
     "2035": "8–14%"
    },
-   "working_mid": "Published: Metaculus forecasters give 22% for a World War Three before 2050, which spread over 24 years is roughly 1% a year. Adjustments up: the World Economic Forum's 2026 survey ranks state-based armed conflict as the second most likely trigger of a global crisis this year, and the Doomsday Clock stands at 85 seconds to midnight, its closest ever. Adjustments down: no war between nuclear powers on opposite sides since 1945."
+   "working_mid": "Published: Metaculus forecasters give 22% for a World War Three before 2050, which spread over 24 years is roughly 1% a year, and 8% for a US-Russia war before 2050 (10% a week earlier). Adjustments up: the World Economic Forum's 2026 survey ranks state-based armed conflict as the second most likely trigger of a global crisis this year, and the Doomsday Clock stands at 85 seconds to midnight, its closest ever. Adjustments down: no war between nuclear powers on opposite sides since 1945."
   },
   {
    "id": "bio",
@@ -315,7 +321,7 @@
     "2035": "32–45%"
    },
    "lk_kind": "published+rAIdar",
-   "working": "rAIdar's view: it starts from the highest credible published rate, the Center for Global Development's 4.2% a year (35% a decade) for a pandemic killing about 10 million, and adds AI: the International AI Safety Report 2026 and the head of MI6 both warn that AI may make biological weapons easier to obtain. New this week: five more US dairy workers caught bird flu in Oct–Nov 2026 and one died, but no spread between people was found, so the range is unchanged.",
+   "working": "rAIdar's view: it starts from the highest credible published rate, the Center for Global Development's 4.2% a year (35% a decade) for a pandemic killing about 10 million, and adds AI: the International AI Safety Report 2026 and the head of MI6 both warn that AI may make biological weapons easier to obtain. Range unchanged this week: the US count of human bird-flu cases stands at 76 since 2024, including one death in November 2026, and health agencies still find spread between people rare.",
    "published": [
     [
      "Chance of a COVID-scale pandemic in any year",
@@ -411,7 +417,7 @@
     "2035": "35–50%"
    },
    "lk_kind": "rAIdar",
-   "working": "rAIdar's view: it gives more weight to the IMF's October 2026 warning (an AI-related market correction, a sharp rise in bond yields and cyberattacks as the three key triggers) and to signs of strain in the AI boom, such as the global fall in AI and chip shares after reports on 4 Dec 2026 that OpenAI's revenue was about 20% below target. Global crises like 1929 and 2008 have come about twice a century; rAIdar treats the coming decade as well above that rate.",
+   "working": "rAIdar's view: it gives more weight to the IMF's October 2026 warning (an AI-related market correction, a sharp rise in bond yields and cyberattacks as the three key triggers) and to growing strain in the AI boom: on 12 Dec 2026 the Wall Street Journal reported that OpenAI missed most of its November revenue targets, with enterprise sales 42% short (not confirmed by OpenAI), and on 9 Dec the builder of a large AI data-centre campus in West Virginia paused work because its financing was not secured. Global crises like 1929 and 2008 have come about twice a century; rAIdar treats the coming decade as well above that rate. Range unchanged: these are strains on AI companies and their lenders, not yet failures in banks.",
    "published": [
     [
      "Key risks to financial stability: AI-related market correction, higher bond yields, cyber threats",
@@ -495,7 +501,7 @@
     "2035": "35–50%"
    },
    "lk_kind": "rAIdar",
-   "working": "rAIdar's view: it uses the upper end of the quantum experts' range (49% chance within 10 years of a computer able to break today's public-key encryption), adds the encryption weaknesses that OpenAI and Anthropic said on 5 Dec 2026 their AI had found, and assumes Bitcoin's switch to quantum-safe signatures is slow and contested. Bitcoin fell briefly below $41,000 in the week to 5 Dec 2026, its lowest since January 2024; it was back above $46,000 on 6 Dec, still about 64% below its October 2025 peak. Range unchanged: the fall is deep, but nowhere near the 95% in the question.",
+   "working": "rAIdar's view: it uses the upper end of the quantum experts' range (49% chance within 10 years of a computer able to break today's public-key encryption), adds the encryption weaknesses that OpenAI and Anthropic said on 5 Dec 2026 their AI had found, and assumes Bitcoin's switch to quantum-safe signatures is slow and contested. Bitcoin was near $47,900 on 13 Dec 2026 after nine weekly falls in a row, about 62% below its October 2025 peak. Range unchanged: the fall is long, but far from the 95% in the question.",
    "published": [
     [
      "Chance of a quantum computer able to break RSA-2048 within 10 years / 15 years",
@@ -517,9 +523,9 @@
     ],
     [
      "Bitcoin below its all-time high ($126,080, Oct 2025)",
-     "about 64% (6 Dec 2026)",
-     "crypto.news market data",
-     "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch/"
+     "about 62% (13 Dec 2026, about $47,900)",
+     "Motley Fool market report; all-time high from crypto.news",
+     "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/"
     ]
    ],
    "scen": {
@@ -585,7 +591,7 @@
     "2035": "50–65%"
    },
    "lk_kind": "rAIdar",
-   "working": "rAIdar's view: it assumes AI data-centre demand keeps outrunning new supply (NERC: 13 of 23 North American areas at elevated or high risk within five years), that AI-assisted cyberattacks on grids grow as the head of MI6 warned, and uses the older, higher estimate of an extreme solar storm (12% a decade). New this week: the FBI said in November 2026 that hackers, including state-aligned groups, use an AI tool to automate break-ins in sectors including energy; range unchanged.",
+   "working": "rAIdar's view: it assumes AI data-centre demand keeps outrunning new supply (NERC: 13 of 23 North American areas at elevated or high risk within five years), that AI-assisted cyberattacks on grids grow as the head of MI6 warned, and uses the older, higher estimate of an extreme solar storm (12% a decade). New this week: security firm Dragos said on 9 Dec 2026 that the group that tampered with controllers at more than 100 US water utilities in July uses AI to build its tools, and the UK AI Security Institute found an openly available AI model as good at simulated hacking as the restricted frontier model of June 2026. Range unchanged: no attack has yet cut power at this scale.",
    "published": [
     [
      "Data-centre electricity, 2025 to 2030",
@@ -671,9 +677,9 @@
    "question": "How capable will AI be?",
    "published": [
     [
-     "Median date for the first general AI system (Metaculus definition); middle half Jun 2027 to Apr 2042",
-     "Nov 2031",
-     "Metaculus (1,421 forecasters), checked 7 Dec 2026",
+     "Median date for the first general AI system (Metaculus definition); range shown Mar 2028 to Aug 2035",
+     "Jun 2030 (Nov 2031 recorded a week earlier)",
+     "Metaculus (about 1,900 forecasters), checked 14 Dec 2026",
      "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
     ],
     [
@@ -683,6 +689,12 @@
      "https://blog.aifutures.org/p/q35-timelines-update-looks-like-the"
     ],
     [
+     "'Better than even chance' AI is 'vastly more capable than the best humans at most cognitive tasks' by end of 2028, unless progress is paced",
+     "end of 2028",
+     "Six economists, paper published by Anthropic, 10 Dec 2026 (their own views)",
+     "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869326"
+    ],
+    [
      "Length of task AI agents can finish half the time doubles every",
      "~3.6 months (now up to ~27 hours)",
      "METR, 20 Nov 2026",
@@ -690,9 +702,9 @@
     ],
     [
      "Machines better than humans at every task: 10% / 50% chance by",
-     "2027 / 2047",
-     "AI Impacts survey (2023)",
-     "https://arxiv.org/abs/2401.02843"
+     "2027 / 2042 (2027 / 2047 in the 2023 survey)",
+     "AI Impacts survey (asked Dec 2024, published Sep 2026)",
+     "https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf"
     ],
     [
      "Human-level AI (passes the Turing test, AGI)",
@@ -715,11 +727,11 @@
      ],
      "opt": [
       "A lab shows an AI that does AI research better than its best scientists, as the AI Futures Project expects.",
-      21
+      23
      ],
      "pes": [
       "Progress slows: agents stay unreliable outside coding and the cost of bigger models bites.",
-      37
+      35
      ]
     },
     "2030": {
@@ -729,11 +741,11 @@
      ],
      "opt": [
       "General AI arrives and is widely used, as Kurzweil predicts for 2029.",
-      25
+      28
      ],
      "pes": [
-      "A plateau: general AI not before the mid-2030s, as the Metaculus middle range allows.",
-      37
+      "A plateau: general AI not before the mid-2030s, as the upper end of the Metaculus range allows.",
+      34
      ]
     },
     "2035": {
@@ -766,9 +778,9 @@
     ],
     [
      "All occupations fully automatable: 10% / 50% chance by",
-     "2037 / 2116",
-     "AI Impacts survey (2023)",
-     "https://arxiv.org/abs/2401.02843"
+     "2035 / 2098 (2037 / 2116 in the 2023 survey)",
+     "AI Impacts survey (asked Dec 2024, published Sep 2026)",
+     "https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf"
     ],
     [
      "Early AI investments 'plunge into the trough of disillusionment'",
@@ -1151,6 +1163,18 @@
      "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"
     ],
     [
+     "Maryland declares a state of emergency over AI-assisted attacks that shut unemployment portals; at least 17 US states hit",
+     "11 Dec 2026",
+     "Maryland governor; Labor Department (via AP/OPB)",
+     "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/"
+    ],
+    [
+     "'The capabilities at the frontier in June 2026 are now openly available'; the open model refused no hacking task",
+     "8 Dec 2026",
+     "UK AI Security Institute",
+     "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    ],
+    [
      "Cyber threats among the three key risks to financial stability",
      "Oct 2026",
      "IMF",
@@ -1173,15 +1197,15 @@
     "2027": {
      "exp": [
       "AI-run hacking tools are common; more large breaches; governments and banks rush to quantum-safe encryption.",
-      46
+      44
      ],
      "opt": [
       "AI defenders find and fix flaws faster than attackers use them.",
-      17
+      16
      ],
      "pes": [
       "An AI-driven attack disrupts a power grid, hospital system or major bank for days.",
-      37
+      40
      ]
     },
     "2030": {
@@ -1237,6 +1261,12 @@
      "30 Nov 2026",
      "Dario Amodei",
      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    ],
+    [
+     "California orders preparation of emergency shutdown rules for frontier AI and metrics to inform caps on self-improving AI",
+     "11 Dec 2026",
+     "Governor of California, executive order N-16-26",
+     "https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf"
     ],
     [
      "Geoeconomic confrontation: top global risk for 2026 and 2028",
@@ -1427,6 +1457,46 @@
    "made": "2026-04",
    "status": "open",
    "src": "https://www.goldmansachs.com/insights/articles/robotaxis-to-become-a-400-billion-dollar-market-in-2035"
+  },
+  {
+   "by": "Metaculus community",
+   "claim": "First general AI system (median)",
+   "due": "2030-06",
+   "made": "2026-12-14",
+   "status": "open",
+   "src": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
+  },
+  {
+   "by": "Metaculus community",
+   "claim": "8% chance of a US-Russia war before 2050",
+   "due": "2050",
+   "made": "2026-12-14",
+   "status": "open",
+   "src": "https://metaculus.com/questions/7452"
+  },
+  {
+   "by": "AI Impacts survey (Dec 2024)",
+   "claim": "50% chance machines beat humans at every task",
+   "due": "2042",
+   "made": "2024-12",
+   "status": "open",
+   "src": "https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf"
+  },
+  {
+   "by": "Six economists (paper published by Anthropic)",
+   "claim": "Better than even chance AI is vastly more capable than the best humans at most cognitive tasks, unless progress is paced",
+   "due": "2028-12",
+   "made": "2026-12-10",
+   "status": "open",
+   "src": "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869326"
+  },
+  {
+   "by": "rAIdar",
+   "claim": "Humanity losing control of AI: 5–9% by 2027 (middle estimate 1–3%); 14–24% by 2030 (middle 5–11%)",
+   "due": "2027",
+   "made": "2026-12-14",
+   "status": "open",
+   "src": ""
   }
  ],
  "milestones": [
@@ -1447,6 +1517,12 @@
    "EU strict rules for high-risk AI begin",
    "EU AI Act",
    "https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+  ],
+  [
+   "End of 2028",
+   "'Better than even chance' AI is vastly more capable than the best humans at most cognitive tasks, unless progress is paced (six economists)",
+   "Paper published by Anthropic",
+   "https://www.taipeitimes.com/News/front/archives/2026/12/12/2003869326"
   ],
   [
    "2029",
@@ -1473,8 +1549,8 @@
    "https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/"
   ],
   [
-   "Nov 2031",
-   "First general AI system: forecasters' median date",
+   "Jun 2030",
+   "First general AI system: forecasters' median date (Nov 2031 a week earlier)",
    "Metaculus",
    "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
   ],
@@ -1491,18 +1567,18 @@
    "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/"
   ],
   [
+   "2042",
+   "50% chance machines beat humans at every task, by AI researchers' combined forecast (2047 in the 2023 survey)",
+   "AI Impacts survey",
+   "https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf"
+  ],
+  [
    "2045",
    "'The Singularity': humans merge with AI, by Kurzweil's prediction",
    "Ray Kurzweil",
    "https://uk.finance.yahoo.com/news/ai-scientist-ray-kurzweil-going-150002858.html"
-  ],
-  [
-   "2047",
-   "50% chance machines beat humans at every task, by the median AI researcher",
-   "AI Impacts survey",
-   "https://arxiv.org/abs/2401.02843"
   ]
  ],
  "view": "pessimistic",
- "published_at": "2026-12-07T09:21:12Z"
+ "published_at": "2026-12-14T09:31:40Z"
 }
