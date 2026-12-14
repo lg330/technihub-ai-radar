@@ -1,86 +1,74 @@
 {
- "generated_at": "2026-12-14T17:07:52+00:00",
+ "generated_at": "2026-12-14T18:03:05+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1032,
-   "stories_7d": 7973,
+   "stories_24h": 1077,
+   "stories_7d": 7972,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     26
+     24
     ],
     [
      "OpenAI / ChatGPT",
-     15
+     13
     ],
     [
      "Nvidia",
      7
     ],
     [
+     "Google Gemini",
+     6
+    ],
+    [
      "DeepSeek",
      5
     ],
     [
-     "Google Gemini",
-     3
-    ],
-    [
-     "Qwen (Alibaba)",
+     "Microsoft Copilot",
      1
     ]
    ],
-   "as_of": "2026-12-14T17:07:52+00:00"
+   "as_of": "2026-12-14T18:03:05+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 245,
+   "samples_in_baseline": 246,
    "sample_seconds": 120,
-   "posts_sampled": 4659,
-   "ai_posts_per_hour": 930,
-   "spikes": {
-    "google": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4974,
+   "ai_posts_per_hour": 720,
+   "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     270
-    ],
-    [
-     "Nvidia",
-     180
-    ],
-    [
      "OpenAI / ChatGPT",
-     300
+     240
     ],
     [
-     "Google Gemini",
-     150
-    ],
-    [
-     "Google Gemini",
-     150
+     "Anthropic / Claude",
+     240
     ],
     [
      "xAI / Grok",
      90
     ],
     [
-     "DeepSeek",
+     "Nvidia",
      60
+    ],
+    [
+     "DeepSeek",
+     30
+    ],
+    [
+     "Microsoft Copilot",
+     30
     ]
    ],
-   "as_of": "2026-12-14T17:07:52+00:00"
+   "as_of": "2026-12-14T18:03:05+00:00"
   },
   "x": {
    "ok": true,
@@ -363,24 +351,6 @@
    "serious": false,
    "urgent": false,
    "score": 6.6
-  },
-  {
-   "key": "google",
-   "label": "Google Gemini",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": false,
-   "urgent": false,
-   "score": 5.0
   }
  ],
  "urgent": [],
@@ -391,21 +361,21 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1500,
+    "stars": 1515,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1456,
+    "stars": 1457,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1306,
+    "stars": 1307,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -419,7 +389,7 @@
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 766,
+    "stars": 767,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
@@ -433,14 +403,14 @@
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 638,
+    "stars": 642,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "ThinkOffApp/tensorfold-iphone",
     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-    "stars": 401,
+    "stars": 402,
     "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
     "created": "2026-12-08"
    }

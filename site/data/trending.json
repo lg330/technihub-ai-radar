@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:07:23+00:00",
+ "generated_at": "2026-12-14T18:02:35+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "outlet": "Engadget",
@@ -83,18 +83,18 @@
    "items": 1
   }
  ],
- "headlines_24h": 36,
- "headlines_7d_sample": 303,
+ "headlines_24h": 37,
+ "headlines_7d_sample": 304,
  "baseline_note": null,
  "rising": [
   {
    "term": "g20",
    "count": 3,
    "prev": 1,
-   "lift": 12.6,
+   "lift": 12.3,
    "examples": [
     {
-     "title": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+     "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
      "domain": "The Guardian"
     },
@@ -112,10 +112,15 @@
   },
   {
    "term": "gemini",
-   "count": 4,
+   "count": 5,
    "prev": 7,
-   "lift": 4.2,
+   "lift": 5.1,
    "examples": [
+    {
+     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Google Takes on Meta’s Muse With Gemini Agent",
      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
@@ -125,11 +130,29 @@
      "title": "The free Gemini Agent begins rolling out in Gemini app today",
      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
      "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "term": "getting",
+   "count": 3,
+   "prev": 4,
+   "lift": 4.9,
+   "examples": [
+    {
+     "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+     "domain": "The Guardian"
     },
     {
-     "title": "Google’s new Gemini agent takes on Muse and Instinct",
-     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-     "domain": "TechCrunch"
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+     "domain": "MIT Technology Review"
     }
    ]
   },
