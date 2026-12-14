@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:02:54+00:00",
+ "generated_at": "2026-12-14T22:03:04+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "outlet": "CNBC",
@@ -80,41 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 3
+   "items": 4
   }
  ],
- "headlines_24h": 53,
- "headlines_7d_sample": 303,
+ "headlines_24h": 54,
+ "headlines_7d_sample": 301,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "apple",
-   "count": 8,
-   "prev": 1,
-   "lift": 22.9,
-   "examples": [
-    {
-     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-     "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
-     "url": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
   {
    "term": "computer",
    "count": 4,
    "prev": 0,
-   "lift": 22.9,
+   "lift": 22.3,
    "examples": [
     {
      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
@@ -134,10 +111,33 @@
    ]
   },
   {
+   "term": "siri recap",
+   "count": 3,
+   "prev": 0,
+   "lift": 16.7,
+   "examples": [
+    {
+     "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
+     "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Apple is delaying Siri Recap and Live Rewind",
+     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "g20",
    "count": 3,
    "prev": 1,
-   "lift": 8.6,
+   "lift": 8.4,
    "examples": [
     {
      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
@@ -157,10 +157,33 @@
    ]
   },
   {
+   "term": "update",
+   "count": 3,
+   "prev": 2,
+   "lift": 5.6,
+   "examples": [
+    {
+     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "domain": "The Verge"
+    },
+    {
+     "title": "If your latest Windows 11 update failed, here’s why – and what to do next",
+     "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
    "term": "gemini",
    "count": 6,
    "prev": 7,
-   "lift": 4.3,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
@@ -183,7 +206,7 @@
    "term": "getting",
    "count": 3,
    "prev": 4,
-   "lift": 3.4,
+   "lift": 3.3,
    "examples": [
     {
      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",

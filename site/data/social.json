@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T21:03:25+00:00",
+ "generated_at": "2026-12-14T22:03:39+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1164,
-   "stories_7d": 7949,
+   "stories_24h": 1181,
+   "stories_7d": 7950,
    "spikes": {
     "deepseek": {
      "now": 6,
@@ -15,17 +15,17 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 1603
+       "points": 1684
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 134
+       "points": 147
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
        "url": "https://news.ycombinator.com/item?id=50888693",
-       "points": 73
+       "points": 74
       }
      ]
     }
@@ -33,88 +33,62 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     25
+     23
     ],
     [
      "OpenAI / ChatGPT",
-     16
+     15
     ],
     [
      "Google Gemini",
      8
     ],
     [
-     "Nvidia",
+     "DeepSeek",
      6
     ],
     [
-     "DeepSeek",
-     6
+     "Nvidia",
+     5
     ],
     [
      "Microsoft Copilot",
      2
     ]
    ],
-   "as_of": "2026-12-14T21:03:25+00:00"
+   "as_of": "2026-12-14T22:03:39+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 249,
-   "sample_seconds": 120,
-   "posts_sampled": 4544,
-   "ai_posts_per_hour": 1110,
-   "spikes": {
-    "openai": {
-     "now": 450,
-     "usual": 120,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "nvidia+deal": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "perplexity+deal": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "samples_in_baseline": 250,
+   "sample_seconds": 122,
+   "posts_sampled": 4298,
+   "ai_posts_per_hour": 561,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     450
+     266
     ],
     [
      "Nvidia",
-     330
+     118
     ],
     [
-     "DeepSeek",
-     90
+     "Google Gemini",
+     118
     ],
     [
      "Perplexity",
-     90
-    ],
-    [
-     "Anthropic / Claude",
-     90
+     30
     ],
     [
      "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-14T21:03:25+00:00"
+   "as_of": "2026-12-14T22:03:39+00:00"
   },
   "x": {
    "ok": true,
@@ -394,17 +368,17 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 1603
+       "points": 1684
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 134
+       "points": 147
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
        "url": "https://news.ycombinator.com/item?id=50888693",
-       "points": 73
+       "points": 74
       }
      ]
     },
@@ -420,60 +394,6 @@
    "serious": false,
    "urgent": false,
    "score": 5.2
-  },
-  {
-   "key": "nvidia+deal",
-   "label": "Nvidia · deal or funding",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 4.0,
-   "serious": false,
-   "urgent": false,
-   "score": 4.0
-  },
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 450,
-     "usual": 120,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": false,
-   "urgent": false,
-   "score": 3.0
-  },
-  {
-   "key": "perplexity+deal",
-   "label": "Perplexity · deal or funding",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": false,
-   "urgent": false,
-   "score": 3.0
   }
  ],
  "urgent": [],
@@ -484,7 +404,7 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1541,
+    "stars": 1551,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -498,21 +418,21 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1318,
+    "stars": 1328,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1048,
+    "stars": 1052,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 770,
+    "stars": 771,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
@@ -526,7 +446,7 @@
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 664,
+    "stars": 668,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },

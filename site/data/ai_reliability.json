@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:46:05+00:00",
+ "generated_at": "2026-12-14T22:06:10+00:00",
  "services_watched": 48,
  "people_down": {
   "start": "2026-12-07T22:00:00+00:00",
@@ -205,7 +205,7 @@
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
  "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents.",
  "highlights": [
-  "Most incidents reported: Fireworks AI, about 41.1 a month (33 since 20 Nov).",
+  "Most incidents reported: Fireworks AI, about 41 a month (33 since 20 Nov).",
   "Longest major incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
   "Fastest typical fix (3+ incidents): Modal, 11 minutes.",
   "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Stability AI, Synthesia, Poe and others."
@@ -226,7 +226,7 @@
   "app": {
    "name": "AI apps (voice, image, video, writing)",
    "services": 16,
-   "incidents_90d": 148,
+   "incidents_90d": 147,
    "major_90d": 50
   },
   "code": {
@@ -257,7 +257,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 114,
     "down_min": 0,
@@ -327,7 +327,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 100,
     "down_min": 0,
@@ -397,7 +397,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 791,
+    "checks": 792,
     "answered_pct": 100.0,
     "median_ms": 610,
     "down_min": 0,
@@ -451,7 +451,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 99.62,
     "median_ms": 172,
     "down_min": 0,
@@ -463,8 +463,8 @@
     "major": 3,
     "per_30d": 9.0,
     "since": null,
-    "hours": 180.9,
-    "median_fix_min": 92,
+    "hours": 182.5,
+    "median_fix_min": 94,
     "durations": "company times",
     "longest": {
      "title": "Vibe intermittently unavailable",
@@ -480,8 +480,8 @@
     "major": 9,
     "per_30d": 9.0,
     "since": null,
-    "hours": 270.0,
-    "median_fix_min": 73,
+    "hours": 271.6,
+    "median_fix_min": 74,
     "durations": "company times",
     "longest": {
      "title": "Elevated error rate on some of our services",
@@ -495,7 +495,7 @@
    "last_incident": {
     "title": "Vibe Work & Vibe Code Experiencing Service Degradation",
     "start": "2026-12-14T19:56:30+00:00",
-    "minutes": null,
+    "minutes": 97,
     "impact": "major",
     "url": "https://status.mistral.ai/incidents/75c1fa86-4ae2-41f6-9f69-8b4e3a5520fd"
    },
@@ -521,7 +521,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 342,
     "down_min": 0,
@@ -575,7 +575,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 110,
     "down_min": 0,
@@ -627,7 +627,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 150,
     "down_min": 0,
@@ -693,7 +693,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 250,
     "down_min": 0,
@@ -747,7 +747,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 99.87,
     "median_ms": 356,
     "down_min": 0,
@@ -813,7 +813,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 241,
     "down_min": 0,
@@ -867,9 +867,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
-    "median_ms": 932,
+    "median_ms": 935,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -915,9 +915,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
-    "median_ms": 432,
+    "median_ms": 434,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -963,7 +963,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 182,
     "down_min": 0,
@@ -1011,7 +1011,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 249,
     "down_min": 0,
@@ -1059,9 +1059,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
-    "median_ms": 114,
+    "median_ms": 115,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1119,7 +1119,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 122,
     "down_min": 0,
@@ -1167,9 +1167,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
-    "median_ms": 59,
+    "median_ms": 60,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 10.7
@@ -1177,10 +1177,10 @@
    "reported_30d": {
     "incidents": 33,
     "major": 0,
-    "per_30d": 41.1,
+    "per_30d": 41.0,
     "since": "2026-11-20",
-    "hours": 27.2,
-    "median_fix_min": 16,
+    "hours": 28.4,
+    "median_fix_min": 17,
     "durations": "company times",
     "longest": {
      "title": "Service Degradation for\u00a0Qwen 3.8 Max",
@@ -1194,10 +1194,10 @@
    "reported_90d": {
     "incidents": 33,
     "major": 0,
-    "per_30d": 41.1,
+    "per_30d": 41.0,
     "since": "2026-11-20",
-    "hours": 27.2,
-    "median_fix_min": 16,
+    "hours": 28.4,
+    "median_fix_min": 17,
     "durations": "company times",
     "longest": {
      "title": "Service Degradation for\u00a0Qwen 3.8 Max",
@@ -1211,7 +1211,7 @@
    "last_incident": {
     "title": "Service Degradation for\u00a0DeepSeek V4.1 Flash 1017 Flex",
     "start": "2026-12-14T19:55:26+00:00",
-    "minutes": null,
+    "minutes": 72,
     "impact": "minor",
     "url": "https://status.fireworks.ai/incidents/01M9V1ZM31EXKG9324N7RGW87P"
    },
@@ -1233,7 +1233,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 78,
     "down_min": 0,
@@ -1281,7 +1281,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 792,
+    "checks": 793,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -1336,12 +1336,12 @@
    "status_page": "https://status.openrouter.ai",
    "now": {
     "status": "up",
-    "basis": "our measurement (API answered; no key used)",
+    "basis": "our measurement (real AI reply)",
     "company": null
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 78,
     "down_min": 0,
@@ -1407,9 +1407,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 748,
+    "checks": 749,
     "answered_pct": 99.87,
-    "median_ms": 142,
+    "median_ms": 141,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1473,9 +1473,9 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 99.75,
-    "median_ms": 223,
+    "median_ms": 224,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 0.0
@@ -1527,7 +1527,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 358,
     "down_min": 0,
@@ -1827,12 +1827,12 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 286,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 42.1
+    "company_trouble_pct": 42.2
    },
    "reported_30d": {
     "incidents": 10,
@@ -1893,7 +1893,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 230,
     "down_min": 0,
@@ -1959,7 +1959,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -2098,12 +2098,12 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 2,
+    "incidents": 1,
     "major": 0,
-    "per_30d": 0.7,
+    "per_30d": 0.3,
     "since": null,
-    "hours": 15.0,
-    "median_fix_min": 450,
+    "hours": 13.0,
+    "median_fix_min": 780,
     "durations": "approximate (first to last update)",
     "longest": {
      "title": "Ray2 increased queue times",
@@ -2330,7 +2330,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 50.6
+    "company_trouble_pct": 50.5
    },
    "reported_30d": {
     "incidents": 7,
@@ -2528,7 +2528,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 3.2
+    "company_trouble_pct": 3.1
    },
    "reported_30d": {
     "incidents": 3,
@@ -2594,7 +2594,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 12.5
+    "company_trouble_pct": 12.6
    },
    "reported_30d": {
     "incidents": 7,
@@ -2703,7 +2703,7 @@
    },
    "measured": {
     "days": 8,
-    "checks": 793,
+    "checks": 794,
     "answered_pct": 100.0,
     "median_ms": 188,
     "down_min": 0,
