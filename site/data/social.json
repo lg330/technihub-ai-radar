@@ -1,54 +1,62 @@
 {
- "generated_at": "2026-12-13T23:03:19+00:00",
+ "generated_at": "2026-12-14T00:03:08+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 795,
-   "stories_7d": 7944,
+   "stories_24h": 792,
+   "stories_7d": 7934,
    "spikes": {},
    "most_mentioned": [
-    [
-     "OpenAI / ChatGPT",
-     14
-    ],
     [
      "Anthropic / Claude",
      14
     ],
     [
+     "OpenAI / ChatGPT",
+     12
+    ],
+    [
      "Nvidia",
-     4
+     3
+    ],
+    [
+     "Google Gemini",
+     2
     ],
     [
      "Qwen (Alibaba)",
      2
-    ],
-    [
-     "Google Gemini",
-     1
     ]
    ],
-   "as_of": "2026-12-13T23:03:19+00:00"
+   "as_of": "2026-12-14T00:03:08+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 227,
+   "samples_in_baseline": 228,
    "sample_seconds": 120,
-   "posts_sampled": 4416,
-   "ai_posts_per_hour": 150,
+   "posts_sampled": 3628,
+   "ai_posts_per_hour": 210,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     90
+     "Nvidia",
+     120
+    ],
+    [
+     "Google Gemini",
+     30
+    ],
+    [
+     "xAI / Grok",
+     30
     ],
     [
      "Anthropic / Claude",
-     60
+     30
     ]
    ],
-   "as_of": "2026-12-13T23:03:19+00:00"
+   "as_of": "2026-12-14T00:03:08+00:00"
   },
   "x": {
    "ok": true,
@@ -309,33 +317,26 @@
  "urgent": [],
  "github": {
   "ok": true,
-  "since": "2026-12-06",
+  "since": "2026-12-07",
   "repos": [
-   {
-    "name": "HKUDS/Game-Anything",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "stars": 7009,
-    "about": "Game-Anything: Play Games. Learn Anything",
-    "created": "2026-12-06"
-   },
    {
     "name": "liebridunin1973/meshmuse",
     "url": "https://github.com/liebridunin1973/meshmuse",
-    "stars": 1444,
+    "stars": 1445,
     "about": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let e",
     "created": "2026-12-07"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1235,
+    "stars": 1237,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1210,
+    "stars": 1215,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -356,16 +357,23 @@
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 679,
+    "stars": 682,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
-    "name": "mingzi206-gh/GemBridge",
-    "url": "https://github.com/mingzi206-gh/GemBridge",
-    "stars": 581,
-    "about": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba",
-    "created": "2026-12-06"
+    "name": "O2eg/prompt-and-agent-engineering",
+    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+    "stars": 472,
+    "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
+    "created": "2026-12-10"
+   },
+   {
+    "name": "ThinkOffApp/tensorfold-iphone",
+    "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+    "stars": 384,
+    "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
+    "created": "2026-12-08"
    }
   ]
  },
