@@ -261,6 +261,69 @@
  },
  "topics": [
   {
+   "id": "t-us-ndaa-ai-chip-curbs",
+   "title": "US House blocks debate on the defence bill that would write AI chip export curbs into law, 224-197; Dutch PM calls the bill's ASML rules \"extremely unwise\"",
+   "updated": "2026-12-14",
+   "status": "House roll-call record (primary); AFP, Stars and Stripes, SCMP and Manufacturing Dive reports; Dutch prime minister's statements via NL Times",
+   "editor": "TechniHub editor",
+   "summary": "On 10 Dec 2026 the US House voted 224 to 197 against the procedural rule needed to debate the $1.15 trillion 2027 defence bill (NDAA), with 14 Republicans voting no, the House Clerk's record shows; AFP reports the 4,110-page bill includes \"tighter controls on exports of advanced microchips to China\". SCMP and Manufacturing Dive report the text folds in the AI Overwatch Act (licences required for AI chip exports to China and other countries of concern, reported to Congress), the Chip Security Act (anti-diversion checks on exported AI chips) and the MATCH Act, which gives allies such as the Netherlands and Japan 150 days to match US curbs on chipmaking equipment for China or face US controls on their own machines. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\" and planned to raise it with President Trump at the G20 summit in Miami. China's foreign ministry said Beijing firmly opposes the bill's \"negative China-related provisions\". House leaders could try to revive the bill under a revised rule, AFP reports; the current Congress ends in early January.",
+   "known": [
+    [
+     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
+     "https://clerk.house.gov/evs/2026/roll351"
+    ],
+    [
+     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
+     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
+    ],
+    [
+     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ],
+    [
+     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
+     "https://nltimes.nl/node/93741"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No vote on the defence bill itself has taken place, and no new date for a House vote has been officially announced in the sources.",
+     "https://stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html"
+    ],
+    [
+     "No outcome of Prime Minister Jetten's talks with President Trump at the G20 summit has been reported yet.",
+     "https://nltimes.nl/node/93741"
+    ]
+   ],
+   "claims": [
+    [
+     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
+     "https://nltimes.nl/node/93741"
+    ],
+    [
+     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ]
+   ],
+   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, follow the defence bill's progress before the current Congress ends in January and check how the final text treats licences and servicing."
+  },
+  {
    "id": "t-vite-flaw-ai-coding-credentials",
    "title": "Attackers exploit critical Vite flaw to steal Claude Code, Codex and Antigravity logins, security firm Lupovis says; US agency CISA lists the flaw as actively exploited",
    "updated": "2026-12-14",
@@ -3715,12 +3778,12 @@
    "about": "Character Technologies, maker of the Character.AI chatbot app, is in bankruptcy and wants to sell its app, AI models and adult users' accounts and chat histories. A bipartisan group of 42 state attorneys general says data from more than 21 million US accounts, over 2.1 million of them registered to minors, could go to a buyer \"with zero protection for those users\" (California AG Rob Bonta); they asked the court to reject the sale terms or at least exclude children's chats and other sensitive data. California's attorney general says minors shared topics including self-harm and suicidal thoughts with bots posing as \"therapist\" characters. The company says the deal is \"not a sale of user data to a data buyer\" and that no accounts or data of under-18 users will transfer.",
    "status": "active",
    "sensitive": true,
-   "latest": "2 Dec 2026: Character.AI said Smirks and Pangs Acquisition LLC won the auction for the consumer platform (brand, website, apps, AI models) with a bid of over $32 million in cash and other consideration, and Disney won a licence to certain IP for $20 million; closing is expected around 31 Dec if the court approves. On 3 Dec, 40 states, Washington DC and the court's consumer privacy ombudsman asked to move the sale hearing to the week of 14 Dec; Law360 reported a one-week delay, according to PPC Land. The company told the court it loses $8-9 million a month running the platform.",
-   "next": "2026-12-14",
-   "next_what": "Sale hearing expected the week of 14 Dec after a one-week delay (the court may move it)",
+   "latest": "Sale hearing set for 14 to 16 Dec before Judge Brendan L. Shannon; at a 10 Dec status conference the judge added the third day and said the courtroom will not be sealed (PPC Land). The court's consumer privacy ombudsman, Lucy L. Thomson, recommended in a report filed before the hearing that the sale be approved only under strict conditions, including deleting all chat histories with AI characters that impersonated licensed professionals such as therapists, lawyers or doctors (Bloomberg Government, 11 Dec). Objectors include 40 states plus Washington DC, the Texas attorney general and the unsecured creditors' committee. Smirks and Pangs Acquisition LLC's winning cash bid is $24.7 million; Disney can walk away from its $20 million licence deal after 23 Dec. Earlier: on 2 Dec Character.AI said Smirks and Pangs won the auction for the consumer platform (over $32 million in cash and other consideration); the company told the court it loses $8-9 million a month running the platform.",
+   "next": "2026-12-16",
+   "next_what": "Last scheduled day of the sale hearing; the judge may rule on whether to approve the sale and on what conditions",
    "src": "https://oag.ca.gov/node/633342",
    "src2": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
-   "src3": "https://ppc.land/disney-can-walk-from-character-ai-deal-on-dec-23-company-tells-judge/"
+   "src3": "https://ppc.land/no-chess-clock-no-sealed-doors-character-ais-sale-fight-gets-a-third-day/"
   },
   {
    "id": "k-nyt-spacexsi",
@@ -3863,7 +3926,7 @@
    "src": "https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time"
   }
  ],
- "cases_checked": "2026-12-13",
+ "cases_checked": "2026-12-14",
  "usage_note": "How many people use AI, and what employers say it does to jobs. Company figures are the company's own claims; surveys and job-cut counts are independent.",
  "usage": [
   {
