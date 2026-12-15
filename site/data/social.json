@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T09:03:50+00:00",
+ "generated_at": "2026-12-15T09:08:57+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1216,
-   "stories_7d": 7947,
+   "stories_24h": 1213,
+   "stories_7d": 7945,
    "spikes": {
     "deepseek": {
      "now": 8,
@@ -15,7 +15,7 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 2133
+       "points": 2135
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
@@ -37,7 +37,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     18
+     19
     ],
     [
      "Nvidia",
@@ -56,51 +56,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-15T09:03:50+00:00"
+   "as_of": "2026-12-15T09:08:57+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 261,
    "sample_seconds": 120,
-   "posts_sampled": 2204,
-   "ai_posts_per_hour": 1380,
-   "spikes": {
-    "openai": {
-     "now": 900,
-     "usual": 120,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 2207,
+   "ai_posts_per_hour": 330,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     900
-    ],
-    [
-     "Anthropic / Claude",
-     180
-    ],
-    [
-     "Google Gemini",
-     90
+     120
     ],
     [
      "Nvidia",
      90
     ],
     [
-     "xAI / Grok",
+     "Anthropic / Claude",
      60
     ],
     [
+     "Microsoft Copilot",
+     30
+    ],
+    [
      "DeepSeek",
-     60
+     30
     ]
    ],
-   "as_of": "2026-12-15T09:03:50+00:00"
+   "as_of": "2026-12-15T09:08:57+00:00"
   },
   "x": {
    "ok": true,
@@ -207,7 +195,7 @@
      1,
      3,
      2,
-     2,
+     1,
      2,
      1,
      2,
@@ -276,7 +264,7 @@
      3,
      1,
      0,
-     0
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -284,75 +272,75 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1845
+     1839
     ],
     [
      "xAI / Grok",
-     773
+     768
     ],
     [
      "Anthropic / Claude",
-     612
+     611
     ],
     [
      "Nvidia",
-     500
+     501
     ],
     [
      "DeepSeek",
-     310
+     312
     ],
     [
      "Microsoft Copilot",
-     50
+     48
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 132459,
-   "mentions_usual_day": 109813,
+   "mentions_24h": 132320,
+   "mentions_usual_day": 109677,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 49193,
-     "usual": 33994
+     "h24": 49168,
+     "usual": 33980
     },
     {
      "name": "xAI / Grok",
-     "h24": 28123,
-     "usual": 26998
+     "h24": 28102,
+     "usual": 26969
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21134,
-     "usual": 21643
+     "h24": 21084,
+     "usual": 21605
     },
     {
      "name": "Nvidia",
-     "h24": 17421,
-     "usual": 18072
+     "h24": 17392,
+     "usual": 18038
     },
     {
      "name": "DeepSeek",
-     "h24": 10070,
-     "usual": 2595
+     "h24": 10072,
+     "usual": 2592
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1984,
-     "usual": 1731
+     "h24": 1988,
+     "usual": 1728
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1534,
-     "usual": 1626
+     "h24": 1530,
+     "usual": 1622
     },
     {
      "name": "Google Gemini",
-     "h24": 1056,
-     "usual": 1270
+     "h24": 1051,
+     "usual": 1266
     }
    ],
-   "as_of": "2026-12-15T09:03:50+00:00",
+   "as_of": "2026-12-15T09:08:57+00:00",
    "requests_today": 75,
    "daily_cap": 150
   }
@@ -361,24 +349,6 @@
   {
    "key": "openai",
    "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 900,
-     "usual": 120,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 6.0,
-   "serious": false,
-   "urgent": false,
-   "score": 6.0
-  },
-  {
-   "key": "deepseek",
-   "label": "DeepSeek",
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
@@ -390,7 +360,7 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 2133
+       "points": 2135
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
@@ -426,7 +396,7 @@
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1363,
+    "stars": 1364,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -440,7 +410,7 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 818,
+    "stars": 844,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
@@ -461,7 +431,7 @@
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 481,
+    "stars": 484,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
