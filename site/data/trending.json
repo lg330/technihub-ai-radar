@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:07:51+00:00",
+ "generated_at": "2026-12-15T21:03:05+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,23 +75,23 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 18
+   "items": 17
   },
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 4
+   "items": 3
   }
  ],
- "headlines_24h": 60,
- "headlines_7d_sample": 321,
+ "headlines_24h": 59,
+ "headlines_7d_sample": 324,
  "baseline_note": null,
  "rising": [
   {
    "term": "helping",
    "count": 3,
    "prev": 1,
-   "lift": 8.0,
+   "lift": 8.2,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -114,7 +114,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 8.0,
+   "lift": 8.2,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -137,7 +137,7 @@
    "term": "android",
    "count": 3,
    "prev": 2,
-   "lift": 5.4,
+   "lift": 5.5,
    "examples": [
     {
      "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
@@ -160,7 +160,7 @@
    "term": "g20",
    "count": 3,
    "prev": 3,
-   "lift": 4.0,
+   "lift": 4.1,
    "examples": [
     {
      "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
@@ -176,29 +176,6 @@
      "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
      "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "raises",
-   "count": 3,
-   "prev": 7,
-   "lift": 2.0,
-   "examples": [
-    {
-     "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-     "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-     "domain": "TechCrunch"
     }
    ]
   },
@@ -221,29 +198,6 @@
     {
      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
      "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "openai",
-   "count": 3,
-   "prev": 12,
-   "lift": 1.2,
-   "examples": [
-    {
-     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-     "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-     "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
      "domain": "CNBC"
     }
    ]
@@ -275,7 +229,7 @@
    "term": "anthropic",
    "count": 3,
    "prev": 16,
-   "lift": 0.9,
+   "lift": 1.0,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -296,9 +250,9 @@
   },
   {
    "term": "nvidia",
-   "count": 5,
-   "prev": 44,
-   "lift": 0.6,
+   "count": 4,
+   "prev": 45,
+   "lift": 0.5,
    "examples": [
     {
      "title": "Nvidia reportedly pauses AI chip shipments to China",
