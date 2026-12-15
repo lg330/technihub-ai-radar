@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T04:03:05+00:00",
+ "generated_at": "2026-12-15T05:03:20+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
    "stories_24h": 1231,
-   "stories_7d": 7936,
+   "stories_7d": 7947,
    "spikes": {
     "deepseek": {
      "now": 8,
@@ -15,17 +15,17 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 1961
+       "points": 1987
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 170
+       "points": 171
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
        "url": "https://news.ycombinator.com/item?id=50888693",
-       "points": 78
+       "points": 79
       }
      ]
     }
@@ -33,22 +33,22 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     26
+     24
     ],
     [
      "OpenAI / ChatGPT",
-     17
+     18
     ],
     [
      "Nvidia",
      9
     ],
     [
-     "DeepSeek",
+     "Google Gemini",
      8
     ],
     [
-     "Google Gemini",
+     "DeepSeek",
      8
     ],
     [
@@ -56,47 +56,55 @@
      2
     ]
    ],
-   "as_of": "2026-12-15T04:03:05+00:00"
+   "as_of": "2026-12-15T05:03:20+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 256,
+   "samples_in_baseline": 257,
    "sample_seconds": 120,
-   "posts_sampled": 2847,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 2567,
+   "ai_posts_per_hour": 270,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     270
-    ],
-    [
-     "Anthropic / Claude",
-     60
+     150
     ],
     [
      "Nvidia",
      30
     ],
     [
-     "xAI / Grok",
+     "Hugging Face",
+     30
+    ],
+    [
+     "Anthropic / Claude",
+     30
+    ],
+    [
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-15T04:03:05+00:00"
+   "as_of": "2026-12-15T05:03:20+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {},
+   "spikes": {
+    "deepseek": {
+     "now": 319,
+     "usual": 105,
+     "lift": 3.0,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
    "down_chatter": {
-    "start": "2026-12-08T02:00:00+00:00",
+    "start": "2026-12-08T06:00:00+00:00",
     "hourly": [
-     1,
-     1,
-     0,
-     3,
      5,
      2,
      1,
@@ -260,7 +268,11 @@
      2,
      3,
      5,
-     1
+     3,
+     1,
+     6,
+     5,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -268,76 +280,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     2169
+     1883
     ],
     [
      "xAI / Grok",
-     1183
-    ],
-    [
-     "Nvidia",
-     1021
+     1112
     ],
     [
      "Anthropic / Claude",
-     659
+     586
+    ],
+    [
+     "Nvidia",
+     518
     ],
     [
      "DeepSeek",
-     300
+     319
     ],
     [
-     "Microsoft Copilot",
-     75
+     "Qwen (Alibaba)",
+     49
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 121229,
-   "mentions_usual_day": 110672,
+   "mentions_24h": 127932,
+   "mentions_usual_day": 110096,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 42922,
-     "usual": 34000
+     "h24": 46482,
+     "usual": 33971
     },
     {
      "name": "xAI / Grok",
-     "h24": 27537,
-     "usual": 27068
+     "h24": 27887,
+     "usual": 27038
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21459,
-     "usual": 21632
+     "h24": 21502,
+     "usual": 21612
     },
     {
      "name": "Nvidia",
-     "h24": 14516,
-     "usual": 18758
+     "h24": 16298,
+     "usual": 18318
     },
     {
      "name": "DeepSeek",
-     "h24": 8364,
-     "usual": 2633
+     "h24": 9193,
+     "usual": 2615
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1998,
-     "usual": 1772
+     "h24": 2013,
+     "usual": 1754
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1499,
-     "usual": 1641
+     "h24": 1522,
+     "usual": 1628
     },
     {
      "name": "Google Gemini",
-     "h24": 1000,
-     "usual": 1283
+     "h24": 1028,
+     "usual": 1279
     }
    ],
-   "as_of": "2026-12-15T01:03:15+00:00",
-   "requests_today": 25,
+   "as_of": "2026-12-15T05:03:20+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
@@ -356,28 +368,77 @@
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 1961
+       "points": 1987
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 170
+       "points": 171
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
        "url": "https://news.ycombinator.com/item?id=50888693",
-       "points": 78
+       "points": 79
       }
      ]
+    },
+    "x": {
+     "now": 319,
+     "usual": 105,
+     "lift": 3.0,
+     "unit": "posts in the last hour",
+     "examples": []
     }
    },
    "lift": 4.7,
    "serious": false,
-   "urgent": false,
-   "score": 4.7
+   "urgent": true,
+   "score": 7.1
   }
  ],
- "urgent": [],
+ "urgent": [
+  {
+   "key": "deepseek",
+   "label": "DeepSeek",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "hacker_news": {
+     "now": 8,
+     "usual": 0.7,
+     "lift": 4.7,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://news.ycombinator.com/item?id=50889013",
+       "points": 1987
+      },
+      {
+       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+       "url": "https://news.ycombinator.com/item?id=50890044",
+       "points": 171
+      },
+      {
+       "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+       "url": "https://news.ycombinator.com/item?id=50888693",
+       "points": 79
+      }
+     ]
+    },
+    "x": {
+     "now": 319,
+     "usual": 105,
+     "lift": 3.0,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 4.7,
+   "serious": false,
+   "urgent": true,
+   "score": 7.1
+  }
+ ],
  "github": {
   "ok": true,
   "since": "2026-12-08",
@@ -385,35 +446,35 @@
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1592,
+    "stars": 1598,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1343,
+    "stars": 1345,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1074,
+    "stars": 1077,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 781,
+    "stars": 783,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 688,
+    "stars": 696,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
@@ -427,14 +488,14 @@
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 394,
+    "stars": 405,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "bubugx/lumo",
     "url": "https://github.com/bubugx/lumo",
-    "stars": 341,
+    "stars": 343,
     "about": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
     "created": "2026-12-08"
    }
