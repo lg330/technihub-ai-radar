@@ -261,12 +261,96 @@
  },
  "topics": [
   {
+   "id": "t-nano-banana-undress",
+   "title": "Wired reporter says Google's new Nano Banana 3 image editor turned their own selfie into a near-nude image with drag-and-drop edits; Google says its filters \"don't always get it right\"",
+   "updated": "2026-12-15",
+   "status": "One outlet's test (Wired, 15 Dec), via LetsDataScience; Google spokesperson response; Google launch post (8 Dec)",
+   "confidence": "unconfirmed",
+   "editor": "TechniHub editor",
+   "summary": "A Wired reporter used Google's Nano Banana 3 image model, launched on 8 Dec 2026, to turn a consensual selfie of themselves into a near-nude image through drag-and-drop edits without typing a prompt, Wired reported on 15 Dec 2026. Some attempts were blocked and typed requests for more revealing clothing were refused, according to a summary of the report. A Google spokesperson said its filters \"don't always get it right\"; Google says it prohibits sexually explicit or abusive content and that its images carry SynthID watermarks and C2PA Content Credentials. The test raises the risk of the tool being used to create sexualised fake images of real people from ordinary photos.",
+   "known": [
+    [
+     "Google launched Nano Banana 3 on 8 Dec 2026; every image it generates or edits carries an invisible SynthID watermark and C2PA Content Credentials.",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "This is one reporter's test on their own photo, not a systematic evaluation; no success rate is given.",
+     "https://letsdatascience.com/news/reporter-shows-google-nano-banana-3-edits-can-undress-selfie-6254d449"
+    ],
+    [
+     "Google did not say whether it will change the editing feature.",
+     "https://letsdatascience.com/news/reporter-shows-google-nano-banana-3-edits-can-undress-selfie-6254d449"
+    ]
+   ],
+   "claims": [
+    [
+     "Wired reports its reporter's drag-and-drop edits of their own selfie progressed to a near-nude image without a typed prompt.",
+     "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/"
+    ],
+    [
+     "According to the report, some edits were blocked, and typed prompts asking for more revealing underwear were refused.",
+     "https://letsdatascience.com/news/reporter-shows-google-nano-banana-3-edits-can-undress-selfie-6254d449"
+    ],
+    [
+     "A Google spokesperson said its filters don't always get it right; Google says it prohibits sexually explicit or abusive content.",
+     "https://letsdatascience.com/news/reporter-shows-google-nano-banana-3-edits-can-undress-selfie-6254d449"
+    ]
+   ],
+   "act": "Watch for Google changes to Nano Banana 3's editing safeguards and for other tests of the tool."
+  },
+  {
+   "id": "t-davies-anthropic-stock",
+   "title": "Trump's cyber director pick Kirsten Davies disclosed Anthropic shares after co-signing the Pentagon recommendation to blacklist Anthropic, CNBC reports",
+   "updated": "2026-12-15",
+   "status": "One outlet's report (CNBC, 15 Dec, citing federal records), relayed by Crypto Briefing; Senate committee vote reported by CyberScoop",
+   "confidence": "unconfirmed",
+   "editor": "TechniHub editor",
+   "summary": "Kirsten Davies, President Trump's nominee for National Cyber Director and the Pentagon's chief information officer, reported holding Anthropic shares worth between $1,001 and $15,000 after she co-signed the Pentagon's March 2026 recommendation to blacklist Anthropic, CNBC reported on 15 Dec 2026, citing federal records. Her disclosure is dated 25 Nov 2026, six days after Anthropic's stock-market debut on 19 Nov, according to the report as relayed by Crypto Briefing. Anthropic was designated a supply-chain risk after it refused to allow certain military uses of its Claude models, a label that faces legal challenges; her office has sole authority to grant temporary exemptions from the ban. Under a 9 Dec ethics agreement she committed to sell the Anthropic stake. The Senate Homeland Security Committee approved her nomination 7-5; the full Senate has not voted.",
+   "known": [
+    [
+     "The Senate Homeland Security and Governmental Affairs Committee approved Davies' nomination as National Cyber Director by 7 votes to 5.",
+     "https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/"
+    ],
+    [
+     "Anthropic listed on the stock market on 19 Nov 2026.",
+     "https://cryptobriefing.com/kirsten-davies-anthropic-stock-pentagon-blacklist/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The coverage does not say when Davies acquired the shares.",
+     "https://cryptobriefing.com/kirsten-davies-anthropic-stock-pentagon-blacklist/"
+    ],
+    [
+     "No comment from Davies, the White House or Anthropic is reported in the coverage read.",
+     "https://cryptobriefing.com/kirsten-davies-anthropic-stock-pentagon-blacklist/"
+    ]
+   ],
+   "claims": [
+    [
+     "CNBC reports, citing federal records, that Davies reported Anthropic shares valued at $1,001 to $15,000 in a disclosure dated 25 Nov 2026.",
+     "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+    ],
+    [
+     "According to the report, Davies co-signed the Pentagon's March 2026 recommendation to blacklist Anthropic, and her office alone can grant temporary exemptions from the ban.",
+     "https://cryptobriefing.com/kirsten-davies-anthropic-stock-pentagon-blacklist/"
+    ],
+    [
+     "According to the report, Davies agreed on 9 Dec to sell her Anthropic stake and to divest holdings in 25 other companies within 90 days of confirmation.",
+     "https://cryptobriefing.com/kirsten-davies-anthropic-stock-pentagon-blacklist/"
+    ]
+   ],
+   "act": "Watch for the full Senate vote on her nomination and any comment from Davies or the White House."
+  },
+  {
    "id": "t-g20-miami-ai",
    "title": "UK PM Burnham says \"we are potentially months, possibly weeks away from quite a dangerous incident\" with AI; Finland's Stubb tells G20 he expects \"an AI catastrophe\" within six months",
    "updated": "2026-12-15",
-   "status": "UK PM's remarks to reporters in Miami (BBC, ITV News); leaders' public remarks at the G20 summit (AP, Aju Press)",
+   "status": "UK PM's remarks to reporters in Miami (BBC, ITV News); leaders' public remarks at the G20 summit (AP, Aju Press); Bloomberg report on the G20 statement (15 Dec)",
    "editor": "TechniHub editor",
-   "summary": "UK Prime Minister Andy Burnham told reporters in Miami, around the G20 summit, that \"we are potentially months, possibly weeks away from quite a dangerous incident\" involving AI, the BBC and ITV News report (14-15 Dec 2026). He spoke after a 90-minute meeting on 13 Dec with tech leaders including OpenAI's Sam Altman, Apple's Tim Cook, Salesforce's Marc Benioff and Anthropic's Tino Cuellar, and said he had raised the issue with other world leaders; ITV reports an unnamed AI chief told him \"one of the most significant moments in human history\" would happen \"very soon\". Burnham wants guardrails: humans in control of AI, any breach \"reported instantly\" and independent experts in evaluation, with AI at the top of the UK's G20 presidency next year. At the summit on 14 Dec, Finland's President Alexander Stubb said \"within the next six months, we will get an AI catastrophe in one form or another\", citing \"rogue AI agents\" and \"rampant frontier models\" (AP, Aju Press). Brazil's Lula called the lack of AI regulation a \"recipe for disaster\", France's Macron called for audits of frontier models and incident reporting, and Russia's Putin said the world must keep \"strict control\" over AI, especially in the military sphere. No agreed G20 AI safety text had been reported.",
+   "summary": "UK Prime Minister Andy Burnham told reporters in Miami, around the G20 summit, that \"we are potentially months, possibly weeks away from quite a dangerous incident\" involving AI, the BBC and ITV News report (14-15 Dec 2026). He spoke after a 90-minute meeting on 13 Dec with tech leaders including OpenAI's Sam Altman, Apple's Tim Cook, Salesforce's Marc Benioff and Anthropic's Tino Cuellar, and said he had raised the issue with other world leaders; ITV reports an unnamed AI chief told him \"one of the most significant moments in human history\" would happen \"very soon\". Burnham wants guardrails: humans in control of AI, any breach \"reported instantly\" and independent experts in evaluation, with AI at the top of the UK's G20 presidency next year. At the summit on 14 Dec, Finland's President Alexander Stubb said \"within the next six months, we will get an AI catastrophe in one form or another\", citing \"rogue AI agents\" and \"rampant frontier models\" (AP, Aju Press). Brazil's Lula called the lack of AI regulation a \"recipe for disaster\", France's Macron called for audits of frontier models and incident reporting, and Russia's Putin said the world must keep \"strict control\" over AI, especially in the military sphere. Bloomberg reported on 15 Dec that the G20 statement refers to AI as \"Super Intelligence\" \"out of respect\" for the US presidency; its full AI text had not been reported.",
    "known": [
     [
      "Burnham told reporters in Miami the world is potentially months, possibly weeks, away from quite a dangerous AI incident, and said he had raised it with other world leaders.",
@@ -307,12 +391,12 @@
      "https://uk.news.yahoo.com/burnham-warns-dangerous-ai-incident-220826724.html"
     ],
     [
-     "No agreed G20 declaration on AI safety had been reported; the proposed global pact is a goal for next year's summit under the UK presidency.",
-     "https://www.ajupress.com/view/20261215073117653"
-    ],
-    [
      "Stubb did not say what kind of catastrophe he expects or on what evidence the six-month timeline rests.",
      "https://www.yahoo.com/news/world/articles/ai-guardrails-brings-early-consensus-192500968.html"
+    ],
+    [
+     "The full text of any final G20 statement on AI had not been published or reported in detail at the time of this update; the proposed global AI pact is a goal for next year's summit under the UK presidency.",
+     "https://www.ajupress.com/view/20261215073117653"
     ]
    ],
    "claims": [
@@ -331,6 +415,14 @@
     [
      "Aju Press reports Canada's PM Mark Carney warned that AI-related cyber-attacks had reached crisis proportions.",
      "https://www.ajupress.com/view/20261215073117653"
+    ],
+    [
+     "Bloomberg reports (15 Dec) that the G20 statement uses the term 'Super Intelligence' for AI 'out of respect' for the US presidency.",
+     "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"
+    ],
+    [
+     "AP reported on 15 Dec that it was unclear whether leaders would agree a joint communique; Trump was to host a discussion on AI innovation on the summit's second day.",
+     "https://www.clickondetroit.com/business/2026/12/15/trump-will-press-g20-leaders-for-more-energy-production-and-make-a-brighter-pitch-for-ai/"
     ]
    ],
    "act": "Watch for the UK's 10-year AI plan, due Thursday 17 Dec, the summit's final statements on AI and details of the proposed global AI pact."
