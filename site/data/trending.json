@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:02:41+00:00",
+ "generated_at": "2026-12-15T15:02:44+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 6
+   "items": 4
   }
  ],
- "headlines_24h": 68,
- "headlines_7d_sample": 305,
+ "headlines_24h": 67,
+ "headlines_7d_sample": 306,
  "baseline_note": null,
  "rising": [
   {
    "term": "computer",
    "count": 4,
    "prev": 0,
-   "lift": 17.9,
+   "lift": 18.3,
    "examples": [
     {
      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
@@ -114,7 +114,7 @@
    "term": "siri",
    "count": 6,
    "prev": 1,
-   "lift": 13.5,
+   "lift": 13.7,
    "examples": [
     {
      "title": "Apple's Siri AI is now on HomePod mini 2",
@@ -137,7 +137,7 @@
    "term": "ios",
    "count": 3,
    "prev": 1,
-   "lift": 6.7,
+   "lift": 6.9,
    "examples": [
     {
      "title": "Claude now lets you create widgets on iOS and Android",
@@ -157,10 +157,33 @@
    ]
   },
   {
+   "term": "chief",
+   "count": 3,
+   "prev": 1,
+   "lift": 6.9,
+   "examples": [
+    {
+     "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+     "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
    "term": "burnham",
    "count": 3,
    "prev": 1,
-   "lift": 6.7,
+   "lift": 6.9,
    "examples": [
     {
      "title": "Burnham plans to embed AI across UK public services and economy",
@@ -176,29 +199,6 @@
      "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
      "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "g20",
-   "count": 3,
-   "prev": 2,
-   "lift": 4.5,
-   "examples": [
-    {
-     "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
-     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-     "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-     "domain": "CNBC"
     }
    ]
   },
@@ -250,10 +250,15 @@
   },
   {
    "term": "raises",
-   "count": 3,
+   "count": 4,
    "prev": 6,
-   "lift": 1.9,
+   "lift": 2.6,
    "examples": [
+    {
+     "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+     "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
@@ -263,11 +268,29 @@
      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "trump",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.3,
+   "examples": [
+    {
+     "title": "Donald Trump speaks at G20 signing ceremony after saying he does not like or respect some of his fellow leaders – US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+     "domain": "The Guardian"
     },
     {
-     "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-     "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-     "domain": "TechCrunch"
+     "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+     "domain": "The New York Times"
     }
    ]
   },
@@ -291,29 +314,6 @@
      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
      "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "nvidia",
-   "count": 4,
-   "prev": 47,
-   "lift": 0.4,
-   "examples": [
-    {
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Will the Nvidia scandal help rival chip makers?",
-     "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
     }
    ]
   }
