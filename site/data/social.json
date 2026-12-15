@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-15T13:03:12+00:00",
+ "generated_at": "2026-12-15T14:03:16+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1242,
-   "stories_7d": 7924,
+   "stories_24h": 1249,
+   "stories_7d": 7927,
    "spikes": {
     "deepseek": {
-     "now": 8,
-     "usual": 1.0,
-     "lift": 4.0,
+     "now": 6,
+     "usual": 1.3,
+     "lift": 2.6,
      "unit": "stories today",
      "examples": [
-      {
-       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-       "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 179
-      },
       {
        "title": "Uncensored DeepSeek 4.1 Flash 1214",
        "url": "https://news.ycombinator.com/item?id=50894217",
        "points": 4
       },
       {
-       "title": "DeepSeek-v4.1-Flash-1214",
-       "url": "https://news.ycombinator.com/item?id=50889352",
-       "points": 4
+       "title": "DeepSeek-v4.1-Flash-1214: More Autonomy, Less Effort",
+       "url": "https://news.ycombinator.com/item?id=50899347",
+       "points": 3
+      },
+      {
+       "title": "Show HN: Real DeepSeek V4.1 Flash API costs for coding agents (cache + ZDR)",
+       "url": "https://news.ycombinator.com/item?id=50903564",
+       "points": 1
       }
      ]
     }
@@ -41,54 +41,58 @@
     ],
     [
      "Nvidia",
-     10
-    ],
-    [
-     "DeepSeek",
-     8
+     9
     ],
     [
      "Google Gemini",
      8
+    ],
+    [
+     "DeepSeek",
+     6
     ],
     [
      "Microsoft Copilot",
      2
     ]
    ],
-   "as_of": "2026-12-15T13:03:12+00:00"
+   "as_of": "2026-12-15T14:03:16+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 265,
+   "samples_in_baseline": 266,
    "sample_seconds": 120,
-   "posts_sampled": 3345,
-   "ai_posts_per_hour": 420,
+   "posts_sampled": 3885,
+   "ai_posts_per_hour": 840,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     150
-    ],
-    [
-     "Google Gemini",
-     90
+     360
     ],
     [
      "Anthropic / Claude",
-     60
+     240
     ],
     [
      "Nvidia",
+     120
+    ],
+    [
+     "Google Gemini",
      60
     ],
     [
+     "DeepSeek",
+     30
+    ],
+    [
      "Microsoft Copilot",
-     60
+     30
     ]
    ],
-   "as_of": "2026-12-15T13:03:12+00:00"
+   "as_of": "2026-12-15T14:03:16+00:00"
   },
   "x": {
    "ok": true,
@@ -360,25 +364,25 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 8,
-     "usual": 1.0,
-     "lift": 4.0,
+     "now": 6,
+     "usual": 1.3,
+     "lift": 2.6,
      "unit": "stories today",
      "examples": [
-      {
-       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-       "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 179
-      },
       {
        "title": "Uncensored DeepSeek 4.1 Flash 1214",
        "url": "https://news.ycombinator.com/item?id=50894217",
        "points": 4
       },
       {
-       "title": "DeepSeek-v4.1-Flash-1214",
-       "url": "https://news.ycombinator.com/item?id=50889352",
-       "points": 4
+       "title": "DeepSeek-v4.1-Flash-1214: More Autonomy, Less Effort",
+       "url": "https://news.ycombinator.com/item?id=50899347",
+       "points": 3
+      },
+      {
+       "title": "Show HN: Real DeepSeek V4.1 Flash API costs for coding agents (cache + ZDR)",
+       "url": "https://news.ycombinator.com/item?id=50903564",
+       "points": 1
       }
      ]
     },
@@ -390,55 +394,13 @@
      "examples": []
     }
    },
-   "lift": 4.0,
+   "lift": 3.4,
    "serious": false,
-   "urgent": true,
-   "score": 6.0
+   "urgent": false,
+   "score": 5.1
   }
  ],
- "urgent": [
-  {
-   "key": "deepseek",
-   "label": "DeepSeek",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "hacker_news": {
-     "now": 8,
-     "usual": 1.0,
-     "lift": 4.0,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-       "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 179
-      },
-      {
-       "title": "Uncensored DeepSeek 4.1 Flash 1214",
-       "url": "https://news.ycombinator.com/item?id=50894217",
-       "points": 4
-      },
-      {
-       "title": "DeepSeek-v4.1-Flash-1214",
-       "url": "https://news.ycombinator.com/item?id=50889352",
-       "points": 4
-      }
-     ]
-    },
-    "x": {
-     "now": 372,
-     "usual": 108,
-     "lift": 3.4,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 4.0,
-   "serious": false,
-   "urgent": true,
-   "score": 6.0
-  }
- ],
+ "urgent": [],
  "github": {
   "ok": true,
   "since": "2026-12-08",
@@ -446,56 +408,56 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 2192,
+    "stars": 2643,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1693,
+    "stars": 1709,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1376,
+    "stars": 1381,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1098,
+    "stars": 1099,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 794,
+    "stars": 795,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 737,
+    "stars": 744,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 589,
+    "stars": 623,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "ThinkOffApp/tensorfold-iphone",
     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-    "stars": 416,
+    "stars": 420,
     "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
     "created": "2026-12-08"
    }
