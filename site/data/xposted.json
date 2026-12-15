@@ -365,7 +365,8 @@
 "2132854677515747549": "poll",
 "2132872375733764382": "news",
 "2132872376539128173": "news",
-"2132884945055981694": "news"
+"2132884945055981694": "news",
+"2132936551306764529": "outage"
 },
 "out_days": {
 "2026-12-07": 4,
@@ -376,7 +377,7 @@
 "2026-12-12": 1,
 "2026-12-13": 2,
 "2026-12-14": 2,
-"2026-12-15": 2
+"2026-12-15": 3
 },
 "out": {
 "watch:deepgram|Voice Agent third-party provider instability (Google)": {
@@ -402,6 +403,18 @@ true,
 ],
 "at": "2026-12-14T23:31:05.493693+00:00",
 "id": "2132619416995348778"
+},
+"openai|Some private plugin skills may not load in ChatGPT": {
+"v": [
+"openai",
+"ChatGPT",
+"OpenAI",
+"Some private plugin skills may not load in ChatGPT",
+true,
+"minor"
+],
+"at": "2026-12-15T20:31:16.173014+00:00",
+"id": "2132936551306764529"
 }
 },
 "link_days": {
