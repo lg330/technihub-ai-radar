@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T22:03:21+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-15T23:02:53+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -83,15 +82,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 62,
- "headlines_7d_sample": 323,
+ "headlines_24h": 60,
+ "headlines_7d_sample": 325,
  "baseline_note": null,
  "rising": [
   {
    "term": "helping",
    "count": 3,
    "prev": 1,
-   "lift": 7.8,
+   "lift": 8.1,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -114,7 +113,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.8,
+   "lift": 8.1,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -137,7 +136,7 @@
    "term": "trump",
    "count": 5,
    "prev": 5,
-   "lift": 4.3,
+   "lift": 4.5,
    "examples": [
     {
      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
@@ -160,7 +159,7 @@
    "term": "free",
    "count": 3,
    "prev": 4,
-   "lift": 3.1,
+   "lift": 3.2,
    "examples": [
     {
      "title": "Gemini’s computer use is now free on Mac",
@@ -206,7 +205,7 @@
    "term": "google",
    "count": 7,
    "prev": 23,
-   "lift": 1.5,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
@@ -229,7 +228,7 @@
    "term": "openai",
    "count": 3,
    "prev": 13,
-   "lift": 1.1,
+   "lift": 1.2,
    "examples": [
     {
      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
@@ -252,7 +251,7 @@
    "term": "anthropic",
    "count": 3,
    "prev": 16,
-   "lift": 0.9,
+   "lift": 1.0,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
