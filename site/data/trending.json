@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T17:03:02+00:00",
+ "generated_at": "2026-12-15T18:02:53+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 5
+   "items": 3
   }
  ],
- "headlines_24h": 65,
- "headlines_7d_sample": 314,
+ "headlines_24h": 64,
+ "headlines_7d_sample": 311,
  "baseline_note": null,
  "rising": [
   {
    "term": "computer",
    "count": 4,
    "prev": 0,
-   "lift": 19.3,
+   "lift": 19.4,
    "examples": [
     {
      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
@@ -111,16 +111,11 @@
    ]
   },
   {
-   "term": "siri",
-   "count": 6,
-   "prev": 1,
-   "lift": 14.5,
+   "term": "siri recap",
+   "count": 3,
+   "prev": 0,
+   "lift": 14.6,
    "examples": [
-    {
-     "title": "Apple's Siri AI is now on HomePod mini 2",
-     "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-     "domain": "Engadget"
-    },
     {
      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
      "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
@@ -130,6 +125,11 @@
      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
      "domain": "TechCrunch"
+    },
+    {
+     "title": "Apple is delaying Siri Recap and Live Rewind",
+     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "domain": "The Verge"
     }
    ]
   },
@@ -137,7 +137,7 @@
    "term": "ios",
    "count": 3,
    "prev": 1,
-   "lift": 7.2,
+   "lift": 7.3,
    "examples": [
     {
      "title": "Claude now lets you create widgets on iOS and Android",
@@ -160,7 +160,7 @@
    "term": "helping",
    "count": 3,
    "prev": 1,
-   "lift": 7.2,
+   "lift": 7.3,
    "examples": [
     {
      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
@@ -183,7 +183,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.2,
+   "lift": 7.3,
    "examples": [
     {
      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
@@ -206,7 +206,7 @@
    "term": "burnham",
    "count": 3,
    "prev": 1,
-   "lift": 7.2,
+   "lift": 7.3,
    "examples": [
     {
      "title": "Burnham plans to embed AI across UK public services and economy",
@@ -222,6 +222,29 @@
      "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
      "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "update",
+   "count": 3,
+   "prev": 2,
+   "lift": 4.9,
+   "examples": [
+    {
+     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "domain": "The Verge"
+    },
+    {
+     "title": "If your latest Windows 11 update failed, here’s why – and what to do next",
+     "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
+     "domain": "ZDNET"
     }
    ]
   },
@@ -249,29 +272,6 @@
    ]
   },
   {
-   "term": "ceo",
-   "count": 4,
-   "prev": 8,
-   "lift": 2.1,
-   "examples": [
-    {
-     "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-     "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-     "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "raises",
    "count": 3,
    "prev": 7,
@@ -295,24 +295,24 @@
    ]
   },
   {
-   "term": "google",
-   "count": 4,
-   "prev": 21,
-   "lift": 0.9,
+   "term": "ceo",
+   "count": 3,
+   "prev": 9,
+   "lift": 1.5,
    "examples": [
     {
-     "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-     "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-     "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+     "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+     "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
      "domain": "Wired"
     },
     {
-     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+     "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
      "domain": "CNBC"
     }
    ]
