@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:06:06+00:00",
+ "generated_at": "2026-12-15T04:05:39+00:00",
  "started": "2026-12-03",
  "rows": [
   {
@@ -145,30 +145,42 @@
    "agent_tool_servers": 91841,
    "dc_projects_mw": 16043,
    "alerts": 2
+  },
+  {
+   "d": "2026-12-15",
+   "harm_30d": 57,
+   "deaths_reported_30d": 2,
+   "sensitive_reports_30d": 1,
+   "breakthroughs_30d": 9,
+   "services_responding": 5,
+   "services_total": 5,
+   "agent_tool_servers": 92810,
+   "dc_projects_mw": 16043,
+   "alerts": 2
   }
  ],
  "availability_30d": {
   "openai": {
-   "checks": 771,
+   "checks": 766,
    "responded_pct": 100.0
   },
   "anthropic": {
-   "checks": 771,
-   "responded_pct": 99.5
+   "checks": 766,
+   "responded_pct": 100.0
   },
   "google": {
-   "checks": 771,
+   "checks": 766,
    "responded_pct": 100.0
   },
   "mistral": {
-   "checks": 771,
+   "checks": 766,
    "responded_pct": 100.0
   },
   "deepseek": {
-   "checks": 771,
+   "checks": 766,
    "responded_pct": 100.0
   }
  },
- "availability_since": "2026-12-07T04:21:18+00:00",
+ "availability_since": "2026-12-08T04:00:57+00:00",
  "note": "One point per day from our own data files. Harm and breakthrough counts are items first reported in the previous 30 days. Availability: share of our test requests that got an answer; checks with no reading are left out."
 }
