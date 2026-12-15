@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:08:31+00:00",
+ "generated_at": "2026-12-15T10:02:32+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,14 +84,14 @@
   }
  ],
  "headlines_24h": 62,
- "headlines_7d_sample": 303,
+ "headlines_7d_sample": 305,
  "baseline_note": null,
  "rising": [
   {
    "term": "computer",
    "count": 4,
    "prev": 0,
-   "lift": 19.5,
+   "lift": 19.7,
    "examples": [
     {
      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
@@ -114,7 +114,7 @@
    "term": "siri",
    "count": 6,
    "prev": 1,
-   "lift": 14.7,
+   "lift": 14.8,
    "examples": [
     {
      "title": "Apple's Siri AI is now on HomePod mini 2",
@@ -137,10 +137,10 @@
    "term": "g20",
    "count": 3,
    "prev": 1,
-   "lift": 7.3,
+   "lift": 7.4,
    "examples": [
     {
-     "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+     "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
      "domain": "The Guardian"
     },
@@ -160,7 +160,7 @@
    "term": "burnham",
    "count": 3,
    "prev": 1,
-   "lift": 7.3,
+   "lift": 7.4,
    "examples": [
     {
      "title": "Burnham plans to embed AI across UK public services and economy",
@@ -168,7 +168,7 @@
      "domain": "The Guardian"
     },
     {
-     "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+     "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
      "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
      "domain": "The Guardian"
     },
@@ -229,7 +229,7 @@
    "term": "meta",
    "count": 3,
    "prev": 4,
-   "lift": 2.9,
+   "lift": 3.0,
    "examples": [
     {
      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
@@ -245,29 +245,6 @@
      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
      "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "getting",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.9,
-   "examples": [
-    {
-     "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Gemini AI is getting a Muse-like agentic makeover",
-     "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-     "domain": "MIT Technology Review"
     }
    ]
   },
@@ -314,6 +291,29 @@
      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
      "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 4,
+   "prev": 48,
+   "lift": 0.4,
+   "examples": [
+    {
+     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Will the Nvidia scandal help rival chip makers?",
+     "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   }
