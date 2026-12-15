@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:07:55+00:00",
+ "generated_at": "2026-12-15T08:02:35+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "outlet": "TechCrunch",
@@ -83,15 +83,15 @@
    "items": 6
   }
  ],
- "headlines_24h": 58,
- "headlines_7d_sample": 302,
+ "headlines_24h": 59,
+ "headlines_7d_sample": 303,
  "baseline_note": null,
  "rising": [
   {
    "term": "computer",
    "count": 4,
    "prev": 0,
-   "lift": 20.8,
+   "lift": 20.5,
    "examples": [
     {
      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
@@ -114,7 +114,7 @@
    "term": "siri",
    "count": 6,
    "prev": 1,
-   "lift": 15.6,
+   "lift": 15.4,
    "examples": [
     {
      "title": "Apple's Siri AI is now on HomePod mini 2",
@@ -137,7 +137,7 @@
    "term": "g20",
    "count": 3,
    "prev": 1,
-   "lift": 7.8,
+   "lift": 7.7,
    "examples": [
     {
      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
@@ -152,6 +152,29 @@
     {
      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
      "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "burnham",
+   "count": 3,
+   "prev": 1,
+   "lift": 7.7,
+   "examples": [
+    {
+     "title": "Burnham plans to embed AI across UK public services and economy",
+     "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
      "domain": "The Guardian"
     }
    ]
@@ -291,29 +314,6 @@
      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
      "domain": "Ars Technica"
-    }
-   ]
-  },
-  {
-   "term": "nvidia",
-   "count": 4,
-   "prev": 48,
-   "lift": 0.4,
-   "examples": [
-    {
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Will the Nvidia scandal help rival chip makers?",
-     "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
     }
    ]
   }
