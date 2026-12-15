@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-15T11:03:15+00:00",
+ "generated_at": "2026-12-15T12:03:55+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1223,
-   "stories_7d": 7934,
+   "stories_24h": 1233,
+   "stories_7d": 7929,
    "spikes": {
     "deepseek": {
-     "now": 8,
+     "now": 11,
      "usual": 0.6,
-     "lift": 5.1,
+     "lift": 7.0,
      "unit": "stories today",
      "examples": [
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 2186
+       "points": 2210
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
@@ -40,6 +40,10 @@
      21
     ],
     [
+     "DeepSeek",
+     11
+    ],
+    [
      "Nvidia",
      10
     ],
@@ -48,51 +52,55 @@
      8
     ],
     [
-     "DeepSeek",
-     8
-    ],
-    [
      "Microsoft Copilot",
      2
     ]
    ],
-   "as_of": "2026-12-15T11:03:15+00:00"
+   "as_of": "2026-12-15T12:03:55+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 263,
+   "samples_in_baseline": 264,
    "sample_seconds": 120,
-   "posts_sampled": 2531,
-   "ai_posts_per_hour": 630,
-   "spikes": {},
+   "posts_sampled": 2881,
+   "ai_posts_per_hour": 1050,
+   "spikes": {
+    "openai": {
+     "now": 480,
+     "usual": 120,
+     "lift": 3.2,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     330
-    ],
-    [
-     "Anthropic / Claude",
-     90
+     480
     ],
     [
      "Nvidia",
+     150
+    ],
+    [
+     "Anthropic / Claude",
+     150
+    ],
+    [
+     "DeepSeek",
      90
+    ],
+    [
+     "xAI / Grok",
+     60
     ],
     [
      "Google Gemini",
      60
-    ],
-    [
-     "Microsoft Copilot",
-     30
-    ],
-    [
-     "DeepSeek",
-     30
     ]
    ],
-   "as_of": "2026-12-15T11:03:15+00:00"
+   "as_of": "2026-12-15T12:03:55+00:00"
   },
   "x": {
    "ok": true,
@@ -356,15 +364,15 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 8,
+     "now": 11,
      "usual": 0.6,
-     "lift": 5.1,
+     "lift": 7.0,
      "unit": "stories today",
      "examples": [
       {
        "title": "DeepSeek-v4.1-Flash-1214",
        "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 2186
+       "points": 2210
       },
       {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
@@ -379,10 +387,28 @@
      ]
     }
    },
-   "lift": 5.1,
+   "lift": 7.0,
    "serious": false,
    "urgent": false,
-   "score": 5.1
+   "score": 7.0
+  },
+  {
+   "key": "openai",
+   "label": "OpenAI / ChatGPT",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 480,
+     "usual": 120,
+     "lift": 3.2,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 3.2,
+   "serious": false,
+   "urgent": false,
+   "score": 3.2
   }
  ],
  "urgent": [],
@@ -391,58 +417,58 @@
   "since": "2026-12-08",
   "repos": [
    {
-    "name": "erkamyaman/sleepytoken",
-    "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1664,
-    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-    "created": "2026-12-08"
-   },
-   {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 1422,
+    "stars": 1737,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
+    "name": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "stars": 1677,
+    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "created": "2026-12-08"
+   },
+   {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1370,
+    "stars": 1375,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1095,
+    "stars": 1098,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 793,
+    "stars": 794,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 726,
+    "stars": 731,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 537,
+    "stars": 561,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "ThinkOffApp/tensorfold-iphone",
     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-    "stars": 413,
+    "stars": 415,
     "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
     "created": "2026-12-08"
    }
@@ -451,8 +477,129 @@
  "arxiv": {
   "ok": true,
   "papers_sampled": 1500,
-  "rising": [],
-  "fetched_at": "2026-12-14T15:03:16+00:00"
+  "rising": [
+   {
+    "term": "offline",
+    "count": 7,
+    "lift": 14.4,
+    "examples": [
+     {
+      "title": "Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation",
+      "url": "http://arxiv.org/abs/2612.22753v1"
+     },
+     {
+      "title": "Resolving Ambiguity in Unmarked Urdu Text: A Compact Convolutional Tagger with Lexical Priors for Offline Diacritic Restoration",
+      "url": "http://arxiv.org/abs/2612.22337v1"
+     }
+    ]
+   },
+   {
+    "term": "function",
+    "count": 6,
+    "lift": 12.4,
+    "examples": [
+     {
+      "title": "Unified Weakly Modular Function Guarantees",
+      "url": "http://arxiv.org/abs/2612.22912v1"
+     },
+     {
+      "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+      "url": "http://arxiv.org/abs/2612.22897v1"
+     }
+    ]
+   },
+   {
+    "term": "plan",
+    "count": 5,
+    "lift": 10.3,
+    "examples": [
+     {
+      "title": "From Structural Distances to Metric Learning: A Conceptual Review of Architectural Floor Plan Retrieval Methods",
+      "url": "http://arxiv.org/abs/2612.22387v1"
+     },
+     {
+      "title": "PMD: Plan Memory Diffuser for Preference Offline Planning",
+      "url": "http://arxiv.org/abs/2612.22278v1"
+     }
+    ]
+   },
+   {
+    "term": "rlvr",
+    "count": 4,
+    "lift": 8.2,
+    "examples": [
+     {
+      "title": "Does PROF Fix What It Claims? A Diagnostic Evaluation of Process Consistency Filtering in RLVR",
+      "url": "http://arxiv.org/abs/2612.22800v1"
+     },
+     {
+      "title": "Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR",
+      "url": "http://arxiv.org/abs/2612.22677v1"
+     }
+    ]
+   },
+   {
+    "term": "that",
+    "count": 4,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "url": "http://arxiv.org/abs/2612.22951v1"
+     },
+     {
+      "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+      "url": "http://arxiv.org/abs/2612.22068v1"
+     }
+    ]
+   },
+   {
+    "term": "student",
+    "count": 4,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "Opposites Attract: Deep Graph Anticlustering for Fair Student Group Formation",
+      "url": "http://arxiv.org/abs/2612.22471v1"
+     },
+     {
+      "title": "Beyond Teacher Preference: Adapting On-Policy Distillation to Student Capability",
+      "url": "http://arxiv.org/abs/2612.21617v1"
+     }
+    ]
+   },
+   {
+    "term": "rules",
+    "count": 4,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "Reconstructing Corporate Climate Disclosure Scores from Public Rules and Coarse Labels",
+      "url": "http://arxiv.org/abs/2612.22546v1"
+     },
+     {
+      "title": "RACER: Role-Aligned Construction for Exploration Rules in LLM Agents",
+      "url": "http://arxiv.org/abs/2612.21493v1"
+     }
+    ]
+   },
+   {
+    "term": "ranking",
+    "count": 4,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "Bridging Generation and Ranking in Graph-Edit Retrosynthesis",
+      "url": "http://arxiv.org/abs/2612.21760v1"
+     },
+     {
+      "title": "When Stable Explanations Disagree: Disentangling Within-Model an Cross-Model Shap Feature Ranking Stability in Tabular Classification",
+      "url": "http://arxiv.org/abs/2612.21520v1"
+     }
+    ]
+   }
+  ],
+  "fetched_at": "2026-12-15T12:03:55+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
