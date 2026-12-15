@@ -1,22 +1,17 @@
 {
- "generated_at": "2026-12-15T18:03:34+00:00",
+ "generated_at": "2026-12-15T19:03:22+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1308,
-   "stories_7d": 7944,
+   "stories_24h": 1311,
+   "stories_7d": 7943,
    "spikes": {
     "deepseek": {
-     "now": 8,
-     "usual": 1.3,
-     "lift": 3.5,
+     "now": 7,
+     "usual": 1.4,
+     "lift": 2.9,
      "unit": "stories today",
      "examples": [
-      {
-       "title": "Uncensored DeepSeek 4.1 Flash 1214",
-       "url": "https://news.ycombinator.com/item?id=50894217",
-       "points": 4
-      },
       {
        "title": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
        "url": "https://news.ycombinator.com/item?id=50907726",
@@ -26,6 +21,11 @@
        "title": "DeepSeek-v4.1-Flash-1214: More Autonomy, Less Effort",
        "url": "https://news.ycombinator.com/item?id=50899347",
        "points": 3
+      },
+      {
+       "title": "DeepSeek v4.1 Flash 1214 review and behavioral analysis on my own tasks",
+       "url": "https://news.ycombinator.com/item?id=50907207",
+       "points": 2
       }
      ]
     }
@@ -33,58 +33,58 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     36
+     35
     ],
     [
      "OpenAI / ChatGPT",
-     27
+     24
     ],
     [
      "Nvidia",
-     10
+     13
     ],
     [
      "DeepSeek",
-     8
+     7
     ],
     [
      "Google Gemini",
-     5
+     3
     ],
     [
      "Microsoft Copilot",
      1
     ]
    ],
-   "as_of": "2026-12-15T18:03:34+00:00"
+   "as_of": "2026-12-15T19:03:22+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 270,
+   "samples_in_baseline": 271,
    "sample_seconds": 120,
-   "posts_sampled": 4777,
-   "ai_posts_per_hour": 450,
+   "posts_sampled": 4903,
+   "ai_posts_per_hour": 510,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     240
+     "Anthropic / Claude",
+     180
     ],
     [
-     "Google Gemini",
-     90
+     "OpenAI / ChatGPT",
+     180
     ],
     [
      "Nvidia",
-     60
+     90
     ],
     [
-     "Anthropic / Claude",
+     "xAI / Grok",
      60
     ]
    ],
-   "as_of": "2026-12-15T18:03:34+00:00"
+   "as_of": "2026-12-15T19:03:22+00:00"
   },
   "x": {
    "ok": true,
@@ -363,16 +363,11 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 8,
-     "usual": 1.3,
-     "lift": 3.5,
+     "now": 7,
+     "usual": 1.4,
+     "lift": 2.9,
      "unit": "stories today",
      "examples": [
-      {
-       "title": "Uncensored DeepSeek 4.1 Flash 1214",
-       "url": "https://news.ycombinator.com/item?id=50894217",
-       "points": 4
-      },
       {
        "title": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
        "url": "https://news.ycombinator.com/item?id=50907726",
@@ -382,6 +377,11 @@
        "title": "DeepSeek-v4.1-Flash-1214: More Autonomy, Less Effort",
        "url": "https://news.ycombinator.com/item?id=50899347",
        "points": 3
+      },
+      {
+       "title": "DeepSeek v4.1 Flash 1214 review and behavioral analysis on my own tasks",
+       "url": "https://news.ycombinator.com/item?id=50907207",
+       "points": 2
       }
      ]
     },
@@ -393,10 +393,10 @@
      "examples": []
     }
    },
-   "lift": 3.5,
+   "lift": 3.4,
    "serious": false,
    "urgent": false,
-   "score": 5.2
+   "score": 5.1
   },
   {
    "key": "nvidia+trouble",
@@ -425,14 +425,14 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 4521,
+    "stars": 4919,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1768,
+    "stars": 1782,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
@@ -446,9 +446,16 @@
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1109,
+    "stars": 1111,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
+   },
+   {
+    "name": "future-agi/omega",
+    "url": "https://github.com/future-agi/omega",
+    "stars": 810,
+    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
@@ -458,16 +465,9 @@
     "created": "2026-12-12"
    },
    {
-    "name": "future-agi/omega",
-    "url": "https://github.com/future-agi/omega",
-    "stars": 776,
-    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-    "created": "2026-12-10"
-   },
-   {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 757,
+    "stars": 758,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },

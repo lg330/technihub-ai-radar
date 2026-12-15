@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:02:53+00:00",
+ "generated_at": "2026-12-15T19:02:52+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "outlet": "TechCrunch",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 19
+   "items": 18
   },
   {
    "outlet": "Engadget",
@@ -83,94 +83,25 @@
    "items": 3
   }
  ],
- "headlines_24h": 64,
- "headlines_7d_sample": 311,
+ "headlines_24h": 62,
+ "headlines_7d_sample": 319,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "computer",
-   "count": 4,
-   "prev": 0,
-   "lift": 19.4,
-   "examples": [
-    {
-     "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-     "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "siri recap",
-   "count": 3,
-   "prev": 0,
-   "lift": 14.6,
-   "examples": [
-    {
-     "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
-     "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Apple is delaying Siri Recap and Live Rewind",
-     "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "ios",
-   "count": 3,
-   "prev": 1,
-   "lift": 7.3,
-   "examples": [
-    {
-     "title": "Claude now lets you create widgets on iOS and Android",
-     "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Claude can build widgets for iOS and Android devices",
-     "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Apple’s iOS 27.3 update expands Siri AI",
-     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-     "domain": "The Verge"
-    }
-   ]
-  },
   {
    "term": "helping",
    "count": 3,
    "prev": 1,
-   "lift": 7.3,
+   "lift": 7.7,
    "examples": [
-    {
-     "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-     "domain": "The Verge"
-    },
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
      "domain": "CNBC"
+    },
+    {
+     "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+     "domain": "The Verge"
     },
     {
      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
@@ -183,17 +114,17 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.3,
+   "lift": 7.7,
    "examples": [
-    {
-     "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-     "domain": "The Guardian"
-    },
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
      "domain": "CNBC"
+    },
+    {
+     "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+     "domain": "The Guardian"
     },
     {
      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
@@ -203,56 +134,10 @@
    ]
   },
   {
-   "term": "burnham",
-   "count": 3,
-   "prev": 1,
-   "lift": 7.3,
-   "examples": [
-    {
-     "title": "Burnham plans to embed AI across UK public services and economy",
-     "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
-     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "update",
-   "count": 3,
-   "prev": 2,
-   "lift": 4.9,
-   "examples": [
-    {
-     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Apple’s iOS 27.3 update expands Siri AI",
-     "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-     "domain": "The Verge"
-    },
-    {
-     "title": "If your latest Windows 11 update failed, here’s why – and what to do next",
-     "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
-   "term": "trump",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.4,
+   "term": "live",
+   "count": 4,
+   "prev": 3,
+   "lift": 5.1,
    "examples": [
     {
      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
@@ -265,9 +150,55 @@
      "domain": "The Guardian"
     },
     {
-     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-     "domain": "The New York Times"
+     "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
+     "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "android",
+   "count": 3,
+   "prev": 2,
+   "lift": 5.1,
+   "examples": [
+    {
+     "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
+     "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Claude now lets you create widgets on iOS and Android",
+     "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Claude can build widgets for iOS and Android devices",
+     "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "g20",
+   "count": 3,
+   "prev": 3,
+   "lift": 3.9,
+   "examples": [
+    {
+     "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
+     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
+     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+     "domain": "The Guardian"
     }
    ]
   },
@@ -275,7 +206,7 @@
    "term": "raises",
    "count": 3,
    "prev": 7,
-   "lift": 1.8,
+   "lift": 1.9,
    "examples": [
     {
      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -291,6 +222,29 @@
      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "openai",
+   "count": 4,
+   "prev": 11,
+   "lift": 1.7,
+   "examples": [
+    {
+     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+     "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+     "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+     "domain": "CNBC"
     }
    ]
   },
@@ -313,6 +267,52 @@
     {
      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
      "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "google",
+   "count": 5,
+   "prev": 22,
+   "lift": 1.1,
+   "examples": [
+    {
+     "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+     "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "anthropic",
+   "count": 3,
+   "prev": 16,
+   "lift": 0.9,
+   "examples": [
+    {
+     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+     "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
      "domain": "CNBC"
     }
    ]

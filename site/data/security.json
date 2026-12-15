@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:01:20+00:00",
+ "generated_at": "2026-12-15T19:01:18+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -384,17 +384,6 @@
    ],
    "summary": "SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the create_table tool passed user-supplied SQL to validateCreateTableQuery, which verified that the text started with CREATE TABLE but did ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631"
-  },
-  {
-   "id": "CVE-2026-147571",
-   "keyword": "llm",
-   "published": "2026-12-08T18:24:18.100",
-   "severity": [
-    "MEDIUM",
-    6.9
-   ],
-   "summary": "llm-d-router 0.4.0 through 1.1.0 contains a server-side request forgery vulnerability in the P/D routing sidecar because --enable-ssrf-protection defaults to false. Unauthenticated attackers reaching the sidecar port can set the x-llm-d-prefiller-host-port header to make the deco",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-147571"
   }
  ]
 }
