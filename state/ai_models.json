@@ -17,9 +17,12 @@
   "model": "ministral-3b-2512"
  },
  "nvidia": {
-  "bad": [],
+  "bad": [
+   "minimaxai/minimax-m3.1-flash",
+   "z-ai/glm-5.3-flash"
+  ],
   "day": "2026-12-15",
-  "model": "minimaxai/minimax-m3.1-flash"
+  "model": "qwen/qwen4-35b-a3b"
  },
  "openrouter": {
   "bad": [],
