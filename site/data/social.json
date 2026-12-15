@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T15:03:20+00:00",
+ "generated_at": "2026-12-15T15:58:57+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1278,
-   "stories_7d": 7937,
+   "stories_24h": 1295,
+   "stories_7d": 7919,
    "spikes": {
     "deepseek": {
      "now": 6,
@@ -40,12 +40,12 @@
      21
     ],
     [
-     "Nvidia",
+     "Google Gemini",
      9
     ],
     [
-     "Google Gemini",
-     9
+     "Nvidia",
+     8
     ],
     [
      "DeepSeek",
@@ -56,43 +56,58 @@
      2
     ]
    ],
-   "as_of": "2026-12-15T15:03:20+00:00"
+   "as_of": "2026-12-15T15:58:57+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 267,
-   "sample_seconds": 121,
-   "posts_sampled": 4505,
-   "ai_posts_per_hour": 952,
-   "spikes": {},
+   "samples_in_baseline": 268,
+   "sample_seconds": 120,
+   "posts_sampled": 6161,
+   "ai_posts_per_hour": 1710,
+   "spikes": {
+    "openai": {
+     "now": 450,
+     "usual": 120,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    },
+    "anthropic": {
+     "now": 450,
+     "usual": 90,
+     "lift": 3.8,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     298
-    ],
-    [
-     "Nvidia",
-     238
+     450
     ],
     [
      "Anthropic / Claude",
-     238
+     450
     ],
     [
-     "DeepSeek",
-     60
+     "Nvidia",
+     420
     ],
     [
      "Google Gemini",
+     120
+    ],
+    [
+     "xAI / Grok",
      60
     ],
     [
-     "Microsoft Copilot",
+     "Meta AI / Llama",
      60
     ]
    ],
-   "as_of": "2026-12-15T15:03:20+00:00"
+   "as_of": "2026-12-15T15:58:57+00:00"
   },
   "x": {
    "ok": true,
@@ -398,6 +413,42 @@
    "serious": false,
    "urgent": false,
    "score": 5.1
+  },
+  {
+   "key": "anthropic",
+   "label": "Anthropic / Claude",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 450,
+     "usual": 90,
+     "lift": 3.8,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 3.8,
+   "serious": false,
+   "urgent": false,
+   "score": 3.8
+  },
+  {
+   "key": "openai",
+   "label": "OpenAI / ChatGPT",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 450,
+     "usual": 120,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 3.0,
+   "serious": false,
+   "urgent": false,
+   "score": 3.0
   }
  ],
  "urgent": [],
@@ -408,49 +459,49 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 3146,
+    "stars": 3620,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1728,
+    "stars": 1740,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1381,
+    "stars": 1384,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1102,
+    "stars": 1106,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 796,
+    "stars": 798,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 747,
+    "stars": 749,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 657,
+    "stars": 685,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
