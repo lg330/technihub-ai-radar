@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-15T21:03:34+00:00",
+ "generated_at": "2026-12-15T22:04:03+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1306,
-   "stories_7d": 7916,
+   "stories_24h": 1351,
+   "stories_7d": 7917,
    "spikes": {
     "deepseek": {
-     "now": 7,
+     "now": 8,
      "usual": 1.4,
-     "lift": 2.9,
+     "lift": 3.3,
      "unit": "stories today",
      "examples": [
       {
@@ -23,9 +23,9 @@
        "points": 3
       },
       {
-       "title": "DeepSeek v4.1 Flash 1214 review and behavioral analysis on my own tasks",
-       "url": "https://news.ycombinator.com/item?id=50907207",
-       "points": 2
+       "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
+       "url": "https://news.ycombinator.com/item?id=50910644",
+       "points": 3
       }
      ]
     }
@@ -37,58 +37,62 @@
     ],
     [
      "OpenAI / ChatGPT",
-     24
+     26
     ],
     [
      "Nvidia",
-     14
+     15
     ],
     [
      "DeepSeek",
-     7
+     8
     ],
     [
      "Google Gemini",
-     3
+     4
     ],
     [
      "Meta AI / Llama",
      1
     ]
    ],
-   "as_of": "2026-12-15T21:03:34+00:00"
+   "as_of": "2026-12-15T22:04:03+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 273,
-   "sample_seconds": 120,
-   "posts_sampled": 4334,
-   "ai_posts_per_hour": 600,
+   "samples_in_baseline": 274,
+   "sample_seconds": 121,
+   "posts_sampled": 4454,
+   "ai_posts_per_hour": 684,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     210
-    ],
-    [
      "Nvidia",
-     150
+     208
     ],
     [
      "Anthropic / Claude",
-     120
+     179
     ],
     [
-     "xAI / Grok",
-     90
+     "OpenAI / ChatGPT",
+     119
+    ],
+    [
+     "Google Gemini",
+     60
     ],
     [
      "Microsoft Copilot",
      30
+    ],
+    [
+     "Hugging Face",
+     30
     ]
    ],
-   "as_of": "2026-12-15T21:03:34+00:00"
+   "as_of": "2026-12-15T22:04:03+00:00"
   },
   "x": {
    "ok": true,
@@ -352,9 +356,9 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 7,
+     "now": 8,
      "usual": 1.4,
-     "lift": 2.9,
+     "lift": 3.3,
      "unit": "stories today",
      "examples": [
       {
@@ -368,17 +372,17 @@
        "points": 3
       },
       {
-       "title": "DeepSeek v4.1 Flash 1214 review and behavioral analysis on my own tasks",
-       "url": "https://news.ycombinator.com/item?id=50907207",
-       "points": 2
+       "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
+       "url": "https://news.ycombinator.com/item?id=50910644",
+       "points": 3
       }
      ]
     }
    },
-   "lift": 2.9,
+   "lift": 3.3,
    "serious": false,
    "urgent": false,
-   "score": 2.9
+   "score": 3.3
   }
  ],
  "urgent": [],
@@ -389,42 +393,42 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 5597,
+    "stars": 5878,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1807,
+    "stars": 1813,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1399,
+    "stars": 1401,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1114,
+    "stars": 1117,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 851,
+    "stars": 862,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 799,
+    "stars": 800,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
@@ -438,7 +442,7 @@
    {
     "name": "ThinkOffApp/tensorfold-iphone",
     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-    "stars": 421,
+    "stars": 422,
     "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
     "created": "2026-12-08"
    }

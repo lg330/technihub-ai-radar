@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:01:31+00:00",
+ "generated_at": "2026-12-15T22:01:13+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -13,17 +13,6 @@
    ],
    "summary": "Schmitech ORBIT before 2.23.2 contains a missing authentication vulnerability in the /ws/voice/{adapter_name} WebSocket endpoint that allows unauthenticated attackers to open voice sessions without an API key. Attackers can omit the api_key query parameter to consume paid OpenAI ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-152635"
-  },
-  {
-   "id": "CVE-2026-152623",
-   "keyword": "ollama",
-   "published": "2026-12-15T16:18:58.920",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "AudioMuse-AI 3.7.0 before 3.8.1 contains a server-side request forgery vulnerability that allows authenticated users to send server-side POST requests via the ollama_server_url parameter. Attackers can append /api/generate to a query string in chatPlaylist requests to bypass vali",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-152623"
   },
   {
    "id": "CVE-2026-151927",

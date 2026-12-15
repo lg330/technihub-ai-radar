@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:03:05+00:00",
+ "generated_at": "2026-12-15T22:03:21+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 3
+   "items": 2
   }
  ],
- "headlines_24h": 59,
- "headlines_7d_sample": 324,
+ "headlines_24h": 62,
+ "headlines_7d_sample": 323,
  "baseline_note": null,
  "rising": [
   {
    "term": "helping",
    "count": 3,
    "prev": 1,
-   "lift": 8.2,
+   "lift": 7.8,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -114,7 +114,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 8.2,
+   "lift": 7.8,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -134,48 +134,48 @@
    ]
   },
   {
-   "term": "android",
-   "count": 3,
-   "prev": 2,
-   "lift": 5.5,
+   "term": "trump",
+   "count": 5,
+   "prev": 5,
+   "lift": 4.3,
    "examples": [
     {
-     "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
-     "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
-     "domain": "Engadget"
+     "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+     "domain": "The Guardian"
     },
-    {
-     "title": "Claude now lets you create widgets on iOS and Android",
-     "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Claude can build widgets for iOS and Android devices",
-     "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-     "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "g20",
-   "count": 3,
-   "prev": 3,
-   "lift": 4.1,
-   "examples": [
     {
      "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
      "domain": "The Guardian"
     },
     {
-     "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+     "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
      "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "free",
+   "count": 3,
+   "prev": 4,
+   "lift": 3.1,
+   "examples": [
+    {
+     "title": "Gemini’s computer use is now free on Mac",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "domain": "The Verge"
     },
     {
-     "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
-     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-     "domain": "The Guardian"
+     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+     "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -204,24 +204,47 @@
   },
   {
    "term": "google",
-   "count": 5,
+   "count": 7,
    "prev": 23,
-   "lift": 1.1,
+   "lift": 1.5,
    "examples": [
+    {
+     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "domain": "The Verge"
+    },
     {
      "title": "New York Times enters AI content partnership with Google",
      "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
      "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "openai",
+   "count": 3,
+   "prev": 13,
+   "lift": 1.1,
+   "examples": [
+    {
+     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+     "domain": "ZDNET"
     },
     {
-     "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-     "domain": "The Verge"
+     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+     "domain": "CNBC"
     },
     {
-     "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-     "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-     "domain": "Ars Technica"
+     "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+     "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+     "domain": "The New York Times"
     }
    ]
   },
@@ -229,7 +252,7 @@
    "term": "anthropic",
    "count": 3,
    "prev": 16,
-   "lift": 1.0,
+   "lift": 0.9,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -250,10 +273,15 @@
   },
   {
    "term": "nvidia",
-   "count": 4,
-   "prev": 45,
-   "lift": 0.5,
+   "count": 5,
+   "prev": 43,
+   "lift": 0.6,
    "examples": [
+    {
+     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "Nvidia reportedly pauses AI chip shipments to China",
      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
@@ -263,11 +291,6 @@
      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-     "domain": "The New York Times"
     }
    ]
   }
