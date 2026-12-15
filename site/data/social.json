@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T15:58:57+00:00",
+ "generated_at": "2026-12-15T16:04:07+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1295,
+   "stories_24h": 1294,
    "stories_7d": 7919,
    "spikes": {
     "deepseek": {
@@ -56,58 +56,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-15T15:58:57+00:00"
+   "as_of": "2026-12-15T16:04:07+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 268,
    "sample_seconds": 120,
-   "posts_sampled": 6161,
-   "ai_posts_per_hour": 1710,
-   "spikes": {
-    "openai": {
-     "now": 450,
-     "usual": 120,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "anthropic": {
-     "now": 450,
-     "usual": 90,
-     "lift": 3.8,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4472,
+   "ai_posts_per_hour": 720,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     450
+     360
     ],
     [
      "Anthropic / Claude",
-     450
+     210
     ],
     [
      "Nvidia",
-     420
+     90
     ],
     [
-     "Google Gemini",
-     120
+     "Qwen (Alibaba)",
+     30
     ],
     [
-     "xAI / Grok",
-     60
-    ],
-    [
-     "Meta AI / Llama",
-     60
+     "DeepSeek",
+     30
     ]
    ],
-   "as_of": "2026-12-15T15:58:57+00:00"
+   "as_of": "2026-12-15T16:04:07+00:00"
   },
   "x": {
    "ok": true,
@@ -459,7 +440,7 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 3620,
+    "stars": 3661,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
@@ -501,7 +482,7 @@
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 685,
+    "stars": 688,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },

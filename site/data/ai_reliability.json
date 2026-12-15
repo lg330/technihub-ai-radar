@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:01:25+00:00",
+ "generated_at": "2026-12-15T16:06:39+00:00",
  "services_watched": 48,
  "people_down": {
   "start": "2026-12-08T14:00:00+00:00",
@@ -579,7 +579,7 @@
     "days": 9,
     "checks": 874,
     "answered_pct": 100.0,
-    "median_ms": 110,
+    "median_ms": 111,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1355,8 +1355,8 @@
     "major": 1,
     "per_30d": 5.0,
     "since": null,
-    "hours": 3.7,
-    "median_fix_min": 57,
+    "hours": 4.5,
+    "median_fix_min": 50,
     "durations": "approximate (first to last update)",
     "longest": {
      "title": "Microsoft Azure is down on OpenRouter",
@@ -1372,8 +1372,8 @@
     "major": 3,
     "per_30d": 3.6,
     "since": "2026-09-23",
-    "hours": 52.5,
-    "median_fix_min": 96,
+    "hours": 53.3,
+    "median_fix_min": 82,
     "durations": "approximate (first to last update)",
     "longest": {
      "title": "Meta Provider API calls are failing on OpenRouter with error 401.",
@@ -1387,7 +1387,7 @@
    "last_incident": {
     "title": "Elevated errors on Google Gemini models",
     "start": "2026-12-15T15:07:00+00:00",
-    "minutes": null,
+    "minutes": 50,
     "impact": "minor",
     "url": "https://status.openrouter.ai/552ca7ee-a6df-4940-ad08-3ba5c7f6affc"
    },
