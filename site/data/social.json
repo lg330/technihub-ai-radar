@@ -1,31 +1,31 @@
 {
- "generated_at": "2026-12-15T12:03:55+00:00",
+ "generated_at": "2026-12-15T13:03:12+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1233,
-   "stories_7d": 7929,
+   "stories_24h": 1242,
+   "stories_7d": 7924,
    "spikes": {
     "deepseek": {
-     "now": 11,
-     "usual": 0.6,
-     "lift": 7.0,
+     "now": 8,
+     "usual": 1.0,
+     "lift": 4.0,
      "unit": "stories today",
      "examples": [
       {
-       "title": "DeepSeek-v4.1-Flash-1214",
-       "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 2210
-      },
-      {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 176
+       "points": 179
       },
       {
-       "title": "DeepSeek-v4.1-Flash-1214 weights are out",
-       "url": "https://news.ycombinator.com/item?id=50888693",
-       "points": 79
+       "title": "Uncensored DeepSeek 4.1 Flash 1214",
+       "url": "https://news.ycombinator.com/item?id=50894217",
+       "points": 4
+      },
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://news.ycombinator.com/item?id=50889352",
+       "points": 4
       }
      ]
     }
@@ -33,19 +33,19 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     31
+     33
     ],
     [
      "OpenAI / ChatGPT",
-     21
-    ],
-    [
-     "DeepSeek",
-     11
+     20
     ],
     [
      "Nvidia",
      10
+    ],
+    [
+     "DeepSeek",
+     8
     ],
     [
      "Google Gemini",
@@ -56,63 +56,55 @@
      2
     ]
    ],
-   "as_of": "2026-12-15T12:03:55+00:00"
+   "as_of": "2026-12-15T13:03:12+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 264,
+   "samples_in_baseline": 265,
    "sample_seconds": 120,
-   "posts_sampled": 2881,
-   "ai_posts_per_hour": 1050,
-   "spikes": {
-    "openai": {
-     "now": 480,
-     "usual": 120,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 3345,
+   "ai_posts_per_hour": 420,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     480
-    ],
-    [
-     "Nvidia",
      150
-    ],
-    [
-     "Anthropic / Claude",
-     150
-    ],
-    [
-     "DeepSeek",
-     90
-    ],
-    [
-     "xAI / Grok",
-     60
     ],
     [
      "Google Gemini",
+     90
+    ],
+    [
+     "Anthropic / Claude",
+     60
+    ],
+    [
+     "Nvidia",
+     60
+    ],
+    [
+     "Microsoft Copilot",
      60
     ]
    ],
-   "as_of": "2026-12-15T12:03:55+00:00"
+   "as_of": "2026-12-15T13:03:12+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {},
+   "spikes": {
+    "deepseek": {
+     "now": 372,
+     "usual": 108,
+     "lift": 3.4,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
    "down_chatter": {
-    "start": "2026-12-08T10:00:00+00:00",
+    "start": "2026-12-08T14:00:00+00:00",
     "hourly": [
-     4,
-     2,
-     1,
-     1,
      5,
      1,
      0,
@@ -276,7 +268,11 @@
      3,
      1,
      0,
-     1
+     1,
+     2,
+     1,
+     2,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -284,76 +280,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1839
+     2032
     ],
     [
      "xAI / Grok",
-     768
-    ],
-    [
-     "Anthropic / Claude",
-     611
+     971
     ],
     [
      "Nvidia",
-     501
+     826
+    ],
+    [
+     "Anthropic / Claude",
+     736
     ],
     [
      "DeepSeek",
-     312
+     372
     ],
     [
      "Microsoft Copilot",
-     48
+     98
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 132320,
-   "mentions_usual_day": 109677,
+   "mentions_24h": 135039,
+   "mentions_usual_day": 109199,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 49168,
-     "usual": 33980
+     "h24": 51840,
+     "usual": 33852
     },
     {
      "name": "xAI / Grok",
-     "h24": 28102,
-     "usual": 26969
+     "h24": 28029,
+     "usual": 26828
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 21084,
-     "usual": 21605
+     "h24": 20538,
+     "usual": 21582
     },
     {
      "name": "Nvidia",
-     "h24": 17392,
-     "usual": 18038
+     "h24": 18229,
+     "usual": 17740
     },
     {
      "name": "DeepSeek",
-     "h24": 10072,
-     "usual": 2592
+     "h24": 9907,
+     "usual": 2764
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1988,
-     "usual": 1728
+     "h24": 2028,
+     "usual": 1693
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1530,
-     "usual": 1622
+     "h24": 1509,
+     "usual": 1616
     },
     {
      "name": "Google Gemini",
-     "h24": 1051,
-     "usual": 1266
+     "h24": 1080,
+     "usual": 1249
     }
    ],
-   "as_of": "2026-12-15T09:08:57+00:00",
-   "requests_today": 75,
+   "as_of": "2026-12-15T13:03:12+00:00",
+   "requests_today": 100,
    "daily_cap": 150
   }
  },
@@ -364,54 +360,85 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 11,
-     "usual": 0.6,
-     "lift": 7.0,
+     "now": 8,
+     "usual": 1.0,
+     "lift": 4.0,
      "unit": "stories today",
      "examples": [
       {
-       "title": "DeepSeek-v4.1-Flash-1214",
-       "url": "https://news.ycombinator.com/item?id=50889013",
-       "points": 2210
-      },
-      {
        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
        "url": "https://news.ycombinator.com/item?id=50890044",
-       "points": 176
+       "points": 179
       },
       {
-       "title": "DeepSeek-v4.1-Flash-1214 weights are out",
-       "url": "https://news.ycombinator.com/item?id=50888693",
-       "points": 79
+       "title": "Uncensored DeepSeek 4.1 Flash 1214",
+       "url": "https://news.ycombinator.com/item?id=50894217",
+       "points": 4
+      },
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://news.ycombinator.com/item?id=50889352",
+       "points": 4
       }
      ]
-    }
-   },
-   "lift": 7.0,
-   "serious": false,
-   "urgent": false,
-   "score": 7.0
-  },
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 480,
-     "usual": 120,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
+    },
+    "x": {
+     "now": 372,
+     "usual": 108,
+     "lift": 3.4,
+     "unit": "posts in the last hour",
      "examples": []
     }
    },
-   "lift": 3.2,
+   "lift": 4.0,
    "serious": false,
-   "urgent": false,
-   "score": 3.2
+   "urgent": true,
+   "score": 6.0
   }
  ],
- "urgent": [],
+ "urgent": [
+  {
+   "key": "deepseek",
+   "label": "DeepSeek",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "hacker_news": {
+     "now": 8,
+     "usual": 1.0,
+     "lift": 4.0,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+       "url": "https://news.ycombinator.com/item?id=50890044",
+       "points": 179
+      },
+      {
+       "title": "Uncensored DeepSeek 4.1 Flash 1214",
+       "url": "https://news.ycombinator.com/item?id=50894217",
+       "points": 4
+      },
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://news.ycombinator.com/item?id=50889352",
+       "points": 4
+      }
+     ]
+    },
+    "x": {
+     "now": 372,
+     "usual": 108,
+     "lift": 3.4,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 4.0,
+   "serious": false,
+   "urgent": true,
+   "score": 6.0
+  }
+ ],
  "github": {
   "ok": true,
   "since": "2026-12-08",
@@ -419,21 +446,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 1737,
+    "stars": 2192,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1677,
+    "stars": 1693,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1375,
+    "stars": 1376,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -454,21 +481,21 @@
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 731,
+    "stars": 737,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 561,
+    "stars": 589,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "ThinkOffApp/tensorfold-iphone",
     "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-    "stars": 415,
+    "stars": 416,
     "about": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apac",
     "created": "2026-12-08"
    }
