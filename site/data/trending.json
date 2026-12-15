@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:03:37+00:00",
+ "generated_at": "2026-12-15T17:03:02+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -79,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 4
+   "items": 5
   }
  ],
- "headlines_24h": 67,
- "headlines_7d_sample": 308,
+ "headlines_24h": 65,
+ "headlines_7d_sample": 314,
  "baseline_note": null,
  "rising": [
   {
    "term": "computer",
    "count": 4,
    "prev": 0,
-   "lift": 18.4,
+   "lift": 19.3,
    "examples": [
     {
      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
@@ -113,7 +114,7 @@
    "term": "siri",
    "count": 6,
    "prev": 1,
-   "lift": 13.8,
+   "lift": 14.5,
    "examples": [
     {
      "title": "Apple's Siri AI is now on HomePod mini 2",
@@ -136,7 +137,7 @@
    "term": "ios",
    "count": 3,
    "prev": 1,
-   "lift": 7.1,
+   "lift": 7.2,
    "examples": [
     {
      "title": "Claude now lets you create widgets on iOS and Android",
@@ -156,10 +157,33 @@
    ]
   },
   {
+   "term": "helping",
+   "count": 3,
+   "prev": 1,
+   "lift": 7.2,
+   "examples": [
+    {
+     "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.1,
+   "lift": 7.2,
    "examples": [
     {
      "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
@@ -182,7 +206,7 @@
    "term": "burnham",
    "count": 3,
    "prev": 1,
-   "lift": 7.1,
+   "lift": 7.2,
    "examples": [
     {
      "title": "Burnham plans to embed AI across UK public services and economy",
@@ -202,33 +226,56 @@
    ]
   },
   {
-   "term": "gemini",
-   "count": 6,
-   "prev": 7,
-   "lift": 3.6,
+   "term": "trump",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.4,
    "examples": [
     {
-     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+     "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "ceo",
+   "count": 4,
+   "prev": 8,
+   "lift": 2.1,
+   "examples": [
+    {
+     "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+     "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
      "domain": "CNBC"
     },
     {
-     "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-     "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Google Takes on Meta’s Muse With Gemini Agent",
-     "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-     "domain": "Wired"
+     "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+     "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+     "domain": "CNBC"
     }
    ]
   },
   {
    "term": "raises",
-   "count": 4,
-   "prev": 6,
-   "lift": 2.7,
+   "count": 3,
+   "prev": 7,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -248,71 +295,25 @@
    ]
   },
   {
-   "term": "trump",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.4,
+   "term": "google",
+   "count": 4,
+   "prev": 21,
+   "lift": 0.9,
    "examples": [
     {
-     "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+     "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+     "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
      "domain": "The Guardian"
     },
     {
-     "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – politics live",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-     "domain": "The Guardian"
+     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+     "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+     "domain": "Wired"
     },
     {
-     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "ceo",
-   "count": 3,
-   "prev": 8,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-     "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "nvidia",
-   "count": 5,
-   "prev": 46,
-   "lift": 0.5,
-   "examples": [
-    {
-     "title": "Nvidia reportedly pauses AI chip shipments to China",
-     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-     "domain": "The New York Times"
     }
    ]
   }

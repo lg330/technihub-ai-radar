@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-15T16:04:07+00:00",
+ "generated_at": "2026-12-15T17:03:34+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1294,
-   "stories_7d": 7919,
+   "stories_24h": 1298,
+   "stories_7d": 7929,
    "spikes": {
     "deepseek": {
-     "now": 6,
+     "now": 7,
      "usual": 1.3,
-     "lift": 2.6,
+     "lift": 3.1,
      "unit": "stories today",
      "examples": [
       {
@@ -33,15 +33,11 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     33
+     34
     ],
     [
      "OpenAI / ChatGPT",
-     21
-    ],
-    [
-     "Google Gemini",
-     9
+     25
     ],
     [
      "Nvidia",
@@ -49,66 +45,69 @@
     ],
     [
      "DeepSeek",
-     6
+     7
+    ],
+    [
+     "Google Gemini",
+     7
     ],
     [
      "Microsoft Copilot",
      2
     ]
    ],
-   "as_of": "2026-12-15T16:04:07+00:00"
+   "as_of": "2026-12-15T17:03:34+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 268,
-   "sample_seconds": 120,
-   "posts_sampled": 4472,
-   "ai_posts_per_hour": 720,
+   "samples_in_baseline": 269,
+   "sample_seconds": 121,
+   "posts_sampled": 4880,
+   "ai_posts_per_hour": 536,
    "spikes": {},
    "most_mentioned": [
     [
+     "Nvidia",
+     179
+    ],
+    [
      "OpenAI / ChatGPT",
-     360
+     179
     ],
     [
      "Anthropic / Claude",
-     210
+     149
     ],
     [
-     "Nvidia",
-     90
-    ],
-    [
-     "Qwen (Alibaba)",
-     30
-    ],
-    [
-     "DeepSeek",
+     "Meta AI / Llama",
      30
     ]
    ],
-   "as_of": "2026-12-15T16:04:07+00:00"
+   "as_of": "2026-12-15T17:03:34+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {
     "deepseek": {
-     "now": 372,
-     "usual": 108,
+     "now": 368,
+     "usual": 107,
      "lift": 3.4,
+     "unit": "posts in the last hour",
+     "examples": []
+    },
+    "nvidia+trouble": {
+     "now": 42,
+     "usual": 12,
+     "lift": 3.2,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
    "down_chatter": {
-    "start": "2026-12-08T14:00:00+00:00",
+    "start": "2026-12-08T18:00:00+00:00",
     "hourly": [
-     5,
-     1,
-     0,
-     1,
      1,
      5,
      4,
@@ -199,7 +198,7 @@
      1,
      3,
      2,
-     1,
+     2,
      2,
      1,
      2,
@@ -265,13 +264,17 @@
      6,
      5,
      1,
-     3,
+     2,
      1,
      0,
      1,
      2,
      1,
      2,
+     1,
+     2,
+     2,
+     3,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -280,76 +283,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     2032
+     2499
     ],
     [
      "xAI / Grok",
-     971
-    ],
-    [
-     "Nvidia",
-     826
+     1341
     ],
     [
      "Anthropic / Claude",
-     736
+     1186
+    ],
+    [
+     "Nvidia",
+     1145
     ],
     [
      "DeepSeek",
-     372
+     368
     ],
     [
      "Microsoft Copilot",
-     98
+     144
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 135039,
-   "mentions_usual_day": 109199,
+   "mentions_24h": 135283,
+   "mentions_usual_day": 109098,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 51840,
-     "usual": 33852
+     "h24": 54572,
+     "usual": 33820
     },
     {
      "name": "xAI / Grok",
-     "h24": 28029,
-     "usual": 26828
+     "h24": 27788,
+     "usual": 26619
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 20538,
-     "usual": 21582
+     "h24": 19781,
+     "usual": 21725
     },
     {
      "name": "Nvidia",
-     "h24": 18229,
-     "usual": 17740
+     "h24": 18702,
+     "usual": 17343
     },
     {
      "name": "DeepSeek",
-     "h24": 9907,
-     "usual": 2764
+     "h24": 8039,
+     "usual": 3220
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 2028,
-     "usual": 1693
+     "h24": 2025,
+     "usual": 1663
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1509,
-     "usual": 1616
+     "h24": 1448,
+     "usual": 1610
     },
     {
      "name": "Google Gemini",
-     "h24": 1080,
-     "usual": 1249
+     "h24": 1156,
+     "usual": 1207
     }
    ],
-   "as_of": "2026-12-15T13:03:12+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-15T17:03:34+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -360,9 +363,9 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 6,
+     "now": 7,
      "usual": 1.3,
-     "lift": 2.6,
+     "lift": 3.1,
      "unit": "stories today",
      "examples": [
       {
@@ -383,8 +386,8 @@
      ]
     },
     "x": {
-     "now": 372,
-     "usual": 108,
+     "now": 368,
+     "usual": 107,
      "lift": 3.4,
      "unit": "posts in the last hour",
      "examples": []
@@ -396,40 +399,22 @@
    "score": 5.1
   },
   {
-   "key": "anthropic",
-   "label": "Anthropic / Claude",
+   "key": "nvidia+trouble",
+   "label": "Nvidia · problem reports (outage, leak, breach or legal)",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "bluesky": {
-     "now": 450,
-     "usual": 90,
-     "lift": 3.8,
-     "unit": "posts per hour (estimate)",
+    "x": {
+     "now": 42,
+     "usual": 12,
+     "lift": 3.2,
+     "unit": "posts in the last hour",
      "examples": []
     }
    },
-   "lift": 3.8,
-   "serious": false,
+   "lift": 3.2,
+   "serious": true,
    "urgent": false,
-   "score": 3.8
-  },
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 450,
-     "usual": 120,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": false,
-   "urgent": false,
-   "score": 3.0
+   "score": 4.2
   }
  ],
  "urgent": [],
@@ -440,21 +425,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 3661,
+    "stars": 4104,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "erkamyaman/sleepytoken",
     "url": "https://github.com/erkamyaman/sleepytoken",
-    "stars": 1740,
+    "stars": 1757,
     "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "created": "2026-12-08"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1384,
+    "stars": 1386,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -475,14 +460,14 @@
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 749,
+    "stars": 753,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 688,
+    "stars": 727,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
