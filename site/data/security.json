@@ -1,8 +1,184 @@
 {
- "generated_at": "2026-12-16T16:16:08+00:00",
+ "generated_at": "2026-12-16T17:16:04+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-146221",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:46.283",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not pass a BPF reqsk to an MPTCP listener\n\nA slab-out-of-bounds write and a panic can occur if a tc BPF program\nthat validates SYN cookies assigns an ACK to a TCP listener, and the ACK\nthen goes to an MP",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146221"
+  },
+  {
+   "id": "CVE-2026-146215",
+   "keyword": "openai",
+   "published": "2026-12-16T16:19:45.530",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nocfs2: don't free a NULL chunk in ocfs2_local_quota_add_chunk()\n\nocfs2_local_quota_add_chunk() allocates the in-memory chunk only after the\nlocal quota file has been extended.  If ocfs2_extend_no_holes() or\nocfs",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146215"
+  },
+  {
+   "id": "CVE-2026-146206",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:44.377",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: openvswitch: make transport checksums writable\n\nOVS can still rewrite an IP address after transport-header extraction\nfails. The checksum helpers check skb->len, which includes non-linear\ndata, before direc",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146206"
+  },
+  {
+   "id": "CVE-2026-146197",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:42.490",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nhugetlbfs: fix unmapping folios from private VMAs\n\nhugetlb_unmap_file_folio() assumes vm_private_data points to a struct\nhugetlb_vma_lock when hugetlb_vma_trylock_write() fails. Since hugetlb VMA\nlocking was ext",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146197"
+  },
+  {
+   "id": "CVE-2026-146162",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:34.580",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: pm: don't let listeners pin their netns\n\nFor a \"signal\" endpoint with a port, the in-kernel path manager creates a\nlistening MPTCP socket with sock_create_kern(). This socket is released\nwhen the endpoint",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146162"
+  },
+  {
+   "id": "CVE-2026-146158",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:34.100",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nblock: bounce user PI when writes may remap reference tags\n\nOn an io_uring O_DIRECT write, bio_integrity_map_user() can attach the\ncaller's protection information (PI) buffer directly to the bio. The\nblock layer",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146158"
+  },
+  {
+   "id": "CVE-2026-146132",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:30.497",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: free a replaced child\n\nWhen an associated child retransmits an ASSOC REQ, the coordinator\nremoves the old entry from the list but never frees it.  It also\nincrements wpan_dev->nchildren even though th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146132"
+  },
+  {
+   "id": "CVE-2026-146131",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:30.303",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: look up children by extended address\n\nThe source address of an ASSOC REQ is always an extended address, but\nmac802154_process_association_req() builds the lookup key with the\naddress mode chosen for t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146131"
+  },
+  {
+   "id": "CVE-2026-146097",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:25.313",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA: FCP: avoid leaking uninitialized heap memory in fcp_ioctl_cmd()\n\nfcp_ioctl_cmd() allocates the request/response buffer with kmalloc(). If\nuserspace invokes FCP_IOCTL_CMD with opcode == FCP_USB_REBOOT,\nreq_",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146097"
+  },
+  {
+   "id": "CVE-2026-146093",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:24.820",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure\n\nalloc_branch_attr() gets the branch attribute from\nmlx5e_clone_flow_attr_for_post_act(), which also allocates its\nparse_attr. When the branch acti",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146093"
+  },
+  {
+   "id": "CVE-2026-146074",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:22.240",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not BUG on an unreadable urgent byte\n\ntcp_urg() checks that the urgent byte offset is within skb->len and\nthen calls skb_copy_bits(). The byte can still lie in an unreadable\nDevice Memory fragment. In th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146074"
+  },
+  {
+   "id": "CVE-2026-146043",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:18.380",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: drain the queues of a listen() that fails\n\nIf listen() fails on a TCP socket that has listened before, the sockets\nof connections from the earlier listen() can leak, together with their\nnetwork namespace.\n\n",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146043"
+  },
+  {
+   "id": "CVE-2026-146033",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:17.163",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack\n\nct_seq_show() takes a reference on a conntrack it found by a lockless\nwalk of the hash table, but never checks that the conntrack is\nconf",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146033"
+  },
+  {
+   "id": "CVE-2026-146023",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:15.857",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: do not wait for a running gc in ip6_dst_gc()\n\nWith more than net.ipv6.route.gc_thresh cached routes, CPUs that\nallocate an IPv6 route while the route garbage collector runs can stall\nfor as many gc runs as",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146023"
+  },
+  {
+   "id": "CVE-2026-146016",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:15.017",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: fix zero-length, MSG_OOB and MSG_ERRQUEUE reads\n\nOn a vsock socket in a sockmap, vsock_bpf_recvmsg() sends zero-length,\nMSG_OOB and MSG_ERRQUEUE reads down the sockmap path whenever the psock\nqueue ha",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146016"
+  },
+  {
+   "id": "CVE-2026-146015",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:14.897",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: release sock lock while waiting for data in recvmsg\n\nvsock_bpf_recvmsg() sleeps in vsock_msg_wait_data() with the socket lock\nheld, so the virtio delivery worker, which needs that lock, deadlocks\nwith",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146015"
+  },
+  {
+   "id": "CVE-2026-146014",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:14.750",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: clear inet_opt in the child of an IPv6 listener\n\nWith SELinux, an IPv6 MPTCP listener and its children can cause a double\nfree of one CIPSO option, and then a use-after-free read of it, if\nNetLabel uses C",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146014"
+  },
+  {
+   "id": "CVE-2026-146011",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:14.363",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: drain the queues of a listen() that fails\n\nSockets and their network namespace can leak, if a handshake completes\nwhile listen() fails on an MPTCP socket that has listened before.\n\nmptcp_listen() passes t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146011"
+  },
+  {
+   "id": "CVE-2026-146010",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:14.223",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: fix dummy mapping of overlapping segments\n\nAn MPTCP socket that has fallen back to TCP can silently lose received\ndata if a segment partly overlaps data received earlier, and recv() then\nblocks, returning",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146010"
+  },
+  {
+   "id": "CVE-2026-146008",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:13.990",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: initialize drop_req in subflow_init_req()\n\nWith CONFIG_MPTCP and SO_REUSEPORT migration, which\nnet.ipv4.tcp_migrate_req=1 or a BPF program enables, TCP sockets can\nleak until reboot, and each keeps its ne",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146008"
+  },
+  {
+   "id": "CVE-2026-146007",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:13.877",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: leave an orphan's DATA_FIN to the worker\n\nClosed MPTCP sockets can leak until reboot, with the data in their\nreceive queues, which can exhaust tcp_mem and stall other TCP\nconnections.\n\nOnce close() has re",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146007"
+  },
+  {
+   "id": "CVE-2026-145930",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:03.337",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930"
+  },
   {
    "id": "CVE-2026-135413",
    "keyword": "model context protocol",
@@ -200,190 +376,6 @@
    ],
    "summary": "MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a ma",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-133998"
-  },
-  {
-   "id": "CVE-2026-131837",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:27.010",
-   "severity": [
-    "HIGH",
-    8.1
-   ],
-   "summary": "llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability.\n\nThe specific",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131837"
-  },
-  {
-   "id": "CVE-2026-131836",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:26.513",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that th",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131836"
-  },
-  {
-   "id": "CVE-2026-131835",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:26.107",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that th",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131835"
-  },
-  {
-   "id": "CVE-2026-131834",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:25.660",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "llama.cpp Multimodal  GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the tar",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131834"
-  },
-  {
-   "id": "CVE-2026-131833",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:25.227",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in t",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131833"
-  },
-  {
-   "id": "CVE-2026-131832",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:24.760",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131832"
-  },
-  {
-   "id": "CVE-2026-131831",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:24.190",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability. This vulnerability allows remote attackers to cause a denial of service on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the t",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131831"
-  },
-  {
-   "id": "CVE-2026-131830",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:23.713",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "llama.cpp  GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability. This vulnerability allows remote attackers to create a denial-of-service condition on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131830"
-  },
-  {
-   "id": "CVE-2026-131828",
-   "keyword": "llama",
-   "published": "2026-12-10T19:20:23.227",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131828"
-  },
-  {
-   "id": "CVE-2026-149677",
-   "keyword": "vllm",
-   "published": "2026-12-10T16:17:50.893",
-   "severity": [
-    "MEDIUM",
-    6.9
-   ],
-   "summary": "vLLM 0.25.0 before 0.35.0 contains a resource limit bypass in decode_frames_pynvvideocodec() that undercounts GPU IPC memory pool leases for decoded video frames. Unauthenticated attackers can submit video requests with chosen num_frames via media_io_kwargs to consume two to thre",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149677"
-  },
-  {
-   "id": "CVE-2026-141125",
-   "keyword": "hugging face",
-   "published": "2026-12-10T12:18:30.357",
-   "severity": null,
-   "summary": "In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperator to copy a dataset from the Hugging Face Hub, anyone who can commit to that source dataset could name local files or URLs in a media column (such as an Image o",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141125"
-  },
-  {
-   "id": "CVE-2026-141386",
-   "keyword": "openai",
-   "published": "2026-12-10T06:17:02.060",
-   "severity": [
-    "LOW",
-    3.8
-   ],
-   "summary": "The AI Engine  WordPress plugin before 3.9.9 does not validate the video ID passed to its video helper REST routes before appending it to an OpenAI API URL that carries the site's stored API key, allowing users with the Editor role and above to read and delete arbitrary files and",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141386"
-  },
-  {
-   "id": "CVE-2026-65955",
-   "keyword": "llm",
-   "published": "2026-12-09T20:26:10.020",
-   "severity": [
-    "HIGH",
-    7.3
-   ],
-   "summary": "Elida is a session-aware reverse proxy for AI agents. Prior to 0.14.2, cmd/elida/main.go constructs the policy engine with policy.NewEngine without forwarding the configured RiskLadder field in policy.Config. The zero value of policy.RiskLadderConfig leaves riskLadderEnabled fals",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-65955"
-  },
-  {
-   "id": "CVE-2026-44984",
-   "keyword": "llm",
-   "published": "2026-12-09T20:25:11.103",
-   "severity": [
-    "MEDIUM",
-    6.4
-   ],
-   "summary": "FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component did not enforce outbound network isolation across all supported sandbox runtimes, allowing code executed in the sandbox to send requests to intern",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-44984"
-  },
-  {
-   "id": "CVE-2026-42330",
-   "keyword": "llm",
-   "published": "2026-12-09T20:25:10.773",
-   "severity": [
-    "HIGH",
-    8.7
-   ],
-   "summary": "FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without restricting operating-system process APIs such as child_process. A user wh",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-42330"
-  },
-  {
-   "id": "CVE-2026-149075",
-   "keyword": "llm",
-   "published": "2026-12-09T20:24:56.663",
-   "severity": [
-    "MEDIUM",
-    6.9
-   ],
-   "summary": "Anonyma before 1.5.3 contains a PII redaction bypass vulnerability that allows attackers to evade detection because its detectors match only ASCII characters without NFKC normalization. Attackers can write emails, phone numbers, card numbers or SSNs using fullwidth forms or ideog",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149075"
-  },
-  {
-   "id": "CVE-2026-79757",
-   "keyword": "openai",
-   "published": "2026-12-09T16:16:51.117",
-   "severity": [
-    "HIGH",
-    8.3
-   ],
-   "summary": "OpenAI4S is a pure-standard-library hybrid Code-as-Action scientific research agent. Prior to 0.1.0, the OpenAI4S daemon listens on 127.0.0.1:8760 by default, disables token authentication when running in loopback mode, and protects mutating endpoints only by comparing the Origin",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-79757"
   }
  ]
 }
