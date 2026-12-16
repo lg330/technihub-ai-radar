@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:17:44+00:00",
+ "generated_at": "2026-12-16T05:18:10+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 62,
- "headlines_7d_sample": 323,
+ "headlines_24h": 63,
+ "headlines_7d_sample": 324,
  "baseline_note": null,
  "rising": [
   {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.8,
+   "lift": 7.7,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -114,7 +114,7 @@
    "term": "free",
    "count": 5,
    "prev": 4,
-   "lift": 5.2,
+   "lift": 5.1,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -135,10 +135,15 @@
   },
   {
    "term": "trump",
-   "count": 5,
+   "count": 6,
    "prev": 6,
-   "lift": 3.7,
+   "lift": 4.4,
    "examples": [
+    {
+     "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+     "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+     "domain": "The Guardian"
+    },
     {
      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
@@ -147,11 +152,6 @@
     {
      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
-     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
      "domain": "The Guardian"
     }
    ]
@@ -206,7 +206,7 @@
    "term": "muse",
    "count": 3,
    "prev": 9,
-   "lift": 1.6,
+   "lift": 1.5,
    "examples": [
     {
      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
@@ -250,10 +250,15 @@
   },
   {
    "term": "nvidia",
-   "count": 4,
+   "count": 5,
    "prev": 42,
-   "lift": 0.5,
+   "lift": 0.6,
    "examples": [
+    {
+     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
@@ -263,11 +268,6 @@
      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-     "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-     "domain": "TechCrunch"
     }
    ]
   }
