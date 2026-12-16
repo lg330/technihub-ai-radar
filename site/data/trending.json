@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:17:48+00:00",
+ "generated_at": "2026-12-16T12:17:37+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 63,
- "headlines_7d_sample": 327,
+ "headlines_24h": 62,
+ "headlines_7d_sample": 325,
  "baseline_note": null,
  "rising": [
   {
    "term": "ukraine",
    "count": 3,
    "prev": 0,
-   "lift": 15.6,
+   "lift": 15.7,
    "examples": [
     {
      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
@@ -134,10 +134,33 @@
    ]
   },
   {
+   "term": "meta",
+   "count": 3,
+   "prev": 6,
+   "lift": 2.2,
+   "examples": [
+    {
+     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+     "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
    "term": "users",
    "count": 3,
    "prev": 7,
-   "lift": 1.9,
+   "lift": 2.0,
    "examples": [
     {
      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
@@ -176,29 +199,6 @@
      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
      "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "muse",
-   "count": 3,
-   "prev": 9,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Muse AI now has a Windows app",
-     "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-     "domain": "The Verge"
     }
    ]
   },
@@ -251,8 +251,8 @@
   {
    "term": "nvidia",
    "count": 6,
-   "prev": 41,
-   "lift": 0.7,
+   "prev": 39,
+   "lift": 0.8,
    "examples": [
     {
      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
