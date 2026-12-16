@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:04:17+00:00",
+ "generated_at": "2026-12-16T03:01:27+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,38 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 61,
- "headlines_7d_sample": 321,
+ "headlines_24h": 60,
+ "headlines_7d_sample": 322,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "helping",
-   "count": 3,
-   "prev": 1,
-   "lift": 7.9,
-   "examples": [
-    {
-     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-     "domain": "The Verge"
-    },
-    {
-     "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
-     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
   {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.9,
+   "lift": 8.1,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -134,33 +111,10 @@
    ]
   },
   {
-   "term": "trump",
-   "count": 6,
-   "prev": 5,
-   "lift": 5.3,
-   "examples": [
-    {
-     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
-     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "free",
    "count": 4,
    "prev": 4,
-   "lift": 4.2,
+   "lift": 4.3,
    "examples": [
     {
      "title": "Watch: Trying out South Korea's free official AI chatbot",
@@ -176,6 +130,29 @@
      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
      "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "trump",
+   "count": 5,
+   "prev": 6,
+   "lift": 3.8,
+   "examples": [
+    {
+     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
+     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
+     "domain": "The Guardian"
     }
    ]
   },
@@ -206,7 +183,7 @@
    "term": "google",
    "count": 7,
    "prev": 23,
-   "lift": 1.5,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
@@ -250,9 +227,9 @@
   },
   {
    "term": "nvidia",
-   "count": 5,
+   "count": 4,
    "prev": 42,
-   "lift": 0.6,
+   "lift": 0.5,
    "examples": [
     {
      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
