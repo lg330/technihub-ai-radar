@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:17:37+00:00",
+ "generated_at": "2026-12-16T13:17:47+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,12 +70,12 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 7
+   "items": 8
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 17
+   "items": 16
   },
   {
    "outlet": "Engadget",
@@ -84,14 +84,14 @@
   }
  ],
  "headlines_24h": 62,
- "headlines_7d_sample": 325,
+ "headlines_7d_sample": 329,
  "baseline_note": null,
  "rising": [
   {
    "term": "ukraine",
    "count": 3,
    "prev": 0,
-   "lift": 15.7,
+   "lift": 15.9,
    "examples": [
     {
      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
@@ -114,7 +114,7 @@
    "term": "free",
    "count": 5,
    "prev": 4,
-   "lift": 5.2,
+   "lift": 5.3,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -135,10 +135,15 @@
   },
   {
    "term": "meta",
-   "count": 3,
+   "count": 4,
    "prev": 6,
-   "lift": 2.2,
+   "lift": 3.0,
    "examples": [
+    {
+     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
@@ -148,11 +153,29 @@
      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "safety",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.7,
+   "examples": [
+    {
+     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "domain": "CNBC"
     },
     {
-     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-     "domain": "ZDNET"
+     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+     "domain": "The Guardian"
     }
    ]
   },
@@ -183,7 +206,7 @@
    "term": "raises",
    "count": 3,
    "prev": 8,
-   "lift": 1.7,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
@@ -199,6 +222,29 @@
      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
      "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "anthropic",
+   "count": 4,
+   "prev": 16,
+   "lift": 1.2,
+   "examples": [
+    {
+     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+     "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   },
@@ -226,48 +272,48 @@
    ]
   },
   {
-   "term": "anthropic",
+   "term": "china",
    "count": 3,
-   "prev": 16,
-   "lift": 0.9,
+   "prev": 13,
+   "lift": 1.1,
    "examples": [
     {
-     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-     "domain": "CNBC"
+     "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+     "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-     "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+     "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+     "domain": "The Guardian"
     },
     {
-     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-     "domain": "CNBC"
+     "title": "Nvidia reportedly pauses AI chip shipments to China",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "domain": "TechCrunch"
     }
    ]
   },
   {
-   "term": "nvidia",
-   "count": 6,
-   "prev": 39,
-   "lift": 0.8,
+   "term": "chatgpt",
+   "count": 3,
+   "prev": 14,
+   "lift": 1.1,
    "examples": [
     {
-     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-     "domain": "CNBC"
+     "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+     "domain": "The Verge"
     },
     {
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+     "domain": "Ars Technica"
     },
     {
-     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-     "domain": "CNBC"
+     "title": "Did ChatGPT help plan a school shooting? – podcast",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+     "domain": "The Guardian"
     }
    ]
   }
