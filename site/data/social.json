@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T03:02:22+00:00",
+ "generated_at": "2026-12-16T03:14:37+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1306,
-   "stories_7d": 7943,
+   "stories_24h": 1307,
+   "stories_7d": 7939,
    "spikes": {
     "deepseek": {
      "now": 8,
@@ -56,31 +56,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-16T03:02:22+00:00"
+   "as_of": "2026-12-16T03:14:37+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 279,
-   "sample_seconds": 121,
-   "posts_sampled": 3340,
-   "ai_posts_per_hour": 268,
+   "sample_seconds": 120,
+   "posts_sampled": 3387,
+   "ai_posts_per_hour": 570,
    "spikes": {},
    "most_mentioned": [
-    [
-     "Nvidia",
-     149
-    ],
     [
      "OpenAI / ChatGPT",
      89
     ],
     [
+     "Nvidia",
+     150
+    ],
+    [
      "Anthropic / Claude",
+     90
+    ],
+    [
+     "Google Gemini",
+     60
+    ],
+    [
+     "DeepSeek",
+     60
+    ],
+    [
+     "Qwen (Alibaba)",
      30
     ]
    ],
-   "as_of": "2026-12-16T03:02:22+00:00"
+   "as_of": "2026-12-16T03:14:37+00:00"
   },
   "x": {
    "ok": true,
@@ -381,14 +393,14 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 8106,
+    "stars": 8238,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1415,
+    "stars": 1416,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -402,7 +414,7 @@
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 904,
+    "stars": 908,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
@@ -423,7 +435,7 @@
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 387,
+    "stars": 388,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    },
