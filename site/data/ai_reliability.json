@@ -1,13 +1,9 @@
 {
- "generated_at": "2026-12-16T21:06:08+00:00",
+ "generated_at": "2026-12-16T21:12:06+00:00",
  "services_watched": 48,
  "people_down": {
-  "start": "2026-12-09T18:00:00+00:00",
+  "start": "2026-12-09T22:00:00+00:00",
   "hourly": [
-   0,
-   2,
-   4,
-   0,
    4,
    2,
    2,
@@ -170,7 +166,11 @@
    1,
    2,
    1,
-   4
+   4,
+   1,
+   1,
+   1,
+   1
   ],
   "usual_per_hour": 2,
   "spikes": [
@@ -1338,7 +1338,7 @@
    "status_page": "https://status.openrouter.ai",
    "now": {
     "status": "up",
-    "basis": "our measurement (API answered; no key used)",
+    "basis": "our measurement (real AI reply)",
     "company": null
    },
    "measured": {
@@ -1823,9 +1823,9 @@
    "feed": "statuspage",
    "status_page": "https://status.deepgram.com",
    "now": {
-    "status": "degraded",
-    "basis": "provider statement",
-    "company": "minor"
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "unknown"
    },
    "measured": {
     "days": 10,
@@ -2261,9 +2261,9 @@
    "feed": "statuspage",
    "status_page": "https://status.synthesia.io",
    "now": {
-    "status": "up",
-    "basis": "provider statement",
-    "company": "none"
+    "status": "unknown",
+    "basis": "no data",
+    "company": "unknown"
    },
    "measured": {
     "days": 10,
