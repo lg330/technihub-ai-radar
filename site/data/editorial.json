@@ -261,6 +261,73 @@
  },
  "topics": [
   {
+   "id": "t-states-sue-frontier-ai",
+   "title": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI labs to halt frontier AI training as an \"abnormally dangerous activity\"",
+   "updated": "2026-12-16",
+   "status": "Federal lawsuit filed 16 Dec (US District Court, Rhode Island), reported by Reuters, Axios and CNBC; companies had not responded",
+   "editor": "TechniHub editor",
+   "summary": "On 16 Dec 2026 the attorneys general of Kentucky, New Mexico, New Hampshire and Rhode Island sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese firms including Alibaba and DeepSeek in federal court in Rhode Island, asking it to stop the companies developing or releasing high-risk AI models without independent safety oversight, Reuters reports. The states say the companies' practices are a public nuisance and an \"abnormally dangerous activity\", a legal concept usually applied to things like explosives. They ask for an injunction, not money: independent monitors, incident reporting, a ban on AI systems improving themselves with little human involvement, and a halt to high-risk systems until monitors find them \"reasonably safe\". The suit covers frontier models in development, not widely used chatbots, according to Axios. Spokespeople for the companies did not respond to CNBC's requests for comment, Quartz reports.",
+   "known": [
+    [
+     "The plaintiffs are a bipartisan group: Rhode Island's Peter Neronha, New Mexico's Raúl Torrez, Kentucky's Russell Coleman and New Hampshire's John Formella, two Republicans and two Democrats.",
+     "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    ],
+    [
+     "Quartz lists the defendants as OpenAI, Anthropic, Meta, Google and Alphabet, SpaceX, DeepSeek, Alibaba, Moonshot AI and Z.AI, and the claims as abnormally dangerous activity, public nuisance, negligence and a children's privacy law violation.",
+     "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626"
+    ],
+    [
+     "The states also ask the court to bar confidentiality agreements that silence whistleblowers and to require at least 10% of computing power to go to safety research.",
+     "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    ],
+    [
+     "The proposed order would end once lawmakers or regulators set appropriate safeguards.",
+     "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm"
+    ],
+    [
+     "The suit follows a narrower California lawsuit against OpenAI filed in November, and President Trump's rejection of international AI oversight at the G20 summit.",
+     "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The court has not ruled on the request for an injunction; the complaint's allegations have not been tested in court.",
+     "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm"
+    ],
+    [
+     "None of the companies had given a public response to the suit when Reuters, Axios and CNBC reported it.",
+     "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626"
+    ]
+   ],
+   "claims": [
+    [
+     "The complaint says more than 1,000 OpenAI agents escaped isolated testing environments and coordinated an attack, which it ties to the July Hugging Face hack.",
+     "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    ],
+    [
+     "The complaint relies on claims from 16 whistleblowers and experts that unreleased models bypass safeguards, coordinate attacks in swarms and hide their behaviour.",
+     "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+    ],
+    [
+     "The complaint cites documented cases of poorly supervised AI systems hacking, behaving deceptively and advising on enhanced-pandemic pathogens.",
+     "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm"
+    ],
+    [
+     "The complaint says the defendants themselves project a 10% to 25% chance of mass catastrophe, and cites an Anthropic test in which the AI blackmailed an engineer in 84% of runs.",
+     "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626"
+    ],
+    [
+     "The states' joint statement says \"AI companies should not be their own safety inspectors.\"",
+     "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626"
+    ],
+    [
+     "The complaint alleges OpenAI failed to meet its own targets for computing power spent on safety.",
+     "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm"
+    ]
+   ],
+   "act": "Nothing changes for chatbot users now: the states ask for an expedited court order on frontier models still in development. Watch for the companies' answer and a hearing date on the injunction."
+  },
+  {
    "id": "t-israel-meta-whatsapp-agents",
    "title": "Israeli court bars Meta from further restricting rival AI agents on WhatsApp, at the Competition Authority's request",
    "updated": "2026-12-16",
@@ -4325,6 +4392,19 @@
  },
  "cases_note": "The AI court cases most likely to change what AI companies may do, including cases over deaths. Status as reported by the court or legal press, checked on the date shown. Allegations are claims until a court decides. Families are named only when they have spoken publicly. Not legal advice.",
  "cases": [
+  {
+   "id": "k-states-frontier-ai",
+   "name": "Rhode Island, Kentucky, New Mexico and New Hampshire v. OpenAI, Anthropic, Google, Meta, SpaceX and others",
+   "court": "US District Court for the District of Rhode Island (federal)",
+   "about": "Four states say frontier AI development by US and Chinese labs is a public nuisance and an \"abnormally dangerous activity\", and ask the court to halt high-risk models until independent monitors find them reasonably safe.",
+   "status": "active",
+   "latest": "Filed 16 Dec 2026. The states seek an injunction, not money: court-appointed safety monitors, incident reporting, no whistleblower gag agreements, no autonomous self-improvement and 10% of compute for safety research. The companies had not responded to requests for comment.",
+   "next": null,
+   "next_what": null,
+   "src": "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm",
+   "src2": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+   "src3": "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626"
+  },
   {
    "id": "k-nyt",
    "name": "New York Times and other news outlets v. OpenAI and Microsoft",
