@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:17:47+00:00",
+ "generated_at": "2026-12-16T14:17:42+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "outlet": "CNBC",
@@ -80,10 +80,10 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 3
+   "items": 2
   }
  ],
- "headlines_24h": 62,
+ "headlines_24h": 64,
  "headlines_7d_sample": 329,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "ukraine",
    "count": 3,
    "prev": 0,
-   "lift": 15.9,
+   "lift": 15.4,
    "examples": [
     {
      "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "states",
+   "count": 3,
+   "prev": 1,
+   "lift": 7.7,
+   "examples": [
+    {
+     "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+     "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "free",
-   "count": 5,
-   "prev": 4,
-   "lift": 5.3,
+   "count": 4,
+   "prev": 5,
+   "lift": 3.4,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -134,10 +157,33 @@
    ]
   },
   {
+   "term": "users",
+   "count": 5,
+   "prev": 7,
+   "lift": 3.2,
+   "examples": [
+    {
+     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+     "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+     "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
    "term": "meta",
    "count": 4,
    "prev": 6,
-   "lift": 3.0,
+   "lift": 2.9,
    "examples": [
     {
      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -157,79 +203,33 @@
    ]
   },
   {
-   "term": "safety",
+   "term": "ceo",
    "count": 3,
-   "prev": 5,
-   "lift": 2.7,
+   "prev": 10,
+   "lift": 1.4,
    "examples": [
     {
-     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
      "domain": "CNBC"
     },
     {
-     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-     "domain": "TechCrunch"
+     "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+     "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-     "domain": "The Guardian"
+     "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+     "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+     "domain": "Wired"
     }
    ]
   },
   {
-   "term": "users",
-   "count": 3,
-   "prev": 7,
-   "lift": 2.0,
-   "examples": [
-    {
-     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-     "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-     "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
-     "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
-     "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "raises",
-   "count": 3,
-   "prev": 8,
-   "lift": 1.8,
-   "examples": [
-    {
-     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-     "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "anthropic",
+   "term": "openai",
    "count": 4,
-   "prev": 16,
-   "lift": 1.2,
+   "prev": 14,
+   "lift": 1.4,
    "examples": [
     {
      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -237,14 +237,14 @@
      "domain": "CNBC"
     },
     {
-     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-     "domain": "CNBC"
+     "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+     "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+     "domain": "Wired"
     },
     {
-     "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-     "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -298,7 +298,7 @@
    "term": "chatgpt",
    "count": 3,
    "prev": 14,
-   "lift": 1.1,
+   "lift": 1.0,
    "examples": [
     {
      "title": "ChatGPT’s desktop voice control is a wild glimpse of the future",
