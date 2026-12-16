@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:36:39+00:00",
+ "generated_at": "2026-12-16T23:45:55+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 133,
+    "latency_ms": 94,
     "ai_failed": null,
     "ai_note": null
    },
@@ -31,7 +31,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 98,
+    "latency_ms": 64,
     "ai_failed": null,
     "ai_note": null
    },
@@ -49,7 +49,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 514,
+    "latency_ms": 480,
     "ai_failed": null,
     "ai_note": null
    },
@@ -67,7 +67,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 182,
+    "latency_ms": 144,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -85,7 +85,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 291,
+    "latency_ms": 347,
     "ai_failed": null,
     "ai_note": null
    },
@@ -103,7 +103,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 128,
+    "latency_ms": 115,
     "ai_failed": null,
     "ai_note": null
    },
@@ -121,7 +121,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 244,
+    "latency_ms": 134,
     "ai_failed": null,
     "ai_note": null
    },
@@ -139,7 +139,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 95,
+    "latency_ms": 86,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 429: rate limit or quota"
    },
@@ -157,7 +157,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 344,
+    "latency_ms": 499,
     "ai_failed": null,
     "ai_note": null
    },
@@ -175,7 +175,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 318,
+    "latency_ms": 177,
     "ai_failed": null,
     "ai_note": null
    },
@@ -193,7 +193,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 672,
+    "latency_ms": 1152,
     "ai_failed": null,
     "ai_note": null
    },
@@ -211,7 +211,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 336,
+    "latency_ms": 548,
     "ai_failed": null,
     "ai_note": null
    },
@@ -229,7 +229,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 163,
+    "latency_ms": 198,
     "ai_failed": null,
     "ai_note": null
    },
@@ -247,7 +247,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 317,
+    "latency_ms": 578,
     "ai_failed": null,
     "ai_note": null
    },
@@ -265,7 +265,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 122,
+    "latency_ms": 117,
     "ai_failed": null,
     "ai_note": null
    },
@@ -283,7 +283,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 59,
+    "latency_ms": 124,
     "ai_failed": null,
     "ai_note": null
    },
@@ -294,14 +294,21 @@
    "id": "fireworks",
    "name": "Fireworks AI",
    "cat": "cloud",
-   "status": "up",
-   "basis": "our measurement (API answered; no key used)",
-   "company": "none",
-   "incidents": [],
+   "status": "degraded",
+   "basis": "provider statement",
+   "company": "minor",
+   "incidents": [
+    {
+     "name": "Service Degradation for\u00a0Ember-1",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-16T23:40:06Z"
+    }
+   ],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 19,
+    "latency_ms": 65,
     "ai_failed": null,
     "ai_note": null
    },
@@ -319,7 +326,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 54,
+    "latency_ms": 83,
     "ai_failed": null,
     "ai_note": null
    },
@@ -337,7 +344,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 152,
+    "latency_ms": 110,
     "ai_failed": null,
     "ai_note": null
    },
@@ -355,7 +362,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 48,
+    "latency_ms": 75,
     "ai_failed": null,
     "ai_note": null
    },
@@ -373,7 +380,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 84,
+    "latency_ms": 87,
     "ai_failed": null,
     "ai_note": null
    },
@@ -391,7 +398,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 175,
+    "latency_ms": 283,
     "ai_failed": null,
     "ai_note": null
    },
@@ -409,7 +416,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 292,
+    "latency_ms": 477,
     "ai_failed": null,
     "ai_note": null
    },
@@ -420,17 +427,10 @@
    "id": "baseten",
    "name": "Baseten",
    "cat": "cloud",
-   "status": "degraded",
+   "status": "up",
    "basis": "provider statement",
-   "company": "minor",
-   "incidents": [
-    {
-     "name": "Elevated errors and latency on Kimi K3 on Model APIs",
-     "impact": "minor",
-     "status": "monitoring",
-     "updated": "2026-12-16T15:11:09.832-08:00"
-    }
-   ],
+   "company": "none",
+   "incidents": [],
    "api": null,
    "check": null,
    "model": null
@@ -489,7 +489,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 406,
+    "latency_ms": 398,
     "ai_failed": null,
     "ai_note": null
    },
@@ -507,7 +507,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 142,
+    "latency_ms": 134,
     "ai_failed": null,
     "ai_note": null
    },
@@ -525,7 +525,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 77,
+    "latency_ms": 140,
     "ai_failed": null,
     "ai_note": null
    },
@@ -675,7 +675,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 114,
+    "latency_ms": 184,
     "ai_failed": null,
     "ai_note": null
    },
