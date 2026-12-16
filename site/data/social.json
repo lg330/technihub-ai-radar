@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T05:24:16+00:00",
+ "generated_at": "2026-12-16T06:18:33+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1300,
-   "stories_7d": 7935,
+   "stories_24h": 1299,
+   "stories_7d": 7940,
    "spikes": {
     "deepseek": {
      "now": 8,
@@ -18,13 +18,13 @@
        "points": 8
       },
       {
-       "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
-       "url": "https://news.ycombinator.com/item?id=50914100",
-       "points": 3
+       "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
+       "url": "https://news.ycombinator.com/item?id=50915266",
+       "points": 6
       },
       {
-       "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
-       "url": "https://news.ycombinator.com/item?id=50910644",
+       "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
+       "url": "https://news.ycombinator.com/item?id=50914100",
        "points": 3
       }
      ]
@@ -33,7 +33,7 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     33
+     34
     ],
     [
      "OpenAI / ChatGPT",
@@ -41,7 +41,7 @@
     ],
     [
      "Nvidia",
-     17
+     16
     ],
     [
      "DeepSeek",
@@ -56,43 +56,51 @@
      1
     ]
    ],
-   "as_of": "2026-12-16T05:24:16+00:00"
+   "as_of": "2026-12-16T06:18:33+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 281,
+   "samples_in_baseline": 282,
    "sample_seconds": 120,
-   "posts_sampled": 2534,
-   "ai_posts_per_hour": 420,
-   "spikes": {},
+   "posts_sampled": 2141,
+   "ai_posts_per_hour": 480,
+   "spikes": {
+    "microsoft": {
+     "now": 210,
+     "usual": 0,
+     "lift": 7.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
-     "Nvidia",
-     180
-    ],
-    [
-     "Anthropic / Claude",
-     90
+     "Microsoft Copilot",
+     210
     ],
     [
      "OpenAI / ChatGPT",
+     120
+    ],
+    [
+     "Nvidia",
      60
     ],
     [
-     "DeepSeek",
+     "Anthropic / Claude",
      30
     ],
     [
-     "Qwen (Alibaba)",
+     "Google Gemini",
      30
     ],
     [
-     "Microsoft Copilot",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-16T05:24:16+00:00"
+   "as_of": "2026-12-16T06:18:33+00:00"
   },
   "x": {
    "ok": true,
@@ -351,6 +359,24 @@
  },
  "rising": [
   {
+   "key": "microsoft",
+   "label": "Microsoft Copilot",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 210,
+     "usual": 0,
+     "lift": 7.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 7.0,
+   "serious": false,
+   "urgent": false,
+   "score": 7.0
+  },
+  {
    "key": "deepseek",
    "label": "DeepSeek",
    "status": "Rising chatter, not confirmed",
@@ -367,13 +393,13 @@
        "points": 8
       },
       {
-       "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
-       "url": "https://news.ycombinator.com/item?id=50914100",
-       "points": 3
+       "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
+       "url": "https://news.ycombinator.com/item?id=50915266",
+       "points": 6
       },
       {
-       "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
-       "url": "https://news.ycombinator.com/item?id=50910644",
+       "title": "DeepSeek hits Artificial Analysis context limits, score impacted",
+       "url": "https://news.ycombinator.com/item?id=50914100",
        "points": 3
       }
      ]
@@ -393,56 +419,56 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 9419,
+    "stars": 9994,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1422,
+    "stars": 1424,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1130,
+    "stars": 1133,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 952,
+    "stars": 978,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 808,
+    "stars": 809,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 781,
+    "stars": 786,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 396,
+    "stars": 400,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    },
    {
     "name": "priyankavergadia/fde-cookbook",
     "url": "https://github.com/priyankavergadia/fde-cookbook",
-    "stars": 305,
+    "stars": 308,
     "about": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the custom",
     "created": "2026-12-11"
    }

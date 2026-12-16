@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T05:23:50+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-16T06:18:01+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -25,7 +24,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 7
+   "items": 8
   },
   {
    "outlet": "TechCrunch",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -83,7 +82,7 @@
    "items": 3
   }
  ],
- "headlines_24h": 63,
+ "headlines_24h": 65,
  "headlines_7d_sample": 324,
  "baseline_note": null,
  "rising": [
@@ -91,7 +90,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.7,
+   "lift": 7.5,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -114,7 +113,7 @@
    "term": "free",
    "count": 5,
    "prev": 4,
-   "lift": 5.1,
+   "lift": 5.0,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -137,7 +136,7 @@
    "term": "trump",
    "count": 6,
    "prev": 6,
-   "lift": 4.4,
+   "lift": 4.3,
    "examples": [
     {
      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
@@ -250,10 +249,15 @@
   },
   {
    "term": "nvidia",
-   "count": 5,
+   "count": 6,
    "prev": 42,
-   "lift": 0.6,
+   "lift": 0.7,
    "examples": [
+    {
+     "title": "The key questions Lutnick could face over Nvidia scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
     {
      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
@@ -262,11 +266,6 @@
     {
      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
      "domain": "CNBC"
     }
    ]

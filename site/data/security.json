@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:21:47+00:00",
+ "generated_at": "2026-12-16T06:16:06+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -37,6 +37,28 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-152623"
   },
   {
+   "id": "CVE-2026-151927",
+   "keyword": "llm",
+   "published": "2026-12-14T22:19:27.947",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server's container and PID namespace, allowing agent shell code to read server secrets and signing keys. Attackers achieving shell execution through prompt injection can read /proc/<server-pid>/environ and /",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151927"
+  },
+  {
+   "id": "CVE-2026-151891",
+   "keyword": "llm",
+   "published": "2026-12-14T22:19:22.353",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability that allows authenticated operators to bypass the model-URL guard by saving LLM profiles with internal base_url values. Agent task completions via providerForProfile and applyLLM POST to the unvalidate",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151891"
+  },
+  {
    "id": "CVE-2026-151245",
    "keyword": "vllm",
    "published": "2026-12-14T20:18:46.547",
@@ -70,6 +92,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151506"
   },
   {
+   "id": "CVE-2026-150261",
+   "keyword": "llm",
+   "published": "2026-12-11T17:20:51.437",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-account token_uri URLs only once. Authenticated workspace users can set token_uri to an allowed host that redirects or rebind",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261"
+  },
+  {
    "id": "CVE-2026-149964",
    "keyword": "openai",
    "published": "2026-12-11T00:17:16.797",
@@ -90,6 +123,17 @@
    ],
    "summary": "Braintrust is a JavaScript tracing and evaluation library. From 0.4.0 until 3.23.1, Claude Agent SDK instrumentation added an apiKey passed through query({ options: { apiKey } }) to Braintrust span metadata. The key was transmitted to Braintrust and stored in customer traces, whe",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-85273"
+  },
+  {
+   "id": "CVE-2026-87001",
+   "keyword": "llm",
+   "published": "2026-12-10T19:22:03.950",
+   "severity": [
+    "MEDIUM",
+    4.7
+   ],
+   "summary": "OpenLore analyzes source repositories and generates OpenSpec specifications. Prior to 2.1.8, the openlore generate command sends raw analyzed-repository content to the Stage-3 extraction call, accepts an attacker-influenced ExtractedService.domain value, and passes it through Ope",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-87001"
   },
   {
    "id": "CVE-2026-67532",
@@ -147,6 +191,116 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-134001"
   },
   {
+   "id": "CVE-2026-133998",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:34.103",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a ma",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-133998"
+  },
+  {
+   "id": "CVE-2026-131837",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:27.010",
+   "severity": [
+    "HIGH",
+    8.1
+   ],
+   "summary": "llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. Authentication is not required to exploit this vulnerability.\n\nThe specific",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131837"
+  },
+  {
+   "id": "CVE-2026-131836",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:26.513",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131836"
+  },
+  {
+   "id": "CVE-2026-131835",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:26.107",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131835"
+  },
+  {
+   "id": "CVE-2026-131834",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:25.660",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp Multimodal  GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the tar",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131834"
+  },
+  {
+   "id": "CVE-2026-131833",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:25.227",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131833"
+  },
+  {
+   "id": "CVE-2026-131832",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:24.760",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131832"
+  },
+  {
+   "id": "CVE-2026-131831",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:24.190",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability. This vulnerability allows remote attackers to cause a denial of service on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131831"
+  },
+  {
+   "id": "CVE-2026-131830",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:23.713",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "llama.cpp  GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability. This vulnerability allows remote attackers to create a denial-of-service condition on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131830"
+  },
+  {
+   "id": "CVE-2026-131828",
+   "keyword": "llama",
+   "published": "2026-12-10T19:20:23.227",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama.cpp. User interaction is required to exploit this vulnerability in that the target must visit ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-131828"
+  },
+  {
    "id": "CVE-2026-149677",
    "keyword": "vllm",
    "published": "2026-12-10T16:17:50.893",
@@ -175,6 +329,50 @@
    ],
    "summary": "The AI Engine  WordPress plugin before 3.9.9 does not validate the video ID passed to its video helper REST routes before appending it to an OpenAI API URL that carries the site's stored API key, allowing users with the Editor role and above to read and delete arbitrary files and",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-141386"
+  },
+  {
+   "id": "CVE-2026-65955",
+   "keyword": "llm",
+   "published": "2026-12-09T20:26:10.020",
+   "severity": [
+    "HIGH",
+    7.3
+   ],
+   "summary": "Elida is a session-aware reverse proxy for AI agents. Prior to 0.14.2, cmd/elida/main.go constructs the policy engine with policy.NewEngine without forwarding the configured RiskLadder field in policy.Config. The zero value of policy.RiskLadderConfig leaves riskLadderEnabled fals",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-65955"
+  },
+  {
+   "id": "CVE-2026-44984",
+   "keyword": "llm",
+   "published": "2026-12-09T20:25:11.103",
+   "severity": [
+    "MEDIUM",
+    6.4
+   ],
+   "summary": "FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component did not enforce outbound network isolation across all supported sandbox runtimes, allowing code executed in the sandbox to send requests to intern",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-44984"
+  },
+  {
+   "id": "CVE-2026-42330",
+   "keyword": "llm",
+   "published": "2026-12-09T20:25:10.773",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without restricting operating-system process APIs such as child_process. A user wh",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-42330"
+  },
+  {
+   "id": "CVE-2026-149075",
+   "keyword": "llm",
+   "published": "2026-12-09T20:24:56.663",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "Anonyma before 1.5.3 contains a PII redaction bypass vulnerability that allows attackers to evade detection because its detectors match only ASCII characters without NFKC normalization. Attackers can write emails, phone numbers, card numbers or SSNs using fullwidth forms or ideog",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149075"
   },
   {
    "id": "CVE-2026-79757",
