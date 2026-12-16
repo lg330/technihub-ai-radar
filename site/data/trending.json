@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:17:46+00:00",
+ "generated_at": "2026-12-16T11:17:48+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,19 +83,19 @@
    "items": 3
   }
  ],
- "headlines_24h": 60,
+ "headlines_24h": 63,
  "headlines_7d_sample": 327,
  "baseline_note": null,
  "rising": [
   {
-   "term": "chief",
+   "term": "ukraine",
    "count": 3,
-   "prev": 1,
-   "lift": 8.2,
+   "prev": 0,
+   "lift": 15.6,
    "examples": [
     {
-     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+     "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+     "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
      "domain": "CNBC"
     },
     {
@@ -104,8 +104,8 @@
      "domain": "The Guardian"
     },
     {
-     "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-     "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+     "title": "Trump insists both Zelenskyy and Putin must ‘work out’ end to Ukraine war after fellow G20 leaders rebuke Russian president – live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
      "domain": "The Guardian"
     }
    ]
@@ -114,7 +114,7 @@
    "term": "free",
    "count": 5,
    "prev": 4,
-   "lift": 5.5,
+   "lift": 5.2,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -134,33 +134,10 @@
    ]
   },
   {
-   "term": "trump",
-   "count": 6,
-   "prev": 6,
-   "lift": 4.7,
-   "examples": [
-    {
-     "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-     "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "users",
    "count": 3,
    "prev": 7,
-   "lift": 2.0,
+   "lift": 1.9,
    "examples": [
     {
      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
@@ -183,7 +160,7 @@
    "term": "raises",
    "count": 3,
    "prev": 8,
-   "lift": 1.8,
+   "lift": 1.7,
    "examples": [
     {
      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
@@ -227,9 +204,9 @@
   },
   {
    "term": "google",
-   "count": 7,
-   "prev": 24,
-   "lift": 1.5,
+   "count": 6,
+   "prev": 25,
+   "lift": 1.2,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -252,7 +229,7 @@
    "term": "anthropic",
    "count": 3,
    "prev": 16,
-   "lift": 1.0,
+   "lift": 0.9,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -275,7 +252,7 @@
    "term": "nvidia",
    "count": 6,
    "prev": 41,
-   "lift": 0.8,
+   "lift": 0.7,
    "examples": [
     {
      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",

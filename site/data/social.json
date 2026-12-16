@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-16T10:18:17+00:00",
+ "generated_at": "2026-12-16T11:18:31+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1315,
-   "stories_7d": 7933,
+   "stories_24h": 1316,
+   "stories_7d": 7924,
    "spikes": {
     "deepseek": {
-     "now": 9,
-     "usual": 1.7,
-     "lift": 3.3,
+     "now": 8,
+     "usual": 1.9,
+     "lift": 2.8,
      "unit": "stories today",
      "examples": [
       {
        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
        "url": "https://news.ycombinator.com/item?id=50916885",
-       "points": 12
+       "points": 30
       },
       {
        "title": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
@@ -33,11 +33,11 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     26
+     25
     ],
     [
      "Anthropic / Claude",
-     26
+     25
     ],
     [
      "Nvidia",
@@ -45,50 +45,42 @@
     ],
     [
      "DeepSeek",
-     9
+     8
     ],
     [
      "Google Gemini",
      3
     ],
     [
-     "Meta AI / Llama",
+     "Microsoft Copilot",
      1
     ]
    ],
-   "as_of": "2026-12-16T10:18:17+00:00"
+   "as_of": "2026-12-16T11:18:31+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 286,
-   "sample_seconds": 120,
-   "posts_sampled": 2073,
-   "ai_posts_per_hour": 270,
+   "samples_in_baseline": 287,
+   "sample_seconds": 121,
+   "posts_sampled": 2412,
+   "ai_posts_per_hour": 268,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     120
+     119
+    ],
+    [
+     "Anthropic / Claude",
+     89
     ],
     [
      "OpenAI / ChatGPT",
      60
-    ],
-    [
-     "Mistral AI",
-     30
-    ],
-    [
-     "Anthropic / Claude",
-     30
-    ],
-    [
-     "Hugging Face",
-     30
     ]
    ],
-   "as_of": "2026-12-16T10:18:17+00:00"
+   "as_of": "2026-12-16T11:18:31+00:00"
   },
   "x": {
    "ok": true,
@@ -352,15 +344,15 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 9,
-     "usual": 1.7,
-     "lift": 3.3,
+     "now": 8,
+     "usual": 1.9,
+     "lift": 2.8,
      "unit": "stories today",
      "examples": [
       {
        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
        "url": "https://news.ycombinator.com/item?id=50916885",
-       "points": 12
+       "points": 30
       },
       {
        "title": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
@@ -375,10 +367,10 @@
      ]
     }
    },
-   "lift": 3.3,
+   "lift": 2.8,
    "serious": false,
    "urgent": false,
-   "score": 3.3
+   "score": 2.8
   }
  ],
  "urgent": [],
@@ -389,7 +381,7 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 12273,
+    "stars": 12786,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
@@ -403,42 +395,42 @@
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1138,
+    "stars": 1140,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1072,
+    "stars": 1077,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 818,
+    "stars": 822,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 806,
+    "stars": 814,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 414,
+    "stars": 418,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    },
    {
     "name": "priyankavergadia/fde-cookbook",
     "url": "https://github.com/priyankavergadia/fde-cookbook",
-    "stars": 312,
+    "stars": 315,
     "about": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the custom",
     "created": "2026-12-11"
    }
