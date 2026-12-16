@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-16T18:11:57+00:00",
+ "generated_at": "2026-12-16T19:07:31+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1271,
-   "stories_7d": 7931,
+   "stories_24h": 1279,
+   "stories_7d": 7932,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     27
+     28
     ],
     [
      "Anthropic / Claude",
-     23
+     25
     ],
     [
      "Nvidia",
-     18
+     16
     ],
     [
      "DeepSeek",
@@ -32,31 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-16T18:11:57+00:00"
+   "as_of": "2026-12-16T19:07:31+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 294,
-   "sample_seconds": 40,
-   "posts_sampled": 1021,
-   "ai_posts_per_hour": 270,
+   "samples_in_baseline": 295,
+   "sample_seconds": 120,
+   "posts_sampled": 4367,
+   "ai_posts_per_hour": 720,
    "spikes": {},
    "most_mentioned": [
     [
-     "Google Gemini",
-     90
+     "Nvidia",
+     360
+    ],
+    [
+     "Anthropic / Claude",
+     210
     ],
     [
      "OpenAI / ChatGPT",
      90
     ],
     [
-     "Nvidia",
-     90
+     "Google Gemini",
+     30
+    ],
+    [
+     "Microsoft Copilot",
+     30
     ]
    ],
-   "as_of": "2026-12-16T18:11:57+00:00"
+   "as_of": "2026-12-16T19:07:31+00:00"
   },
   "x": {
    "ok": true,
@@ -443,56 +451,56 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 16593,
+    "stars": 16972,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1453,
+    "stars": 1461,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1357,
+    "stars": 1400,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1144,
+    "stars": 1145,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
+    "name": "lymvista/DeskDive",
+    "url": "https://github.com/lymvista/DeskDive",
+    "stars": 867,
+    "about": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model ",
+    "created": "2026-12-15"
+   },
+   {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 842,
+    "stars": 846,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 836,
+    "stars": 839,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
-    "name": "lymvista/DeskDive",
-    "url": "https://github.com/lymvista/DeskDive",
-    "stars": 800,
-    "about": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model ",
-    "created": "2026-12-15"
-   },
-   {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 441,
+    "stars": 444,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    }
