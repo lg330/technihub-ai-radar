@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:17:36+00:00",
+ "generated_at": "2026-12-16T10:17:46+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 62,
- "headlines_7d_sample": 326,
+ "headlines_24h": 60,
+ "headlines_7d_sample": 327,
  "baseline_note": null,
  "rising": [
   {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.9,
+   "lift": 8.2,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -114,7 +114,7 @@
    "term": "free",
    "count": 5,
    "prev": 4,
-   "lift": 5.3,
+   "lift": 5.5,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -137,7 +137,7 @@
    "term": "trump",
    "count": 6,
    "prev": 6,
-   "lift": 4.5,
+   "lift": 4.7,
    "examples": [
     {
      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
@@ -176,29 +176,6 @@
      "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
      "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
      "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "google",
-   "count": 8,
-   "prev": 23,
-   "lift": 1.8,
-   "examples": [
-    {
-     "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-     "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "The New York Times reaches AI licensing deal with Google",
-     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-     "domain": "The Verge"
     }
    ]
   },
@@ -249,10 +226,33 @@
    ]
   },
   {
+   "term": "google",
+   "count": 7,
+   "prev": 24,
+   "lift": 1.5,
+   "examples": [
+    {
+     "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+     "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "anthropic",
    "count": 3,
    "prev": 16,
-   "lift": 0.9,
+   "lift": 1.0,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -274,8 +274,8 @@
   {
    "term": "nvidia",
    "count": 6,
-   "prev": 42,
-   "lift": 0.7,
+   "prev": 41,
+   "lift": 0.8,
    "examples": [
     {
      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",

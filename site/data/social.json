@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T09:18:10+00:00",
+ "generated_at": "2026-12-16T10:18:17+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1307,
-   "stories_7d": 7928,
+   "stories_24h": 1315,
+   "stories_7d": 7933,
    "spikes": {
     "deepseek": {
      "now": 9,
@@ -12,6 +12,11 @@
      "lift": 3.3,
      "unit": "stories today",
      "examples": [
+      {
+       "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+       "url": "https://news.ycombinator.com/item?id=50916885",
+       "points": 12
+      },
       {
        "title": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
        "url": "https://news.ycombinator.com/item?id=50907726",
@@ -21,22 +26,17 @@
        "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
        "url": "https://news.ycombinator.com/item?id=50915266",
        "points": 8
-      },
-      {
-       "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
-       "url": "https://news.ycombinator.com/item?id=50910644",
-       "points": 4
       }
      ]
     }
    },
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     30
+     "OpenAI / ChatGPT",
+     26
     ],
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      26
     ],
     [
@@ -56,39 +56,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-16T09:18:10+00:00"
+   "as_of": "2026-12-16T10:18:17+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 285,
+   "samples_in_baseline": 286,
    "sample_seconds": 120,
-   "posts_sampled": 2211,
-   "ai_posts_per_hour": 360,
+   "posts_sampled": 2073,
+   "ai_posts_per_hour": 270,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     150
+     120
     ],
     [
      "OpenAI / ChatGPT",
-     90
-    ],
-    [
-     "Anthropic / Claude",
      60
     ],
     [
-     "xAI / Grok",
+     "Mistral AI",
      30
     ],
     [
-     "DeepSeek",
+     "Anthropic / Claude",
+     30
+    ],
+    [
+     "Hugging Face",
      30
     ]
    ],
-   "as_of": "2026-12-16T09:18:10+00:00"
+   "as_of": "2026-12-16T10:18:17+00:00"
   },
   "x": {
    "ok": true,
@@ -358,6 +358,11 @@
      "unit": "stories today",
      "examples": [
       {
+       "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+       "url": "https://news.ycombinator.com/item?id=50916885",
+       "points": 12
+      },
+      {
        "title": "DeepSeek v4.1 flash 1214: 41 points in Artificial Analysis index",
        "url": "https://news.ycombinator.com/item?id=50907726",
        "points": 8
@@ -366,11 +371,6 @@
        "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
        "url": "https://news.ycombinator.com/item?id=50915266",
        "points": 8
-      },
-      {
-       "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
-       "url": "https://news.ycombinator.com/item?id=50910644",
-       "points": 4
       }
      ]
     }
@@ -389,14 +389,14 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 11758,
+    "stars": 12273,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1432,
+    "stars": 1437,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
@@ -410,28 +410,28 @@
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1051,
+    "stars": 1072,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 815,
+    "stars": 818,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 803,
+    "stars": 806,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 411,
+    "stars": 414,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    },
