@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:56:11+00:00",
+ "generated_at": "2026-12-16T07:00:57+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -10,19 +10,12 @@
    "country": "US",
    "lat": 37.77,
    "lng": -122.42,
-   "status": "degraded",
-   "basis": "provider statement",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": {
-    "indicator": "minor",
-    "description": "Partial System Degradation",
-    "incidents": [
-     {
-      "name": "Some private plugin skills may not load in ChatGPT",
-      "impact": "minor",
-      "status": "identified",
-      "updated": "2026-12-16T01:56:12Z"
-     }
-    ]
+    "indicator": "none",
+    "description": "All Systems Operational",
+    "incidents": []
    },
    "api": {
     "state": "ok",
@@ -49,7 +42,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 88,
+    "latency_ms": 165,
     "error": null,
     "keyless": true
    }
@@ -71,7 +64,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 142,
+    "latency_ms": 143,
     "error": null
    }
   },
@@ -88,7 +81,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 534,
+    "latency_ms": 289,
     "error": null
    }
   },
@@ -105,7 +98,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 497,
+    "latency_ms": 424,
     "error": null,
     "keyless": true
    }
