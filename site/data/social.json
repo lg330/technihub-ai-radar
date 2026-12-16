@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-16T14:18:21+00:00",
+ "generated_at": "2026-12-16T15:18:41+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1313,
-   "stories_7d": 7917,
+   "stories_24h": 1308,
+   "stories_7d": 7922,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     28
+     "OpenAI / ChatGPT",
+     29
     ],
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      27
     ],
     [
      "Nvidia",
-     19
+     18
     ],
     [
      "DeepSeek",
@@ -25,54 +25,50 @@
     ],
     [
      "Google Gemini",
-     4
+     3
     ],
     [
      "Hugging Face",
      1
     ]
    ],
-   "as_of": "2026-12-16T14:18:21+00:00"
+   "as_of": "2026-12-16T15:18:41+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 290,
+   "samples_in_baseline": 291,
    "sample_seconds": 120,
-   "posts_sampled": 3947,
-   "ai_posts_per_hour": 840,
-   "spikes": {
-    "nvidia": {
-     "now": 540,
-     "usual": 150,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4152,
+   "ai_posts_per_hour": 720,
+   "spikes": {},
    "most_mentioned": [
     [
-     "Nvidia",
-     540
+     "OpenAI / ChatGPT",
+     270
     ],
     [
-     "OpenAI / ChatGPT",
-     210
+     "Anthropic / Claude",
+     180
+    ],
+    [
+     "Nvidia",
+     180
+    ],
+    [
+     "DeepSeek",
+     30
+    ],
+    [
+     "xAI / Grok",
+     30
     ],
     [
      "Microsoft Copilot",
      30
-    ],
-    [
-     "Anthropic / Claude",
-     30
-    ],
-    [
-     "Hugging Face",
-     30
     ]
    ],
-   "as_of": "2026-12-16T14:18:21+00:00"
+   "as_of": "2026-12-16T15:18:41+00:00"
   },
   "x": {
    "ok": true,
@@ -405,24 +401,6 @@
    "serious": true,
    "urgent": false,
    "score": 5.2
-  },
-  {
-   "key": "nvidia",
-   "label": "Nvidia",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 540,
-     "usual": 150,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": false,
-   "urgent": false,
-   "score": 3.0
   }
  ],
  "urgent": [
@@ -470,58 +448,58 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 14496,
+    "stars": 15159,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1442,
+    "stars": 1447,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1175,
+    "stars": 1218,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1142,
+    "stars": 1143,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 829,
+    "stars": 831,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 823,
+    "stars": 825,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
-    "created": "2026-12-10"
-   },
-   {
-    "name": "HyunSeob/droidpod",
-    "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 433,
-    "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 342,
+    "stars": 462,
     "about": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model ",
     "created": "2026-12-15"
+   },
+   {
+    "name": "HyunSeob/droidpod",
+    "url": "https://github.com/HyunSeob/droidpod",
+    "stars": 435,
+    "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+    "created": "2026-12-10"
    }
   ]
  },
