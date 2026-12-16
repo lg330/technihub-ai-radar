@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:09:11+00:00",
+ "generated_at": "2026-12-16T22:02:39+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "outlet": "TechCrunch",
@@ -80,19 +80,24 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 6
+   "items": 7
   }
  ],
- "headlines_24h": 78,
- "headlines_7d_sample": 306,
+ "headlines_24h": 77,
+ "headlines_7d_sample": 309,
  "baseline_note": null,
  "rising": [
   {
    "term": "schools",
-   "count": 4,
+   "count": 5,
    "prev": 0,
-   "lift": 15.7,
+   "lift": 20.1,
    "examples": [
+    {
+     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
     {
      "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
@@ -102,11 +107,29 @@
      "title": "Google scraps plan to force schools to allow AI summaries to use search",
      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "admitted",
+   "count": 4,
+   "prev": 0,
+   "lift": 16.1,
+   "examples": [
+    {
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
-     "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-     "domain": "Ars Technica"
+     "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+     "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+     "domain": "CNBC"
     }
    ]
   },
@@ -114,7 +137,7 @@
    "term": "states sue",
    "count": 3,
    "prev": 0,
-   "lift": 11.8,
+   "lift": 12.0,
    "examples": [
     {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -137,7 +160,7 @@
    "term": "photoshop",
    "count": 3,
    "prev": 0,
-   "lift": 11.8,
+   "lift": 12.0,
    "examples": [
     {
      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -157,33 +180,10 @@
    ]
   },
   {
-   "term": "foreign",
-   "count": 3,
-   "prev": 0,
-   "lift": 11.8,
-   "examples": [
-    {
-     "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
-     "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-     "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
    "term": "access",
    "count": 3,
    "prev": 0,
-   "lift": 11.8,
+   "lift": 12.0,
    "examples": [
     {
      "title": "The risks of giving ChatGPT access to your computer",
@@ -203,10 +203,33 @@
    ]
   },
   {
+   "term": "frontier",
+   "count": 3,
+   "prev": 1,
+   "lift": 6.0,
+   "examples": [
+    {
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+     "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "State AGs say they don’t need new laws to rein in frontier AI",
+     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "safety",
-   "count": 6,
-   "prev": 2,
-   "lift": 7.8,
+   "count": 5,
+   "prev": 3,
+   "lift": 5.0,
    "examples": [
     {
      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -226,10 +249,33 @@
    ]
   },
   {
+   "term": "cyber",
+   "count": 4,
+   "prev": 3,
+   "lift": 4.0,
+   "examples": [
+    {
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
    "term": "meta",
-   "count": 9,
-   "prev": 6,
-   "lift": 5.0,
+   "count": 8,
+   "prev": 7,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
@@ -249,71 +295,25 @@
    ]
   },
   {
-   "term": "cyber",
-   "count": 3,
-   "prev": 3,
-   "lift": 2.9,
+   "term": "users",
+   "count": 4,
+   "prev": 7,
+   "lift": 2.0,
    "examples": [
     {
-     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+     "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
      "domain": "CNBC"
     },
     {
-     "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
-     "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
-   "term": "free",
-   "count": 4,
-   "prev": 5,
-   "lift": 2.6,
-   "examples": [
-    {
-     "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-     "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
-     "domain": "Engadget"
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Watch: Trying out South Korea's free official AI chatbot",
-     "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+     "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
-    },
-    {
-     "title": "Gemini’s computer use is now free on Mac",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "computer",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.4,
-   "examples": [
-    {
-     "title": "The risks of giving ChatGPT access to your computer",
-     "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Gemini’s computer use is now free on Mac",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-     "domain": "The Verge"
     }
    ]
   }
