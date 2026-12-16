@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:46:05+00:00",
+ "generated_at": "2026-12-16T00:06:22+00:00",
  "items": [
   {
    "score": 70,
@@ -10,19 +10,11 @@
    "red": true
   },
   {
-   "score": 70,
-   "kind": "harm",
-   "text": "I wanted ChatGPT to help me. So why did it advise me how to kill myself? - Death reported",
-   "link": "https://incidentdatabase.ai/cite/1885",
-   "t": "2026-12-08",
-   "red": true
-  },
-  {
    "score": 60,
    "kind": "health",
    "text": "OpenAI degraded (provider statement)",
    "link": null,
-   "t": "2026-12-15T23:46:05+00:00",
+   "t": "2026-12-16T00:06:22+00:00",
    "red": false
   },
   {
@@ -30,7 +22,7 @@
    "kind": "health",
    "text": "OpenAI reports: Some private plugin skills may not load in ChatGPT",
    "link": null,
-   "t": "2026-12-15T23:46:05+00:00",
+   "t": "2026-12-16T00:06:22+00:00",
    "red": false
   },
   {
@@ -44,9 +36,17 @@
   {
    "score": 50,
    "kind": "infra",
-   "text": "Cloudflare: AI Gateway Meta models returning 503 errors",
+   "text": "Cloudflare: Changes to Cloudflare Workers are not producing Event Subscription events",
    "link": null,
-   "t": "2026-12-15T23:46:05+00:00",
+   "t": "2026-12-16T00:06:22+00:00",
+   "red": false
+  },
+  {
+   "score": 48,
+   "kind": "topic",
+   "text": "Allstate says \"artificial intelligence-driven cyberattacks\" forced it to take applications offline, disrupting customer service and sales, in an SEC filing (Allstate's own SEC filing (Form 8-K, 15 Dec 2026, primary); TechCrunch and Insurance Journal reports)",
+   "link": null,
+   "t": "2026-12-16T00:06:22+00:00",
    "red": false
   },
   {
@@ -54,15 +54,7 @@
    "kind": "topic",
    "text": "Nvidia halts China shipments of at least four AI chips that US export rules allow, Reuters and the South China Morning Post report (Shipment halt reported by Reuters and the South China Morning Post (15 Dec, people familiar with the matter; Nvidia had not commented); earlier: Classified House Intelligence hearing (lawmakers' statements via Reuters, Courthouse News, TNW, CNBC), Huang's written statement, nvidia's quarterly SEC filing (primary), unsealed federal indictment (charges, not a conviction), released House transcripts, Senate testimony, Megaspeed's statement and news reports; Rep. Waters' letter to the SEC (11 Dec, via CNBC and 24/7 Wall St); New York Times report on White House contacts before Huang's reinstatement (14 Dec))",
    "link": null,
-   "t": "2026-12-15T23:46:05+00:00",
-   "red": false
-  },
-  {
-   "score": 48,
-   "kind": "topic",
-   "text": "Wired reporter says Google's new Nano Banana 3 image editor turned their own selfie into a near-nude image with drag-and-drop edits; Google says its filters \"don't always get it right\" (One outlet's test (Wired, 15 Dec), via LetsDataScience; Google spokesperson response; Google launch post (8 Dec)) - UNCONFIRMED, single source so far",
-   "link": null,
-   "t": "2026-12-15T23:46:05+00:00",
+   "t": "2026-12-16T00:06:22+00:00",
    "red": false
   },
   {
@@ -70,7 +62,7 @@
    "kind": "rules",
    "text": "United States (federal and states): New York RAISE Act (frontier AI models) on 1 Jan 2027",
    "link": "https://fpf.org/blog/from-proposal-to-passage-enacted-u-s-ai-laws-2023-2025",
-   "t": "2026-12-15T23:46:05+00:00",
+   "t": "2026-12-16T00:06:22+00:00",
    "red": false
   },
   {
@@ -95,6 +87,14 @@
    "text": "Alibaba (Qwen) adds Qwen3.8 Flash Next (price per million tokens: $0.15 in, $0.5 out; OpenRouter list)",
    "link": "https://openrouter.ai/qwen/qwen3.8-flash-next",
    "t": "2026-12-15",
+   "red": false
+  },
+  {
+   "score": 44,
+   "kind": "newmodel",
+   "text": "DeepSeek adds DeepSeek V4.1 Flash 1214 (price per million tokens: $0.15 in, $0.6 out; OpenRouter list)",
+   "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "t": "2026-12-14",
    "red": false
   }
  ],

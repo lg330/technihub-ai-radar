@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T23:02:53+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-15T23:59:53+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -24,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "outlet": "TechCrunch",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 60,
- "headlines_7d_sample": 325,
+ "headlines_24h": 63,
+ "headlines_7d_sample": 321,
  "baseline_note": null,
  "rising": [
   {
    "term": "helping",
    "count": 3,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 7.6,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -113,7 +114,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 7.6,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -136,7 +137,7 @@
    "term": "trump",
    "count": 5,
    "prev": 5,
-   "lift": 4.5,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
@@ -157,10 +158,15 @@
   },
   {
    "term": "free",
-   "count": 3,
+   "count": 4,
    "prev": 4,
-   "lift": 3.2,
+   "lift": 4.1,
    "examples": [
+    {
+     "title": "Watch: Trying out South Korea's free official AI chatbot",
+     "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
     {
      "title": "Gemini’s computer use is now free on Mac",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -170,33 +176,28 @@
      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
      "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "raises",
+   "count": 3,
+   "prev": 8,
+   "lift": 1.7,
+   "examples": [
+    {
+     "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "domain": "TechCrunch"
     },
     {
      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
      "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "ceo",
-   "count": 3,
-   "prev": 9,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-     "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-     "domain": "Wired"
     },
     {
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-     "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
      "domain": "CNBC"
     }
    ]
@@ -205,7 +206,7 @@
    "term": "google",
    "count": 7,
    "prev": 23,
-   "lift": 1.6,
+   "lift": 1.5,
    "examples": [
     {
      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
@@ -225,33 +226,10 @@
    ]
   },
   {
-   "term": "openai",
-   "count": 3,
-   "prev": 13,
-   "lift": 1.2,
-   "examples": [
-    {
-     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-     "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-     "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
    "term": "anthropic",
    "count": 3,
    "prev": 16,
-   "lift": 1.0,
+   "lift": 0.9,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -277,6 +255,11 @@
    "lift": 0.6,
    "examples": [
     {
+     "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+     "domain": "CNBC"
+    },
+    {
      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
      "domain": "TechCrunch"
@@ -285,11 +268,6 @@
      "title": "Nvidia reportedly pauses AI chip shipments to China",
      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
-     "domain": "CNBC"
     }
    ]
   }

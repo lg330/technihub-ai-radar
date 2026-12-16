@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-15T23:05:52+00:00",
+ "generated_at": "2026-12-16T00:06:22+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
  "models_listed": 429,
- "new_7d": 9,
- "new_14d": 17,
+ "new_7d": 7,
+ "new_14d": 14,
  "free_models": 7,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
@@ -367,63 +367,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/recursive/flint-v1.1"
-  },
-  {
-   "id": "scaledown/toolcall:free",
-   "name": "Toolcall (free)",
-   "maker": "ScaleDown",
-   "org": "scaledown",
-   "added": "2026-12-01",
-   "in": 0.0,
-   "out": 0.0,
-   "free": true,
-   "context": 1000000,
-   "open": false,
-   "inputs": [
-    "text"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/scaledown/toolcall"
-  },
-  {
-   "id": "amazon/ergo-1.0:tee",
-   "name": "Amazon Ergo (TEE)",
-   "maker": "Amazon",
-   "org": "amazon",
-   "added": "2026-12-01",
-   "in": 0.6375,
-   "out": 1.9875,
-   "free": false,
-   "context": 1048576,
-   "open": true,
-   "inputs": [
-    "text"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/amazon/ergo-1.0:tee"
-  },
-  {
-   "id": "amazon/ergo-1.0",
-   "name": "Amazon Ergo",
-   "maker": "Amazon",
-   "org": "amazon",
-   "added": "2026-12-01",
-   "in": 1.0,
-   "out": 3.0,
-   "free": false,
-   "context": 1048576,
-   "open": true,
-   "inputs": [
-    "text"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/amazon/ergo-1.0"
   }
  ],
  "newest_by_company": [
