@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T06:18:01+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-16T07:17:41+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -24,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "outlet": "TechCrunch",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 65,
- "headlines_7d_sample": 324,
+ "headlines_24h": 66,
+ "headlines_7d_sample": 323,
  "baseline_note": null,
  "rising": [
   {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 7.5,
+   "lift": 7.3,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -113,7 +114,7 @@
    "term": "free",
    "count": 5,
    "prev": 4,
-   "lift": 5.0,
+   "lift": 4.9,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -136,7 +137,7 @@
    "term": "trump",
    "count": 6,
    "prev": 6,
-   "lift": 4.3,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
@@ -156,10 +157,33 @@
    ]
   },
   {
+   "term": "users",
+   "count": 3,
+   "prev": 7,
+   "lift": 1.8,
+   "examples": [
+    {
+     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+     "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+     "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
+     "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
    "term": "google",
    "count": 8,
    "prev": 23,
-   "lift": 1.7,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -182,7 +206,7 @@
    "term": "raises",
    "count": 3,
    "prev": 8,
-   "lift": 1.7,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
