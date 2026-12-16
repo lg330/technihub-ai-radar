@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:20:48+00:00",
+ "generated_at": "2026-12-16T08:20:43+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
@@ -7,10 +7,10 @@
  "models_listed": 430,
  "new_7d": 8,
  "new_14d": 15,
- "free_models": 8,
+ "free_models": 7,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
- "median_price_out": 1.9688,
+ "median_price_out": 1.95,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -243,14 +243,14 @@
    "url": "https://openrouter.ai/openai/gpt-6.3-astra"
   },
   {
-   "id": "meta/muse-ember-1.1:free",
-   "name": "Muse Ember 1.1 (free)",
+   "id": "meta/muse-ember-1.1",
+   "name": "Muse Ember 1.1",
    "maker": "Meta",
    "org": "meta",
    "added": "2026-12-08",
-   "in": 0.0,
-   "out": 0.0,
-   "free": true,
+   "in": 0.07,
+   "out": 0.35,
+   "free": false,
    "context": 1048576,
    "open": false,
    "inputs": [

@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-16T07:16:07+00:00",
+ "generated_at": "2026-12-16T08:16:01+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "R2 performance issues in Chicago, Illinois",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-16T08:10:57.656Z"
+    },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
      "impact": "minor",
