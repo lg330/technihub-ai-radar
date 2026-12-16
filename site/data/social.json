@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-16T08:18:09+00:00",
+ "generated_at": "2026-12-16T09:18:10+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1303,
+   "stories_24h": 1307,
    "stories_7d": 7928,
    "spikes": {
     "deepseek": {
-     "now": 8,
+     "now": 9,
      "usual": 1.7,
-     "lift": 2.9,
+     "lift": 3.3,
      "unit": "stories today",
      "examples": [
       {
@@ -20,7 +20,7 @@
       {
        "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
        "url": "https://news.ycombinator.com/item?id=50915266",
-       "points": 7
+       "points": 8
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
@@ -37,7 +37,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     27
+     26
     ],
     [
      "Nvidia",
@@ -45,7 +45,7 @@
     ],
     [
      "DeepSeek",
-     8
+     9
     ],
     [
      "Google Gemini",
@@ -56,43 +56,47 @@
      1
     ]
    ],
-   "as_of": "2026-12-16T08:18:09+00:00"
+   "as_of": "2026-12-16T09:18:10+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 284,
-   "sample_seconds": 121,
-   "posts_sampled": 2008,
-   "ai_posts_per_hour": 595,
+   "samples_in_baseline": 285,
+   "sample_seconds": 120,
+   "posts_sampled": 2211,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     446
+     150
+    ],
+    [
+     "OpenAI / ChatGPT",
+     90
     ],
     [
      "Anthropic / Claude",
-     89
+     60
     ],
     [
-     "Google Gemini",
-     60
+     "xAI / Grok",
+     30
+    ],
+    [
+     "DeepSeek",
+     30
     ]
    ],
-   "as_of": "2026-12-16T08:18:09+00:00"
+   "as_of": "2026-12-16T09:18:10+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-09T06:00:00+00:00",
+    "start": "2026-12-09T10:00:00+00:00",
     "hourly": [
-     2,
-     2,
-     1,
-     0,
      2,
      1,
      1,
@@ -167,7 +171,7 @@
      1,
      3,
      2,
-     2,
+     1,
      2,
      1,
      2,
@@ -254,86 +258,90 @@
      2,
      1,
      4,
-     1,
      2,
-     0
+     2,
+     2,
+     3,
+     2,
+     2,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "xAI / Grok",
-     1416
-    ],
-    [
      "OpenAI / ChatGPT",
-     1300
+     1338
     ],
     [
-     "Nvidia",
-     690
+     "xAI / Grok",
+     894
     ],
     [
      "Anthropic / Claude",
-     665
+     674
+    ],
+    [
+     "Nvidia",
+     648
     ],
     [
      "DeepSeek",
-     215
+     225
     ],
     [
-     "Google Gemini",
-     67
+     "Microsoft Copilot",
+     72
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 130981,
-   "mentions_usual_day": 111241,
+   "mentions_24h": 130109,
+   "mentions_usual_day": 111658,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 45084,
-     "usual": 36522
+     "h24": 43168,
+     "usual": 37038
     },
     {
      "name": "xAI / Grok",
-     "h24": 30397,
-     "usual": 26516
+     "h24": 31177,
+     "usual": 26480
     },
     {
      "name": "Nvidia",
-     "h24": 21375,
+     "h24": 21630,
      "usual": 16739
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 20697,
-     "usual": 21493
+     "h24": 20971,
+     "usual": 21359
     },
     {
      "name": "DeepSeek",
-     "h24": 6802,
-     "usual": 3705
+     "h24": 6444,
+     "usual": 3828
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 2086,
-     "usual": 1613
+     "h24": 2154,
+     "usual": 1597
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1465,
-     "usual": 1591
+     "h24": 1418,
+     "usual": 1590
     },
     {
      "name": "Google Gemini",
-     "h24": 1348,
-     "usual": 1163
+     "h24": 1394,
+     "usual": 1144
     }
    ],
-   "as_of": "2026-12-16T05:24:16+00:00",
-   "requests_today": 50,
+   "as_of": "2026-12-16T09:18:10+00:00",
+   "requests_today": 75,
    "daily_cap": 150
   }
  },
@@ -344,9 +352,9 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 8,
+     "now": 9,
      "usual": 1.7,
-     "lift": 2.9,
+     "lift": 3.3,
      "unit": "stories today",
      "examples": [
       {
@@ -357,7 +365,7 @@
       {
        "title": "DeepSeek v4.1 Flash 1214 scores 41 on the Artificial Analysis Intelligence Index",
        "url": "https://news.ycombinator.com/item?id=50915266",
-       "points": 7
+       "points": 8
       },
       {
        "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
@@ -367,10 +375,10 @@
      ]
     }
    },
-   "lift": 2.9,
+   "lift": 3.3,
    "serious": false,
    "urgent": false,
-   "score": 2.9
+   "score": 3.3
   }
  ],
  "urgent": [],
@@ -381,49 +389,49 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 11210,
+    "stars": 11758,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "warpdotdev/open-factory-spec",
     "url": "https://github.com/warpdotdev/open-factory-spec",
-    "stars": 1429,
+    "stars": 1432,
     "about": "Open Factory Spec is an open, declarative specification for building software factories.",
     "created": "2026-12-09"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1137,
+    "stars": 1138,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1029,
+    "stars": 1051,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 813,
+    "stars": 815,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 799,
+    "stars": 803,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 408,
+    "stars": 411,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    },
