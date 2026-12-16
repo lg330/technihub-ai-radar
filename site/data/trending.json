@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:17:37+00:00",
+ "generated_at": "2026-12-16T18:11:25+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 68,
- "headlines_7d_sample": 315,
+ "headlines_24h": 72,
+ "headlines_7d_sample": 308,
  "baseline_note": null,
  "rising": [
   {
    "term": "states sue",
    "count": 3,
    "prev": 0,
-   "lift": 13.9,
+   "lift": 12.8,
    "examples": [
     {
      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
@@ -114,7 +114,7 @@
    "term": "photoshop",
    "count": 3,
    "prev": 0,
-   "lift": 13.9,
+   "lift": 12.8,
    "examples": [
     {
      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -136,8 +136,8 @@
   {
    "term": "safety",
    "count": 5,
-   "prev": 3,
-   "lift": 5.8,
+   "prev": 2,
+   "lift": 7.1,
    "examples": [
     {
      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
@@ -158,10 +158,15 @@
   },
   {
    "term": "cyber",
-   "count": 3,
+   "count": 4,
    "prev": 2,
-   "lift": 4.6,
+   "lift": 5.7,
    "examples": [
+    {
+     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
@@ -171,34 +176,6 @@
      "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
      "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
      "domain": "ZDNET"
-    },
-    {
-     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-     "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "trump",
-   "count": 6,
-   "prev": 7,
-   "lift": 3.5,
-   "examples": [
-    {
-     "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-     "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-     "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-     "domain": "CNBC"
     }
    ]
   },
@@ -206,7 +183,7 @@
    "term": "meta",
    "count": 5,
    "prev": 6,
-   "lift": 3.3,
+   "lift": 3.1,
    "examples": [
     {
      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
@@ -229,7 +206,7 @@
    "term": "free",
    "count": 4,
    "prev": 5,
-   "lift": 3.1,
+   "lift": 2.9,
    "examples": [
     {
      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
@@ -249,32 +226,32 @@
    ]
   },
   {
-   "term": "internet",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.3,
+   "term": "trump",
+   "count": 5,
+   "prev": 8,
+   "lift": 2.4,
    "examples": [
     {
-     "title": "Bots have taken over the internet. The data confirms it",
-     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-     "domain": "MIT Technology Review"
+     "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+     "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+     "domain": "CNBC"
     },
     {
-     "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
-     "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-     "domain": "ZDNET"
+     "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+     "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+     "domain": "The Guardian"
     },
     {
-     "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
-     "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
-     "domain": "ZDNET"
+     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+     "domain": "CNBC"
     }
    ]
   },
   {
    "term": "users",
    "count": 4,
-   "prev": 8,
+   "prev": 7,
    "lift": 2.1,
    "examples": [
     {
@@ -295,24 +272,47 @@
    ]
   },
   {
-   "term": "openai",
-   "count": 6,
-   "prev": 13,
+   "term": "internet",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.1,
+   "examples": [
+    {
+     "title": "Bots have taken over the internet. The data confirms it",
+     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+     "domain": "MIT Technology Review"
+    },
+    {
+     "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+     "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+     "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "google",
+   "count": 10,
+   "prev": 20,
    "lift": 2.0,
    "examples": [
     {
-     "title": "OpenAI thinks AI agents need to get simpler",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-     "domain": "The Verge"
+     "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+     "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "domain": "Ars Technica"
     },
     {
-     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
      "domain": "CNBC"
     }
    ]
