@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:14:07+00:00",
+ "generated_at": "2026-12-16T04:17:44+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 3
   }
  ],
- "headlines_24h": 60,
- "headlines_7d_sample": 322,
+ "headlines_24h": 62,
+ "headlines_7d_sample": 323,
  "baseline_note": null,
  "rising": [
   {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 7.8,
    "examples": [
     {
      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -112,10 +112,15 @@
   },
   {
    "term": "free",
-   "count": 4,
+   "count": 5,
    "prev": 4,
-   "lift": 4.3,
+   "lift": 5.2,
    "examples": [
+    {
+     "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+     "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+     "domain": "Engadget"
+    },
     {
      "title": "Watch: Trying out South Korea's free official AI chatbot",
      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
@@ -125,11 +130,6 @@
      "title": "Gemini’s computer use is now free on Mac",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
      "domain": "The Verge"
-    },
-    {
-     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-     "domain": "ZDNET"
     }
    ]
   },
@@ -137,7 +137,7 @@
    "term": "trump",
    "count": 5,
    "prev": 6,
-   "lift": 3.8,
+   "lift": 3.7,
    "examples": [
     {
      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
@@ -157,10 +157,33 @@
    ]
   },
   {
+   "term": "google",
+   "count": 8,
+   "prev": 23,
+   "lift": 1.7,
+   "examples": [
+    {
+     "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+     "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+     "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "The New York Times reaches AI licensing deal with Google",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "raises",
    "count": 3,
    "prev": 8,
-   "lift": 1.8,
+   "lift": 1.7,
    "examples": [
     {
      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
@@ -180,25 +203,25 @@
    ]
   },
   {
-   "term": "google",
-   "count": 7,
-   "prev": 23,
+   "term": "muse",
+   "count": 3,
+   "prev": 9,
    "lift": 1.6,
    "examples": [
+    {
+     "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
      "domain": "ZDNET"
     },
     {
-     "title": "The New York Times reaches AI licensing deal with Google",
-     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "title": "Muse AI now has a Windows app",
+     "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
      "domain": "The Verge"
-    },
-    {
-     "title": "New York Times enters AI content partnership with Google",
-     "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-     "domain": "Engadget"
     }
    ]
   },
