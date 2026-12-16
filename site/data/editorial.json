@@ -261,6 +261,156 @@
  },
  "topics": [
   {
+   "id": "t-cloudflare-bots-2026",
+   "title": "Cloudflare says bots now make about three in five web page requests, with automated traffic up 94% in 2026 against 27% for human traffic",
+   "updated": "2026-12-16",
+   "status": "Company report (Cloudflare Radar 2026 Year in Review, 16 Dec), reported by MIT Technology Review and ZDNET",
+   "editor": "TechniHub editor",
+   "summary": "Bots made about three in five web page (HTML) requests across Cloudflare's network in 2026, the company said in its Radar Year in Review published on 16 Dec 2026. Cloudflare says automated traffic grew 94% over the year, while human activity on the web grew 27%. Among AI agents browsing websites, Anthropic's Claude overtook OpenAI's ChatGPT in September and averaged 50% of AI-agent requests in the fourth quarter, according to the report. Google's share of verified bot traffic fell from 37% in January to 26% in November, as Meta and Anthropic gained share.",
+   "known": [
+    [
+     "Cloudflare says bots make up about three-fifths of all web page requests on its network; automated traffic grew 94% and human activity 27%.",
+     "https://finance.yahoo.com/technology/articles/cloudflare-publishes-top-internet-trends-140000827.html"
+    ],
+    [
+     "Search crawlers tripled their share of verified bot traffic to 18.5% of verified bot requests in November, with AI training crawlers close behind at 17.5%, Cloudflare says.",
+     "https://finance.yahoo.com/technology/articles/cloudflare-publishes-top-internet-trends-140000827.html"
+    ],
+    [
+     "Google remained the largest source of bot traffic, but its share fell from 37% in January to 26% in November; Meta and Anthropic gained share.",
+     "https://finance.yahoo.com/technology/articles/cloudflare-publishes-top-internet-trends-140000827.html"
+    ],
+    [
+     "Cloudflare's report says Claude overtook ChatGPT in September 2026 and averaged 50% of AI-agent requests in the fourth quarter.",
+     "https://blog.cloudflare.com/radar-2026-year-in-review/"
+    ],
+    [
+     "The figures were reported independently by MIT Technology Review and ZDNET on 16 Dec.",
+     "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The figures cover requests across Cloudflare's network, not the whole internet; other measurements of AI-agent traffic use different networks.",
+     "https://finance.yahoo.com/technology/articles/cloudflare-publishes-top-internet-trends-140000827.html"
+    ],
+    [
+     "The report's summary does not say how much of the bot traffic was harmful or unwanted by the sites it reached.",
+     "https://finance.yahoo.com/technology/articles/cloudflare-publishes-top-internet-trends-140000827.html"
+    ]
+   ],
+   "claims": [
+    [
+     "MIT Technology Review says the data confirms that bots have taken over the internet.",
+     "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+    ],
+    [
+     "ZDNET says bot traffic grew 94% in 2026 but the internet \"isn't dead yet\".",
+     "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/"
+    ]
+   ],
+   "act": "Website owners can check how much of their own traffic comes from bots and AI crawlers and choose which crawlers to allow."
+  },
+  {
+   "id": "t-eip-datacenter-gas-plants",
+   "title": "Planned gas plants for US AI data centres could emit 864 million tons of greenhouse gases a year, more than Germany or Canada, Environmental Integrity Project says",
+   "updated": "2026-12-16",
+   "status": "Environmental group's count of planned projects (Environmental Integrity Project, to 16 Nov 2026), reported by The Guardian and AFP (France 24), 16 Dec",
+   "editor": "TechniHub editor",
+   "summary": "At least 130 new gas-fired power plants are planned specifically to serve US data centres, up from 74 in April, and at full output they could emit up to 864 million tons of greenhouse gases a year, more than Germany or Canada emitted in 2024, the Environmental Integrity Project said in a study reported on 16 Dec 2026 by The Guardian and AFP. The plants would add up to 191 gigawatts of generation and up to about 209,000 tons a year of pollutants linked to smog and lung disease, according to the group. Texas leads with 53 planned plants, followed by Utah with 13 and Ohio with 12.",
+   "known": [
+    [
+     "The Environmental Integrity Project counts at least 130 gas plants planned for US data centres, up from 74 in April, with up to 191 GW of capacity.",
+     "https://theoutpost.ai/news-story/planned-gas-plants-for-us-data-centers-jump-76-as-voters-push-back-35240/"
+    ],
+    [
+     "At full output the planned plants could emit up to 864 million tons of greenhouse gases a year, more than Canada or Germany in 2024, the group says.",
+     "https://letsdatascience.com/news/study-counts-130-planned-us-datacenter-gas-plants-that-could-c38ba4a2"
+    ],
+    [
+     "The plants could also release up to about 209,000 tons a year of air pollutants, including volatile organic compounds and nitrogen oxides.",
+     "https://letsdatascience.com/news/study-counts-130-planned-us-datacenter-gas-plants-that-could-c38ba4a2"
+    ],
+    [
+     "Texas has the most planned plants (53), followed by Utah (13) and Ohio (12); the count runs to 16 Nov 2026.",
+     "https://theoutpost.ai/news-story/planned-gas-plants-for-us-data-centers-jump-76-as-voters-push-back-35240/"
+    ],
+    [
+     "AFP (via France 24) reported the study separately from The Guardian on 16 Dec.",
+     "https://www.france24.com/en/live-news/20261216-ai-developers-plan-130-new-us-gas-plants-that-could-outpollute-germany"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The figures cover planned projects, not plants in operation, and the emissions total assumes every plant runs at maximum capacity; not all may be built.",
+     "https://letsdatascience.com/news/study-counts-130-planned-us-datacenter-gas-plants-that-could-c38ba4a2"
+    ],
+    [
+     "A response from the Data Center Coalition, which was asked for comment, was not reported.",
+     "https://theoutpost.ai/news-story/planned-gas-plants-for-us-data-centers-jump-76-as-voters-push-back-35240/"
+    ]
+   ],
+   "claims": [
+    [
+     "EIP's executive director Jen Duggan says developers are rushing to lock in permits before new legislatures take office in January.",
+     "https://theoutpost.ai/news-story/planned-gas-plants-for-us-data-centers-jump-76-as-voters-push-back-35240/"
+    ],
+    [
+     "Duggan: \"There's a real disconnect between what Americans want and what is happening.\"",
+     "https://theoutpost.ai/news-story/planned-gas-plants-for-us-data-centers-jump-76-as-voters-push-back-35240/"
+    ]
+   ],
+   "act": "Watch state permit decisions on data-centre gas plants and the new Congress and state legislatures that take office in January."
+  },
+  {
+   "id": "t-landsman-fair-act",
+   "title": "US Rep. Greg Landsman proposes an FDA-like federal AI regulator that could license AI developers, revoke licences and fine them up to $10 million",
+   "updated": "2026-12-16",
+   "status": "One outlet's report (CNBC, 16 Dec) on the lawmaker's bill, relayed by trade press; bill text not reviewed",
+   "confidence": "unconfirmed",
+   "editor": "TechniHub editor",
+   "summary": "US Representative Greg Landsman, an Ohio Democrat, is introducing the Federal AI Regulator (FAIR) Act to create an independent federal commission for AI modelled on the Food and Drug Administration, CNBC reported on 16 Dec 2026. The five-member commission, appointed by the president and confirmed by the Senate, could grant and revoke licences for developers of general-purpose AI models and impose civil penalties of up to $10 million, according to reports of the bill. Developers would have to report significant events such as cyberattacks to the commission within 30 days.",
+   "known": [
+    [
+     "The bill would create a five-member commission appointed by the president and confirmed by the Senate, covering general-purpose AI models such as those behind chatbots.",
+     "https://cryptobriefing.com/landsman-fair-act-federal-ai-regulator/"
+    ],
+    [
+     "The commission could grant and revoke licences, impose civil penalties of up to $10 million and make criminal referrals.",
+     "https://cryptobriefing.com/landsman-fair-act-federal-ai-regulator/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The bill must clear committee and pass both chambers of Congress; no co-sponsors were reported.",
+     "https://cryptobriefing.com/landsman-fair-act-federal-ai-regulator/"
+    ],
+    [
+     "No reactions from AI companies or other lawmakers were reported.",
+     "https://cryptobriefing.com/landsman-fair-act-federal-ai-regulator/"
+    ]
+   ],
+   "claims": [
+    [
+     "Trade press reports that every general-purpose AI developer would register its model at least 30 days before release, and models with \"systemic risk\" would need a licence.",
+     "https://mlq.ai/news/landsman-bill-would-license-frontier-ai-through-an-fda-style-commission/"
+    ],
+    [
+     "According to the same report, an executive who knowingly falsifies the annual compliance certification could face up to five years in prison.",
+     "https://mlq.ai/news/landsman-bill-would-license-frontier-ai-through-an-fda-style-commission/"
+    ],
+    [
+     "Landsman said in a statement: \"AI needs federal oversight now.\"",
+     "https://mlq.ai/news/landsman-bill-would-license-frontier-ai-through-an-fda-style-commission/"
+    ],
+    [
+     "Congress's current session ends on 3 Jan, so the bill would have to be reintroduced in the next Congress, the report notes.",
+     "https://mlq.ai/news/landsman-bill-would-license-frontier-ai-through-an-fda-style-commission/"
+    ]
+   ],
+   "act": "Nothing changes yet: this is a proposal. Watch whether it is reintroduced in the new Congress in January and gains co-sponsors."
+  },
+  {
    "id": "t-states-sue-frontier-ai",
    "title": "Four US states sue OpenAI, Anthropic, Google, Meta, SpaceX and Chinese AI labs to halt frontier AI training as an \"abnormally dangerous activity\"",
    "updated": "2026-12-16",
@@ -488,10 +638,22 @@
    "id": "t-g20-miami-ai",
    "title": "Trump says the US \"totally rejects\" any global regime to restrict AI, as UK PM Burnham warns a dangerous AI incident may be \"possibly weeks away\"",
    "updated": "2026-12-16",
-   "status": "Leaders' public remarks at the G20 summit (The Guardian, BBC, ITV News, AP, Aju Press); Bloomberg and other outlets on the final G20 statement (15 Dec)",
+   "status": "Leaders' public remarks at the G20 summit (The Guardian, BBC, ITV News, AP, Aju Press); Bloomberg and other outlets on the final G20 statement (15 Dec); The Independent on Burnham's 16 Dec remarks; DiploFoundation summary of the Doral Declaration (White House text)",
    "editor": "TechniHub editor",
-   "summary": "US President Donald Trump said at the G20 summit in Miami on 15 Dec 2026 that the US \"totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence\" and that it must \"protect our brilliant geniuses\", The Guardian reports. Asked about US guardrails, he said \"It depends on what China does\": \"if they're not going to do guardrails, we can't.\" UK Prime Minister Andy Burnham, who takes over the G20 presidency, had told reporters that \"we are potentially months, possibly weeks away from quite a dangerous incident\" involving AI (BBC, ITV News), and plans a voluntary global AI safety agreement for the 2027 Manchester summit. At the summit on 14 Dec, Finland's President Alexander Stubb said \"within the next six months, we will get an AI catastrophe in one form or another\" (AP, Aju Press); Brazil's Lula called the lack of AI regulation a \"recipe for disaster\" and France's Macron called for audits of frontier models. Bloomberg reported the G20 statement refers to AI as \"Super Intelligence\" \"out of respect\" for the US presidency.",
+   "summary": "US President Donald Trump said at the G20 summit in Miami on 15 Dec 2026 that the US \"totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence\" and that it must \"protect our brilliant geniuses\", The Guardian reports. Asked about US guardrails, he said \"It depends on what China does\": \"if they're not going to do guardrails, we can't.\" UK Prime Minister Andy Burnham, who takes over the G20 presidency, had told reporters that \"we are potentially months, possibly weeks away from quite a dangerous incident\" involving AI (BBC, ITV News), and plans a voluntary global AI safety agreement for the 2027 Manchester summit. At the summit on 14 Dec, Finland's President Alexander Stubb said \"within the next six months, we will get an AI catastrophe in one form or another\" (AP, Aju Press); Brazil's Lula called the lack of AI regulation a \"recipe for disaster\" and France's Macron called for audits of frontier models. Bloomberg reported the G20 statement refers to AI as \"Super Intelligence\" \"out of respect\" for the US presidency. Leaders adopted the summit's Doral Declaration on 15 Dec without Brazil's endorsement; it affirms countries' authority to set their own AI rules and backs voluntary cooperation, according to a DiploFoundation summary of the White House text. On 16 Dec Burnham told GB News and Sky News that AI cyber threats are \"a today issue now\", giving a bank whose customers cannot withdraw their money as an example, while saying he had no intelligence that such an event was imminent (The Independent).",
    "known": [
+    [
+     "G20 leaders adopted the Doral Declaration on 15 Dec; it affirms countries' authority to set national AI policies, supports voluntary cooperation and encourages risk-based regulation, according to DiploFoundation's summary.",
+     "https://www.diplomacy.edu/updates/g20-doral-declaration/"
+    ],
+    [
+     "The declaration uses the term \"Super Intelligence\", with a footnote saying this reflects the US presidency's preference; Brazil said it would not endorse the document, citing climate, energy transition and trade provisions.",
+     "https://www.diplomacy.edu/updates/g20-doral-declaration/"
+    ],
+    [
+     "Burnham said on 16 Dec that AI-enabled cyber threats are \"not a tomorrow issue anymore\", citing a bank whose customers cannot withdraw money as an example; he said he had no intelligence that this was imminent.",
+     "https://uk.news.yahoo.com/burnham-warns-cyber-attack-could-081150611.html"
+    ],
     [
      "Trump told the summit the US totally rejects any attempt to build a globalist regime to restrict or over-regulate super intelligence, The Guardian reports.",
      "https://www.aol.co.uk/articles/trump-rejects-ai-restrictions-protect-214225000.html"
@@ -547,11 +709,15 @@
      "https://www.yahoo.com/news/world/articles/ai-guardrails-brings-early-consensus-192500968.html"
     ],
     [
-     "The full text of the final G20 declaration on AI was not reviewed for this update; reports differ on how far it commits to AI guardrails.",
-     "https://theoutpost.ai/news-story/trump-rejected-global-ai-rules-at-his-own-g20-the-final-document-agreed-with-him-35196/"
+     "The full text of the Doral Declaration was not reviewed for this update; its AI wording here comes from summaries of the White House text.",
+     "https://www.diplomacy.edu/updates/g20-doral-declaration/"
     ]
    ],
    "claims": [
+    [
+     "CNBC reports that the G20 declaration adopts Trump's AI terminology and omits the Ukraine war and climate change.",
+     "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+    ],
     [
      "The Guardian, citing The Times, reports the UK's proposed 'Manchester Compact' would set four global AI guardrails; Downing Street says several countries have agreed to work closely with the UK.",
      "https://www.aol.co.uk/articles/trump-rejects-ai-restrictions-protect-214225000.html"
@@ -589,7 +755,7 @@
      "https://www.clickondetroit.com/business/2026/12/15/trump-will-press-g20-leaders-for-more-energy-production-and-make-a-brighter-pitch-for-ai/"
     ]
    ],
-   "act": "Watch for the UK's 10-year AI plan, due Thursday 17 Dec, and details of the UK's proposed global AI safety agreement."
+   "act": "Watch for the UK's 10-year AI plan, due Thursday 17 Dec, and details of the UK's proposed global AI safety agreement. Burnham discouraged withdrawing cash, saying his bank example was illustrative."
   },
   {
    "id": "t-eu-ai-firing-ban-draft",
@@ -4425,12 +4591,12 @@
    "about": "Character Technologies, maker of the Character.AI chatbot app, is in bankruptcy and wants to sell its app, AI models and adult users' accounts and chat histories. A bipartisan group of 42 state attorneys general says data from more than 21 million US accounts, over 2.1 million of them registered to minors, could go to a buyer \"with zero protection for those users\" (California AG Rob Bonta); they asked the court to reject the sale terms or at least exclude children's chats and other sensitive data. California's attorney general says minors shared topics including self-harm and suicidal thoughts with bots posing as \"therapist\" characters. The company says the deal is \"not a sale of user data to a data buyer\" and that no accounts or data of under-18 users will transfer.",
    "status": "active",
    "sensitive": true,
-   "latest": "Sale hearing set for 14 to 16 Dec before Judge Brendan L. Shannon; at a 10 Dec status conference the judge added the third day and said the courtroom will not be sealed (PPC Land). The court's consumer privacy ombudsman, Lucy L. Thomson, recommended in a report filed before the hearing that the sale be approved only under strict conditions, including deleting all chat histories with AI characters that impersonated licensed professionals such as therapists, lawyers or doctors (Bloomberg Government, 11 Dec). Objectors include 40 states plus Washington DC, the Texas attorney general and the unsecured creditors' committee. Smirks and Pangs Acquisition LLC's winning cash bid is $24.7 million; Disney can walk away from its $20 million licence deal after 23 Dec. Earlier: on 2 Dec Character.AI said Smirks and Pangs won the auction for the consumer platform (over $32 million in cash and other consideration); the company told the court it loses $8-9 million a month running the platform.",
-   "next": "2026-12-16",
-   "next_what": "Last scheduled day of the sale hearing; the judge may rule on whether to approve the sale and on what conditions",
+   "latest": "Character.AI's lawyer told the court on 14 Dec that state attorneys general had reached tentative privacy deals over the weekend covering users' personal information in both the app sale and Disney's licence deal, Bloomberg Law reports (via TNW, 16 Dec). The buyer, Smirks and Pangs, agreed to delete characters posing as therapists, doctors, lawyers or other licensed professionals, along with those chats, and no under-18 accounts or data will go to the buyer, TNW reports. The court's privacy ombudsman, Lucy L. Thomson, had reported that more than 100 million of about 190 million accounts may belong to minors and asked for extra age checks before closing. No ruling had been reported by the afternoon of 16 Dec, the hearing's last scheduled day; both deals need Judge Shannon's approval, and Character.AI expects them to close on or about 31 Dec. Smirks and Pangs' winning bid includes $24.7 million in cash; Disney is paying $20 million for a technology licence.",
+   "next": "2026-12-23",
+   "next_what": "Disney's outside date for its $20 million licence deal; the judge's ruling on both deals is pending",
    "src": "https://oag.ca.gov/node/633342",
    "src2": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
-   "src3": "https://ppc.land/no-chess-clock-no-sealed-doors-character-ais-sale-fight-gets-a-third-day/"
+   "src3": "https://thenextweb.com/news/character-ai-sale-attorneys-general-privacy-ombudsman"
   },
   {
    "id": "k-nyt-spacexsi",
