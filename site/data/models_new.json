@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-16T00:11:59+00:00",
+ "generated_at": "2026-12-16T01:06:08+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 429,
- "new_7d": 7,
- "new_14d": 14,
- "free_models": 7,
+ "models_listed": 430,
+ "new_7d": 8,
+ "new_14d": 15,
+ "free_models": 8,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
- "median_price_out": 1.965,
+ "median_price_out": 1.9688,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -138,6 +138,27 @@
    "url": "https://openrouter.ai/juice/juice-1"
   },
   {
+   "id": "google/lyria-4",
+   "name": "Lyria 4",
+   "maker": "Google",
+   "org": "google",
+   "added": "2026-12-15",
+   "in": 0.0,
+   "out": 0.0,
+   "free": true,
+   "context": 1048576,
+   "open": false,
+   "inputs": [
+    "text",
+    "audio"
+   ],
+   "outputs": [
+    "text",
+    "audio"
+   ],
+   "url": "https://openrouter.ai/google/lyria-4"
+  },
+  {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
    "name": "DeepSeek V4.1 Flash 1214 (batch)",
    "maker": "DeepSeek",
@@ -163,8 +184,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.3,
+   "out": 1.2,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -465,8 +486,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.3,
+   "out": 1.2,
    "free": false,
    "context": 1048576,
    "open": true,
