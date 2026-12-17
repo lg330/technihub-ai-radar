@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-17T00:06:54+00:00",
+ "generated_at": "2026-12-17T01:03:03+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1255,
-   "stories_7d": 7952,
+   "stories_24h": 1268,
+   "stories_7d": 7949,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     28
+     27
     ],
     [
      "OpenAI / ChatGPT",
-     25
+     26
     ],
     [
      "Nvidia",
-     14
+     15
     ],
     [
      "DeepSeek",
@@ -29,65 +29,58 @@
     ],
     [
      "Perplexity",
-     1
+     2
     ]
    ],
-   "as_of": "2026-12-17T00:06:54+00:00"
+   "as_of": "2026-12-17T01:03:03+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 300,
+   "samples_in_baseline": 301,
    "sample_seconds": 120,
-   "posts_sampled": 3676,
-   "ai_posts_per_hour": 420,
+   "posts_sampled": 3862,
+   "ai_posts_per_hour": 690,
    "spikes": {},
    "most_mentioned": [
     [
-     "Nvidia",
-     270
-    ],
-    [
-     "Google Gemini",
-     60
+     "Anthropic / Claude",
+     300
     ],
     [
      "OpenAI / ChatGPT",
-     60
+     180
     ],
     [
-     "Anthropic / Claude",
+     "Google Gemini",
+     90
+    ],
+    [
+     "Nvidia",
+     90
+    ],
+    [
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-17T00:06:54+00:00"
+   "as_of": "2026-12-17T01:03:03+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {
-    "openai+trouble": {
-     "now": 52,
-     "usual": 16,
-     "lift": 3.1,
-     "unit": "posts in the last hour",
-     "examples": []
-    },
     "anthropic+trouble": {
-     "now": 57,
+     "now": 55,
      "usual": 14,
-     "lift": 3.8,
+     "lift": 3.7,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
    "down_chatter": {
-    "start": "2026-12-09T22:00:00+00:00",
+    "start": "2026-12-10T02:00:00+00:00",
     "hourly": [
-     4,
-     2,
-     2,
-     2,
      1,
      0,
      0,
@@ -251,6 +244,10 @@
      1,
      1,
      1,
+     1,
+     1,
+     1,
+     0,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -259,76 +256,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1775
+     1395
     ],
     [
      "xAI / Grok",
-     1401
+     1124
     ],
     [
      "Nvidia",
-     1190
+     973
     ],
     [
      "Anthropic / Claude",
-     1128
+     848
     ],
     [
      "DeepSeek",
-     186
+     157
     ],
     [
      "Microsoft Copilot",
-     117
+     72
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 133935,
-   "mentions_usual_day": 112587,
+   "mentions_24h": 130699,
+   "mentions_usual_day": 113308,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 41309,
-     "usual": 38180
+     "h24": 40332,
+     "usual": 38534
     },
     {
      "name": "xAI / Grok",
-     "h24": 33254,
-     "usual": 26066
+     "h24": 31044,
+     "usual": 26466
     },
     {
      "name": "Nvidia",
-     "h24": 23637,
-     "usual": 16614
+     "h24": 23644,
+     "usual": 16379
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 23200,
-     "usual": 21383
+     "h24": 23196,
+     "usual": 21487
     },
     {
      "name": "DeepSeek",
-     "h24": 5522,
-     "usual": 4241
+     "h24": 5403,
+     "usual": 4323
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 2135,
-     "usual": 1600
+     "h24": 2100,
+     "usual": 1617
     },
     {
      "name": "Google Gemini",
-     "h24": 1615,
-     "usual": 1109
+     "h24": 1636,
+     "usual": 1113
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1344,
-     "usual": 1573
+     "h24": 1363,
+     "usual": 1574
     }
    ],
-   "as_of": "2026-12-16T21:09:35+00:00",
-   "requests_today": 150,
+   "as_of": "2026-12-17T01:03:03+00:00",
+   "requests_today": 25,
    "daily_cap": 150
   }
  },
@@ -339,35 +336,17 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "x": {
-     "now": 57,
+     "now": 55,
      "usual": 14,
-     "lift": 3.8,
+     "lift": 3.7,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
-   "lift": 3.8,
+   "lift": 3.7,
    "serious": true,
    "urgent": false,
-   "score": 4.9
-  },
-  {
-   "key": "openai+trouble",
-   "label": "OpenAI / ChatGPT · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 52,
-     "usual": 16,
-     "lift": 3.1,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 3.1,
-   "serious": true,
-   "urgent": false,
-   "score": 4.0
+   "score": 4.8
   }
  ],
  "urgent": [],
@@ -378,56 +357,56 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 18227,
+    "stars": 18494,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1456,
+    "stars": 1466,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
-    "name": "51bodila/awesome-chatgpt-trading",
-    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1151,
-    "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
-    "created": "2026-12-11"
-   },
-   {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 1135,
+    "stars": 1169,
     "about": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model ",
     "created": "2026-12-15"
    },
    {
+    "name": "51bodila/awesome-chatgpt-trading",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "stars": 1152,
+    "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
+    "created": "2026-12-11"
+   },
+   {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 864,
+    "stars": 866,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 841,
+    "stars": 843,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 460,
+    "stars": 461,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    },
    {
     "name": "nexu-io/opendesign-tv",
     "url": "https://github.com/nexu-io/opendesign-tv",
-    "stars": 353,
+    "stars": 401,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    }

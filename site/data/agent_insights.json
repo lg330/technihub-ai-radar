@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-17T00:04:59+00:00",
+ "generated_at": "2026-12-17T01:02:54+00:00",
  "window": "10 Dec to 16 Dec 2026",
  "previous_window": "3 Dec to 9 Dec",
  "blocks": {
   "operators": [
    [
     "Anthropic",
-    30.3,
+    30.31,
     27.8,
-    2.5
+    2.51
    ],
    [
     "OpenAI",
@@ -18,21 +18,21 @@
    ],
    [
     "Meta",
-    20.05,
+    20.04,
     21.33,
-    -1.28
+    -1.29
    ],
    [
     "Amazon",
-    7.48,
+    7.5,
     7.72,
-    -0.24
+    -0.22
    ],
    [
     "Reflection AI",
-    7.12,
+    7.1,
     7.05,
-    0.07
+    0.05
    ],
    [
     "Google",
@@ -42,13 +42,13 @@
    ],
    [
     "Huawei",
-    4.63,
+    4.64,
     4.98,
-    -0.35
+    -0.34
    ],
    [
     "River AI",
-    1.87,
+    1.86,
     null,
     null
    ],
@@ -63,6 +63,68 @@
     0.4,
     0.15,
     0.25
+   ]
+  ],
+  "agents": [
+   [
+    "Googlebot",
+    28.54,
+    29.64,
+    -1.1
+   ],
+   [
+    "ClaudeBot",
+    11.43,
+    10.71,
+    0.72
+   ],
+   [
+    "Bingbot",
+    10.64,
+    8.72,
+    1.92
+   ],
+   [
+    "Applebot",
+    8.22,
+    7.06,
+    1.16
+   ],
+   [
+    "GPTBot",
+    7.95,
+    9.69,
+    -1.74
+   ],
+   [
+    "ShapBot",
+    7.59,
+    7.12,
+    0.47
+   ],
+   [
+    "Meta-ExternalAgent",
+    7.55,
+    8.21,
+    -0.66
+   ],
+   [
+    "OAI-SearchBot",
+    5.87,
+    6.62,
+    -0.75
+   ],
+   [
+    "Amazonbot",
+    3.46,
+    3.54,
+    -0.08
+   ],
+   [
+    "Other",
+    8.75,
+    8.7,
+    0.05
    ]
   ],
   "purpose": [
@@ -100,7 +162,7 @@
   "industry": [
    [
     "Retail",
-    36.65
+    36.69
    ],
    [
     "Computer Software",
@@ -108,11 +170,11 @@
    ],
    [
     "Internet",
-    5.24
+    5.23
    ],
    [
     "Information Technology and Services",
-    4.29
+    4.28
    ],
    [
     "Information Services",
@@ -136,7 +198,7 @@
    ],
    [
     "Other",
-    29.91
+    29.89
    ]
   ],
   "response": [
@@ -168,27 +230,27 @@
    ],
    [
     "Perplexity",
-    3152.63
+    2833.93
    ],
    [
     "OpenAI",
-    468.07
+    469.48
    ],
    [
     "Anthropic",
-    466.64
+    462.29
    ],
    [
     "Baidu",
-    42.89
+    42.56
    ],
    [
     "Microsoft",
-    37.7
+    37.43
    ],
    [
     "Yandex",
-    31.38
+    31.27
    ],
    [
     "ByteDance",
@@ -196,18 +258,16 @@
    ],
    [
     "Google",
-    3.41
+    3.39
    ],
    [
     "DuckDuckGo",
-    1.06
+    1.07
    ]
   ]
  },
  "flags": [],
- "missing": [
-  "agents_cur: TimeoutError"
- ],
+ "missing": [],
  "caveat": "Shares of sampled requests on Cloudflare's network, not counts of agents. Week on week = the last 7 full days against the 7 before.",
  "credit": "Cloudflare Radar (third-party data), radar.cloudflare.com/ai-insights"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:04:25+00:00",
+ "generated_at": "2026-12-17T01:02:33+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 7
   }
  ],
- "headlines_24h": 73,
- "headlines_7d_sample": 308,
+ "headlines_24h": 74,
+ "headlines_7d_sample": 307,
  "baseline_note": null,
  "rising": [
   {
    "term": "schools",
    "count": 5,
    "prev": 0,
-   "lift": 21.1,
+   "lift": 20.7,
    "examples": [
     {
      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -111,33 +111,10 @@
    ]
   },
   {
-   "term": "admitted",
-   "count": 4,
-   "prev": 0,
-   "lift": 16.9,
-   "examples": [
-    {
-     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
-     "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "states sue",
    "count": 3,
    "prev": 0,
-   "lift": 12.7,
+   "lift": 12.4,
    "examples": [
     {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -160,7 +137,7 @@
    "term": "photoshop",
    "count": 3,
    "prev": 0,
-   "lift": 12.7,
+   "lift": 12.4,
    "examples": [
     {
      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -183,7 +160,7 @@
    "term": "access",
    "count": 3,
    "prev": 0,
-   "lift": 12.7,
+   "lift": 12.4,
    "examples": [
     {
      "title": "The risks of giving ChatGPT access to your computer",
@@ -206,7 +183,7 @@
    "term": "frontier",
    "count": 3,
    "prev": 1,
-   "lift": 6.3,
+   "lift": 6.2,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -226,10 +203,33 @@
    ]
   },
   {
-   "term": "glasses",
+   "term": "admitted",
    "count": 3,
-   "prev": 2,
-   "lift": 4.2,
+   "prev": 1,
+   "lift": 6.2,
+   "examples": [
+    {
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+     "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "meta",
+   "count": 8,
+   "prev": 7,
+   "lift": 4.1,
    "examples": [
     {
      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
@@ -242,9 +242,32 @@
      "domain": "TechCrunch"
     },
     {
-     "title": "You can talk to Muse on Meta’s AI smart glasses now",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-     "domain": "The Verge"
+     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "safety",
+   "count": 5,
+   "prev": 4,
+   "lift": 4.1,
+   "examples": [
+    {
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -252,7 +275,7 @@
    "term": "cyber",
    "count": 4,
    "prev": 3,
-   "lift": 4.2,
+   "lift": 4.1,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -272,48 +295,25 @@
    ]
   },
   {
-   "term": "safety",
+   "term": "users",
    "count": 4,
-   "prev": 4,
-   "lift": 3.4,
-   "examples": [
-    {
-     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-     "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "internet",
-   "count": 3,
-   "prev": 5,
+   "prev": 7,
    "lift": 2.1,
    "examples": [
     {
-     "title": "Bots have taken over the internet. The data confirms it",
-     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-     "domain": "MIT Technology Review"
+     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+     "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+     "domain": "CNBC"
     },
     {
-     "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
-     "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-     "domain": "ZDNET"
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
-     "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
-     "domain": "ZDNET"
+     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+     "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   }
