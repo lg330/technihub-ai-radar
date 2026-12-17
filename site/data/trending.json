@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:23:06+00:00",
+ "generated_at": "2026-12-17T12:17:48+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,12 +70,12 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 7
+   "items": 8
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "outlet": "Engadget",
@@ -83,7 +83,7 @@
    "items": 8
   }
  ],
- "headlines_24h": 75,
+ "headlines_24h": 78,
  "headlines_7d_sample": 315,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "schools",
    "count": 5,
    "prev": 0,
-   "lift": 21.0,
+   "lift": 20.2,
    "examples": [
     {
      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "lutnick",
+   "count": 4,
+   "prev": 0,
+   "lift": 16.2,
+   "examples": [
+    {
+     "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+     "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
+     "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
    "term": "states sue",
    "count": 3,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 12.1,
    "examples": [
     {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -137,7 +160,7 @@
    "term": "photoshop",
    "count": 3,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 12.1,
    "examples": [
     {
      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -157,33 +180,10 @@
    ]
   },
   {
-   "term": "lutnick",
-   "count": 3,
-   "prev": 0,
-   "lift": 12.6,
-   "examples": [
-    {
-     "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-     "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
-  {
    "term": "frontier",
    "count": 3,
    "prev": 1,
-   "lift": 6.3,
+   "lift": 6.1,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -206,7 +206,7 @@
    "term": "admitted",
    "count": 3,
    "prev": 1,
-   "lift": 6.3,
+   "lift": 6.1,
    "examples": [
     {
      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -229,7 +229,7 @@
    "term": "safety",
    "count": 6,
    "prev": 4,
-   "lift": 5.0,
+   "lift": 4.8,
    "examples": [
     {
      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
@@ -252,7 +252,7 @@
    "term": "cyber",
    "count": 4,
    "prev": 3,
-   "lift": 4.2,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -275,7 +275,7 @@
    "term": "glasses",
    "count": 3,
    "prev": 2,
-   "lift": 4.2,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
@@ -298,7 +298,7 @@
    "term": "bill",
    "count": 3,
    "prev": 2,
-   "lift": 4.2,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
