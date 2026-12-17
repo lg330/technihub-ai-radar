@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T23:06:55+00:00",
+ "generated_at": "2026-12-17T00:09:36+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
  "models_listed": 430,
  "new_7d": 8,
- "new_14d": 15,
+ "new_14d": 13,
  "free_models": 7,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
@@ -184,8 +184,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.035,
-   "out": 0.22,
+   "in": 0.15,
+   "out": 0.6,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -348,46 +348,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/minimax/minimax-m4"
-  },
-  {
-   "id": "z-ai/glm-5.4",
-   "name": "GLM 5.4",
-   "maker": "Z.ai",
-   "org": "z-ai",
-   "added": "2026-12-02",
-   "in": 1.4,
-   "out": 4.4,
-   "free": false,
-   "context": 1048576,
-   "open": true,
-   "inputs": [
-    "text",
-    "image",
-    "video"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/z-ai/glm-5.4"
-  },
-  {
-   "id": "recursive/flint-v1.1:free",
-   "name": "Flint 1.1 (free)",
-   "maker": "Recursive",
-   "org": "recursive",
-   "added": "2026-12-02",
-   "in": 0.0,
-   "out": 0.0,
-   "free": true,
-   "context": 262144,
-   "open": true,
-   "inputs": [
-    "text"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/recursive/flint-v1.1"
   }
  ],
  "newest_by_company": [
@@ -486,8 +446,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.035,
-   "out": 0.22,
+   "in": 0.15,
+   "out": 0.6,
    "free": false,
    "context": 1048576,
    "open": true,

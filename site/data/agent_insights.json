@@ -1,184 +1,122 @@
 {
- "generated_at": "2026-12-16T23:04:17+00:00",
- "window": "9 Dec to 15 Dec 2026",
- "previous_window": "2 Dec to 8 Dec",
+ "generated_at": "2026-12-17T00:04:59+00:00",
+ "window": "10 Dec to 16 Dec 2026",
+ "previous_window": "3 Dec to 9 Dec",
  "blocks": {
   "operators": [
    [
     "Anthropic",
-    30.44,
-    27.72,
-    2.72
+    30.3,
+    27.8,
+    2.5
    ],
    [
     "OpenAI",
-    21.43,
-    25.11,
-    -3.68
+    20.98,
+    25.14,
+    -4.16
    ],
    [
     "Meta",
-    20.19,
-    21.24,
-    -1.05
+    20.05,
+    21.33,
+    -1.28
    ],
    [
     "Amazon",
-    7.25,
-    7.9,
-    -0.65
+    7.48,
+    7.72,
+    -0.24
    ],
    [
     "Reflection AI",
-    7.08,
-    7.14,
-    -0.06
+    7.12,
+    7.05,
+    0.07
    ],
    [
     "Google",
-    5.54,
-    5.25,
-    0.29
+    5.6,
+    5.21,
+    0.39
    ],
    [
     "Huawei",
-    4.65,
-    4.91,
-    -0.26
+    4.63,
+    4.98,
+    -0.35
    ],
    [
     "River AI",
-    1.68,
+    1.87,
     null,
     null
    ],
    [
     "Cognition",
-    1.35,
-    0.36,
-    0.99
+    1.56,
+    0.38,
+    1.18
    ],
    [
     "Other",
-    0.39,
+    0.4,
     0.15,
-    0.24
-   ]
-  ],
-  "agents": [
-   [
-    "Googlebot",
-    28.71,
-    29.43,
-    -0.72
-   ],
-   [
-    "ClaudeBot",
-    11.5,
-    10.67,
-    0.83
-   ],
-   [
-    "Bingbot",
-    10.34,
-    8.73,
-    1.61
-   ],
-   [
-    "GPTBot",
-    8.13,
-    9.61,
-    -1.48
-   ],
-   [
-    "Applebot",
-    8.09,
-    7.17,
-    0.92
-   ],
-   [
-    "ShapBot",
-    7.64,
-    7.27,
-    0.37
-   ],
-   [
-    "Meta-ExternalAgent",
-    7.62,
-    8.12,
-    -0.5
-   ],
-   [
-    "OAI-SearchBot",
-    5.82,
-    6.75,
-    -0.93
-   ],
-   [
-    "Amazonbot",
-    3.36,
-    3.62,
-    -0.26
-   ],
-   [
-    "Other",
-    8.79,
-    8.64,
-    0.15
+    0.25
    ]
   ],
   "purpose": [
    [
     "Mixed Purpose",
-    47.14,
-    45.33,
-    1.81
+    47.41,
+    45.42,
+    1.99
    ],
    [
     "Training",
-    41.37,
-    42.54,
-    -1.17
+    41.09,
+    42.52,
+    -1.43
    ],
    [
     "Search",
     10.57,
-    11.23,
-    -0.66
+    11.16,
+    -0.59
    ],
    [
     "User Action",
-    0.57,
+    0.58,
     0.55,
-    0.02
+    0.03
    ],
    [
     "Undeclared",
-    0.36,
     0.35,
-    0.01
+    0.36,
+    -0.01
    ]
   ],
   "industry": [
    [
     "Retail",
-    36.62
+    36.65
    ],
    [
     "Computer Software",
-    11.83
+    11.82
    ],
    [
     "Internet",
-    5.2
+    5.24
    ],
    [
     "Information Technology and Services",
-    4.27
+    4.29
    ],
    [
     "Information Services",
-    3.18
+    3.19
    ],
    [
     "software",
@@ -186,37 +124,37 @@
    ],
    [
     "Telecommunications",
-    2.38
+    2.37
    ],
    [
     "Hospitality",
-    2.11
+    2.09
    ],
    [
     "Online Media",
-    2.03
+    2.01
    ],
    [
     "Other",
-    29.95
+    29.91
    ]
   ],
   "response": [
    [
     "2xx",
-    77.45
+    77.68
    ],
    [
     "4xx",
-    12.66
+    12.45
    ],
    [
     "3xx",
-    9.14
+    9.1
    ],
    [
     "5xx",
-    0.7
+    0.73
    ],
    [
     "1xx",
@@ -230,44 +168,46 @@
    ],
    [
     "Perplexity",
-    3467.85
+    3152.63
    ],
    [
     "OpenAI",
-    553.62
+    468.07
    ],
    [
     "Anthropic",
-    457.1
+    466.64
    ],
    [
     "Baidu",
-    44.29
+    42.89
    ],
    [
     "Microsoft",
-    36.01
+    37.7
    ],
    [
     "Yandex",
-    28.53
+    31.38
    ],
    [
     "ByteDance",
-    8.02
+    7.6
    ],
    [
     "Google",
-    3.4
+    3.41
    ],
    [
     "DuckDuckGo",
-    0.99
+    1.06
    ]
   ]
  },
  "flags": [],
- "missing": [],
+ "missing": [
+  "agents_cur: TimeoutError"
+ ],
  "caveat": "Shares of sampled requests on Cloudflare's network, not counts of agents. Week on week = the last 7 full days against the 7 before.",
  "credit": "Cloudflare Radar (third-party data), radar.cloudflare.com/ai-insights"
 }

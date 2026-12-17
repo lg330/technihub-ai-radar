@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T23:03:51+00:00",
+ "generated_at": "2026-12-17T00:04:24+00:00",
  "window_days": 30,
  "feed_from": "2026-12-11",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 34,
-  "incidents": 67,
+  "located": 33,
+  "incidents": 64,
   "death_reported": 2,
   "confirmed": 0,
   "by_category": {
@@ -15,10 +15,10 @@
    "Courts and legal": 4,
    "Other": 8,
    "Mental health and chatbots": 6,
-   "Autonomous vehicles and robots": 8,
+   "Autonomous vehicles and robots": 7,
    "Privacy and surveillance": 10,
-   "Deepfakes, scams and fraud": 8,
-   "Misinformation and errors": 7,
+   "Deepfakes, scams and fraud": 7,
+   "Misinformation and errors": 6,
    "Bias and discrimination": 2
   }
  },
@@ -1159,57 +1159,8 @@
    "confirmed_source": null,
    "sensitive": false,
    "where": null
-  },
-  {
-   "id": 1831,
-   "headline": "Passengers injured after collision between bus and delivery robot in Tallinn",
-   "url": "https://incidentdatabase.ai/cite/1831",
-   "report_url": "https://news.err.ee/1610179027/passengers-injured-after-collision-between-bus-and-delivery-robot-in-tallinn",
-   "reports": 1,
-   "date": "2026-11-16",
-   "category": "Autonomous vehicles and robots",
-   "death_reported": false,
-   "label": "Reported",
-   "confirmed_source": null,
-   "sensitive": false,
-   "where": null
-  },
-  {
-   "id": 1830,
-   "headline": "Ioan Gruffudd Says \u2018Explicit and Disturbing\u2019 AI Scam Convinced Fan They Had an Illicit Romance",
-   "url": "https://incidentdatabase.ai/cite/1830",
-   "report_url": "https://www.thewrap.com/creative-content/movies/ioan-gruffudd-ai-scam-explicit-disturbing-images-fan-romance/",
-   "reports": 3,
-   "date": "2026-11-16",
-   "category": "Deepfakes, scams and fraud",
-   "death_reported": false,
-   "label": "Reported",
-   "confirmed_source": null,
-   "sensitive": false,
-   "where": null
-  },
-  {
-   "id": 1829,
-   "headline": "Maricopa County court releases DUI suspect after AI-generated police report",
-   "url": "https://incidentdatabase.ai/cite/1829",
-   "report_url": "https://www.abc15.com/news/crime/court-releases-dui-suspect-after-ai-generated-police-report",
-   "reports": 3,
-   "date": "2026-11-16",
-   "category": "Misinformation and errors",
-   "death_reported": false,
-   "label": "Reported",
-   "confirmed_source": null,
-   "sensitive": false,
-   "where": {
-    "name": "Arizona, US",
-    "ll": [
-     34.2,
-     -111.7
-    ],
-    "basis": "approximate, from report text"
-   }
   }
  ],
- "coverage_from": "2026-11-16",
+ "coverage_from": "2026-11-17",
  "full_window": true
 }
