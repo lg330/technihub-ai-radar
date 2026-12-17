@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-17T07:17:37+00:00",
+ "generated_at": "2026-12-17T08:17:55+00:00",
  "checked": "2026-12-03",
  "curated": [
+  {
+   "date": "2026-12-16",
+   "area": "Security",
+   "title": "Google says its restricted Gemini Titanium cyber model found 140 unknown Chromium flaws, and early testers reported over 100 zero-days in 48 hours",
+   "basis": "company announcement",
+   "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "src2": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+   "place": "Mountain View, USA (Google HQ)",
+   "ll": [
+    37.42,
+    -122.08
+   ],
+   "where_basis": "company headquarters",
+   "why": "Google DeepMind says Titanium, trained for vulnerability discovery, exploitation, patching, malware reverse-engineering and red-teaming AI systems, scored 92.2% on SEC-bench Pro and wrote better patches than other leading models in more than 97% of Chromium cases; five outside researchers or groups given 48-hour access reported more than 100 zero-day vulnerabilities, and Wiz and Mandiant report reaching cloud access in 15 minutes and every known privilege-escalation path on a network in under two hours.",
+   "also": "The same skills can be used to attack, so Google limits access to vetted defenders through a new Fairwind Beacon tier; the benchmarks were largely of Google's own choosing, CyberScoop notes, and Chainguard's CEO said \"we all now have a lot of bugs to fix\".",
+   "editor": "TechniHub editor"
+  },
   {
    "date": "2026-12-12",
    "area": "Science",
@@ -207,7 +224,7 @@
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "task": "image-text-to-text",
    "created": "2026-12-12",
-   "likes": 3367,
+   "likes": 3377,
    "downloads": 44508
   },
   {
@@ -215,7 +232,7 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
    "created": "2026-12-03",
-   "likes": 10228,
+   "likes": 10236,
    "downloads": 355962
   },
   {
@@ -223,7 +240,7 @@
    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
    "task": "text-to-audio",
    "created": "2026-12-11",
-   "likes": 1010,
+   "likes": 1016,
    "downloads": 7849
   },
   {
@@ -231,7 +248,7 @@
    "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "task": "image-text-to-text",
    "created": "2026-12-05",
-   "likes": 2388,
+   "likes": 2391,
    "downloads": 5044120
   },
   {
@@ -239,7 +256,7 @@
    "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
    "task": "image-to-image",
    "created": "2026-12-01",
-   "likes": 1321,
+   "likes": 1322,
    "downloads": 8624
   }
  ],
