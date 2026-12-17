@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:33:19+00:00",
+ "generated_at": "2026-12-17T23:32:39+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,8 +83,8 @@
    "items": 6
   }
  ],
- "headlines_24h": 77,
- "headlines_7d_sample": 309,
+ "headlines_24h": 76,
+ "headlines_7d_sample": 305,
  "baseline_note": null,
  "rising": [
   {
@@ -94,6 +94,11 @@
    "lift": 44.1,
    "examples": [
     {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
      "domain": "The New York Times"
@@ -102,11 +107,6 @@
      "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
      "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
     }
    ]
   },
@@ -136,8 +136,8 @@
   {
    "term": "found",
    "count": 3,
-   "prev": 1,
-   "lift": 6.0,
+   "prev": 2,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -150,27 +150,27 @@
      "domain": "Engadget"
     },
     {
-     "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-     "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-     "domain": "CNBC"
+     "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI armageddon? | Paul Daley",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
+     "domain": "The Guardian"
     }
    ]
   },
   {
-   "term": "android",
-   "count": 4,
-   "prev": 3,
+   "term": "apps",
+   "count": 3,
+   "prev": 2,
    "lift": 4.0,
    "examples": [
+    {
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "domain": "The Verge"
+    },
     {
      "title": "Lovable now lets you vibe-code native iOS and Android apps",
      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
-     "url": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
-     "domain": "ZDNET"
     },
     {
      "title": "The fastest way to delete Android apps you don’t need – and why you must",
@@ -249,6 +249,29 @@
    ]
   },
   {
+   "term": "getting",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.0,
+   "examples": [
+    {
+     "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
+     "url": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+     "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI armageddon? | Paul Daley",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
    "term": "claude",
    "count": 3,
    "prev": 5,
@@ -291,29 +314,6 @@
      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
      "domain": "Wired"
-    }
-   ]
-  },
-  {
-   "term": "safety",
-   "count": 3,
-   "prev": 8,
-   "lift": 1.3,
-   "examples": [
-    {
-     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-     "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-     "domain": "TechCrunch"
     }
    ]
   }
