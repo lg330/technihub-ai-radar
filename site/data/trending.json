@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:17:55+00:00",
+ "generated_at": "2026-12-17T09:17:37+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,7 +83,7 @@
    "items": 8
   }
  ],
- "headlines_24h": 73,
+ "headlines_24h": 74,
  "headlines_7d_sample": 311,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "schools",
    "count": 5,
    "prev": 0,
-   "lift": 21.3,
+   "lift": 21.0,
    "examples": [
     {
      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -114,7 +114,7 @@
    "term": "states sue",
    "count": 3,
    "prev": 0,
-   "lift": 12.8,
+   "lift": 12.6,
    "examples": [
     {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -137,7 +137,7 @@
    "term": "photoshop",
    "count": 3,
    "prev": 0,
-   "lift": 12.8,
+   "lift": 12.6,
    "examples": [
     {
      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -160,7 +160,7 @@
    "term": "frontier",
    "count": 3,
    "prev": 1,
-   "lift": 6.4,
+   "lift": 6.3,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -183,7 +183,7 @@
    "term": "admitted",
    "count": 3,
    "prev": 1,
-   "lift": 6.4,
+   "lift": 6.3,
    "examples": [
     {
      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -206,7 +206,7 @@
    "term": "safety",
    "count": 6,
    "prev": 4,
-   "lift": 5.1,
+   "lift": 5.0,
    "examples": [
     {
      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
@@ -229,7 +229,7 @@
    "term": "cyber",
    "count": 4,
    "prev": 3,
-   "lift": 4.3,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -252,7 +252,7 @@
    "term": "glasses",
    "count": 3,
    "prev": 2,
-   "lift": 4.3,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
@@ -272,10 +272,33 @@
    ]
   },
   {
+   "term": "tools",
+   "count": 3,
+   "prev": 3,
+   "lift": 3.2,
+   "examples": [
+    {
+     "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+     "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+     "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+     "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
    "term": "slop",
    "count": 3,
    "prev": 4,
-   "lift": 2.6,
+   "lift": 2.5,
    "examples": [
     {
      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -291,29 +314,6 @@
      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
      "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "internet",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.1,
-   "examples": [
-    {
-     "title": "Bots have taken over the internet. The data confirms it",
-     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-     "domain": "MIT Technology Review"
-    },
-    {
-     "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
-     "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
-     "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
-     "domain": "ZDNET"
     }
    ]
   }
