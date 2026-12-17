@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T17:33:23+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-17T18:33:48+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -69,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 10
+   "items": 11
   },
   {
    "outlet": "CNBC",
@@ -79,10 +80,10 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 7
+   "items": 6
   }
  ],
- "headlines_24h": 74,
+ "headlines_24h": 77,
  "headlines_7d_sample": 313,
  "baseline_note": null,
  "rising": [
@@ -90,7 +91,7 @@
    "term": "lutnick",
    "count": 7,
    "prev": 0,
-   "lift": 29.6,
+   "lift": 28.5,
    "examples": [
     {
      "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
@@ -110,25 +111,48 @@
    ]
   },
   {
-   "term": "schools",
-   "count": 5,
-   "prev": 0,
-   "lift": 21.1,
+   "term": "frontier",
+   "count": 6,
+   "prev": 1,
+   "lift": 12.2,
    "examples": [
     {
-     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+     "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+     "domain": "Wired"
     },
     {
-     "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
-     "domain": "The Guardian"
+     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Google scraps plan to force schools to allow AI summaries to use search",
-     "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-     "domain": "The Verge"
+     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+     "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+     "domain": "IEEE Spectrum"
+    }
+   ]
+  },
+  {
+   "term": "voice",
+   "count": 3,
+   "prev": 0,
+   "lift": 12.2,
+   "examples": [
+    {
+     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+     "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -136,7 +160,7 @@
    "term": "needs",
    "count": 3,
    "prev": 0,
-   "lift": 12.7,
+   "lift": 12.2,
    "examples": [
     {
      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
@@ -156,56 +180,10 @@
    ]
   },
   {
-   "term": "frontier",
-   "count": 5,
-   "prev": 1,
-   "lift": 10.6,
-   "examples": [
-    {
-     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "domain": "IEEE Spectrum"
-    },
-    {
-     "title": "Google launches Titanium, its first dedicated frontier cyber model",
-     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "glasses",
-   "count": 3,
-   "prev": 2,
-   "lift": 4.2,
-   "examples": [
-    {
-     "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-     "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Muse arrives on Meta AI glasses in the US",
-     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "You can talk to Muse on Meta’s AI smart glasses now",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
    "term": "nvidia chips",
    "count": 4,
-   "prev": 4,
-   "lift": 3.4,
+   "prev": 3,
+   "lift": 4.1,
    "examples": [
     {
      "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
@@ -225,10 +203,33 @@
    ]
   },
   {
+   "term": "android",
+   "count": 4,
+   "prev": 3,
+   "lift": 4.1,
+   "examples": [
+    {
+     "title": "Lovable now lets you vibe-code native iOS and Android apps",
+     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
+     "url": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "The fastest way to delete Android apps you don’t need – and why you must",
+     "url": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
    "term": "tools",
    "count": 3,
    "prev": 3,
-   "lift": 3.2,
+   "lift": 3.0,
    "examples": [
     {
      "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
@@ -251,7 +252,7 @@
    "term": "safety",
    "count": 5,
    "prev": 6,
-   "lift": 3.0,
+   "lift": 2.9,
    "examples": [
     {
      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -271,11 +272,39 @@
    ]
   },
   {
-   "term": "anthropic",
-   "count": 5,
-   "prev": 13,
-   "lift": 1.5,
+   "term": "meta",
+   "count": 7,
+   "prev": 10,
+   "lift": 2.6,
    "examples": [
+    {
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
+     "url": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "anthropic",
+   "count": 6,
+   "prev": 13,
+   "lift": 1.7,
+   "examples": [
+    {
+     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+     "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
@@ -285,34 +314,6 @@
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
-    },
-    {
-     "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
-     "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "huang",
-   "count": 7,
-   "prev": 22,
-   "lift": 1.3,
-   "examples": [
-    {
-     "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-     "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "domain": "The New York Times"
     }
    ]
   }
