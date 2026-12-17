@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-17T03:17:21+00:00",
+ "generated_at": "2026-12-17T04:18:26+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1304,
-   "stories_7d": 7931,
+   "stories_24h": 1313,
+   "stories_7d": 7924,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     26
+     25
     ],
     [
      "Anthropic / Claude",
@@ -17,7 +17,7 @@
     ],
     [
      "Nvidia",
-     15
+     16
     ],
     [
      "DeepSeek",
@@ -32,35 +32,35 @@
      2
     ]
    ],
-   "as_of": "2026-12-17T03:17:21+00:00"
+   "as_of": "2026-12-17T04:18:26+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 303,
+   "samples_in_baseline": 304,
    "sample_seconds": 120,
-   "posts_sampled": 3244,
-   "ai_posts_per_hour": 420,
+   "posts_sampled": 2807,
+   "ai_posts_per_hour": 330,
    "spikes": {},
    "most_mentioned": [
-    [
-     "Nvidia",
-     240
-    ],
     [
      "OpenAI / ChatGPT",
      120
     ],
     [
      "Google Gemini",
-     30
+     90
+    ],
+    [
+     "Nvidia",
+     90
     ],
     [
      "Anthropic / Claude",
      30
     ]
    ],
-   "as_of": "2026-12-17T03:17:21+00:00"
+   "as_of": "2026-12-17T04:18:26+00:00"
   },
   "x": {
    "ok": true,
@@ -353,21 +353,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 19546,
+    "stars": 19962,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1485,
+    "stars": 1504,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 1292,
+    "stars": 1341,
     "about": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model ",
     "created": "2026-12-15"
    },
@@ -381,35 +381,35 @@
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 869,
+    "stars": 873,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 849,
+    "stars": 853,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
-    "name": "nexu-io/opendesign-tv",
-    "url": "https://github.com/nexu-io/opendesign-tv",
-    "stars": 533,
+    "name": "nexu-io/opentv",
+    "url": "https://github.com/nexu-io/opentv",
+    "stars": 577,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 467,
+    "stars": 470,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    }
   ]
  },
  "arxiv": {
-  "ok": true,
+  "ok": false,
   "papers_sampled": 1500,
   "rising": [
    {
@@ -535,7 +535,9 @@
   ],
   "fetched_at": "2026-12-16T08:18:09+00:00"
  },
- "errors": {},
+ "errors": {
+  "arxiv": "HTTP Error 429: Unknown Error"
+ },
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
  "source_urls": {
   "hacker_news": "https://hn.algolia.com/api",
