@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T21:26:15+00:00",
+ "generated_at": "2026-12-17T22:33:53+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1308,
-   "stories_7d": 7852,
+   "stories_24h": 1309,
+   "stories_7d": 7857,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,11 +13,11 @@
     ],
     [
      "Anthropic / Claude",
-     19
+     20
     ],
     [
      "Nvidia",
-     12
+     10
     ],
     [
      "Google Gemini",
@@ -32,47 +32,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-17T21:26:15+00:00"
+   "as_of": "2026-12-17T22:33:53+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 321,
+   "samples_in_baseline": 322,
    "sample_seconds": 120,
-   "posts_sampled": 4310,
-   "ai_posts_per_hour": 630,
-   "spikes": {
-    "xai": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4071,
+   "ai_posts_per_hour": 540,
+   "spikes": {},
    "most_mentioned": [
     [
      "Nvidia",
-     270
-    ],
-    [
-     "xAI / Grok",
-     150
+     180
     ],
     [
      "OpenAI / ChatGPT",
-     90
+     150
+    ],
+    [
+     "Anthropic / Claude",
+     150
     ],
     [
      "Google Gemini",
-     90
+     30
     ],
     [
-     "Mistral AI",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-17T21:26:15+00:00"
+   "as_of": "2026-12-17T22:33:53+00:00"
   },
   "x": {
    "ok": true,
@@ -329,26 +321,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "xai",
-   "label": "xAI / Grok",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": false,
-   "urgent": false,
-   "score": 5.0
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -357,21 +330,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 25308,
+    "stars": 25498,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 2166,
+    "stars": 2200,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1822,
+    "stars": 1829,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
@@ -385,7 +358,7 @@
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 991,
+    "stars": 1005,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
@@ -399,14 +372,14 @@
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 886,
+    "stars": 887,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 519,
+    "stars": 521,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    }
