@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T15:21:57+00:00",
+ "generated_at": "2026-12-17T16:22:10+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 429,
- "new_7d": 7,
- "new_14d": 12,
+ "models_listed": 430,
+ "new_7d": 9,
+ "new_14d": 14,
  "free_models": 7,
  "open_weight_share_pct": 41,
  "median_price_in": 0.5,
- "median_price_out": 1.9838,
+ "median_price_out": 1.98,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -77,6 +77,46 @@
   }
  ],
  "new": [
+  {
+   "id": "mistralai/mistral-5-nano",
+   "name": "Mistral 5 Nano",
+   "maker": "Mistral",
+   "org": "mistralai",
+   "added": "2026-12-17",
+   "in": 0.0525,
+   "out": 0.15,
+   "free": false,
+   "context": 1048576,
+   "open": false,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/mistralai/mistral-5-nano"
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral 5 Flash",
+   "maker": "Mistral",
+   "org": "mistralai",
+   "added": "2026-12-17",
+   "in": 0.105,
+   "out": 0.3,
+   "free": false,
+   "context": 1048576,
+   "open": false,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/mistralai/mistral-5-flash"
+  },
   {
    "id": "scaledown/toolcall-fast:free",
    "name": "Toolcall Fast (free)",
@@ -441,15 +481,15 @@
    "company": "DeepSeek"
   },
   {
-   "id": "mistralai/pixtral-large-2502",
-   "name": "Pixtral Large 2502",
+   "id": "mistralai/mistral-5-flash",
+   "name": "Mistral 5 Flash",
    "maker": "Mistral",
    "org": "mistralai",
-   "added": "2026-11-20",
-   "in": 2.0,
-   "out": 6.0,
+   "added": "2026-12-17",
+   "in": 0.105,
+   "out": 0.3,
    "free": false,
-   "context": 128000,
+   "context": 1048576,
    "open": false,
    "inputs": [
     "text",
@@ -458,7 +498,7 @@
    "outputs": [
     "text"
    ],
-   "url": "https://openrouter.ai/mistralai/pixtral-large-2502",
+   "url": "https://openrouter.ai/mistralai/mistral-5-flash",
    "company": "Mistral AI"
   },
   {

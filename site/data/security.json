@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-17T15:16:07+00:00",
+ "generated_at": "2026-12-17T16:16:27+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-142469",
+   "keyword": "openai",
+   "published": "2026-12-17T15:23:23.263",
+   "severity": [
+    "MEDIUM",
+    4.3
+   ],
+   "summary": "The WP Wand \u2013 AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.1.2 This is due to the plugin not properly verifying that a user is authorized to perform an acti",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142469"
+  },
+  {
+   "id": "CVE-2026-140282",
+   "keyword": "openai",
+   "published": "2026-12-17T15:23:18.140",
+   "severity": [
+    "MEDIUM",
+    4.3
+   ],
+   "summary": "The WP Wand \u2013 AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.1.2 This is due to the plugin not properly verifying that a user is authorized to perform an acti",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-140282"
+  },
   {
    "id": "CVE-2026-154156",
    "keyword": "pytorch",
@@ -40,7 +62,10 @@
    "id": "CVE-2026-146221",
    "keyword": "llm",
    "published": "2026-12-16T16:19:46.283",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    8.1
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not pass a BPF reqsk to an MPTCP listener\n\nA slab-out-of-bounds write and a panic can occur if a tc BPF program\nthat validates SYN cookies assigns an ACK to a TCP listener, and the ACK\nthen goes to an MP",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146221"
   },
@@ -56,7 +81,10 @@
    "id": "CVE-2026-146206",
    "keyword": "llm",
    "published": "2026-12-16T16:19:44.377",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.7
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: openvswitch: make transport checksums writable\n\nOVS can still rewrite an IP address after transport-header extraction\nfails. The checksum helpers check skb->len, which includes non-linear\ndata, before direc",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146206"
   },
@@ -64,7 +92,10 @@
    "id": "CVE-2026-146197",
    "keyword": "llm",
    "published": "2026-12-16T16:19:42.490",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nhugetlbfs: fix unmapping folios from private VMAs\n\nhugetlb_unmap_file_folio() assumes vm_private_data points to a struct\nhugetlb_vma_lock when hugetlb_vma_trylock_write() fails. Since hugetlb VMA\nlocking was ext",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146197"
   },
@@ -96,7 +127,10 @@
    "id": "CVE-2026-146131",
    "keyword": "llm",
    "published": "2026-12-16T16:19:30.303",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.1
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: look up children by extended address\n\nThe source address of an ASSOC REQ is always an extended address, but\nmac802154_process_association_req() builds the lookup key with the\naddress mode chosen for t",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146131"
   },
@@ -144,7 +178,10 @@
    "id": "CVE-2026-146023",
    "keyword": "llm",
    "published": "2026-12-16T16:19:15.857",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.5
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: do not wait for a running gc in ip6_dst_gc()\n\nWith more than net.ipv6.route.gc_thresh cached routes, CPUs that\nallocate an IPv6 route while the route garbage collector runs can stall\nfor as many gc runs as",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146023"
   },
@@ -168,7 +205,10 @@
    "id": "CVE-2026-146014",
    "keyword": "llm",
    "published": "2026-12-16T16:19:14.750",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.0
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: clear inet_opt in the child of an IPv6 listener\n\nWith SELinux, an IPv6 MPTCP listener and its children can cause a double\nfree of one CIPSO option, and then a use-after-free read of it, if\nNetLabel uses C",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146014"
   },
@@ -184,7 +224,10 @@
    "id": "CVE-2026-146010",
    "keyword": "llm",
    "published": "2026-12-16T16:19:14.223",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    8.2
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: fix dummy mapping of overlapping segments\n\nAn MPTCP socket that has fallen back to TCP can silently lose received\ndata if a segment partly overlaps data received earlier, and recv() then\nblocks, returning",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146010"
   },
@@ -200,7 +243,10 @@
    "id": "CVE-2026-146007",
    "keyword": "llm",
    "published": "2026-12-16T16:19:13.877",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.5
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: leave an orphan's DATA_FIN to the worker\n\nClosed MPTCP sockets can leak until reboot, with the data in their\nreceive queues, which can exhaust tcp_mem and stall other TCP\nconnections.\n\nOnce close() has re",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146007"
   },
@@ -208,7 +254,10 @@
    "id": "CVE-2026-145930",
    "keyword": "llm",
    "published": "2026-12-16T16:19:03.337",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930"
   },
@@ -354,28 +403,6 @@
    ],
    "summary": "FrontMCP is a TypeScript-first framework for the Model Context Protocol. Prior to 1.5.4, verifyTransparentToken() in libs/auth/src/jwks/jwks.service.ts decoded the unverified JWT iss claim and appended it to the allowed issuers passed to jwtVerify, making issuer validation accept",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532"
-  },
-  {
-   "id": "CVE-2026-145787",
-   "keyword": "openai",
-   "published": "2026-12-10T19:21:07.763",
-   "severity": [
-    "LOW",
-    2.3
-   ],
-   "summary": "In server mode pgAdmin 4 lets a user point the Anthropic or OpenAI API key file preference, or the api_key_file parameter of the model list refresh requests, at a file, and reads the API key from it. The check accepted a file inside the user's own storage directory and also insid",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145787"
-  },
-  {
-   "id": "CVE-2026-134004",
-   "keyword": "pytorch",
-   "published": "2026-12-10T19:20:35.870",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "MLflow  PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-134004"
   }
  ]
 }
