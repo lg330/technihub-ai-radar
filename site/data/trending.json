@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T16:25:28+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-17T17:33:23+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "outlet": "ZDNET",
@@ -70,7 +69,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 9
+   "items": 10
   },
   {
    "outlet": "CNBC",
@@ -83,16 +82,21 @@
    "items": 7
   }
  ],
- "headlines_24h": 73,
- "headlines_7d_sample": 314,
+ "headlines_24h": 74,
+ "headlines_7d_sample": 313,
  "baseline_note": null,
  "rising": [
   {
    "term": "lutnick",
-   "count": 6,
+   "count": 7,
    "prev": 0,
-   "lift": 25.8,
+   "lift": 29.6,
    "examples": [
+    {
+     "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+     "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China",
      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
@@ -102,11 +106,6 @@
      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-     "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
-     "domain": "CNBC"
     }
    ]
   },
@@ -114,7 +113,7 @@
    "term": "schools",
    "count": 5,
    "prev": 0,
-   "lift": 21.5,
+   "lift": 21.1,
    "examples": [
     {
      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -134,10 +133,33 @@
    ]
   },
   {
+   "term": "needs",
+   "count": 3,
+   "prev": 0,
+   "lift": 12.7,
+   "examples": [
+    {
+     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "domain": "Wired"
+    },
+    {
+     "title": "The law needs to protect both AI innovation and human knowledge | Stephen LaPorte",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+     "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+     "domain": "Wired"
+    }
+   ]
+  },
+  {
    "term": "frontier",
    "count": 5,
    "prev": 1,
-   "lift": 10.8,
+   "lift": 10.6,
    "examples": [
     {
      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -160,7 +182,7 @@
    "term": "glasses",
    "count": 3,
    "prev": 2,
-   "lift": 4.3,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
@@ -176,6 +198,29 @@
      "title": "You can talk to Muse on Meta’s AI smart glasses now",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "nvidia chips",
+   "count": 4,
+   "prev": 4,
+   "lift": 3.4,
+   "examples": [
+    {
+     "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+     "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China",
+     "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+     "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+     "domain": "CNBC"
     }
    ]
   },
@@ -206,7 +251,7 @@
    "term": "safety",
    "count": 5,
    "prev": 6,
-   "lift": 3.1,
+   "lift": 3.0,
    "examples": [
     {
      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -226,80 +271,16 @@
    ]
   },
   {
-   "term": "need",
-   "count": 4,
-   "prev": 5,
-   "lift": 2.9,
-   "examples": [
-    {
-     "title": "Open models had a moment this year: Here's what you need to know about them.",
-     "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "State AGs say they don’t need new laws to rein in frontier AI",
-     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "cyber",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.6,
-   "examples": [
-    {
-     "title": "Google launches Titanium, its first dedicated frontier cyber model",
-     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-     "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "jensen huang",
-   "count": 5,
-   "prev": 16,
-   "lift": 1.3,
-   "examples": [
-    {
-     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "anthropic",
-   "count": 4,
+   "count": 5,
    "prev": 13,
-   "lift": 1.2,
+   "lift": 1.5,
    "examples": [
+    {
+     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "domain": "Wired"
+    },
     {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
@@ -309,11 +290,29 @@
      "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
      "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
      "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "huang",
+   "count": 7,
+   "prev": 22,
+   "lift": 1.3,
+   "examples": [
+    {
+     "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+     "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-     "domain": "TechCrunch"
+     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+     "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "domain": "The New York Times"
     }
    ]
   }
