@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:32:42+00:00",
+ "generated_at": "2026-12-17T21:25:44+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,33 +80,33 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 7
+   "items": 6
   }
  ],
- "headlines_24h": 80,
- "headlines_7d_sample": 311,
+ "headlines_24h": 77,
+ "headlines_7d_sample": 310,
  "baseline_note": null,
  "rising": [
   {
    "term": "lutnick",
-   "count": 10,
+   "count": 11,
    "prev": 0,
-   "lift": 38.9,
+   "lift": 44.3,
    "examples": [
-    {
-     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
-     "domain": "The New York Times"
-    },
     {
      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
+    },
+    {
+     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -114,7 +114,7 @@
    "term": "voice",
    "count": 4,
    "prev": 0,
-   "lift": 15.6,
+   "lift": 16.1,
    "examples": [
     {
      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
@@ -135,9 +135,9 @@
   },
   {
    "term": "frontier",
-   "count": 6,
-   "prev": 1,
-   "lift": 11.7,
+   "count": 5,
+   "prev": 2,
+   "lift": 6.7,
    "examples": [
     {
      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
@@ -157,56 +157,10 @@
    ]
   },
   {
-   "term": "needs",
-   "count": 3,
-   "prev": 0,
-   "lift": 11.7,
-   "examples": [
-    {
-     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "domain": "Wired"
-    },
-    {
-     "title": "The law needs to protect both AI innovation and human knowledge | Stephen LaPorte",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-     "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-     "domain": "Wired"
-    }
-   ]
-  },
-  {
-   "term": "don",
-   "count": 3,
-   "prev": 1,
-   "lift": 5.8,
-   "examples": [
-    {
-     "title": "The fastest way to delete Android apps you don’t need – and why you must",
-     "url": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "It’s the end of the world as we know it (and AI don’t feel fine) | Paul Daley",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "State AGs say they don’t need new laws to rein in frontier AI",
-     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "nvidia chips",
    "count": 4,
-   "prev": 3,
-   "lift": 3.9,
+   "prev": 2,
+   "lift": 5.4,
    "examples": [
     {
      "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
@@ -229,7 +183,7 @@
    "term": "android",
    "count": 4,
    "prev": 3,
-   "lift": 3.9,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -251,8 +205,8 @@
   {
    "term": "china",
    "count": 6,
-   "prev": 10,
-   "lift": 2.1,
+   "prev": 9,
+   "lift": 2.4,
    "examples": [
     {
      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -275,7 +229,7 @@
    "term": "claude",
    "count": 3,
    "prev": 5,
-   "lift": 1.9,
+   "lift": 2.0,
    "examples": [
     {
      "title": "You can use Claude to dictate text in other apps and websites now",
@@ -314,6 +268,52 @@
      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
      "domain": "Wired"
+    }
+   ]
+  },
+  {
+   "term": "business",
+   "count": 3,
+   "prev": 7,
+   "lift": 1.5,
+   "examples": [
+    {
+     "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+     "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Small pipes could be a big business—if Autofac can automate it",
+     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "How Higgsfield built a fast-growing business around AI video",
+     "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "safety",
+   "count": 3,
+   "prev": 8,
+   "lift": 1.3,
+   "examples": [
+    {
+     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+     "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "domain": "TechCrunch"
     }
    ]
   }
