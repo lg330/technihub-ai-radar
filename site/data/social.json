@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T13:18:24+00:00",
+ "generated_at": "2026-12-17T14:18:35+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
    "stories_24h": 1311,
-   "stories_7d": 7889,
+   "stories_7d": 7893,
    "spikes": {
     "anthropic+legal": {
      "now": 3,
@@ -20,7 +20,7 @@
       {
        "title": "Anthropic bans a longtime Claude Ultra subscriber without explanation",
        "url": "https://news.ycombinator.com/item?id=50933279",
-       "points": 2
+       "points": 3
       },
       {
        "title": "Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks",
@@ -33,11 +33,11 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     25
+     27
     ],
     [
      "Anthropic / Claude",
-     22
+     20
     ],
     [
      "Nvidia",
@@ -49,50 +49,58 @@
     ],
     [
      "Google Gemini",
-     3
+     4
     ],
     [
      "Perplexity",
      2
     ]
    ],
-   "as_of": "2026-12-17T13:18:24+00:00"
+   "as_of": "2026-12-17T14:18:35+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 313,
+   "samples_in_baseline": 314,
    "sample_seconds": 120,
-   "posts_sampled": 3454,
-   "ai_posts_per_hour": 900,
-   "spikes": {},
+   "posts_sampled": 4285,
+   "ai_posts_per_hour": 1110,
+   "spikes": {
+    "nvidia": {
+     "now": 780,
+     "usual": 150,
+     "lift": 4.3,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "Nvidia",
-     510
-    ],
-    [
-     "OpenAI / ChatGPT",
-     150
+     780
     ],
     [
      "Anthropic / Claude",
-     120
+     90
     ],
     [
-     "Qwen (Alibaba)",
-     30
+     "Google Gemini",
+     90
+    ],
+    [
+     "OpenAI / ChatGPT",
+     90
     ],
     [
      "xAI / Grok",
      30
     ],
     [
-     "DeepSeek",
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-17T13:18:24+00:00"
+   "as_of": "2026-12-17T14:18:35+00:00"
   },
   "x": {
    "ok": true,
@@ -377,6 +385,24 @@
    "score": 5.2
   },
   {
+   "key": "nvidia",
+   "label": "Nvidia",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 780,
+     "usual": 150,
+     "lift": 4.3,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 4.3,
+   "serious": false,
+   "urgent": false,
+   "score": 4.3
+  },
+  {
    "key": "anthropic+legal",
    "label": "Anthropic / Claude · legal action",
    "status": "Rising chatter, not confirmed",
@@ -395,7 +421,7 @@
       {
        "title": "Anthropic bans a longtime Claude Ultra subscriber without explanation",
        "url": "https://news.ycombinator.com/item?id=50933279",
-       "points": 2
+       "points": 3
       },
       {
        "title": "Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks",
@@ -419,35 +445,35 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 23270,
+    "stars": 23604,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 1858,
+    "stars": 1908,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1696,
+    "stars": 1724,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1156,
+    "stars": 1157,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 919,
+    "stars": 925,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
@@ -461,14 +487,14 @@
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 841,
+    "stars": 863,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 500,
+    "stars": 506,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    }
