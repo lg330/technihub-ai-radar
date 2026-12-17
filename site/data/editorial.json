@@ -261,6 +261,61 @@
  },
  "topics": [
   {
+   "id": "t-principal-ai-cyberattack",
+   "title": "Principal Financial CEO says there are \"signs that AI was involved\" in the cyberattack that shut 401(k) customers out of transactions for about 12 days",
+   "updated": "2026-12-17",
+   "status": "CEO's on-record CNBC interview (16 Dec 2026); Principal's own SEC filing (15 Dec) for the timeline; Quartz, The Defiant, Cybersecurity Dive reports",
+   "editor": "TechniHub editor",
+   "summary": "Principal Financial Group chief executive Deanna Strable told CNBC on 16 Dec 2026 that the incident that took the US retirement provider's customer systems offline \"was a cyberattack, and there are signs that AI was involved in that\". Principal says it found suspicious activity on 2 Dec and took customer-facing systems offline on 3 Dec; its SEC filing says retirement customers could transact again by 15 Dec, about 12 days later, while it is still restoring full functionality. During the outage, employees of companies including American Express, McCormick and Darden were unable to access or change their 401(k) accounts, according to those companies' filings and Cybersecurity Dive; Principal serves about 11.3 million plan participants, but has not said how many were affected. Strable said no money left the organization; the company is still investigating whether personal data was affected and says it does not expect a material financial impact.",
+   "known": [
+    [
+     "Principal's CEO told CNBC on 16 Dec that it was a cyberattack and that there are signs AI was involved.",
+     "https://qz.com/principal-financial-ceo-ai-cyberattack-outage-121626"
+    ],
+    [
+     "Principal says it identified suspicious activity on 2 Dec 2026; a blackout of its own employee savings plan began on 3 Dec and ended on 15 Dec, when retirement customers could transact again.",
+     "https://www.sec.gov/Archives/edgar/data/0001126328/000110465926137427/tm2631884d1_8k.htm"
+    ],
+    [
+     "American Express, Fidelity National Financial, Stanley Black & Decker, Casey's, Darden, Liberty Energy, McCormick and First Community Bankshares told the SEC their employees could not access their 401(k) accounts.",
+     "https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/"
+    ],
+    [
+     "Principal says it believes it has contained the suspicious activity and is still working to restore full functionality.",
+     "https://www.sec.gov/Archives/edgar/data/0001126328/000110465926137427/tm2631884d1_8k.htm"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Neither Principal nor CNBC's report says what the signs of AI involvement were or how AI may have been used; Principal's SEC filing does not mention AI.",
+     "https://thedefiant.io/frontier/ai/principal-financial-ceo-cites-signs-of-ai-in-cyberattack"
+    ],
+    [
+     "Principal has not said how many customers were affected or whether personal data was accessed; it says it will notify affected people and regulators as required.",
+     "https://www.sec.gov/Archives/edgar/data/0001126328/000110465926137427/tm2631884d1_8k.htm"
+    ],
+    [
+     "No attacker has been publicly identified.",
+     "https://www.sec.gov/Archives/edgar/data/0001126328/000110465926137427/tm2631884d1_8k.htm"
+    ]
+   ],
+   "claims": [
+    [
+     "Strable says \"We have seen no money leave the organization\" during the disruption, CNBC reports.",
+     "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html"
+    ],
+    [
+     "Principal says the incident has not had and is not reasonably likely to have a material impact on its financial condition.",
+     "https://www.sec.gov/Archives/edgar/data/0001126328/000110465926137427/tm2631884d1_8k.htm"
+    ],
+    [
+     "InvestmentNews reported on 11 Dec that millions of retirement plan participants could not access their 401(k) accounts; Principal reports 11.3 million eligible participants overall.",
+     "https://www.investmentnews.com/retirement-planning/principal-financial-group-cyberattack-locks-millions-out-of-401k-accounts-for-ninth-day/269435"
+    ]
+   ],
+   "act": "Principal customers and plan participants: follow notices from Principal and your employer's plan; the company says it will contact people directly if their personal information was affected."
+  },
+  {
    "id": "t-nemesiis-ai-hack-us-government",
    "title": "Hackers using an AI agent backdoored 81 US government servers through a Microsoft flaw, security firm Infrawatch says; Forbes reports the Justice Department's staff emergency alert system was hit",
    "updated": "2026-12-16",
