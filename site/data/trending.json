@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:17:37+00:00",
+ "generated_at": "2026-12-17T10:18:06+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 10
+   "items": 9
   },
   {
    "outlet": "TechCrunch",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "outlet": "Engadget",
@@ -83,7 +83,7 @@
    "items": 8
   }
  ],
- "headlines_24h": 74,
+ "headlines_24h": 79,
  "headlines_7d_sample": 311,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "schools",
    "count": 5,
    "prev": 0,
-   "lift": 21.0,
+   "lift": 19.7,
    "examples": [
     {
      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -114,7 +114,7 @@
    "term": "states sue",
    "count": 3,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 11.8,
    "examples": [
     {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -137,7 +137,7 @@
    "term": "photoshop",
    "count": 3,
    "prev": 0,
-   "lift": 12.6,
+   "lift": 11.8,
    "examples": [
     {
      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -157,10 +157,33 @@
    ]
   },
   {
+   "term": "lutnick",
+   "count": 3,
+   "prev": 0,
+   "lift": 11.8,
+   "examples": [
+    {
+     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+     "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
    "term": "frontier",
    "count": 3,
    "prev": 1,
-   "lift": 6.3,
+   "lift": 5.9,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -183,7 +206,7 @@
    "term": "admitted",
    "count": 3,
    "prev": 1,
-   "lift": 6.3,
+   "lift": 5.9,
    "examples": [
     {
      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -206,7 +229,7 @@
    "term": "safety",
    "count": 6,
    "prev": 4,
-   "lift": 5.0,
+   "lift": 4.7,
    "examples": [
     {
      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
@@ -229,7 +252,7 @@
    "term": "cyber",
    "count": 4,
    "prev": 3,
-   "lift": 4.2,
+   "lift": 3.9,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -252,7 +275,7 @@
    "term": "glasses",
    "count": 3,
    "prev": 2,
-   "lift": 4.2,
+   "lift": 3.9,
    "examples": [
     {
      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
@@ -275,7 +298,7 @@
    "term": "tools",
    "count": 3,
    "prev": 3,
-   "lift": 3.2,
+   "lift": 3.0,
    "examples": [
     {
      "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
@@ -291,29 +314,6 @@
      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
      "domain": "Ars Technica"
-    }
-   ]
-  },
-  {
-   "term": "slop",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.5,
-   "examples": [
-    {
-     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "The Solution to AI Slop Code May Be Formal Verification",
-     "url": "https://spectrum.ieee.org/formal-verification-code",
-     "domain": "IEEE Spectrum"
-    },
-    {
-     "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-     "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-     "domain": "The Guardian"
     }
    ]
   }
