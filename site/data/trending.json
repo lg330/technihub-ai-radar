@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T18:33:48+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-17T19:33:39+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "outlet": "ZDNET",
@@ -70,7 +69,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 11
+   "items": 12
   },
   {
    "outlet": "CNBC",
@@ -80,32 +79,55 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 6
+   "items": 7
   }
  ],
- "headlines_24h": 77,
- "headlines_7d_sample": 313,
+ "headlines_24h": 79,
+ "headlines_7d_sample": 314,
  "baseline_note": null,
  "rising": [
   {
    "term": "lutnick",
-   "count": 7,
+   "count": 9,
    "prev": 0,
-   "lift": 28.5,
+   "lift": 35.8,
    "examples": [
     {
-     "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-     "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
-     "domain": "The New York Times"
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
-     "title": "Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China",
+     "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
      "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
      "domain": "The New York Times"
     },
     {
-     "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+     "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+     "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "voice",
+   "count": 4,
+   "prev": 0,
+   "lift": 15.9,
+   "examples": [
+    {
+     "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+     "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+     "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
      "domain": "TechCrunch"
     }
    ]
@@ -114,7 +136,7 @@
    "term": "frontier",
    "count": 6,
    "prev": 1,
-   "lift": 12.2,
+   "lift": 11.9,
    "examples": [
     {
      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
@@ -134,33 +156,10 @@
    ]
   },
   {
-   "term": "voice",
-   "count": 3,
-   "prev": 0,
-   "lift": 12.2,
-   "examples": [
-    {
-     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-     "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Meta’s Muse wants to be the voice of your app",
-     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Claude will now let you trigger tasks and write emails by voice",
-     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "needs",
    "count": 3,
    "prev": 0,
-   "lift": 12.2,
+   "lift": 11.9,
    "examples": [
     {
      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
@@ -183,17 +182,17 @@
    "term": "nvidia chips",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.0,
    "examples": [
+    {
+     "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+     "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
      "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
      "domain": "Engadget"
-    },
-    {
-     "title": "Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China",
-     "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-     "domain": "The New York Times"
     },
     {
      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
@@ -206,7 +205,7 @@
    "term": "android",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -226,56 +225,79 @@
    ]
   },
   {
-   "term": "tools",
-   "count": 3,
-   "prev": 3,
-   "lift": 3.0,
+   "term": "china",
+   "count": 5,
+   "prev": 10,
+   "lift": 1.8,
    "examples": [
     {
-     "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-     "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-     "domain": "The Guardian"
+     "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+     "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+     "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+     "domain": "Wired"
     },
     {
-     "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-     "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-     "domain": "Ars Technica"
+     "title": "Mistral takes aim at China’s open AI dominance with two new models",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "domain": "TechCrunch"
     }
    ]
   },
   {
-   "term": "safety",
-   "count": 5,
+   "term": "claude",
+   "count": 3,
    "prev": 6,
-   "lift": 2.9,
+   "lift": 1.7,
    "examples": [
     {
-     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
      "domain": "TechCrunch"
     },
     {
-     "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-     "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+     "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
+     "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
+   "term": "anthropic",
+   "count": 6,
+   "prev": 14,
+   "lift": 1.6,
+   "examples": [
+    {
+     "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+     "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+     "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
      "domain": "CNBC"
     },
     {
-     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-     "domain": "TechCrunch"
+     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "domain": "Wired"
     }
    ]
   },
   {
    "term": "meta",
-   "count": 7,
-   "prev": 10,
-   "lift": 2.6,
+   "count": 5,
+   "prev": 12,
+   "lift": 1.5,
    "examples": [
     {
      "title": "Meta’s Muse wants to be the voice of your app",
@@ -291,29 +313,6 @@
      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
      "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "anthropic",
-   "count": 6,
-   "prev": 13,
-   "lift": 1.7,
-   "examples": [
-    {
-     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-     "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "domain": "Wired"
-    },
-    {
-     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
     }
    ]
   }
