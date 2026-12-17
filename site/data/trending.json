@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17T01:02:33+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-17T02:03:09+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "outlet": "ZDNET",
@@ -80,10 +79,10 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 7
+   "items": 8
   }
  ],
- "headlines_24h": 74,
+ "headlines_24h": 77,
  "headlines_7d_sample": 307,
  "baseline_note": null,
  "rising": [
@@ -91,7 +90,7 @@
    "term": "schools",
    "count": 5,
    "prev": 0,
-   "lift": 20.7,
+   "lift": 19.9,
    "examples": [
     {
      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -114,7 +113,7 @@
    "term": "states sue",
    "count": 3,
    "prev": 0,
-   "lift": 12.4,
+   "lift": 12.0,
    "examples": [
     {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -137,7 +136,7 @@
    "term": "photoshop",
    "count": 3,
    "prev": 0,
-   "lift": 12.4,
+   "lift": 12.0,
    "examples": [
     {
      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -160,7 +159,7 @@
    "term": "access",
    "count": 3,
    "prev": 0,
-   "lift": 12.4,
+   "lift": 12.0,
    "examples": [
     {
      "title": "The risks of giving ChatGPT access to your computer",
@@ -183,7 +182,7 @@
    "term": "frontier",
    "count": 3,
    "prev": 1,
-   "lift": 6.2,
+   "lift": 6.0,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -206,7 +205,7 @@
    "term": "admitted",
    "count": 3,
    "prev": 1,
-   "lift": 6.2,
+   "lift": 6.0,
    "examples": [
     {
      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
@@ -226,34 +225,16 @@
    ]
   },
   {
-   "term": "meta",
-   "count": 8,
-   "prev": 7,
-   "lift": 4.1,
-   "examples": [
-    {
-     "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-     "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Muse arrives on Meta AI glasses in the US",
-     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-     "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "safety",
-   "count": 5,
+   "count": 6,
    "prev": 4,
-   "lift": 4.1,
+   "lift": 4.8,
    "examples": [
+    {
+     "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+     "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
@@ -263,10 +244,28 @@
      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
      "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "meta",
+   "count": 9,
+   "prev": 7,
+   "lift": 4.5,
+   "examples": [
+    {
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+     "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+     "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Muse arrives on Meta AI glasses in the US",
+     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
      "domain": "TechCrunch"
     }
    ]
@@ -275,7 +274,7 @@
    "term": "cyber",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.0,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -295,25 +294,25 @@
    ]
   },
   {
-   "term": "users",
-   "count": 4,
-   "prev": 7,
-   "lift": 2.1,
+   "term": "slop",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.4,
    "examples": [
     {
-     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-     "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
      "domain": "TechCrunch"
     },
     {
-     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-     "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "The Solution to AI Slop Code May Be Formal Verification",
+     "url": "https://spectrum.ieee.org/formal-verification-code",
+     "domain": "IEEE Spectrum"
+    },
+    {
+     "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+     "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+     "domain": "The Guardian"
     }
    ]
   }
