@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T05:23:48+00:00",
+ "generated_at": "2026-12-17T06:18:07+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
    "stories_24h": 1309,
-   "stories_7d": 7922,
+   "stories_7d": 7919,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "Anthropic / Claude",
-     24
+     23
     ],
     [
      "Nvidia",
@@ -25,38 +25,54 @@
     ],
     [
      "Google Gemini",
-     3
+     4
     ],
     [
      "Perplexity",
      2
     ]
    ],
-   "as_of": "2026-12-17T05:23:48+00:00"
+   "as_of": "2026-12-17T06:18:07+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 305,
+   "samples_in_baseline": 306,
    "sample_seconds": 120,
-   "posts_sampled": 2515,
-   "ai_posts_per_hour": 240,
-   "spikes": {},
+   "posts_sampled": 2130,
+   "ai_posts_per_hour": 390,
+   "spikes": {
+    "microsoft": {
+     "now": 240,
+     "usual": 0,
+     "lift": 8.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
-     "Nvidia",
-     120
-    ],
-    [
-     "OpenAI / ChatGPT",
-     90
+     "Microsoft Copilot",
+     240
     ],
     [
      "Anthropic / Claude",
-     89
+     60
+    ],
+    [
+     "OpenAI / ChatGPT",
+     30
+    ],
+    [
+     "Nvidia",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-17T05:23:48+00:00"
+   "as_of": "2026-12-17T06:18:07+00:00"
   },
   "x": {
    "ok": true,
@@ -313,7 +329,26 @@
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "microsoft",
+   "label": "Microsoft Copilot",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 240,
+     "usual": 0,
+     "lift": 8.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 8.0,
+   "serious": false,
+   "urgent": false,
+   "score": 8.0
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -322,21 +357,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 20347,
+    "stars": 20752,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "future-agi/omega",
     "url": "https://github.com/future-agi/omega",
-    "stars": 1534,
+    "stars": 1555,
     "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "created": "2026-12-10"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 1401,
+    "stars": 1465,
     "about": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model ",
     "created": "2026-12-15"
    },
@@ -350,163 +385,161 @@
    {
     "name": "O2eg/prompt-and-agent-engineering",
     "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "stars": 876,
+    "stars": 877,
     "about": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with ",
     "created": "2026-12-10"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 856,
+    "stars": 863,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 612,
+    "stars": 641,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "HyunSeob/droidpod",
     "url": "https://github.com/HyunSeob/droidpod",
-    "stars": 472,
+    "stars": 474,
     "about": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
     "created": "2026-12-10"
    }
   ]
  },
  "arxiv": {
-  "ok": false,
+  "ok": true,
   "papers_sampled": 1500,
   "rising": [
    {
-    "term": "sensing",
-    "count": 6,
-    "lift": 7.2,
+    "term": "loops",
+    "count": 7,
+    "lift": 9.1,
     "examples": [
      {
-      "title": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
-      "url": "http://arxiv.org/abs/2612.24190v1"
+      "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
+      "url": "http://arxiv.org/abs/2612.27078v1"
      },
      {
-      "title": "Coordinated Participatory Sensing in Cities through Large Language Model Agents",
-      "url": "http://arxiv.org/abs/2612.23952v1"
+      "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+      "url": "http://arxiv.org/abs/2612.26944v1"
      }
     ]
    },
    {
-    "term": "diagnostic",
-    "count": 6,
-    "lift": 7.2,
-    "examples": [
-     {
-      "title": "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces",
-      "url": "http://arxiv.org/abs/2612.23685v1"
-     },
-     {
-      "title": "Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression",
-      "url": "http://arxiv.org/abs/2612.23595v1"
-     }
-    ]
-   },
-   {
-    "term": "synthetic",
+    "term": "interactions",
     "count": 5,
-    "lift": 6.0,
+    "lift": 6.5,
     "examples": [
      {
-      "title": "Reverse-Verify-then-Forward: Building Optimal Synthetic Data for Training Small Language Models on Incremental Clinical Note Generation",
-      "url": "http://arxiv.org/abs/2612.24101v1"
+      "title": "RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction",
+      "url": "http://arxiv.org/abs/2612.25746v1"
      },
      {
-      "title": "Semiparametric Regression with Synthetic Data: When Does Distributional Accuracy Suffice?",
-      "url": "http://arxiv.org/abs/2612.23804v1"
+      "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
+      "url": "http://arxiv.org/abs/2612.25463v1"
      }
     ]
    },
    {
-    "term": "social",
-    "count": 5,
-    "lift": 6.0,
+    "term": "segmentation",
+    "count": 9,
+    "lift": 5.8,
     "examples": [
      {
-      "title": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
-      "url": "http://arxiv.org/abs/2612.24593v1"
+      "title": "Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation",
+      "url": "http://arxiv.org/abs/2612.26806v1"
      },
      {
-      "title": "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction",
-      "url": "http://arxiv.org/abs/2612.23690v1"
+      "title": "CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation",
+      "url": "http://arxiv.org/abs/2612.26390v1"
      }
     ]
    },
    {
-    "term": "bridging",
-    "count": 8,
-    "lift": 4.8,
-    "examples": [
-     {
-      "title": "WANDER: Bridging Human Workflow and Automated Computer Use via Naturalistic Demonstrations and Enhanced Retrieval",
-      "url": "http://arxiv.org/abs/2612.24260v1"
-     },
-     {
-      "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
-      "url": "http://arxiv.org/abs/2612.24234v1"
-     }
-    ]
-   },
-   {
-    "term": "signals",
+    "term": "trust",
     "count": 4,
-    "lift": 4.8,
+    "lift": 5.2,
     "examples": [
      {
-      "title": "PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models",
-      "url": "http://arxiv.org/abs/2612.24409v1"
+      "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
+      "url": "http://arxiv.org/abs/2612.26400v1"
      },
      {
-      "title": "Measurable planning signals rarely govern action in chain-of-thought language agents",
-      "url": "http://arxiv.org/abs/2612.24075v1"
+      "title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
+      "url": "http://arxiv.org/abs/2612.25435v1"
      }
     ]
    },
    {
-    "term": "randomized",
+    "term": "knowing",
     "count": 4,
-    "lift": 4.8,
+    "lift": 5.2,
     "examples": [
      {
-      "title": "When Is Rank One Worst for Randomized Gradient Clipping?",
-      "url": "http://arxiv.org/abs/2612.24559v1"
+      "title": "Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control",
+      "url": "http://arxiv.org/abs/2612.26909v1"
      },
      {
-      "title": "Weighted confidence set via randomized allocation and honest weighting",
-      "url": "http://arxiv.org/abs/2612.23955v1"
+      "title": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
+      "url": "http://arxiv.org/abs/2612.26537v1"
      }
     ]
    },
    {
-    "term": "encoders",
+    "term": "hard",
     "count": 4,
-    "lift": 4.8,
+    "lift": 5.2,
     "examples": [
      {
-      "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
-      "url": "http://arxiv.org/abs/2612.24715v1"
+      "title": "Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples",
+      "url": "http://arxiv.org/abs/2612.26309v1"
      },
      {
-      "title": "InDIM: Compact Encoders for Indian Languages",
-      "url": "http://arxiv.org/abs/2612.23664v1"
+      "title": "DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission",
+      "url": "http://arxiv.org/abs/2612.26169v1"
+     }
+    ]
+   },
+   {
+    "term": "security",
+    "count": 6,
+    "lift": 3.9,
+    "examples": [
+     {
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "url": "http://arxiv.org/abs/2612.26529v1"
+     },
+     {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "http://arxiv.org/abs/2612.26424v1"
+     }
+    ]
+   },
+   {
+    "term": "multivariate",
+    "count": 6,
+    "lift": 3.9,
+    "examples": [
+     {
+      "title": "Channel-Partitioned Neural Models for Irregular Multivariate Time Series Prediction",
+      "url": "http://arxiv.org/abs/2612.26980v1"
+     },
+     {
+      "title": "PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting",
+      "url": "http://arxiv.org/abs/2612.26795v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-16T08:18:09+00:00"
+  "fetched_at": "2026-12-17T06:18:07+00:00"
  },
- "errors": {
-  "arxiv": "HTTP Error 429: Unknown Error"
- },
+ "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
  "source_urls": {
   "hacker_news": "https://hn.algolia.com/api",

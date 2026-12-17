@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:23:22+00:00",
+ "generated_at": "2026-12-17T06:17:32+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -74,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 14
   },
   {
    "outlet": "Engadget",
@@ -152,29 +153,6 @@
      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
      "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "access",
-   "count": 3,
-   "prev": 0,
-   "lift": 12.7,
-   "examples": [
-    {
-     "title": "The risks of giving ChatGPT access to your computer",
-     "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
-     "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-     "domain": "The Guardian"
     }
    ]
   },
@@ -313,6 +291,29 @@
      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
      "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "internet",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.1,
+   "examples": [
+    {
+     "title": "Bots have taken over the internet. The data confirms it",
+     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+     "domain": "MIT Technology Review"
+    },
+    {
+     "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+     "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+     "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+     "domain": "ZDNET"
     }
    ]
   }

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-17T05:26:19+00:00",
+ "generated_at": "2026-12-17T06:20:40+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 430,
- "new_7d": 8,
- "new_14d": 13,
+ "models_listed": 429,
+ "new_7d": 7,
+ "new_14d": 12,
  "free_models": 7,
- "open_weight_share_pct": 42,
+ "open_weight_share_pct": 41,
  "median_price_in": 0.5,
- "median_price_out": 1.9,
+ "median_price_out": 1.925,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -95,27 +95,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/scaledown/toolcall-fast"
-  },
-  {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen3.8 Flash Next",
-   "maker": "Qwen",
-   "org": "qwen",
-   "added": "2026-12-15",
-   "in": 0.15,
-   "out": 0.5,
-   "free": false,
-   "context": 262144,
-   "open": true,
-   "inputs": [
-    "text",
-    "image",
-    "video"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/qwen/qwen3.8-flash-next"
   },
   {
    "id": "juice/juice-1",
@@ -483,15 +462,15 @@
    "company": "Mistral AI"
   },
   {
-   "id": "qwen/qwen3.8-flash-next",
-   "name": "Qwen3.8 Flash Next",
+   "id": "qwen/qwen4-35b-a3b",
+   "name": "Qwen4 35B A3B",
    "maker": "Qwen",
    "org": "qwen",
-   "added": "2026-12-15",
-   "in": 0.15,
-   "out": 0.5,
+   "added": "2026-12-04",
+   "in": 0.024,
+   "out": 0.144,
    "free": false,
-   "context": 262144,
+   "context": 1048576,
    "open": true,
    "inputs": [
     "text",
@@ -501,7 +480,7 @@
    "outputs": [
     "text"
    ],
-   "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
    "company": "Alibaba (Qwen)"
   },
   {
