@@ -1,6 +1,6 @@
 {
  "_note": "v2 (3 Dec 2026): worldwide. Every item cites its source. 'binding' = law or regulation in force or enacted with a set date; 'executive' = executive order or action; 'guidance' = non-binding; 'draft' = bill or proposal, not law. Mostly secondary sources (law firms, trade bodies); summary only, not legal advice.",
- "checked": "2026-12-10",
+ "checked": "2026-12-17",
  "not_reviewed": "Canada, Singapore, African Union and others: not yet reviewed. Australia: only the automated-decision transparency rule so far.",
  "jurisdictions": [
   {
@@ -37,8 +37,10 @@
     {
      "title": "Digital Omnibus on AI, Regulation (EU) 2026/1744, amends the AI Act (published 2026)",
      "status": "binding",
-     "date": null,
-     "src": "https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes"
+     "date": "2026-07-27",
+     "src": "https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes",
+     "note": "Published in the Official Journal 24 Jul 2026; in force 27 Jul 2026",
+     "src2": "https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today-102nedo"
     },
     {
      "title": "AI Act: watermarking grace period for existing systems ends",
@@ -103,10 +105,12 @@
      "src": "https://fpf.org/blog/from-proposal-to-passage-enacted-u-s-ai-laws-2023-2025"
     },
     {
-     "title": "Colorado: original AI Act replaced by a new law taking effect in 2027",
+     "title": "Colorado: AI Act repealed and replaced by the Automated Decision-Making Technology Act (SB 189), signed 14 May 2026",
      "status": "binding",
-     "date": null,
-     "src": "https://dotwork.com/post/us-state-ai-laws-enterprise"
+     "date": "2027-01-01",
+     "src": "https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act",
+     "note": "Attorney General rules due by the same date; Skadden says the law takes effect only if they are finished by then",
+     "src2": "https://www.skadden.com/insights/publications/2026/06/colorado-repeals-and-replaces-its-ai-act"
     },
     {
      "title": "Commerce Department (BIS) rule \"Addressing Remote Access to Advanced Semiconductors\": formally rescinds the AI Diffusion Rule, adds export licence requirements for advanced AI chips to Brazil, Indonesia, Malaysia, Singapore and Thailand, and bars foreign data centres from providing large amounts of AI compute to companies headquartered in China and other D:5 countries or Macau without a licence",
@@ -115,6 +119,22 @@
      "note": "Interim final rule, in effect since publication on 19 Nov 2026; comments until 19 Jan 2027 (law firm summaries)",
      "src": "https://www.akingump.com/en/insights/alerts/bis-issues-interim-final-rule-restricting-remote-access-to-advanced-semiconductors-adding-five-countries-to-advanced-computing-license-requirements-and-formally-rescinding-ai-diffusion-rule",
      "src2": "https://gtlaw.com/en/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule"
+    },
+    {
+     "title": "National Security Presidential Memorandum 19 (NSPM-19): agencies must use AI-enabled tools to find and fix vulnerabilities, reduce internet-facing systems, update incident response for AI-enabled threats and replace outdated systems",
+     "status": "executive",
+     "date": "2026-12-11",
+     "note": "Signed 11 Dec 2026; deadlines from 15 days to one year",
+     "src": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+     "src2": "https://www.akingump.com/en/insights/alerts/white-house-issues-new-cybersecurity-memorandum-addressing-ai-enabled-threats"
+    },
+    {
+     "title": "White House Accord on Super Intelligence: frontier AI companies voluntarily commit to internal risk controls, independent external evaluations and board oversight; not legally binding",
+     "status": "guidance",
+     "date": "2026-09-29",
+     "note": "Signed 29 Sep 2026; BBC and CNBC reported on 17 Dec that Microsoft and Amazon are joining it",
+     "src": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+     "src2": "https://www.aljazeera.com/news/2026/9/29/trump-top-tech-firms-sign-accord-to-self-police-ai-development"
     }
    ]
   },
@@ -238,10 +258,11 @@
    "lng": -47.88,
    "items": [
     {
-     "title": "AI bill PL 2338/2023: passed the Senate Dec 2024, awaiting a committee opinion in the Chamber of Deputies",
+     "title": "AI bill PL 2338/2023: passed the Senate Dec 2024; on 16 Dec 2026 the Chamber of Deputies approved urgency (298 to 154), sending it straight to a plenary vote without committee review",
      "status": "draft",
      "date": null,
-     "src": "https://casrai.org/guides/brazil-ai-bill-pl-2338-status"
+     "src": "https://www.mixvale.com.br/2026/12/16/camara-aprova-urgencia-da-ia-por-298-votos-a-154-contra/",
+     "note": "Vote on the bill itself pending; if the Chamber changes the text it returns to the Senate (Brazilian press)"
     }
    ]
   },
@@ -326,6 +347,12 @@
    "lng": 50.59,
    "items": [
     {
+     "title": "National Policy for the Use of Artificial Intelligence (Information & eGovernment Authority), adopting the GCC AI ethics guiding manual",
+     "status": "guidance",
+     "date": "2025-07-27",
+     "src": "https://www.iga.gov.bh/en/article/bahrain-launches-national-ai-policy-and-adopts-gcc-ethics-manual"
+    },
+    {
      "title": "Artificial Intelligence Regulation Law (draft put forward April 2024)",
      "status": "draft",
      "date": "2024-04",
@@ -340,10 +367,12 @@
    "lng": 58.41,
    "items": [
     {
-     "title": "National Artificial Intelligence Policy (consulted; final version awaited)",
-     "status": "draft",
-     "date": null,
-     "src": "https://www.twobirds.com/en/insights/2025/united-arab-emirates/gcc-navigating-ai-regulations---the-current-landscape"
+     "title": "Public Policy for the Safe and Ethical Use of AI Systems (Ministry of Transport, Communications and IT), for public and private bodies that develop or use AI",
+     "status": "guidance",
+     "date": "2025-05",
+     "src": "https://www.omanobserver.om/article/1170828/business/economy/oman-unveils-new-national-ai-safety-and-ethics-policy",
+     "note": "Launched May 2025; formal legal status not stated",
+     "src2": "https://timesofoman.com/article/158136-oman-announces-public-policy-for-safe-and-ethical-use-of-ai-systems"
     }
    ]
   },

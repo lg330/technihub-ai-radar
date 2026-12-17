@@ -1,6 +1,6 @@
 {
  "_note": "Editorial content for the page: countdowns/milestones, risk signals, long-term risk views and per-category advice. Hand-kept and sourced; re-check weekly. Countdowns only for dates already set. Plain text only (the page escapes everything).",
- "checked": "2026-12-10",
+ "checked": "2026-12-17",
  "countdowns": [
   {
    "id": "c1",
@@ -37,9 +37,10 @@
     "First phase running",
     "1 GW"
    ],
-   "at": 3,
-   "foot": "Epoch AI lists the first phase as operational (update of 1 Dec 2026); the full 1 GW is still being built.",
-   "src": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-uae"
+   "at": 2,
+   "foot": "Developer Khazna says construction of the first 200 MW is complete and commissioning has begun, before it can support AI workloads (8 Dec 2026); Epoch AI lists the first phase as operational (1 Dec 2026). The full 1 GW is still being built.",
+   "src": "https://www.khaleejtimes.com/uae-us-ai-campus-construction-of-first-200mw-completed-commissioning-phase-begins",
+   "src2": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-uae"
   },
   {
    "id": "c5",
@@ -102,11 +103,11 @@
    "range": [
     2026,
     2044,
-    2028.15,
-    2035.67,
-    2030.5
+    2028.13,
+    2035.58,
+    2030.49
    ],
-   "foot": "Metaculus community (about 1,900 forecasters), checked 10 Dec 2026: median 3 Jul 2030 (was 29 Nov 2031 on 3 Dec); bar shows the range the page gives, Feb 2028 to Sep 2035. Forecasts move often.",
+   "foot": "Metaculus community (about 1,900 forecasters), checked 17 Dec 2026: median 27 Jun 2030 (was 3 Jul on 10 Dec); bar shows the range the page gives, Feb 2028 to Aug 2035. Forecasts move often.",
    "src": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
   },
   {
@@ -137,8 +138,9 @@
    "title": "Doomsday Clock (nuclear, climate, biology and AI risks together)",
    "big": "85",
    "unit": "seconds to midnight",
-   "foot": "Set 27 Jan 2026, the closest ever. A symbolic judgement by the Bulletin of the Atomic Scientists, not a measurement. Next setting usually late January.",
-   "src": "https://thebulletin.org/doomsday-clock/2026-statement/"
+   "foot": "Set 27 Jan 2026, the closest ever. A symbolic judgement by the Bulletin of the Atomic Scientists, not a measurement. Next setting: 26 Jan 2027.",
+   "src": "https://thebulletin.org/doomsday-clock/2026-statement/",
+   "src2": "https://thebulletin.org/2026/12/press-release-doomsday-clock-announcement-on-january-26/"
   }
  ],
  "harm_advice": {
@@ -260,6 +262,88 @@
   "src": "https://oecd.ai/en/incidents"
  },
  "topics": [
+  {
+   "id": "t-russia-ai-war-recruitment",
+   "title": "OpenAI, Anthropic and Meta say a Moscow software firm used their AI tools to lure men from up to 20 countries to fight in Russia's war in Ukraine",
+   "updated": "2026-12-17",
+   "status": "AI companies' own threat findings (15 Dec 2026), reported by Reuters and Ars Technica; the firm denies",
+   "editor": "TechniHub editor",
+   "summary": "OpenAI, Anthropic and Meta said on 15 Dec 2026 that Skala Technologies, a Moscow software company, misused their AI models and products in a campaign to lure economically vulnerable men in as many as 20 countries, mainly in Africa but also in Asia and South America, to fight for Russia in Ukraine, Reuters reports. Recruiters promised large signing bonuses and monthly salaries for noncombat roles; the companies say the bonuses were never meant to be paid and the recruits were meant to be enlisted as frontline soldiers. Anthropic says at least 190 people entered the recruitment pipeline in September 2026, 61 were processed for visas, at least 15 were recorded arriving in Russia and one was recorded completing enlistment in the Russian armed forces; OpenAI counted about 70 claimed recruits since 2025. Skala Technologies denies taking part in recruitment or deceptive campaigns.",
+   "known": [
+    [
+     "OpenAI said the effort was backed by fake news sites, social media marketing and other activity across more than 60 platforms, and called it \"the most technically complex cross-platform set-up by a deceptive operation\" it had seen.",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/16/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say"
+    ],
+    [
+     "OpenAI and Anthropic banned the accounts involved; Meta says it detected the activity and began removing it from its platforms in early 2026.",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/16/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say"
+    ],
+    [
+     "Ars Technica separately reported that Russia used Anthropic, OpenAI and Meta tools to recruit foreigners for the war.",
+     "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Reuters' report does not say what happened to the recruits who reached Russia, or how many in total were sent to the front.",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/16/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say"
+    ],
+    [
+     "The Russian Embassy in Washington did not respond to Reuters' request for comment.",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/16/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say"
+    ]
+   ],
+   "claims": [
+    [
+     "Skala Technologies told Reuters it is a commercial software developer operating within Russian law, does not control how others use its general-purpose software, and denies recruitment or mercenary activity.",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/16/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say"
+    ],
+    [
+     "Reuters reports the firm likely worked with other players in Russia's military recruitment network.",
+     "https://www.thestar.com.my/tech/tech-news/2026/12/16/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say"
+    ]
+   ],
+   "act": "Treat online offers of well-paid non-combat jobs in Russia with large signing bonuses with great caution: the companies say offers like these were used to recruit frontline soldiers."
+  },
+  {
+   "id": "t-jeffries-ai-bill-of-rights",
+   "title": "Incoming House Speaker Hakeem Jeffries releases Democrats' AI Bill of Rights, saying AI \"presents serious threats to the health, safety and well-being\" of Americans",
+   "updated": "2026-12-17",
+   "status": "House Democrats' framework (16 Dec 2026): Jeffries' own press release; CoinDesk report. A framework and planned resolution, not a law",
+   "editor": "TechniHub editor",
+   "summary": "Incoming House Speaker Hakeem Jeffries and the House Democratic Commission on AI and the Innovation Economy released an AI Bill of Rights on 16 Dec 2026 which says AI \"presents serious threats to the health, safety and well-being of the American people\", CoinDesk reports. Its points include requiring developers to be able to shut down AI that threatens people's safety, protection from discrimination by AI, limits on threats from data centres to the environment and health, job protections and AI training, and public sharing of the wealth AI may generate. Jeffries says the House will vote on an AI Bill of Rights resolution early in the new Congress and that Democrats will advance AI legislation starting on 3 January.",
+   "known": [
+    [
+     "Jeffries said: \"House Democrats are laser-focused on AI safety in an era of explosive development.\"",
+     "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+    ],
+    [
+     "House Democrats say they will hold hearings, use subpoena power and pass bills on AI safety reforms in the 120th Congress.",
+     "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+    ],
+    [
+     "The document says Congress \"cannot sit on the sidelines or simply hope that companies will act responsibly\".",
+     "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
+    ]
+   ],
+   "not_shown": [
+    [
+     "It is a framework and a planned resolution, not a law; any AI legislation would still face a possible veto by President Trump, CoinDesk notes.",
+     "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
+    ],
+    [
+     "CoinDesk's report includes no direct response from Republicans or AI companies.",
+     "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
+    ]
+   ],
+   "claims": [
+    [
+     "Jeffries said the country will not fully benefit from AI unless the \"existential risks facing the American people\" are addressed with urgency.",
+     "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off"
+    ]
+   ],
+   "act": "Nothing changes yet. Watch the House vote on the resolution and the first AI bills after the new Congress meets on 3 January."
+  },
   {
    "id": "t-nemesiis-ai-hack-us-government",
    "title": "Justice Department confirms its staff emergency alert system was hit in an AI-powered hacking wave that Reuters says reached about 80 US government agencies",
@@ -573,13 +657,16 @@
   },
   {
    "id": "t-landsman-fair-act",
-   "title": "US Rep. Greg Landsman proposes an FDA-like federal AI regulator that could license AI developers, revoke licences and fine them up to $10 million",
-   "updated": "2026-12-16",
-   "status": "One outlet's report (CNBC, 16 Dec) on the lawmaker's bill, relayed by trade press; bill text not reviewed",
-   "confidence": "unconfirmed",
+   "title": "US Rep. Greg Landsman introduces a bill for an FDA-like federal AI regulator that could license frontier AI models, revoke licences and impose penalties up to $10 million",
+   "updated": "2026-12-17",
+   "status": "Rep. Landsman's own press release (16 Dec 2026) and CNBC report; bill text not yet reviewed",
    "editor": "TechniHub editor",
-   "summary": "US Representative Greg Landsman, an Ohio Democrat, is introducing the Federal AI Regulator (FAIR) Act to create an independent federal commission for AI modelled on the Food and Drug Administration, CNBC reported on 16 Dec 2026. The five-member commission, appointed by the president and confirmed by the Senate, could grant and revoke licences for developers of general-purpose AI models and impose civil penalties of up to $10 million, according to reports of the bill. Developers would have to report significant events such as cyberattacks to the commission within 30 days.",
+   "summary": "US Representative Greg Landsman, an Ohio Democrat, introduced the Federal AI Regulator (FAIR) Act on 16 Dec 2026 to create an independent federal commission for AI modelled on the Food and Drug Administration, according to his office and CNBC. The five-member commission, appointed by the president and confirmed by the Senate, could grant and revoke licences for developers of general-purpose AI models and impose civil penalties of up to $10 million, according to his office. Developers would have to report significant events such as cyberattacks to the commission within 30 days.",
    "known": [
+    [
+     "Landsman's office says the bill creates a five-member commission, appointed by the president and confirmed by the Senate, that could license new frontier models and revoke licences, with penalties of up to $10,000,000.",
+     "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency"
+    ],
     [
      "The bill would create a five-member commission appointed by the president and confirmed by the Senate, covering general-purpose AI models such as those behind chatbots.",
      "https://cryptobriefing.com/landsman-fair-act-federal-ai-regulator/"
@@ -601,8 +688,8 @@
    ],
    "claims": [
     [
-     "Trade press reports that every general-purpose AI developer would register its model at least 30 days before release, and models with \"systemic risk\" would need a licence.",
-     "https://mlq.ai/news/landsman-bill-would-license-frontier-ai-through-an-fda-style-commission/"
+     "Landsman's office says developers must register general-purpose models \"within 30 days of creation\"; an earlier trade-press report said 30 days before release.",
+     "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency"
     ],
     [
      "According to the same report, an executive who knowingly falsifies the annual compliance certification could face up to five years in prison.",
@@ -610,7 +697,7 @@
     ],
     [
      "Landsman said in a statement: \"AI needs federal oversight now.\"",
-     "https://mlq.ai/news/landsman-bill-would-license-frontier-ai-through-an-fda-style-commission/"
+     "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency"
     ],
     [
      "Congress's current session ends on 3 Jan, so the bill would have to be reintroduced in the next Congress, the report notes.",
@@ -4532,6 +4619,12 @@
     ""
    ],
    [
+    "DeepSeek V4.1 Flash 1214",
+    "DeepSeek",
+    41,
+    "Max"
+   ],
+   [
     "Amazon Ergo",
     "Amazon",
     38,
@@ -4548,12 +4641,6 @@
     "InclusionAI",
     33,
     ""
-   ],
-   [
-    "DeepSeek V4.1 Flash 1017",
-    "DeepSeek",
-    32,
-    "Max"
    ],
    [
     "Inkling 2 Small",
@@ -4586,91 +4673,90 @@
     ""
    ]
   ],
-  "checked": "2026-12-08",
+  "checked": "2026-12-17",
   "src": "https://artificialanalysis.ai/models/open-source",
   "note": "Open-weights models can be downloaded and run by anyone (each listed with a Hugging Face link). Same index as the main list, so scores compare directly. Numbers 9 and 10 are tied at 18."
  },
  "agents_web": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "who": {
    "title": "Which AI agents are browsing",
-   "period": "October 2026",
+   "period": "November 2026",
    "rows": [
     [
      "Muse",
      "Meta",
-     59
+     74
     ],
     [
      "ChatGPT Agent",
      "OpenAI",
-     15.9
+     10
+    ],
+    [
+     "Grok",
+     "xAI",
+     4.3
     ],
     [
      "Codex browser",
      "OpenAI",
-     8.8
+     3.2
     ],
     [
      "Codex Chrome extension",
      "OpenAI",
-     5.2
+     2.6
+    ],
+    [
+     "Google Agent",
+     "Google",
+     2.0
+    ],
+    [
+     "Genspark",
+     "Genspark",
+     0.97
     ],
     [
      "Comet",
      "Perplexity",
-     3.6
-    ],
-    [
-     "Claude Chrome extension",
-     "Anthropic",
-     3.5
-    ],
-    [
-     "Gemini agent",
-     "Google",
-     0.8
-    ],
-    [
-     "Grok Agent",
-     "xAI",
-     0.7
+     0.82
     ]
    ],
-   "note": "Shares of AI-agent requests on websites protected by HUMAN Security, not the whole internet. Meta and OpenAI agents made nearly 90% of requests.",
-   "src": "https://www.humansecurity.com/learn/blog/october-2026-agentic-traffic/",
-   "src2": "https://www.searchenginejournal.com/meta-muse-ai-agent-requests/"
+   "note": "Shares of AI-agent requests on websites protected by HUMAN Security, not the whole internet. Meta and OpenAI agents made about 90% of requests; agent traffic grew 173% from October to November.",
+   "src": "https://www.humansecurity.com/learn/blog/november-2026-agentic-traffic/"
   },
   "where": {
    "title": "Which websites they use",
-   "period": "October 2026",
+   "period": "November 2026",
    "industries": [
     [
      "Online shops",
-     "about 60%"
-    ],
-    [
-     "Travel",
-     "2nd"
+     "56%"
     ],
     [
      "Media and news",
-     "3rd"
+     "25%"
+    ],
+    [
+     "Travel",
+     "16%"
     ]
    ],
    "pages": [
     [
      "Product and search pages",
-     85
+     84
     ],
     [
      "Checkout and payment pages",
-     1.9
+     1.5
     ]
    ],
    "note": "Agents still browse far more than they buy. Same HUMAN data as the list of agents.",
    "growth": "On DataDome's network, AI agent requests grew 41.5% in one quarter to nearly 25 billion (July to September 2026).",
-   "src": "https://www.humansecurity.com/learn/blog/october-2026-agentic-traffic/",
+   "src": "https://www.humansecurity.com/learn/blog/november-2026-agentic-traffic/",
    "src_growth": "https://helpnetsecurity.com/2026/10/19/datadome-ai-agent-traffic-report"
   },
   "evade": {
