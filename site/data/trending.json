@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:17:48+00:00",
+ "generated_at": "2026-12-17T13:17:38+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 8
+   "items": 7
   }
  ],
- "headlines_24h": 78,
- "headlines_7d_sample": 315,
+ "headlines_24h": 74,
+ "headlines_7d_sample": 316,
  "baseline_note": null,
  "rising": [
   {
    "term": "schools",
    "count": 5,
    "prev": 0,
-   "lift": 20.2,
+   "lift": 21.4,
    "examples": [
     {
      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
@@ -114,7 +114,7 @@
    "term": "lutnick",
    "count": 4,
    "prev": 0,
-   "lift": 16.2,
+   "lift": 17.1,
    "examples": [
     {
      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
@@ -134,33 +134,10 @@
    ]
   },
   {
-   "term": "states sue",
-   "count": 3,
-   "prev": 0,
-   "lift": 12.1,
-   "examples": [
-    {
-     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-     "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
    "term": "photoshop",
    "count": 3,
    "prev": 0,
-   "lift": 12.1,
+   "lift": 12.8,
    "examples": [
     {
      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -183,7 +160,7 @@
    "term": "frontier",
    "count": 3,
    "prev": 1,
-   "lift": 6.1,
+   "lift": 6.4,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -203,33 +180,10 @@
    ]
   },
   {
-   "term": "admitted",
-   "count": 3,
-   "prev": 1,
-   "lift": 6.1,
-   "examples": [
-    {
-     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
-     "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "safety",
    "count": 6,
    "prev": 4,
-   "lift": 4.8,
+   "lift": 5.1,
    "examples": [
     {
      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
@@ -252,7 +206,7 @@
    "term": "cyber",
    "count": 4,
    "prev": 3,
-   "lift": 4.0,
+   "lift": 4.3,
    "examples": [
     {
      "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -275,7 +229,7 @@
    "term": "glasses",
    "count": 3,
    "prev": 2,
-   "lift": 4.0,
+   "lift": 4.3,
    "examples": [
     {
      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
@@ -295,25 +249,71 @@
    ]
   },
   {
-   "term": "bill",
+   "term": "tools",
    "count": 3,
-   "prev": 2,
-   "lift": 4.0,
+   "prev": 3,
+   "lift": 3.2,
    "examples": [
     {
-     "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+     "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+     "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
      "domain": "The Guardian"
     },
     {
-     "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-     "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-     "domain": "CNBC"
+     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
-     "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-     "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
-     "domain": "CNBC"
+     "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+     "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+     "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "term": "need",
+   "count": 4,
+   "prev": 5,
+   "lift": 2.8,
+   "examples": [
+    {
+     "title": "Open models had a moment this year: Here's what you need to know about them.",
+     "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "State AGs say they don’t need new laws to rein in frontier AI",
+     "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "internet",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.1,
+   "examples": [
+    {
+     "title": "Bots have taken over the internet. The data confirms it",
+     "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+     "domain": "MIT Technology Review"
+    },
+    {
+     "title": "Bot traffic grew 94% in 2026, says Cloudflare – but the internet isn’t dead yet",
+     "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
+     "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
+     "domain": "ZDNET"
     }
    ]
   }
