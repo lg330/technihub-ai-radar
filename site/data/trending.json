@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:34:15+00:00",
+ "generated_at": "2026-12-18T13:32:57+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 9
   }
  ],
- "headlines_24h": 73,
- "headlines_7d_sample": 315,
+ "headlines_24h": 71,
+ "headlines_7d_sample": 317,
  "baseline_note": null,
  "rising": [
   {
    "term": "voice",
    "count": 4,
    "prev": 0,
-   "lift": 17.3,
+   "lift": 17.9,
    "examples": [
     {
      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
@@ -111,34 +111,16 @@
    ]
   },
   {
-   "term": "lutnick",
-   "count": 10,
-   "prev": 2,
-   "lift": 14.4,
-   "examples": [
-    {
-     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
    "term": "test",
-   "count": 3,
+   "count": 4,
    "prev": 0,
-   "lift": 12.9,
+   "lift": 17.9,
    "examples": [
+    {
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "domain": "The Verge"
+    },
     {
      "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
      "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
@@ -148,11 +130,52 @@
      "title": "UK immigration used child refugees’ images without consent to test AI age verification",
      "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
      "domain": "The Guardian"
+    }
+   ]
+  },
+  {
+   "term": "wants",
+   "count": 3,
+   "prev": 0,
+   "lift": 13.4,
+   "examples": [
+    {
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "domain": "The Verge"
     },
     {
-     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-     "domain": "The Verge"
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "domain": "Wired"
+    }
+   ]
+  },
+  {
+   "term": "senators",
+   "count": 3,
+   "prev": 0,
+   "lift": 13.4,
+   "examples": [
+    {
+     "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Senators Ask Nvidia’s Board and Others to Testify",
+     "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -160,7 +183,7 @@
    "term": "android",
    "count": 4,
    "prev": 3,
-   "lift": 4.3,
+   "lift": 4.5,
    "examples": [
     {
      "title": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -183,7 +206,7 @@
    "term": "found",
    "count": 3,
    "prev": 2,
-   "lift": 4.3,
+   "lift": 4.5,
    "examples": [
     {
      "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -206,7 +229,7 @@
    "term": "congress",
    "count": 3,
    "prev": 2,
-   "lift": 4.3,
+   "lift": 4.5,
    "examples": [
     {
      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
@@ -226,33 +249,56 @@
    ]
   },
   {
-   "term": "frontier",
-   "count": 3,
-   "prev": 4,
-   "lift": 2.6,
+   "term": "claude",
+   "count": 4,
+   "prev": 5,
+   "lift": 3.0,
    "examples": [
     {
-     "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-     "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-     "domain": "Wired"
+     "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "domain": "The Verge"
     },
     {
-     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-     "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Claude will now let you trigger tasks and write emails by voice",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "nvidia chips",
+   "count": 3,
+   "prev": 4,
+   "lift": 2.7,
+   "examples": [
+    {
+     "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Could Hardwired Hardware Pause Frontier AI Development?",
-     "url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
-     "domain": "IEEE Spectrum"
+     "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+     "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
+     "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+     "domain": "Engadget"
     }
    ]
   },
   {
    "term": "getting",
    "count": 3,
-   "prev": 5,
-   "lift": 2.2,
+   "prev": 4,
+   "lift": 2.7,
    "examples": [
     {
      "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
@@ -268,52 +314,6 @@
      "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI Armageddon? | Paul Daley",
      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
      "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "claude",
-   "count": 3,
-   "prev": 5,
-   "lift": 2.2,
-   "examples": [
-    {
-     "title": "You can use Claude to dictate text in other apps and websites now",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Claude will now let you trigger tasks and write emails by voice",
-     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
-     "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
-   "term": "business",
-   "count": 3,
-   "prev": 7,
-   "lift": 1.6,
-   "examples": [
-    {
-     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
-     "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Small pipes could be a big business—if Autofac can automate it",
-     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-     "domain": "TechCrunch"
     }
    ]
   }
