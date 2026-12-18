@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T00:35:41+00:00",
+ "generated_at": "2026-12-18T01:35:43+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 428,
- "new_7d": 9,
- "new_14d": 13,
+ "models_listed": 429,
+ "new_7d": 10,
+ "new_14d": 14,
  "free_models": 7,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
@@ -176,6 +176,26 @@
     "audio"
    ],
    "url": "https://openrouter.ai/google/lyria-4"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+   "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+   "maker": "DeepSeek",
+   "org": "deepseek",
+   "added": "2026-12-14",
+   "in": 0.6,
+   "out": 1.45,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee"
   },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
