@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-18T15:34:13+00:00",
+ "generated_at": "2026-12-18T16:33:54+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1246,
-   "stories_7d": 7874,
+   "stories_24h": 1232,
+   "stories_7d": 7888,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     23
+     25
     ],
     [
      "OpenAI / ChatGPT",
@@ -21,43 +21,47 @@
     ],
     [
      "xAI / Grok",
-     3
+     4
+    ],
+    [
+     "Google Gemini",
+     4
     ],
     [
      "DeepSeek",
      3
-    ],
-    [
-     "Google Gemini",
-     3
     ]
    ],
-   "as_of": "2026-12-18T15:34:13+00:00"
+   "as_of": "2026-12-18T16:33:54+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 4159,
-   "ai_posts_per_hour": 750,
-   "spikes": {},
+   "samples_in_baseline": 337,
+   "sample_seconds": 121,
+   "posts_sampled": 4386,
+   "ai_posts_per_hour": 863,
+   "spikes": {
+    "nvidia+legal": {
+     "now": 89,
+     "usual": 0,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     300
-    ],
-    [
      "Nvidia",
-     210
+     417
     ],
     [
      "OpenAI / ChatGPT",
-     150
+     298
     ],
     [
-     "Google Gemini",
-     120
+     "Anthropic / Claude",
+     89
     ],
     [
      "xAI / Grok",
@@ -68,7 +72,7 @@
      30
     ]
    ],
-   "as_of": "2026-12-18T15:34:13+00:00"
+   "as_of": "2026-12-18T16:33:54+00:00"
   },
   "x": {
    "ok": true,
@@ -327,44 +331,25 @@
  },
  "rising": [
   {
-   "key": "anthropic+outage",
-   "label": "Anthropic / Claude · outage reports",
+   "key": "nvidia+legal",
+   "label": "Nvidia · legal action",
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "bluesky": {
-     "now": 180,
+     "now": 89,
      "usual": 0,
-     "lift": 6.0,
+     "lift": 3.0,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 6.0,
+   "lift": 3.0,
    "serious": true,
-   "urgent": true,
-   "score": 7.8
+   "urgent": false,
+   "score": 3.9
   }
  ],
- "urgent": [
-  {
-   "key": "anthropic+outage",
-   "label": "Anthropic / Claude · outage reports",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 180,
-     "usual": 0,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 6.0,
-   "serious": true,
-   "urgent": true,
-   "score": 7.8
-  }
- ],
+ "urgent": [],
  "github": {
   "ok": true,
   "since": "2026-12-11",
@@ -372,58 +357,58 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 29327,
+    "stars": 29539,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 2925,
+    "stars": 2990,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1387,
+    "stars": 1400,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1174,
+    "stars": 1177,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 903,
+    "stars": 904,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
-    "name": "A7s-AI/a7s-builder",
-    "url": "https://github.com/A7s-AI/a7s-builder",
-    "stars": 572,
-    "about": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics.",
-    "created": "2026-12-14"
+    "name": "web-casa/divemakeup",
+    "url": "https://github.com/web-casa/divemakeup",
+    "stars": 602,
+    "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
+    "created": "2026-12-17"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 570,
+    "stars": 585,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
-    "name": "web-casa/divemakeup",
-    "url": "https://github.com/web-casa/divemakeup",
-    "stars": 557,
-    "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
-    "created": "2026-12-17"
+    "name": "A7s-AI/a7s-builder",
+    "url": "https://github.com/A7s-AI/a7s-builder",
+    "stars": 582,
+    "about": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics.",
+    "created": "2026-12-14"
    }
   ]
  },
