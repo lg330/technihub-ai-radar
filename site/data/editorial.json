@@ -263,6 +263,222 @@
  },
  "topics": [
   {
+   "id": "t-transluce-chatbot-testing-barriers",
+   "title": "Outside testers cannot check whether AI chatbots worsen mental health crises because labs block automated access, non-profit Transluce says",
+   "updated": "2026-12-18",
+   "status": "One outlet's report (TechCrunch, 17 Dec) on a Transluce report",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "Independent evaluators cannot properly test whether AI chatbots worsen mental health crises or addiction, or displace human contact, because AI labs restrict automated access to consumer apps such as ChatGPT and Claude, the non-profit research lab Transluce says in a report covered by TechCrunch on 17 Dec 2026. \"We are not able to effectively test without better access,\" said Conrad Stosz, Transluce's head of governance. Testers must either break the apps' rules or test by hand, giving samples too small to show real risk, according to the report.",
+   "known": [
+    [
+     "Transluce got model access from OpenAI and Anthropic last summer for a mental health evaluation, which found that safeguards added in the apps, as distinct from those built into the model, did not make the chatbots safer, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    ],
+    [
+     "Labs restrict automated testing of their apps partly to stop copycat model builders, according to the report.",
+     "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No common standard defines which outside evaluators should get access, and the labs choose who gets internal access, mostly for alignment and model behaviour rather than consumer safety, TechCrunch notes.",
+     "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    ]
+   ],
+   "claims": [
+    [
+     "Transluce asks developers to give \"good faith independent evaluators\" special app access backed by technical and legal safe harbours.",
+     "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    ],
+    [
+     "Stosz said he knows of no embedded evaluation that deals with issues such as child safety or mental health.",
+     "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    ]
+   ],
+   "act": "If you or someone close to you relies on a chatbot for emotional support, keep people and professional help in the loop too; findahelpline.com lists free helplines."
+  },
+  {
+   "id": "t-mercor-security-incident",
+   "title": "AI training-data firm Mercor says a security incident led some customers to pause projects; Forbes reports Google and Anthropic paused work",
+   "updated": "2026-12-18",
+   "status": "CEO's statements to TechCrunch (17 Dec); customer pauses first reported by Forbes (11-16 Dec), relayed by TechCrunch; Anthropic statement",
+   "editor": "TechniHub editor",
+   "summary": "Mercor, an AI training-data startup that works with leading AI labs, says a security incident led some customers to pause projects, chief executive Brendan Foody told TechCrunch on 17 Dec 2026. He said the incident affected \"limited parts\" of Mercor's infrastructure and was contained within 24 hours, and that only \"a small subset of projects\" were paused for security reviews, most of them expected to resume soon. Mercor declined to say what data, if any, was compromised. Forbes has reported that Google and Anthropic paused work with Mercor and linked the incident to a cyberattack in late November.",
+   "known": [
+    [
+     "An Anthropic spokesperson said it had no evidence that its models or customer data were compromised, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    ],
+    [
+     "Mercor says it contacted all customers after discovering the unauthorised activity, and is ending its China sales this month, which Foody said were under 1% of revenue.",
+     "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    ],
+    [
+     "In March 2026 Mercor said it was hit by a cyberattack tied to the compromise of the open-source LiteLLM project.",
+     "https://techcrunch.com/2026/03/31/mercor-says-it-was-hit-by-cyberattack-tied-to-compromise-of-open-source-litellm-project/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Mercor has not said what the incident was, which customers paused work or what data, if any, was taken.",
+     "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    ]
+   ],
+   "claims": [
+    [
+     "Forbes reported that Google paused work with Mercor, linking it to the late-November cyberattack, and that OpenAI may also have been affected, according to TechCrunch.",
+     "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    ],
+    [
+     "An anonymous X account that claimed Mercor helped Chinese AI labs copy US models later retracted the claim, saying it had no evidence; Foody said \"Mercor does not distill models for Chinese labs.\"",
+     "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+    ]
+   ],
+   "act": "If you work for Mercor as a contractor or customer, watch for its notices on what data was affected, and change any password you reused there."
+  },
+  {
+   "id": "t-uk-ico-cyberattacks-record",
+   "title": "UK data watchdog says Britain is hit by more than 100 cyber-attacks a week on people's personal data, with a record 1,371 in three months",
+   "updated": "2026-12-18",
+   "status": "Information Commissioner's Office figures and statements reported by The Guardian (18 Dec); quarterly record also reported by The Record (13 Nov)",
+   "editor": "TechniHub editor",
+   "summary": "Britain is being hit by more than 100 cyber-attacks a week that affect people's personal information, the UK Information Commissioner's Office (ICO) says, The Guardian reported on 18 Dec 2026. The ICO counted 3,270 reported hacks of personal information in the first nine months of 2026, almost the whole 2025 total, and 1,371 cyber incidents involving personal data in July to September, the highest quarter since it began tracking in 2019; it expects the last three months of the year to be worse. The Guardian links the wave to AI advances that expose software flaws faster, citing an AI-enabled hack that disrupted Department for Work and Pensions systems for several days.",
+   "known": [
+    [
+     "Most of the incidents were phishing; ransomware and malware were smaller in number, according to The Guardian.",
+     "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week"
+    ],
+    [
+     "The ICO pursued investigations in only 18 of the 1,371 cyber incidents reported in July to September, The Record reports.",
+     "https://therecord.media/record-number-of-cyber-incidents-reported-to-uk-regulator"
+    ],
+    [
+     "Recent victims named by The Guardian include Sainsbury's, AJ Bell, Hargreaves Lansdown, Boots Online Doctor, Ryanair, Wizz Air, Jet2 and the Labour Party.",
+     "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The ICO figures reported do not break down how many of the attacks involved AI.",
+     "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week"
+    ]
+   ],
+   "claims": [
+    [
+     "The ICO's group director of cyber, Ian Hulme, said \"no organisation can afford to assume it will not fall victim to attack.\"",
+     "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week"
+    ],
+    [
+     "The UK National Cyber Security Centre's Jonathon Ellison said AI is increasing the speed and scale at which vulnerabilities can be found and exploited, The Record reports.",
+     "https://therecord.media/record-number-of-cyber-incidents-reported-to-uk-regulator"
+    ],
+    [
+     "Microsoft president Brad Smith said: \"The attacks are mounting, they are more potent, they are faster moving.\"",
+     "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week"
+    ]
+   ],
+   "act": "Use a different password for each account, a password manager and two-step verification, as the ICO urges, especially when setting up new devices over Christmas."
+  },
+  {
+   "id": "t-google-ftc-coppa-gemini",
+   "title": "Google to pay $1 billion to settle FTC claims it opened Gemini to children under 13 without parental consent, and will let schools switch off AI in Search",
+   "updated": "2026-12-18",
+   "status": "Settlement announced 16 Dec, expected to be filed in court that day; Google blog post and reports by Reuters, The New York Times, TechCrunch and Fortune; no FTC statement seen yet; 17 Dec: New York Times report on Google documents cited in the FTC complaint, via Engadget; Google disputes how its words were characterised",
+   "editor": "TechniHub editor",
+   "summary": "On 16 Dec 2026 Google agreed to pay $1 billion to settle Federal Trade Commission claims that it deceptively opened its Gemini AI to users under 13 without parental consent, in violation of the US children's online privacy law (COPPA), Reuters reports, citing an FTC official. Reuters calls it the largest children's privacy settlement to date; the previous record was TikTok's $400 million. As part of the change, Google says K-12 schools will be able to choose a version of Google Search without AI Overviews, AI Mode or Google Lens, and parents will get similar controls, rolling out \"in the months ahead\". The move reverses Google's November plan under which schools that blocked its AI tools would have lost Google Search access. On 17 Dec The New York Times reported that documents cited in the FTC complaint show Google knew parents and schools had concerns before turning Gemini on for children, with a Google education vice-president warning that pushing Gemini on much of K-12 carried \"a lot of risk potential\", according to Engadget.",
+   "known": [
+    [
+     "Google says K-12 administrators will be able to choose a Search version with only the web, images, videos, news and books tabs, and that parents will get similar controls through Family Link.",
+     "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    ],
+    [
+     "Google's education VP Chris Phillips wrote that \"schools and families want more control over AI products for students\".",
+     "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    ],
+    [
+     "The settlement was expected to be filed in court on 16 Dec, according to reports.",
+     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    ],
+    [
+     "The Los Angeles, New York City and Chicago school systems had threatened to switch search engines over Google's earlier plan.",
+     "https://qz.com/google-ai-free-search-schools-ftc-settlement-121626"
+    ],
+    [
+     "Families will not receive payments; in past FTC cases the money has gone to the US Treasury.",
+     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No FTC press release or on-record FTC statement was linked in the reports; the allegations come from an unnamed FTC official speaking to Reuters and unnamed sources cited by The New York Times.",
+     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    ],
+    [
+     "The reports do not say whether Google admitted or denied the FTC's allegations, or whether a court must still approve the settlement.",
+     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    ]
+   ],
+   "claims": [
+    [
+     "An FTC official told Reuters that Google deceived users by opening Gemini to children under 13 without first getting parental permission.",
+     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    ],
+    [
+     "A Google spokesman confirmed the $1 billion figure to The New York Times, Quartz reports.",
+     "https://qz.com/google-ai-free-search-schools-ftc-settlement-121626"
+    ],
+    [
+     "Google enabled Gemini by default for under-13s with parent-supervised accounts in May 2025 and for all ages with education accounts in August 2025, and only about a quarter of school administrators opened its notification email, according to the documents as reported by The New York Times, via Engadget.",
+     "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/"
+    ],
+    [
+     "Google reportedly felt it had been \"too boy scout/girl scout\" and should be \"hardcore\" about expanding Gemini, according to the documents, via Engadget.",
+     "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/"
+    ],
+    [
+     "A Google spokesperson said the FTC complaint took quotes out of context and that the Gemini app is now off by default for supervised under-13 and education accounts, Engadget reports.",
+     "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/"
+    ]
+   ],
+   "act": "Nothing changes immediately: Google says the AI-free school Search option and parental controls arrive \"in the months ahead\". Watch for the FTC's own announcement and the court filing."
+  },
+  {
+   "id": "t-hsbc-blocks-ai-agents",
+   "title": "HSBC blocks AI agents from its customers' accounts, warning autonomous assistants could \"go astray\"",
+   "updated": "2026-12-18",
+   "status": "HSBC's own web page (16 Dec) confirms the ban; The Guardian (17 Dec), reporting an article by HSBC's chief AI officer in The Times",
+   "editor": "TechniHub editor",
+   "summary": "HSBC is preventing AI agents from accessing its customers' accounts, warning that autonomous assistants could \"go astray\" and that banking needs a \"safe route\" for agents first, The Guardian reported on 17 Dec 2026. The bank has 41 million customers worldwide. Its chief AI officer, David Rice, wrote in The Times that the caution was justified, asking what happens if an agent misunderstands an instruction, is manipulated by fraudsters or goes beyond its owner's authority. He said customers' financial information \"must not become raw material for unauthorised model training\".",
+   "known": [
+    [
+     "HSBC's own page says it does not permit third-party AI agents to access customers' accounts or make transactions on its digital banking platforms, covering payments, transfers, security settings and personal information, and that it will reconsider only once the risks can be safely managed.",
+     "https://hsbc.com/ai-agents"
+    ],
+    [
+     "No major UK bank has let AI agents such as OpenAI's or Meta's assistants connect to customer accounts, The Guardian reports.",
+     "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+    ],
+    [
+     "The UK Financial Conduct Authority has warned users that AI agents \"may not always do what you expect\", and the Bank of England has warned that agentic systems could contribute to a market meltdown, according to The Guardian.",
+     "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+    ]
+   ],
+   "not_shown": [
+    [
+     "HSBC has not said when, or under what standards, it would allow agents to connect; Rice called for common cross-border rules on identity, consent, security, accountability and liability.",
+     "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+    ]
+   ],
+   "claims": [
+    [
+     "Rice wrote that HSBC would help set industry standards so customers can \"use the agents they choose\".",
+     "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+    ]
+   ],
+   "act": "If you use an AI assistant for banking or shopping, check your bank's terms before giving it account access, and do not share login details with an agent your bank has not approved."
+  },
+  {
    "id": "t-uk-plan-for-britain-ai",
    "title": "UK Prime Minister Burnham says \"people the world over need to be reassured that AI is under human control\" as his 10-year Plan for Britain makes AI \"foundational\"",
    "updated": "2026-12-17",
@@ -300,38 +516,6 @@
     ]
    ],
    "act": "If you deliver or rely on UK public services, expect rules on telling people when AI was used in a decision and how to challenge it."
-  },
-  {
-   "id": "t-hsbc-blocks-ai-agents",
-   "title": "HSBC blocks AI agents from its customers' accounts, warning autonomous assistants could \"go astray\"",
-   "updated": "2026-12-17",
-   "status": "The Guardian (17 Dec), reporting an article by HSBC's chief AI officer in The Times",
-   "editor": "TechniHub editor",
-   "confidence": "unconfirmed",
-   "summary": "HSBC is preventing AI agents from accessing its customers' accounts, warning that autonomous assistants could \"go astray\" and that banking needs a \"safe route\" for agents first, The Guardian reported on 17 Dec 2026. The bank has 41 million customers worldwide. Its chief AI officer, David Rice, wrote in The Times that the caution was justified, asking what happens if an agent misunderstands an instruction, is manipulated by fraudsters or goes beyond its owner's authority. He said customers' financial information \"must not become raw material for unauthorised model training\".",
-   "known": [
-    [
-     "No major UK bank has let AI agents such as OpenAI's or Meta's assistants connect to customer accounts, The Guardian reports.",
-     "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
-    ],
-    [
-     "The UK Financial Conduct Authority has warned users that AI agents \"may not always do what you expect\", and the Bank of England has warned that agentic systems could contribute to a market meltdown, according to The Guardian.",
-     "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
-    ]
-   ],
-   "not_shown": [
-    [
-     "HSBC has not said when, or under what standards, it would allow agents to connect; Rice called for common cross-border rules on identity, consent, security, accountability and liability.",
-     "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
-    ]
-   ],
-   "claims": [
-    [
-     "Rice wrote that HSBC would help set industry standards so customers can \"use the agents they choose\".",
-     "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
-    ]
-   ],
-   "act": "If you use an AI assistant for banking or shopping, check your bank's terms before giving it account access, and do not share login details with an agent your bank has not approved."
   },
   {
    "id": "t-nvidia-china-chips",
@@ -962,57 +1146,6 @@
     ]
    ],
    "act": "Principal customers and plan participants: follow notices from Principal and your employer's plan; the company says it will contact people directly if their personal information was affected."
-  },
-  {
-   "id": "t-google-ftc-coppa-gemini",
-   "title": "Google to pay $1 billion to settle FTC claims it opened Gemini to children under 13 without parental consent, and will let schools switch off AI in Search",
-   "updated": "2026-12-16",
-   "status": "Settlement announced 16 Dec, expected to be filed in court that day; Google blog post and reports by Reuters, The New York Times, TechCrunch and Fortune; no FTC statement seen yet",
-   "editor": "TechniHub editor",
-   "summary": "On 16 Dec 2026 Google agreed to pay $1 billion to settle Federal Trade Commission claims that it deceptively opened its Gemini AI to users under 13 without parental consent, in violation of the US children's online privacy law (COPPA), Reuters reports, citing an FTC official. Reuters calls it the largest children's privacy settlement to date; the previous record was TikTok's $400 million. As part of the change, Google says K-12 schools will be able to choose a version of Google Search without AI Overviews, AI Mode or Google Lens, and parents will get similar controls, rolling out \"in the months ahead\". The move reverses Google's November plan under which schools that blocked its AI tools would have lost Google Search access.",
-   "known": [
-    [
-     "Google says K-12 administrators will be able to choose a Search version with only the web, images, videos, news and books tabs, and that parents will get similar controls through Family Link.",
-     "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-    ],
-    [
-     "Google's education VP Chris Phillips wrote that \"schools and families want more control over AI products for students\".",
-     "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-    ],
-    [
-     "The settlement was expected to be filed in court on 16 Dec, according to reports.",
-     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
-    ],
-    [
-     "The Los Angeles, New York City and Chicago school systems had threatened to switch search engines over Google's earlier plan.",
-     "https://qz.com/google-ai-free-search-schools-ftc-settlement-121626"
-    ],
-    [
-     "Families will not receive payments; in past FTC cases the money has gone to the US Treasury.",
-     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
-    ]
-   ],
-   "not_shown": [
-    [
-     "No FTC press release or on-record FTC statement was linked in the reports; the allegations come from an unnamed FTC official speaking to Reuters and unnamed sources cited by The New York Times.",
-     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
-    ],
-    [
-     "The reports do not say whether Google admitted or denied the FTC's allegations, or whether a court must still approve the settlement.",
-     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
-    ]
-   ],
-   "claims": [
-    [
-     "An FTC official told Reuters that Google deceived users by opening Gemini to children under 13 without first getting parental permission.",
-     "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
-    ],
-    [
-     "A Google spokesman confirmed the $1 billion figure to The New York Times, Quartz reports.",
-     "https://qz.com/google-ai-free-search-schools-ftc-settlement-121626"
-    ]
-   ],
-   "act": "Nothing changes immediately: Google says the AI-free school Search option and parental controls arrive \"in the months ahead\". Watch for the FTC's own announcement and the court filing."
   },
   {
    "id": "t-cloudflare-bots-2026",
