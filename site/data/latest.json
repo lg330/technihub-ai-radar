@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T15:31:42+00:00",
+ "generated_at": "2026-12-18T15:45:59+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -20,7 +20,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 121,
+    "latency_ms": 129,
     "error": null,
     "keyless": true
    }
@@ -32,24 +32,24 @@
    "country": "US",
    "lat": 37.79,
    "lng": -122.4,
-   "status": "degraded",
-   "basis": "provider statement",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": {
-    "indicator": "minor",
-    "description": "Minor Service Outage",
+    "indicator": "none",
+    "description": "All Systems Operational",
     "incidents": [
      {
       "name": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
       "impact": "major",
-      "status": "identified",
-      "updated": "2026-12-18T15:27:46.343Z"
+      "status": "monitoring",
+      "updated": "2026-12-18T15:32:27.602Z"
      }
     ]
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 127,
+    "latency_ms": 164,
     "error": null,
     "keyless": true
    }
@@ -71,7 +71,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 165,
+    "latency_ms": 125,
     "error": null
    }
   },
@@ -88,7 +88,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 553,
+    "latency_ms": 298,
     "error": null
    }
   },
@@ -105,7 +105,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 370,
+    "latency_ms": 350,
     "error": null,
     "keyless": true
    }
