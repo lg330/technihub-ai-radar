@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:15:59+00:00",
+ "generated_at": "2026-12-18T20:31:02+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -19,15 +19,21 @@
      {
       "name": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
       "impact": "minor",
+      "status": "monitoring",
+      "updated": "2026-12-18T20:29:37Z"
+     },
+     {
+      "name": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
+      "impact": "minor",
       "status": "investigating",
-      "updated": "2026-12-18T20:09:31Z"
+      "updated": "2026-12-18T20:19:01Z"
      }
     ]
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 122,
+    "latency_ms": 68,
     "error": null,
     "keyless": true
    }
@@ -49,7 +55,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 71,
+    "latency_ms": 129,
     "error": null,
     "keyless": true
    }
@@ -71,7 +77,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 152,
+    "latency_ms": 118,
     "error": null
    }
   },
@@ -88,7 +94,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 336,
+    "latency_ms": 259,
     "error": null
    }
   },
@@ -105,7 +111,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 428,
+    "latency_ms": 372,
     "error": null,
     "keyless": true
    }
