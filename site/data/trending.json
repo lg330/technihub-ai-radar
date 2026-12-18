@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:33:19+00:00",
+ "generated_at": "2026-12-18T17:33:13+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 11
+   "items": 12
   },
   {
    "outlet": "CNBC",
@@ -83,7 +83,7 @@
    "items": 9
   }
  ],
- "headlines_24h": 64,
+ "headlines_24h": 65,
  "headlines_7d_sample": 321,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "voice",
    "count": 5,
    "prev": 0,
-   "lift": 25.1,
+   "lift": 24.7,
    "examples": [
     {
      "title": "ChatGPT's voice mode can see now too",
@@ -114,7 +114,7 @@
    "term": "test",
    "count": 4,
    "prev": 0,
-   "lift": 20.1,
+   "lift": 19.8,
    "examples": [
     {
      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -134,11 +134,39 @@
    ]
   },
   {
-   "term": "wants",
+   "term": "nvidia board",
    "count": 3,
    "prev": 0,
-   "lift": 15.0,
+   "lift": 14.8,
    "examples": [
+    {
+     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Senators Ask Nvidia’s Board and Others to Testify",
+     "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "wants",
+   "count": 3,
+   "prev": 1,
+   "lift": 7.4,
+   "examples": [
+    {
+     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "domain": "Ars Technica"
+    },
     {
      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
@@ -148,19 +176,14 @@
      "title": "Meta’s Muse wants to be the voice of your app",
      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "domain": "Wired"
     }
    ]
   },
   {
    "term": "lutnick",
    "count": 8,
-   "prev": 4,
-   "lift": 8.0,
+   "prev": 5,
+   "lift": 6.6,
    "examples": [
     {
      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
@@ -181,10 +204,15 @@
   },
   {
    "term": "congress",
-   "count": 3,
+   "count": 4,
    "prev": 2,
-   "lift": 5.0,
+   "lift": 6.6,
    "examples": [
+    {
+     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
@@ -193,11 +221,6 @@
     {
      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Congress found a guy they’re madder at than Jensen Huang",
-     "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
      "domain": "The Verge"
     }
    ]
@@ -249,10 +272,33 @@
    ]
   },
   {
+   "term": "gemini",
+   "count": 3,
+   "prev": 10,
+   "lift": 1.3,
+   "examples": [
+    {
+     "title": "Google launches Gemini Helium AI model that can cut coding costs",
+     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+     "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+     "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
    "term": "chip",
    "count": 3,
    "prev": 10,
-   "lift": 1.4,
+   "lift": 1.3,
    "examples": [
     {
      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -268,52 +314,6 @@
      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
      "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "openai",
-   "count": 3,
-   "prev": 17,
-   "lift": 0.8,
-   "examples": [
-    {
-     "title": "OpenAI adds live video chat to ChatGPT",
-     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-     "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "google",
-   "count": 3,
-   "prev": 29,
-   "lift": 0.5,
-   "examples": [
-    {
-     "title": "Google launches Gemini Helium AI model that can cut coding costs",
-     "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-     "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
-     "url": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
-     "domain": "ZDNET"
     }
    ]
   }

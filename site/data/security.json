@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:31:05+00:00",
+ "generated_at": "2026-12-18T17:31:35+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -359,17 +359,6 @@
    ],
    "summary": "vLLM from 0.26.0 before 0.34.0 contains a regular expression denial of service vulnerability in the sanitize_message() path-redaction regex used by the validation-error handler. Remote attackers can submit crafted invalid input that triggers excessive regex backtracking, synchron",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151506"
-  },
-  {
-   "id": "CVE-2026-150261",
-   "keyword": "llm",
-   "published": "2026-12-11T17:20:51.437",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-account token_uri URLs only once. Authenticated workspace users can set token_uri to an allowed host that redirects or rebind",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261"
   }
  ]
 }

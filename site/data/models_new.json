@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18T16:36:27+00:00",
+ "generated_at": "2026-12-18T17:36:29+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 429,
- "new_7d": 10,
- "new_14d": 14,
+ "models_listed": 431,
+ "new_7d": 12,
+ "new_14d": 16,
  "free_models": 7,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
- "median_price_out": 1.99,
+ "median_price_out": 2.0,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -77,6 +77,49 @@
   }
  ],
  "new": [
+  {
+   "id": "google/gemini-helium",
+   "name": "Gemini Helium",
+   "maker": "Google",
+   "org": "google",
+   "added": "2026-12-18",
+   "in": 1.5,
+   "out": 7.5,
+   "free": false,
+   "context": 1048576,
+   "open": false,
+   "inputs": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/google/gemini-helium"
+  },
+  {
+   "id": "nex-agi/nex-ic",
+   "name": "Nex-IC",
+   "maker": "Nex AGI",
+   "org": "nex-agi",
+   "added": "2026-12-17",
+   "in": 0.6,
+   "out": 2.4,
+   "free": false,
+   "context": 262144,
+   "open": true,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/nex-agi/nex-ic"
+  },
   {
    "id": "mistralai/mistral-5-nano",
    "name": "Mistral 5 Nano",
@@ -223,8 +266,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.034,
+   "out": 0.55,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -415,25 +458,27 @@
    "company": "Anthropic"
   },
   {
-   "id": "google/gemini-nano-banana-3",
-   "name": "Nano Banana 3",
+   "id": "google/gemini-helium",
+   "name": "Gemini Helium",
    "maker": "Google",
    "org": "google",
-   "added": "2026-12-08",
+   "added": "2026-12-18",
    "in": 1.5,
    "out": 7.5,
    "free": false,
-   "context": 131072,
+   "context": 1048576,
    "open": false,
    "inputs": [
+    "audio",
+    "file",
     "image",
-    "text"
+    "text",
+    "video"
    ],
    "outputs": [
-    "image",
     "text"
    ],
-   "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+   "url": "https://openrouter.ai/google/gemini-helium",
    "company": "Google"
   },
   {
@@ -464,8 +509,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.034,
+   "out": 0.55,
    "free": false,
    "context": 1048576,
    "open": true,
