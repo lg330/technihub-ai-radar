@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-18T18:33:19+00:00",
+ "generated_at": "2026-12-18T19:33:38+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1215,
-   "stories_7d": 7904,
+   "stories_24h": 1239,
+   "stories_7d": 7889,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     24
-    ],
-    [
      "OpenAI / ChatGPT",
-     21
+     25
     ],
     [
-     "Nvidia",
-     5
+     "Anthropic / Claude",
+     23
     ],
     [
      "DeepSeek",
-     4
+     7
+    ],
+    [
+     "Nvidia",
+     6
     ],
     [
      "xAI / Grok",
@@ -32,51 +32,54 @@
      2
     ]
    ],
-   "as_of": "2026-12-18T18:33:19+00:00"
+   "as_of": "2026-12-18T19:33:38+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 339,
+   "samples_in_baseline": 340,
    "sample_seconds": 120,
-   "posts_sampled": 4229,
-   "ai_posts_per_hour": 990,
+   "posts_sampled": 4329,
+   "ai_posts_per_hour": 450,
    "spikes": {
-    "google+launch": {
-     "now": 90,
+    "xai": {
+     "now": 180,
      "usual": 0,
-     "lift": 3.0,
+     "lift": 6.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    },
+    "xai+people": {
+     "now": 120,
+     "usual": 0,
+     "lift": 4.0,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
    "most_mentioned": [
     [
-     "Nvidia",
-     240
-    ],
-    [
-     "Anthropic / Claude",
-     240
+     "xAI / Grok",
+     180
     ],
     [
      "OpenAI / ChatGPT",
-     150
+     120
     ],
     [
-     "xAI / Grok",
-     120
+     "Anthropic / Claude",
+     90
+    ],
+    [
+     "Nvidia",
+     30
     ],
     [
      "Google Gemini",
-     120
-    ],
-    [
-     "DeepSeek",
-     60
+     30
     ]
    ],
-   "as_of": "2026-12-18T18:33:19+00:00"
+   "as_of": "2026-12-18T19:33:38+00:00"
   },
   "x": {
    "ok": true,
@@ -386,22 +389,22 @@
    "score": 4.5
   },
   {
-   "key": "google+launch",
-   "label": "Google Gemini · launch or release",
+   "key": "xai+people",
+   "label": "xAI / Grok · leadership change",
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "bluesky": {
-     "now": 90,
+     "now": 120,
      "usual": 0,
-     "lift": 3.0,
+     "lift": 4.0,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 3.0,
+   "lift": 4.0,
    "serious": false,
    "urgent": false,
-   "score": 3.0
+   "score": 4.0
   }
  ],
  "urgent": [],
@@ -412,21 +415,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 29912,
+    "stars": 30048,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 3097,
+    "stars": 3122,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1429,
+    "stars": 1435,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
@@ -445,23 +448,23 @@
     "created": "2026-12-12"
    },
    {
-    "name": "web-casa/divemakeup",
-    "url": "https://github.com/web-casa/divemakeup",
-    "stars": 658,
-    "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
-    "created": "2026-12-17"
-   },
-   {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 651,
+    "stars": 699,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
+    "name": "web-casa/divemakeup",
+    "url": "https://github.com/web-casa/divemakeup",
+    "stars": 682,
+    "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
+    "created": "2026-12-17"
+   },
+   {
     "name": "A7s-AI/a7s-builder",
     "url": "https://github.com/A7s-AI/a7s-builder",
-    "stars": 589,
+    "stars": 592,
     "about": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics.",
     "created": "2026-12-14"
    }
