@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-18T06:33:50+00:00",
+ "generated_at": "2026-12-18T07:33:51+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1277,
-   "stories_7d": 7858,
+   "stories_24h": 1262,
+   "stories_7d": 7865,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      22
     ],
     [
-     "Anthropic / Claude",
-     20
+     "OpenAI / ChatGPT",
+     21
     ],
     [
      "Nvidia",
@@ -32,31 +32,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-18T06:33:50+00:00"
+   "as_of": "2026-12-18T07:33:51+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 330,
+   "samples_in_baseline": 331,
    "sample_seconds": 120,
-   "posts_sampled": 2017,
-   "ai_posts_per_hour": 150,
+   "posts_sampled": 2160,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     60
+     150
     ],
     [
      "Anthropic / Claude",
-     60
+     120
+    ],
+    [
+     "Perplexity",
+     30
     ],
     [
      "Google Gemini",
      30
+    ],
+    [
+     "Nvidia",
+     30
+    ],
+    [
+     "Meta AI / Llama",
+     30
     ]
    ],
-   "as_of": "2026-12-18T06:33:50+00:00"
+   "as_of": "2026-12-18T07:33:51+00:00"
   },
   "x": {
    "ok": true,
@@ -322,44 +334,51 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 27208,
+    "stars": 27434,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 2465,
+    "stars": 2491,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1195,
+    "stars": 1226,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "51bodila/awesome-chatgpt-trading",
     "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-    "stars": 1167,
+    "stars": 1168,
     "about": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Age",
     "created": "2026-12-11"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 896,
+    "stars": 897,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 494,
+    "stars": 503,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
+   },
+   {
+    "name": "A7s-AI/a7s-builder",
+    "url": "https://github.com/A7s-AI/a7s-builder",
+    "stars": 423,
+    "about": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics.",
+    "created": "2026-12-14"
    },
    {
     "name": "EschatiaLabs/localdive",
@@ -367,13 +386,6 @@
     "stars": 408,
     "about": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Tal",
     "created": "2026-12-15"
-   },
-   {
-    "name": "ZSeven-W/craft-flow",
-    "url": "https://github.com/ZSeven-W/craft-flow",
-    "stars": 378,
-    "about": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome ex",
-    "created": "2026-12-14"
    }
   ]
  },

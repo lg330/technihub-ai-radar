@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-18T06:31:21+00:00",
+ "generated_at": "2026-12-18T07:31:41+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Incorrect geo location for some Cloudflare WARP users",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-18T07:26:16.371Z"
+    },
     {
      "name": "Increased HTTP Response Times",
      "impact": "minor",
