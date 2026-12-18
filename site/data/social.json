@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T01:33:11+00:00",
+ "generated_at": "2026-12-18T02:33:40+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1297,
-   "stories_7d": 7851,
+   "stories_24h": 1291,
+   "stories_7d": 7848,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "Anthropic / Claude",
-     19
+     20
     ],
     [
      "Nvidia",
@@ -32,43 +32,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-18T01:33:11+00:00"
+   "as_of": "2026-12-18T02:33:40+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 325,
+   "samples_in_baseline": 326,
    "sample_seconds": 120,
-   "posts_sampled": 3503,
-   "ai_posts_per_hour": 690,
+   "posts_sampled": 3443,
+   "ai_posts_per_hour": 630,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
+     "Nvidia",
      240
     ],
     [
-     "Nvidia",
-     150
+     "Anthropic / Claude",
+     180
+    ],
+    [
+     "OpenAI / ChatGPT",
+     120
+    ],
+    [
+     "Mistral AI",
+     30
     ],
     [
      "Google Gemini",
-     90
+     30
     ],
     [
-     "Anthropic / Claude",
-     90
-    ],
-    [
-     "xAI / Grok",
-     60
-    ],
-    [
-     "DeepSeek",
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-18T01:33:11+00:00"
+   "as_of": "2026-12-18T02:33:40+00:00"
   },
   "x": {
    "ok": true,
@@ -334,14 +334,14 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 26078,
+    "stars": 26327,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 2305,
+    "stars": 2345,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
@@ -355,35 +355,35 @@
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1057,
+    "stars": 1094,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 889,
+    "stars": 891,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 451,
+    "stars": 454,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "EschatiaLabs/localdive",
     "url": "https://github.com/EschatiaLabs/localdive",
-    "stars": 399,
+    "stars": 402,
     "about": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Tal",
     "created": "2026-12-15"
    },
    {
     "name": "ZSeven-W/craft-flow",
     "url": "https://github.com/ZSeven-W/craft-flow",
-    "stars": 368,
+    "stars": 371,
     "about": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome ex",
     "created": "2026-12-14"
    }
@@ -394,127 +394,127 @@
   "papers_sampled": 1500,
   "rising": [
    {
-    "term": "loops",
-    "count": 7,
-    "lift": 9.1,
-    "examples": [
-     {
-      "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
-      "url": "http://arxiv.org/abs/2612.27078v1"
-     },
-     {
-      "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
-      "url": "http://arxiv.org/abs/2612.26944v1"
-     }
-    ]
-   },
-   {
-    "term": "interactions",
+    "term": "limits",
     "count": 5,
-    "lift": 6.5,
+    "lift": 6.9,
     "examples": [
      {
-      "title": "RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction",
-      "url": "http://arxiv.org/abs/2612.25746v1"
+      "title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
+      "url": "http://arxiv.org/abs/2612.27721v1"
      },
      {
-      "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
-      "url": "http://arxiv.org/abs/2612.25463v1"
-     }
-    ]
-   },
-   {
-    "term": "segmentation",
-    "count": 9,
-    "lift": 5.8,
-    "examples": [
-     {
-      "title": "Joint Image and Segmentation Mask Generation via Layout-Conditioned Diffusion Transformers for Low-Data Segmentation Dataset Augmentation",
-      "url": "http://arxiv.org/abs/2612.26806v1"
-     },
-     {
-      "title": "CoFields: Learning Continuous Co-Membership Fields for 3D Instance Segmentation",
-      "url": "http://arxiv.org/abs/2612.26390v1"
-     }
-    ]
-   },
-   {
-    "term": "trust",
-    "count": 4,
-    "lift": 5.2,
-    "examples": [
-     {
-      "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
-      "url": "http://arxiv.org/abs/2612.26400v1"
-     },
-     {
-      "title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
-      "url": "http://arxiv.org/abs/2612.25435v1"
-     }
-    ]
-   },
-   {
-    "term": "knowing",
-    "count": 4,
-    "lift": 5.2,
-    "examples": [
-     {
-      "title": "Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control",
-      "url": "http://arxiv.org/abs/2612.26909v1"
-     },
-     {
-      "title": "Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability",
-      "url": "http://arxiv.org/abs/2612.26537v1"
+      "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+      "url": "http://arxiv.org/abs/2612.26947v1"
      }
     ]
    },
    {
     "term": "hard",
     "count": 4,
-    "lift": 5.2,
+    "lift": 5.5,
     "examples": [
+     {
+      "title": "SkipBand: Training VLMs on Questions That Are Hard, but Not Too Hard",
+      "url": "http://arxiv.org/abs/2612.27653v1"
+     },
      {
       "title": "Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples",
       "url": "http://arxiv.org/abs/2612.26309v1"
-     },
-     {
-      "title": "DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission",
-      "url": "http://arxiv.org/abs/2612.26169v1"
      }
     ]
    },
    {
-    "term": "security",
-    "count": 6,
-    "lift": 3.9,
+    "term": "conditioning",
+    "count": 4,
+    "lift": 5.5,
     "examples": [
      {
-      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
-      "url": "http://arxiv.org/abs/2612.26529v1"
+      "title": "Context-conditioned reinforcement learning for greenhouse climate control: When does conditioning on physical coefficients help?",
+      "url": "http://arxiv.org/abs/2612.26788v1"
      },
      {
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "url": "http://arxiv.org/abs/2612.26424v1"
+      "title": "Conditioning Placement and Inter-Agent Propagation in Joint Diffusion Models",
+      "url": "http://arxiv.org/abs/2612.26556v1"
      }
     ]
    },
    {
-    "term": "multivariate",
-    "count": 6,
-    "lift": 3.9,
+    "term": "block",
+    "count": 4,
+    "lift": 5.5,
+    "examples": [
+     {
+      "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+      "url": "http://arxiv.org/abs/2612.27657v1"
+     },
+     {
+      "title": "Randomized Block and Parallel Proximal Linearization without Mandatory Sweeps",
+      "url": "http://arxiv.org/abs/2612.27491v1"
+     }
+    ]
+   },
+   {
+    "term": "time series",
+    "count": 7,
+    "lift": 4.8,
     "examples": [
      {
       "title": "Channel-Partitioned Neural Models for Irregular Multivariate Time Series Prediction",
       "url": "http://arxiv.org/abs/2612.26980v1"
      },
      {
-      "title": "PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting",
-      "url": "http://arxiv.org/abs/2612.26795v1"
+      "title": "Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models",
+      "url": "http://arxiv.org/abs/2612.27313v1"
+     }
+    ]
+   },
+   {
+    "term": "response",
+    "count": 7,
+    "lift": 4.8,
+    "examples": [
+     {
+      "title": "Human brain maps shape psychological response profiles in LLMs",
+      "url": "http://arxiv.org/abs/2612.26929v1"
+     },
+     {
+      "title": "Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights",
+      "url": "http://arxiv.org/abs/2612.26840v1"
+     }
+    ]
+   },
+   {
+    "term": "architecture",
+    "count": 5,
+    "lift": 4.6,
+    "examples": [
+     {
+      "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+      "url": "http://arxiv.org/abs/2612.27786v1"
+     },
+     {
+      "title": "Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons",
+      "url": "http://arxiv.org/abs/2612.27501v1"
+     }
+    ]
+   },
+   {
+    "term": "sampling",
+    "count": 8,
+    "lift": 4.4,
+    "examples": [
+     {
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "url": "http://arxiv.org/abs/2612.27713v1"
+     },
+     {
+      "title": "Score Accuracy and the Query Complexity of Diffusion Sampling",
+      "url": "http://arxiv.org/abs/2612.27482v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-17T06:18:07+00:00"
+  "fetched_at": "2026-12-18T02:33:40+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",

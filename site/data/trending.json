@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:32:37+00:00",
+ "generated_at": "2026-12-18T02:33:06+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 6
   }
  ],
- "headlines_24h": 74,
+ "headlines_24h": 73,
  "headlines_7d_sample": 310,
  "baseline_note": null,
  "rising": [
   {
    "term": "lutnick",
-   "count": 11,
-   "prev": 0,
-   "lift": 46.1,
+   "count": 10,
+   "prev": 1,
+   "lift": 21.2,
    "examples": [
     {
      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -114,7 +114,7 @@
    "term": "voice",
    "count": 4,
    "prev": 0,
-   "lift": 16.8,
+   "lift": 17.0,
    "examples": [
     {
      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
@@ -130,6 +130,29 @@
      "title": "Meta’s Muse wants to be the voice of your app",
      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
      "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "law",
+   "count": 3,
+   "prev": 1,
+   "lift": 6.4,
+   "examples": [
+    {
+     "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "domain": "The Verge"
+    },
+    {
+     "title": "The law needs to protect both AI innovation and human knowledge | Stephen LaPorte",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
+     "domain": "The Guardian"
     }
    ]
   },
@@ -291,29 +314,6 @@
      "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
      "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
      "domain": "ZDNET"
-    }
-   ]
-  },
-  {
-   "term": "jensen huang",
-   "count": 5,
-   "prev": 16,
-   "lift": 1.2,
-   "examples": [
-    {
-     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Congress found a guy they’re madder at than Jensen Huang",
-     "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-     "domain": "TechCrunch"
     }
    ]
   }
