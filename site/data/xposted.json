@@ -441,7 +441,8 @@
 "2133785874433544640": "outage",
 "2133808507207995838": "outage",
 "2133808508386574358": "fixed",
-"2133816144003793057": "fixed"
+"2133816144003793057": "fixed",
+"2133823611018387591": "outage"
 },
 "out_days": {
 "2026-12-07": 4,
@@ -455,7 +456,7 @@
 "2026-12-15": 3,
 "2026-12-16": 1,
 "2026-12-17": 2,
-"2026-12-18": 2
+"2026-12-18": 3
 },
 "out": {
 "watch:deepgram|Voice Agent third-party provider instability (Google)": {
@@ -469,6 +470,18 @@ null,
 ],
 "at": "2026-12-16T21:16:04.907302+00:00",
 "id": "2133310216821420205"
+},
+"watch:runway|GPT Image generations partially failing": {
+"v": [
+"runway",
+"Runway",
+"Runway",
+"GPT Image generations partially failing",
+null,
+"major"
+],
+"at": "2026-12-18T07:16:07.696216+00:00",
+"id": "2133823611018387591"
 }
 },
 "link_days": {
