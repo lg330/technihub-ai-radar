@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:01:01+00:00",
+ "generated_at": "2026-12-18T11:15:04+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -15,19 +15,12 @@
    "status_page": {
     "indicator": "none",
     "description": "All Systems Operational",
-    "incidents": [
-     {
-      "name": "Issue creating new support requests",
-      "impact": "none",
-      "status": "monitoring",
-      "updated": "2026-12-18T04:06:59Z"
-     }
-    ]
+    "incidents": []
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 86,
+    "latency_ms": 99,
     "error": null,
     "keyless": true
    }
@@ -49,7 +42,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 64,
+    "latency_ms": 123,
     "error": null,
     "keyless": true
    }
@@ -71,7 +64,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 129,
+    "latency_ms": 134,
     "error": null
    }
   },
@@ -88,7 +81,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 644,
+    "latency_ms": 278,
     "error": null
    }
   },
@@ -105,7 +98,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 443,
+    "latency_ms": 592,
     "error": null,
     "keyless": true
    }
