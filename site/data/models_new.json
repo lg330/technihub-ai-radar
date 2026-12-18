@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T17:36:29+00:00",
+ "generated_at": "2026-12-18T18:36:09+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 431,
- "new_7d": 12,
- "new_14d": 16,
+ "models_listed": 432,
+ "new_7d": 13,
+ "new_14d": 17,
  "free_models": 7,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
@@ -77,6 +77,29 @@
   }
  ],
  "new": [
+  {
+   "id": "google/gemini-helium:batch",
+   "name": "Gemini Helium (batch)",
+   "maker": "Google",
+   "org": "google",
+   "added": "2026-12-18",
+   "in": 0.75,
+   "out": 3.75,
+   "free": false,
+   "context": 1048576,
+   "open": false,
+   "inputs": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/google/gemini-helium:batch"
+  },
   {
    "id": "google/gemini-helium",
    "name": "Gemini Helium",

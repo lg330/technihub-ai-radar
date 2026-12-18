@@ -2,8 +2,8 @@
  "providers": {
   "openai": [
    "OpenAI",
-   "degraded",
-   "provider statement"
+   "up",
+   "our measurement (API answered; no key used)"
   ],
   "anthropic": [
    "Anthropic",
@@ -26,9 +26,7 @@
    "our measurement (API answered; no key used)"
   ]
  },
- "p_incidents": [
-  "OpenAI: Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)"
- ],
+ "p_incidents": [],
  "cloud": {
   "cloudflare": [
    "Cloudflare",
@@ -44,6 +42,11 @@
   ]
  },
  "cves": {
+  "CVE-2026-155266": [
+   "llama",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-155266"
+  ],
   "CVE-2026-155368": [
    "llm",
    "HIGH",
