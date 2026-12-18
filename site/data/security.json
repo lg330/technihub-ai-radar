@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-17T23:31:04+00:00",
+ "generated_at": "2026-12-18T00:31:03+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-155368",
+   "keyword": "llm",
+   "published": "2026-12-17T23:21:13.877",
+   "severity": [
+    "HIGH",
+    7.2
+   ],
+   "summary": "Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authenticated tenant member access. Attackers with minimal roles can request lighthouse-configurations or lighthouse/providers ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368"
+  },
   {
    "id": "CVE-2026-142469",
    "keyword": "openai",
@@ -359,17 +370,6 @@
    ],
    "summary": "Agenta from 0.119.0 before 0.133.3 contains a server-side request forgery vulnerability in the LLM gateway Vertex AI authentication that validates service-account token_uri URLs only once. Authenticated workspace users can set token_uri to an allowed host that redirects or rebind",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261"
-  },
-  {
-   "id": "CVE-2026-149964",
-   "keyword": "openai",
-   "published": "2026-12-11T00:17:16.797",
-   "severity": [
-    "MEDIUM",
-    6.0
-   ],
-   "summary": "GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway that skips response ownership checks on /v1/responses/{id} resource paths. Attackers holding a valid AccessKey sharing an upstream credential can send GET, DELE",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-149964"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:32:39+00:00",
+ "generated_at": "2026-12-18T00:32:37+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "outlet": "TechCrunch",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 14
+   "items": 13
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 6
   }
  ],
- "headlines_24h": 76,
- "headlines_7d_sample": 305,
+ "headlines_24h": 74,
+ "headlines_7d_sample": 308,
  "baseline_note": null,
  "rising": [
   {
    "term": "lutnick",
    "count": 11,
    "prev": 0,
-   "lift": 44.1,
+   "lift": 45.8,
    "examples": [
     {
      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -114,7 +114,7 @@
    "term": "voice",
    "count": 4,
    "prev": 0,
-   "lift": 16.1,
+   "lift": 16.6,
    "examples": [
     {
      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
@@ -134,10 +134,33 @@
    ]
   },
   {
+   "term": "android",
+   "count": 4,
+   "prev": 3,
+   "lift": 4.2,
+   "examples": [
+    {
+     "title": "Lovable now lets you vibe-code native iOS and Android apps",
+     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
+     "url": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "The fastest way to delete Android apps you don’t need – and why you must",
+     "url": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
    "term": "found",
    "count": 3,
    "prev": 2,
-   "lift": 4.0,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -150,32 +173,9 @@
      "domain": "Engadget"
     },
     {
-     "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI armageddon? | Paul Daley",
+     "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI Armageddon? | Paul Daley",
      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
      "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "apps",
-   "count": 3,
-   "prev": 2,
-   "lift": 4.0,
-   "examples": [
-    {
-     "title": "You can use Claude to dictate text in other apps and websites now",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Lovable now lets you vibe-code native iOS and Android apps",
-     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "The fastest way to delete Android apps you don’t need – and why you must",
-     "url": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
-     "domain": "ZDNET"
     }
    ]
   },
@@ -183,7 +183,7 @@
    "term": "china",
    "count": 6,
    "prev": 9,
-   "lift": 2.4,
+   "lift": 2.5,
    "examples": [
     {
      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -206,7 +206,7 @@
    "term": "frontier",
    "count": 3,
    "prev": 4,
-   "lift": 2.4,
+   "lift": 2.5,
    "examples": [
     {
      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
@@ -229,7 +229,7 @@
    "term": "business",
    "count": 4,
    "prev": 7,
-   "lift": 2.0,
+   "lift": 2.1,
    "examples": [
     {
      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -252,7 +252,7 @@
    "term": "getting",
    "count": 3,
    "prev": 5,
-   "lift": 2.0,
+   "lift": 2.1,
    "examples": [
     {
      "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
@@ -265,7 +265,7 @@
      "domain": "CNBC"
     },
     {
-     "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI armageddon? | Paul Daley",
+     "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI Armageddon? | Paul Daley",
      "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
      "domain": "The Guardian"
     }
@@ -275,7 +275,7 @@
    "term": "claude",
    "count": 3,
    "prev": 5,
-   "lift": 2.0,
+   "lift": 2.1,
    "examples": [
     {
      "title": "You can use Claude to dictate text in other apps and websites now",
@@ -295,25 +295,25 @@
    ]
   },
   {
-   "term": "anthropic",
-   "count": 6,
-   "prev": 13,
-   "lift": 1.7,
+   "term": "jensen huang",
+   "count": 5,
+   "prev": 16,
+   "lift": 1.2,
    "examples": [
     {
-     "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
-     "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
-     "domain": "Engadget"
+     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "domain": "The New York Times"
     },
     {
-     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-     "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-     "domain": "CNBC"
+     "title": "Congress found a guy they’re madder at than Jensen Huang",
+     "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+     "domain": "The Verge"
     },
     {
-     "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "domain": "Wired"
+     "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+     "domain": "TechCrunch"
     }
    ]
   }
