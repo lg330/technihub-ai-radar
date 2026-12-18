@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:32:57+00:00",
+ "generated_at": "2026-12-18T14:32:37+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "outlet": "TechCrunch",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 9
+   "items": 8
   }
  ],
- "headlines_24h": 71,
- "headlines_7d_sample": 317,
+ "headlines_24h": 67,
+ "headlines_7d_sample": 321,
  "baseline_note": null,
  "rising": [
   {
    "term": "voice",
    "count": 4,
    "prev": 0,
-   "lift": 17.9,
+   "lift": 19.2,
    "examples": [
     {
      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
@@ -114,7 +114,7 @@
    "term": "test",
    "count": 4,
    "prev": 0,
-   "lift": 17.9,
+   "lift": 19.2,
    "examples": [
     {
      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -137,7 +137,7 @@
    "term": "wants",
    "count": 3,
    "prev": 0,
-   "lift": 13.4,
+   "lift": 14.4,
    "examples": [
     {
      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -157,43 +157,43 @@
    ]
   },
   {
-   "term": "senators",
-   "count": 3,
-   "prev": 0,
-   "lift": 13.4,
+   "term": "lutnick",
+   "count": 8,
+   "prev": 4,
+   "lift": 7.7,
    "examples": [
+    {
+     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
     {
      "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "Senators Ask Nvidia’s Board and Others to Testify",
-     "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-     "domain": "TechCrunch"
     }
    ]
   },
   {
-   "term": "android",
-   "count": 4,
-   "prev": 3,
-   "lift": 4.5,
+   "term": "apps",
+   "count": 3,
+   "prev": 1,
+   "lift": 7.2,
    "examples": [
+    {
+     "title": "You can use Claude to dictate text in other apps and websites now",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "domain": "The Verge"
+    },
     {
      "title": "Lovable now lets you vibe-code native iOS and Android apps",
      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
-     "url": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
-     "domain": "ZDNET"
     },
     {
      "title": "The fastest way to delete Android apps you don’t need – and why you must",
@@ -203,33 +203,10 @@
    ]
   },
   {
-   "term": "found",
-   "count": 3,
-   "prev": 2,
-   "lift": 4.5,
-   "examples": [
-    {
-     "title": "Congress found a guy they’re madder at than Jensen Huang",
-     "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
-     "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI Armageddon? | Paul Daley",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "congress",
    "count": 3,
    "prev": 2,
-   "lift": 4.5,
+   "lift": 4.8,
    "examples": [
     {
      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
@@ -252,7 +229,7 @@
    "term": "claude",
    "count": 4,
    "prev": 5,
-   "lift": 3.0,
+   "lift": 3.2,
    "examples": [
     {
      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -272,48 +249,71 @@
    ]
   },
   {
-   "term": "nvidia chips",
+   "term": "business",
    "count": 3,
-   "prev": 4,
-   "lift": 2.7,
+   "prev": 7,
+   "lift": 1.8,
    "examples": [
     {
-     "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "domain": "The New York Times"
+     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+     "domain": "Ars Technica"
     },
     {
-     "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-     "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers",
-     "url": "https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/",
+     "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+     "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
      "domain": "Engadget"
+    },
+    {
+     "title": "Small pipes could be a big business—if Autofac can automate it",
+     "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+     "domain": "TechCrunch"
     }
    ]
   },
   {
-   "term": "getting",
+   "term": "chip",
    "count": 3,
-   "prev": 4,
-   "lift": 2.7,
+   "prev": 10,
+   "lift": 1.3,
    "examples": [
+    {
+     "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+     "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "term": "meta",
+   "count": 3,
+   "prev": 14,
+   "lift": 1.0,
+   "examples": [
+    {
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Meta’s Muse wants to be the voice of your app",
+     "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+     "domain": "TechCrunch"
+    },
     {
      "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
      "url": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/",
      "domain": "ZDNET"
-    },
-    {
-     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-     "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "I’ve found myself getting a bit of extra cash out. Am I prepping for the AI Armageddon? | Paul Daley",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/18/its-the-end-of-the-world-as-we-know-it-and-ai-dont-feel-fine",
-     "domain": "The Guardian"
     }
    ]
   }
