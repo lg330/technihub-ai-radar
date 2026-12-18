@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:32:35+00:00",
+ "generated_at": "2026-12-18T12:34:15+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "outlet": "TechCrunch",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 12
+   "items": 13
   },
   {
    "outlet": "Engadget",
@@ -83,38 +83,15 @@
    "items": 9
   }
  ],
- "headlines_24h": 75,
- "headlines_7d_sample": 310,
+ "headlines_24h": 73,
+ "headlines_7d_sample": 315,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "lutnick",
-   "count": 10,
-   "prev": 1,
-   "lift": 20.7,
-   "examples": [
-    {
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-     "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
   {
    "term": "voice",
    "count": 4,
    "prev": 0,
-   "lift": 16.5,
+   "lift": 17.3,
    "examples": [
     {
      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
@@ -134,10 +111,33 @@
    ]
   },
   {
+   "term": "lutnick",
+   "count": 10,
+   "prev": 2,
+   "lift": 14.4,
+   "examples": [
+    {
+     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
    "term": "test",
    "count": 3,
    "prev": 0,
-   "lift": 12.4,
+   "lift": 12.9,
    "examples": [
     {
      "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
@@ -157,33 +157,10 @@
    ]
   },
   {
-   "term": "law",
-   "count": 3,
-   "prev": 1,
-   "lift": 6.2,
-   "examples": [
-    {
-     "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-     "domain": "The Verge"
-    },
-    {
-     "title": "The law needs to protect both AI innovation and human knowledge | Stephen LaPorte",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "android",
    "count": 4,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.3,
    "examples": [
     {
      "title": "Lovable now lets you vibe-code native iOS and Android apps",
@@ -206,7 +183,7 @@
    "term": "found",
    "count": 3,
    "prev": 2,
-   "lift": 4.1,
+   "lift": 4.3,
    "examples": [
     {
      "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -226,10 +203,33 @@
    ]
   },
   {
+   "term": "congress",
+   "count": 3,
+   "prev": 2,
+   "lift": 4.3,
+   "examples": [
+    {
+     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Congress found a guy they’re madder at than Jensen Huang",
+     "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "frontier",
    "count": 3,
    "prev": 4,
-   "lift": 2.5,
+   "lift": 2.6,
    "examples": [
     {
      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
@@ -252,7 +252,7 @@
    "term": "getting",
    "count": 3,
    "prev": 5,
-   "lift": 2.1,
+   "lift": 2.2,
    "examples": [
     {
      "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
@@ -275,7 +275,7 @@
    "term": "claude",
    "count": 3,
    "prev": 5,
-   "lift": 2.1,
+   "lift": 2.2,
    "examples": [
     {
      "title": "You can use Claude to dictate text in other apps and websites now",
