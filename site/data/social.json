@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T15:28:45+00:00",
+ "generated_at": "2026-12-18T15:34:13+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1253,
-   "stories_7d": 7872,
+   "stories_24h": 1246,
+   "stories_7d": 7874,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,58 +32,43 @@
      3
     ]
    ],
-   "as_of": "2026-12-18T15:28:45+00:00"
+   "as_of": "2026-12-18T15:34:13+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4761,
-   "ai_posts_per_hour": 1200,
-   "spikes": {
-    "anthropic": {
-     "now": 540,
-     "usual": 90,
-     "lift": 4.5,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "anthropic+outage": {
-     "now": 180,
-     "usual": 0,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4159,
+   "ai_posts_per_hour": 750,
+   "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     540
-    ],
-    [
-     "OpenAI / ChatGPT",
-     240
+     300
     ],
     [
      "Nvidia",
-     180
+     210
+    ],
+    [
+     "OpenAI / ChatGPT",
+     150
     ],
     [
      "Google Gemini",
      120
     ],
     [
-     "DeepSeek",
-     90
+     "xAI / Grok",
+     30
     ],
     [
-     "Microsoft Copilot",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-18T15:28:45+00:00"
+   "as_of": "2026-12-18T15:34:13+00:00"
   },
   "x": {
    "ok": true,
@@ -387,21 +372,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 29304,
+    "stars": 29327,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 2917,
+    "stars": 2925,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1384,
+    "stars": 1387,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
@@ -436,7 +421,7 @@
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 554,
+    "stars": 557,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    }
