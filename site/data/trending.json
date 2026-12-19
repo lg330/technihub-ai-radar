@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:34:42+00:00",
+ "generated_at": "2026-12-19T14:32:47+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 4
+   "items": 3
   }
  ],
- "headlines_24h": 37,
- "headlines_7d_sample": 333,
+ "headlines_24h": 39,
+ "headlines_7d_sample": 334,
  "baseline_note": null,
  "rising": [
   {
    "term": "calls",
    "count": 3,
    "prev": 2,
-   "lift": 9.0,
+   "lift": 8.6,
    "examples": [
     {
      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -114,7 +114,7 @@
    "term": "chatgpt",
    "count": 4,
    "prev": 9,
-   "lift": 3.6,
+   "lift": 3.4,
    "examples": [
     {
      "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -137,7 +137,7 @@
    "term": "gemini",
    "count": 3,
    "prev": 9,
-   "lift": 2.7,
+   "lift": 2.6,
    "examples": [
     {
      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -158,10 +158,15 @@
   },
   {
    "term": "anthropic",
-   "count": 4,
+   "count": 5,
    "prev": 18,
-   "lift": 1.9,
+   "lift": 2.3,
    "examples": [
+    {
+     "title": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+     "domain": "The Guardian"
+    },
     {
      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
@@ -171,11 +176,6 @@
      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "domain": "Ars Technica"
     }
    ]
   }
