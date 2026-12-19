@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T01:29:52+00:00",
+ "generated_at": "2026-12-19T01:36:51+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1191,
-   "stories_7d": 7903,
+   "stories_24h": 1189,
+   "stories_7d": 7902,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "Anthropic / Claude",
-     21
+     22
     ],
     [
      "DeepSeek",
@@ -32,39 +32,43 @@
      3
     ]
    ],
-   "as_of": "2026-12-19T01:29:52+00:00"
+   "as_of": "2026-12-19T01:36:51+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 340,
    "sample_seconds": 120,
-   "posts_sampled": 3389,
+   "posts_sampled": 3420,
    "ai_posts_per_hour": 480,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
+     "Nvidia",
      150
     ],
     [
-     "Nvidia",
+     "OpenAI / ChatGPT",
      120
     ],
     [
      "Anthropic / Claude",
-     120
-    ],
-    [
-     "xAI / Grok",
      60
     ],
     [
      "Google Gemini",
+     60
+    ],
+    [
+     "Meta AI / Llama",
+     30
+    ],
+    [
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-19T01:29:52+00:00"
+   "as_of": "2026-12-19T01:36:51+00:00"
   },
   "x": {
    "ok": true,
@@ -272,17 +276,17 @@
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 119720,
+   "mentions_24h": 119717,
    "mentions_usual_day": 113601,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 38019,
+     "h24": 38017,
      "usual": 38031
     },
     {
      "name": "xAI / Grok",
-     "h24": 28587,
+     "h24": 28586,
      "usual": 27018
     },
     {
@@ -316,7 +320,7 @@
      "usual": 1421
     }
    ],
-   "as_of": "2026-12-19T01:29:52+00:00",
+   "as_of": "2026-12-19T01:36:51+00:00",
    "requests_today": 25,
    "daily_cap": 150
   }
@@ -330,21 +334,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 30736,
+    "stars": 30746,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 3338,
+    "stars": 3341,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1473,
+    "stars": 1474,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
@@ -365,7 +369,7 @@
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 754,
+    "stars": 755,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
@@ -379,7 +383,7 @@
    {
     "name": "EschatiaLabs/localdive",
     "url": "https://github.com/EschatiaLabs/localdive",
-    "stars": 423,
+    "stars": 424,
     "about": "The fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers,",
     "created": "2026-12-15"
    }
