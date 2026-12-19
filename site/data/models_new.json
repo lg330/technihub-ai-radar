@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-19T03:36:00+00:00",
+ "generated_at": "2026-12-19T04:30:03+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 431,
- "new_7d": 11,
- "new_14d": 15,
+ "models_listed": 432,
+ "new_7d": 12,
+ "new_14d": 16,
  "free_models": 7,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
- "median_price_out": 1.97,
+ "median_price_out": 1.96,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -77,6 +77,25 @@
   }
  ],
  "new": [
+  {
+   "id": "prime-intellect/intellect-4",
+   "name": "INTELLECT-4",
+   "maker": "Prime Intellect",
+   "org": "prime-intellect",
+   "added": "2026-12-19",
+   "in": 0.1,
+   "out": 0.4,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/prime-intellect/intellect-4"
+  },
   {
    "id": "google/gemini-helium:batch",
    "name": "Gemini Helium (batch)",
