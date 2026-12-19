@@ -1,6 +1,6 @@
 service,category,status_now,answered_pct_30d,median_ms_30d,down_min_30d_measured,unreported_down_min_30d,incidents_30d,incidents_90d,major_90d,incidents_per_30d,window_since,incident_hours_90d,median_fix_min_90d,longest_min_90d,models_retired,median_retirement_notice_days,status_page
 OpenAI (ChatGPT),AI model makers,up,100.0,114,0,0,29,40,4,30.3,2026-11-10,354.9,116,1234,17,182,https://status.openai.com
-Anthropic (Claude),AI model makers,up,100.0,101,0,0,10,41,28,13.7,,505.6,73,9875,3,61,https://status.claude.com
+Anthropic (Claude),AI model makers,degraded,100.0,101,0,0,10,41,28,13.7,,505.6,73,9875,3,61,https://status.claude.com
 Google (Gemini),AI model makers,up,100.0,618,0,0,0,0,0,0.0,,,,,,,
 Mistral AI (Le Chat),AI model makers,up,99.78,176,0,0,6,25,8,8.3,,269.9,83,166,27,93,https://status.mistral.ai
 DeepSeek,AI model makers,up,100.0,339,0,0,8,20,7,6.7,,0.0,,,,,https://status.deepseek.com
@@ -11,7 +11,7 @@ Moonshot AI (Kimi),AI model makers,up,99.93,356,0,0,4,50,50,19.3,2026-10-02,60.9
 MiniMax,AI model makers,up,100.0,233,0,0,15,54,0,18.0,,0.0,,,,,https://status.minimax.io
 Alibaba Cloud (Qwen),AI model makers,up,100.0,920,0,0,0,0,0,,,,,,,,
 Z.ai (GLM),AI model makers,up,100.0,435,0,0,0,0,0,,,,,,,,
-AI21 Labs,AI model makers,up,99.93,182,0,0,0,0,0,,,,,,,,https://status.ai21.com
+AI21 Labs,AI model makers,up,99.93,181,0,0,0,0,0,,,,,,,,https://status.ai21.com
 NVIDIA (NIM API),AI model clouds (inference),up,100.0,350,0,0,0,0,0,,,,,,,,
 Groq,AI model clouds (inference),up,100.0,115,0,0,0,3,1,1.0,,6.8,23,18,,,https://groqstatus.com
 Together AI,AI model clouds (inference),up,100.0,121,0,0,0,0,0,,,,,,,,https://status.together.ai

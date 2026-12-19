@@ -499,7 +499,9 @@
 "2134257751517810698": "digest-link",
 "2134303125733306615": "poll",
 "2134321932703035470": "news",
-"2134321933864849757": "news"
+"2134321933864849757": "news",
+"2134348315814752471": "outage",
+"2134348316854895087": "outage-link"
 },
 "out_days": {
 "2026-12-07": 4,
@@ -513,7 +515,8 @@
 "2026-12-15": 3,
 "2026-12-16": 1,
 "2026-12-17": 2,
-"2026-12-18": 8
+"2026-12-18": 8,
+"2026-12-19": 1
 },
 "out": {
 "watch:deepgram|Voice Agent third-party provider instability (Google)": {
@@ -527,6 +530,18 @@ null,
 ],
 "at": "2026-12-16T21:16:04.907302+00:00",
 "id": "2133310216821420205"
+},
+"anthropic|Some users unable to sign in with Apple on the Claude iOS app": {
+"v": [
+"anthropic",
+"Claude",
+"Anthropic",
+"Some users unable to sign in with Apple on the Claude iOS app",
+true,
+"minor"
+],
+"at": "2026-12-19T18:01:07.110667+00:00",
+"id": "2134348315814752471"
 }
 },
 "link_days": {
@@ -542,7 +557,7 @@ null,
 "2026-12-16": 1,
 "2026-12-17": 1,
 "2026-12-18": 3,
-"2026-12-19": 1
+"2026-12-19": 2
 },
 "no_media_until": "2026-12-20T10:01:08.544664+00:00",
 "hl_link_day": "2026-12-19",
