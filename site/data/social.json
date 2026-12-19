@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T19:18:10+00:00",
+ "generated_at": "2026-12-19T20:18:23+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 853,
-   "stories_7d": 7864,
+   "stories_24h": 852,
+   "stories_7d": 7881,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     17
+     16
     ],
     [
      "Nvidia",
@@ -21,46 +21,54 @@
     ],
     [
      "Google Gemini",
-     6
+     5
+    ],
+    [
+     "DeepSeek",
+     2
     ],
     [
      "Qwen (Alibaba)",
      2
-    ],
-    [
-     "Microsoft Copilot",
-     2
     ]
    ],
-   "as_of": "2026-12-19T19:18:10+00:00"
+   "as_of": "2026-12-19T20:18:23+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 338,
-   "sample_seconds": 121,
-   "posts_sampled": 4050,
-   "ai_posts_per_hour": 208,
+   "sample_seconds": 120,
+   "posts_sampled": 3880,
+   "ai_posts_per_hour": 540,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     60
+     "Anthropic / Claude",
+     180
     ],
     [
-     "Anthropic / Claude",
-     60
+     "OpenAI / ChatGPT",
+     150
+    ],
+    [
+     "Google Gemini",
+     90
     ],
     [
      "Nvidia",
      60
     ],
     [
-     "Mistral AI",
+     "Qwen (Alibaba)",
+     30
+    ],
+    [
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-19T19:18:10+00:00"
+   "as_of": "2026-12-19T20:18:23+00:00"
   },
   "x": {
    "ok": true,
@@ -326,35 +334,35 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 33384,
+    "stars": 33488,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 3912,
+    "stars": 3922,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1604,
+    "stars": 1609,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 995,
+    "stars": 1001,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 931,
+    "stars": 994,
     "about": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
     "created": "2026-12-18"
    },
@@ -375,7 +383,7 @@
    {
     "name": "A7s-AI/a7s-builder",
     "url": "https://github.com/A7s-AI/a7s-builder",
-    "stars": 656,
+    "stars": 657,
     "about": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics.",
     "created": "2026-12-14"
    }
@@ -384,129 +392,8 @@
  "arxiv": {
   "ok": true,
   "papers_sampled": 1500,
-  "rising": [
-   {
-    "term": "masked",
-    "count": 4,
-    "lift": 9.7,
-    "examples": [
-     {
-      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-      "url": "http://arxiv.org/abs/2612.29421v1"
-     },
-     {
-      "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
-      "url": "http://arxiv.org/abs/2612.29120v1"
-     }
-    ]
-   },
-   {
-    "term": "backdoor",
-    "count": 4,
-    "lift": 9.7,
-    "examples": [
-     {
-      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-      "url": "http://arxiv.org/abs/2612.29300v1"
-     },
-     {
-      "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
-      "url": "http://arxiv.org/abs/2612.28778v1"
-     }
-    ]
-   },
-   {
-    "term": "but",
-    "count": 8,
-    "lift": 4.8,
-    "examples": [
-     {
-      "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
-      "url": "http://arxiv.org/abs/2612.29300v1"
-     },
-     {
-      "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
-      "url": "http://arxiv.org/abs/2612.28838v1"
-     }
-    ]
-   },
-   {
-    "term": "tokenization",
-    "count": 4,
-    "lift": 4.8,
-    "examples": [
-     {
-      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-      "url": "http://arxiv.org/abs/2612.29421v1"
-     },
-     {
-      "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
-      "url": "http://arxiv.org/abs/2612.28884v1"
-     }
-    ]
-   },
-   {
-    "term": "series forecasting",
-    "count": 4,
-    "lift": 4.8,
-    "examples": [
-     {
-      "title": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
-      "url": "http://arxiv.org/abs/2612.28937v1"
-     },
-     {
-      "title": "Koopman-Guided Diffusion for Probabilistic Time Series Forecasting",
-      "url": "http://arxiv.org/abs/2612.28221v1"
-     }
-    ]
-   },
-   {
-    "term": "resolution",
-    "count": 4,
-    "lift": 4.8,
-    "examples": [
-     {
-      "title": "Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale",
-      "url": "http://arxiv.org/abs/2612.29209v1"
-     },
-     {
-      "title": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
-      "url": "http://arxiv.org/abs/2612.28790v1"
-     }
-    ]
-   },
-   {
-    "term": "factor",
-    "count": 4,
-    "lift": 4.8,
-    "examples": [
-     {
-      "title": "Noise Robustness of Deep-Learning-Based Stress Concentration Factor Estimation from Weld Bead Point Clouds",
-      "url": "http://arxiv.org/abs/2612.28650v1"
-     },
-     {
-      "title": "AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression",
-      "url": "http://arxiv.org/abs/2612.28368v1"
-     }
-    ]
-   },
-   {
-    "term": "behavioral",
-    "count": 4,
-    "lift": 4.8,
-    "examples": [
-     {
-      "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
-      "url": "http://arxiv.org/abs/2612.29242v1"
-     },
-     {
-      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "url": "http://arxiv.org/abs/2612.29005v1"
-     }
-    ]
-   }
-  ],
-  "fetched_at": "2026-12-18T23:33:18+00:00"
+  "rising": [],
+  "fetched_at": "2026-12-19T20:18:23+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
