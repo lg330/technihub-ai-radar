@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T13:29:28+00:00",
+ "generated_at": "2026-12-19T13:35:12+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1027,
-   "stories_7d": 7854,
+   "stories_24h": 1025,
+   "stories_7d": 7846,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,15 +32,15 @@
      3
     ]
    ],
-   "as_of": "2026-12-19T13:29:28+00:00"
+   "as_of": "2026-12-19T13:35:12+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 338,
    "sample_seconds": 120,
-   "posts_sampled": 3417,
-   "ai_posts_per_hour": 360,
+   "posts_sampled": 2768,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
@@ -57,14 +57,18 @@
     ],
     [
      "Nvidia",
+     90
+    ],
+    [
+     "OpenAI / ChatGPT",
      60
     ],
     [
      "xAI / Grok",
-     60
+     30
     ]
    ],
-   "as_of": "2026-12-19T13:29:28+00:00"
+   "as_of": "2026-12-19T13:35:12+00:00"
   },
   "x": {
    "ok": true,
@@ -248,15 +252,15 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1419
+     1412
     ],
     [
      "Anthropic / Claude",
-     1339
+     1335
     ],
     [
      "xAI / Grok",
-     952
+     955
     ],
     [
      "Nvidia",
@@ -264,59 +268,59 @@
     ],
     [
      "DeepSeek",
-     172
+     171
     ],
     [
      "Google Gemini",
-     95
+     96
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 119857,
-   "mentions_usual_day": 114450,
+   "mentions_24h": 119695,
+   "mentions_usual_day": 114308,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 38528,
-     "usual": 37759
+     "h24": 38501,
+     "usual": 37740
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 26783,
-     "usual": 20052
+     "h24": 26747,
+     "usual": 20011
     },
     {
      "name": "xAI / Grok",
-     "h24": 26669,
-     "usual": 27479
+     "h24": 26606,
+     "usual": 27442
     },
     {
      "name": "Nvidia",
-     "h24": 16097,
-     "usual": 17916
+     "h24": 16067,
+     "usual": 17883
     },
     {
      "name": "DeepSeek",
-     "h24": 4442,
-     "usual": 5124
+     "h24": 4441,
+     "usual": 5122
     },
     {
      "name": "Google Gemini",
-     "h24": 2204,
-     "usual": 1160
+     "h24": 2205,
+     "usual": 1156
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1610,
-     "usual": 1767
+     "h24": 1612,
+     "usual": 1768
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1455,
-     "usual": 1419
+     "h24": 1450,
+     "usual": 1416
     }
    ],
-   "as_of": "2026-12-19T13:29:28+00:00",
+   "as_of": "2026-12-19T13:35:12+00:00",
    "requests_today": 100,
    "daily_cap": 150
   }
@@ -330,28 +334,28 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 32502,
+    "stars": 32517,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 3765,
+    "stars": 3766,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1565,
+    "stars": 1566,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 934,
+    "stars": 935,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
@@ -379,7 +383,7 @@
    {
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 520,
+    "stars": 523,
     "about": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "created": "2026-12-14"
    }
