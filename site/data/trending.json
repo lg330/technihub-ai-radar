@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:32:39+00:00",
+ "generated_at": "2026-12-19T16:25:00+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 1
   }
  ],
- "headlines_24h": 39,
- "headlines_7d_sample": 332,
+ "headlines_24h": 36,
+ "headlines_7d_sample": 331,
  "baseline_note": null,
  "rising": [
   {
    "term": "calls",
    "count": 3,
    "prev": 2,
-   "lift": 8.5,
+   "lift": 9.2,
    "examples": [
     {
      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -111,33 +111,10 @@
    ]
   },
   {
-   "term": "chatgpt",
-   "count": 4,
-   "prev": 9,
-   "lift": 3.4,
-   "examples": [
-    {
-     "title": "ChatGPT’s Skydive voice control is now on Windows",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-     "domain": "The Verge"
-    },
-    {
-     "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
-     "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-     "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
    "term": "gemini",
    "count": 3,
    "prev": 9,
-   "lift": 2.6,
+   "lift": 2.8,
    "examples": [
     {
      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -157,13 +134,36 @@
    ]
   },
   {
+   "term": "chatgpt",
+   "count": 3,
+   "prev": 10,
+   "lift": 2.5,
+   "examples": [
+    {
+     "title": "ChatGPT’s Skydive voice control is now on Windows",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "domain": "The Verge"
+    },
+    {
+     "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+     "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
+     "url": "https://www.zdnet.com/innovation/chatgpt-dots-apple-watch-launch/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
    "term": "anthropic",
    "count": 4,
    "prev": 19,
-   "lift": 1.7,
+   "lift": 1.8,
    "examples": [
     {
-     "title": "San Francisco hunger striker nears fourth week outside Anthropic: ‘It’s empowering’",
+     "title": "San Francisco man ends four-week hunger strike outside Anthropic: ‘It’s empowering’",
      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
      "domain": "The Guardian"
     },
