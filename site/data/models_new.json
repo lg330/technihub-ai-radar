@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T23:35:52+00:00",
+ "generated_at": "2026-12-19T00:35:44+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 433,
- "new_7d": 13,
- "new_14d": 17,
+ "models_listed": 434,
+ "new_7d": 11,
+ "new_14d": 15,
  "free_models": 7,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
@@ -289,7 +289,7 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.15,
+   "in": 0.034,
    "out": 0.6,
    "free": false,
    "context": 1048576,
@@ -390,48 +390,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/google/gemini-nano-banana-3"
-  },
-  {
-   "id": "qwen/qwen4-35b-a3b:tee",
-   "name": "Qwen4 35B A3B (TEE)",
-   "maker": "Qwen",
-   "org": "qwen",
-   "added": "2026-12-04",
-   "in": 0.029,
-   "out": 0.175,
-   "free": false,
-   "context": 1048576,
-   "open": true,
-   "inputs": [
-    "text",
-    "image",
-    "video"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee"
-  },
-  {
-   "id": "qwen/qwen4-35b-a3b",
-   "name": "Qwen4 35B A3B",
-   "maker": "Qwen",
-   "org": "qwen",
-   "added": "2026-12-04",
-   "in": 0.02,
-   "out": 0.15,
-   "free": false,
-   "context": 1048576,
-   "open": true,
-   "inputs": [
-    "text",
-    "image",
-    "video"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
   }
  ],
  "newest_by_company": [
@@ -532,7 +490,7 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.15,
+   "in": 0.034,
    "out": 0.6,
    "free": false,
    "context": 1048576,
@@ -617,8 +575,8 @@
    "maker": "MoonshotAI",
    "org": "moonshotai",
    "added": "2026-10-23",
-   "in": 0.207,
-   "out": 8.1,
+   "in": 1.35,
+   "out": 6.75,
    "free": false,
    "context": 1048576,
    "open": true,
