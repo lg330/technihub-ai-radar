@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-19T17:19:08+00:00",
+ "generated_at": "2026-12-19T18:15:38+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 919,
-   "stories_7d": 7829,
+   "stories_24h": 890,
+   "stories_7d": 7845,
    "spikes": {},
    "most_mentioned": [
+    [
+     "Anthropic / Claude",
+     23
+    ],
     [
      "OpenAI / ChatGPT",
      21
     ],
     [
-     "Anthropic / Claude",
-     21
-    ],
-    [
      "Nvidia",
-     9
+     8
     ],
     [
      "Google Gemini",
@@ -25,59 +25,54 @@
     ],
     [
      "DeepSeek",
-     4
+     3
     ],
     [
      "Qwen (Alibaba)",
      2
     ]
    ],
-   "as_of": "2026-12-19T17:19:08+00:00"
+   "as_of": "2026-12-19T18:15:38+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 338,
    "sample_seconds": 120,
-   "posts_sampled": 4080,
-   "ai_posts_per_hour": 570,
+   "posts_sampled": 3867,
+   "ai_posts_per_hour": 480,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     240
+     210
     ],
     [
      "OpenAI / ChatGPT",
-     180
-    ],
-    [
-     "Microsoft Copilot",
      90
     ],
     [
      "Nvidia",
-     30
+     90
+    ],
+    [
+     "Microsoft Copilot",
+     60
     ],
     [
      "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-19T17:19:08+00:00"
+   "as_of": "2026-12-19T18:15:38+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-12T14:00:00+00:00",
+    "start": "2026-12-12T19:00:00+00:00",
     "hourly": [
-     1,
-     2,
-     1,
-     1,
-     2,
      2,
      3,
      3,
@@ -217,7 +212,7 @@
      2,
      0,
      0,
-     2,
+     1,
      7,
      3,
      0,
@@ -240,84 +235,89 @@
      1,
      1,
      2,
-     1
+     2,
+     6,
+     7,
+     4,
+     11,
+     2
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     1412
+     "Anthropic / Claude",
+     2059
     ],
     [
-     "Anthropic / Claude",
-     1335
+     "OpenAI / ChatGPT",
+     1878
     ],
     [
      "xAI / Grok",
-     955
+     1571
     ],
     [
      "Nvidia",
-     430
+     507
     ],
     [
      "DeepSeek",
-     171
+     213
     ],
     [
-     "Google Gemini",
-     96
+     "Qwen (Alibaba)",
+     88
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 119695,
-   "mentions_usual_day": 114308,
+   "mentions_24h": 117965,
+   "mentions_usual_day": 115611,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 38501,
-     "usual": 37740
+     "h24": 36913,
+     "usual": 37973
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 26747,
-     "usual": 20011
+     "h24": 29624,
+     "usual": 20260
     },
     {
      "name": "xAI / Grok",
-     "h24": 26606,
-     "usual": 27442
+     "h24": 27003,
+     "usual": 27497
     },
     {
      "name": "Nvidia",
-     "h24": 16067,
-     "usual": 17883
+     "h24": 13164,
+     "usual": 18391
     },
     {
      "name": "DeepSeek",
-     "h24": 4441,
-     "usual": 5122
+     "h24": 4137,
+     "usual": 5264
     },
     {
      "name": "Google Gemini",
-     "h24": 2205,
-     "usual": 1156
-    },
-    {
-     "name": "Microsoft Copilot",
-     "h24": 1612,
-     "usual": 1768
+     "h24": 2046,
+     "usual": 1221
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1450,
-     "usual": 1416
+     "h24": 1532,
+     "usual": 1415
+    },
+    {
+     "name": "Microsoft Copilot",
+     "h24": 1472,
+     "usual": 1801
     }
    ],
-   "as_of": "2026-12-19T13:35:12+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-19T18:15:38+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -330,28 +330,28 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 33146,
+    "stars": 33274,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 3869,
+    "stars": 3888,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1593,
+    "stars": 1597,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 980,
+    "stars": 984,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
@@ -363,18 +363,18 @@
     "created": "2026-12-12"
    },
    {
-    "name": "huizhi-ai/AI-IAM",
-    "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 818,
-    "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-    "created": "2026-12-16"
-   },
-   {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 758,
+    "stars": 843,
     "about": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
     "created": "2026-12-18"
+   },
+   {
+    "name": "huizhi-ai/AI-IAM",
+    "url": "https://github.com/huizhi-ai/AI-IAM",
+    "stars": 819,
+    "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+    "created": "2026-12-16"
    },
    {
     "name": "A7s-AI/a7s-builder",
