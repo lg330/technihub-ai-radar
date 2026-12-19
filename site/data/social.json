@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-19T12:33:13+00:00",
+ "generated_at": "2026-12-19T13:29:28+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1061,
-   "stories_7d": 7865,
+   "stories_24h": 1027,
+   "stories_7d": 7854,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     21
+     23
     ],
     [
      "Anthropic / Claude",
@@ -20,11 +20,11 @@
      8
     ],
     [
-     "DeepSeek",
-     5
+     "Google Gemini",
+     4
     ],
     [
-     "Google Gemini",
+     "DeepSeek",
      4
     ],
     [
@@ -32,20 +32,28 @@
      3
     ]
    ],
-   "as_of": "2026-12-19T12:33:13+00:00"
+   "as_of": "2026-12-19T13:29:28+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 338,
    "sample_seconds": 120,
-   "posts_sampled": 2418,
-   "ai_posts_per_hour": 270,
+   "posts_sampled": 3417,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
+     "Google Gemini",
+     90
+    ],
+    [
+     "OpenAI / ChatGPT",
+     90
+    ],
+    [
      "Anthropic / Claude",
-     120
+     60
     ],
     [
      "Nvidia",
@@ -53,30 +61,18 @@
     ],
     [
      "xAI / Grok",
-     30
-    ],
-    [
-     "Microsoft Copilot",
-     30
-    ],
-    [
-     "Mistral AI",
-     30
+     60
     ]
    ],
-   "as_of": "2026-12-19T12:33:13+00:00"
+   "as_of": "2026-12-19T13:29:28+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-12T10:00:00+00:00",
+    "start": "2026-12-12T14:00:00+00:00",
     "hourly": [
-     3,
-     2,
-     1,
-     2,
      1,
      2,
      1,
@@ -162,7 +158,7 @@
      2,
      1,
      4,
-     2,
+     1,
      2,
      2,
      3,
@@ -240,6 +236,10 @@
      2,
      1,
      1,
+     2,
+     1,
+     1,
+     2,
      1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -248,76 +248,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1266
+     1419
     ],
     [
      "Anthropic / Claude",
-     1009
+     1339
     ],
     [
      "xAI / Grok",
-     765
+     952
     ],
     [
      "Nvidia",
-     398
+     430
     ],
     [
      "DeepSeek",
-     175
+     172
     ],
     [
      "Google Gemini",
-     69
+     95
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 119058,
-   "mentions_usual_day": 114224,
+   "mentions_24h": 119857,
+   "mentions_usual_day": 114450,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 38466,
-     "usual": 37834
-    },
-    {
-     "name": "xAI / Grok",
-     "h24": 26800,
-     "usual": 27409
+     "h24": 38528,
+     "usual": 37759
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 25209,
-     "usual": 20012
+     "h24": 26783,
+     "usual": 20052
+    },
+    {
+     "name": "xAI / Grok",
+     "h24": 26669,
+     "usual": 27479
     },
     {
      "name": "Nvidia",
-     "h24": 16989,
-     "usual": 17794
+     "h24": 16097,
+     "usual": 17916
     },
     {
      "name": "DeepSeek",
-     "h24": 4450,
-     "usual": 5074
+     "h24": 4442,
+     "usual": 5124
     },
     {
      "name": "Google Gemini",
-     "h24": 2009,
-     "usual": 1156
+     "h24": 2204,
+     "usual": 1160
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1670,
-     "usual": 1755
+     "h24": 1610,
+     "usual": 1767
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1429,
-     "usual": 1421
+     "h24": 1455,
+     "usual": 1419
     }
    ],
-   "as_of": "2026-12-19T09:34:05+00:00",
-   "requests_today": 75,
+   "as_of": "2026-12-19T13:29:28+00:00",
+   "requests_today": 100,
    "daily_cap": 150
   }
  },
@@ -330,56 +330,56 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 32344,
+    "stars": 32502,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 3738,
+    "stars": 3765,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1558,
+    "stars": 1565,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 921,
+    "stars": 934,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "hejingzhouai/geminidock",
     "url": "https://github.com/hejingzhouai/geminidock",
-    "stars": 919,
+    "stars": 920,
     "about": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app int",
     "created": "2026-12-12"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 811,
+    "stars": 812,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "A7s-AI/a7s-builder",
     "url": "https://github.com/A7s-AI/a7s-builder",
-    "stars": 639,
+    "stars": 643,
     "about": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics.",
     "created": "2026-12-14"
    },
    {
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 508,
+    "stars": 520,
     "about": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "created": "2026-12-14"
    }
