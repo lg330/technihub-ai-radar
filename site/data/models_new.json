@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-19T07:35:51+00:00",
+ "generated_at": "2026-12-19T08:35:42+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 432,
- "new_7d": 12,
- "new_14d": 16,
+ "models_listed": 434,
+ "new_7d": 13,
+ "new_14d": 17,
  "free_models": 7,
- "open_weight_share_pct": 42,
+ "open_weight_share_pct": 43,
  "median_price_in": 0.5,
- "median_price_out": 1.96,
+ "median_price_out": 1.95,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -95,6 +95,27 @@
     "text"
    ],
    "url": "https://openrouter.ai/prime-intellect/intellect-4"
+  },
+  {
+   "id": "meta/muse-glimmer-1.5",
+   "name": "Muse Glimmer 1.5",
+   "maker": "Meta",
+   "org": "meta",
+   "added": "2026-12-18",
+   "in": 0.3,
+   "out": 1.2,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
   },
   {
    "id": "google/gemini-helium:batch",
@@ -288,8 +309,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.048,
-   "out": 0.19,
+   "in": 0.05,
+   "out": 0.15,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -308,8 +329,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.034,
-   "out": 0.75,
+   "in": 0.15,
+   "out": 0.6,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -509,8 +530,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.034,
-   "out": 0.75,
+   "in": 0.15,
+   "out": 0.6,
    "free": false,
    "context": 1048576,
    "open": true,
