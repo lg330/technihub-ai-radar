@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T18:21:31+00:00",
+ "generated_at": "2026-12-19T19:18:10+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 883,
-   "stories_7d": 7846,
+   "stories_24h": 853,
+   "stories_7d": 7864,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,46 +13,38 @@
     ],
     [
      "OpenAI / ChatGPT",
-     21
+     17
     ],
     [
      "Nvidia",
-     8
+     7
     ],
     [
      "Google Gemini",
      6
     ],
     [
-     "DeepSeek",
-     3
+     "Qwen (Alibaba)",
+     2
     ],
     [
-     "Qwen (Alibaba)",
+     "Microsoft Copilot",
      2
     ]
    ],
-   "as_of": "2026-12-19T18:21:31+00:00"
+   "as_of": "2026-12-19T19:18:10+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 338,
-   "sample_seconds": 120,
-   "posts_sampled": 3826,
-   "ai_posts_per_hour": 300,
+   "sample_seconds": 121,
+   "posts_sampled": 4050,
+   "ai_posts_per_hour": 208,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     90
-    ],
-    [
-     "Nvidia",
-     60
-    ],
-    [
-     "Google Gemini",
      60
     ],
     [
@@ -60,11 +52,15 @@
      60
     ],
     [
+     "Nvidia",
+     60
+    ],
+    [
      "Mistral AI",
      30
     ]
    ],
-   "as_of": "2026-12-19T18:21:31+00:00"
+   "as_of": "2026-12-19T19:18:10+00:00"
   },
   "x": {
    "ok": true,
@@ -330,30 +326,37 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 33283,
+    "stars": 33384,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 3890,
+    "stars": 3912,
     "about": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1597,
+    "stars": 1604,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 986,
+    "stars": 995,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
+   },
+   {
+    "name": "Bndrwe/bob",
+    "url": "https://github.com/Bndrwe/bob",
+    "stars": 931,
+    "about": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+    "created": "2026-12-18"
    },
    {
     "name": "hejingzhouai/geminidock",
@@ -363,23 +366,16 @@
     "created": "2026-12-12"
    },
    {
-    "name": "Bndrwe/bob",
-    "url": "https://github.com/Bndrwe/bob",
-    "stars": 850,
-    "about": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
-    "created": "2026-12-18"
-   },
-   {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 819,
+    "stars": 820,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "A7s-AI/a7s-builder",
     "url": "https://github.com/A7s-AI/a7s-builder",
-    "stars": 655,
+    "stars": 656,
     "about": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics.",
     "created": "2026-12-14"
    }
