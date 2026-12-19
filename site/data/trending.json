@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:36:26+00:00",
+ "generated_at": "2026-12-19T02:32:40+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 6
   }
  ],
- "headlines_24h": 45,
- "headlines_7d_sample": 331,
+ "headlines_24h": 44,
+ "headlines_7d_sample": 332,
  "baseline_note": null,
  "rising": [
   {
-   "term": "test",
-   "count": 4,
+   "term": "discoveries",
+   "count": 3,
    "prev": 0,
-   "lift": 29.4,
+   "lift": 22.6,
    "examples": [
     {
      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -104,9 +104,9 @@
      "domain": "Engadget"
     },
     {
-     "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-     "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-     "domain": "The Guardian"
+     "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     }
    ]
   },
@@ -114,7 +114,7 @@
    "term": "anthropic wants",
    "count": 3,
    "prev": 1,
-   "lift": 11.0,
+   "lift": 11.3,
    "examples": [
     {
      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -137,7 +137,7 @@
    "term": "calls",
    "count": 3,
    "prev": 2,
-   "lift": 7.4,
+   "lift": 7.5,
    "examples": [
     {
      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -157,33 +157,10 @@
    ]
   },
   {
-   "term": "congress",
-   "count": 3,
-   "prev": 3,
-   "lift": 5.5,
-   "examples": [
-    {
-     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
    "term": "chatgpt",
    "count": 5,
    "prev": 8,
-   "lift": 4.1,
+   "lift": 4.2,
    "examples": [
     {
      "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -206,7 +183,7 @@
    "term": "gemini",
    "count": 3,
    "prev": 9,
-   "lift": 2.2,
+   "lift": 2.3,
    "examples": [
     {
      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -222,6 +199,29 @@
      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
      "domain": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 3,
+   "prev": 35,
+   "lift": 0.6,
+   "examples": [
+    {
+     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+     "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+     "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+     "domain": "CNBC"
     }
    ]
   }
