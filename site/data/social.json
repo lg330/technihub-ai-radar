@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T14:15:40+00:00",
+ "generated_at": "2026-12-20T14:21:07+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 869,
-   "stories_7d": 7872,
+   "stories_24h": 866,
+   "stories_7d": 7871,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,23 +32,23 @@
      2
     ]
    ],
-   "as_of": "2026-12-20T14:15:40+00:00"
+   "as_of": "2026-12-20T14:21:07+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 338,
    "sample_seconds": 120,
-   "posts_sampled": 3058,
-   "ai_posts_per_hour": 300,
+   "posts_sampled": 3075,
+   "ai_posts_per_hour": 420,
    "spikes": {},
    "most_mentioned": [
     [
-     "Google Gemini",
-     90
+     "Anthropic / Claude",
+     150
     ],
     [
-     "Anthropic / Claude",
+     "OpenAI / ChatGPT",
      90
     ],
     [
@@ -56,15 +56,19 @@
      60
     ],
     [
-     "Nvidia",
+     "Qwen (Alibaba)",
+     60
+    ],
+    [
+     "xAI / Grok",
      30
     ],
     [
-     "OpenAI / ChatGPT",
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-20T14:15:40+00:00"
+   "as_of": "2026-12-20T14:21:07+00:00"
   },
   "x": {
    "ok": true,
@@ -133,7 +137,7 @@
      2,
      1,
      4,
-     1,
+     2,
      2,
      2,
      3,
@@ -248,19 +252,19 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1668
+     1659
     ],
     [
      "Anthropic / Claude",
-     1456
+     1451
     ],
     [
      "xAI / Grok",
-     1210
+     1203
     ],
     [
      "Nvidia",
-     701
+     696
     ],
     [
      "DeepSeek",
@@ -268,55 +272,55 @@
     ],
     [
      "Qwen (Alibaba)",
-     70
+     71
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 119076,
-   "mentions_usual_day": 119682,
+   "mentions_24h": 118884,
+   "mentions_usual_day": 119549,
    "talked_about": [
     {
      "name": "Anthropic / Claude",
-     "h24": 33431,
-     "usual": 21841
+     "h24": 33406,
+     "usual": 21806
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32621,
-     "usual": 38985
+     "h24": 32576,
+     "usual": 38971
     },
     {
      "name": "xAI / Grok",
-     "h24": 31319,
-     "usual": 27785
+     "h24": 31265,
+     "usual": 27745
     },
     {
      "name": "Nvidia",
-     "h24": 11796,
-     "usual": 18997
+     "h24": 11748,
+     "usual": 18963
     },
     {
      "name": "DeepSeek",
-     "h24": 3936,
-     "usual": 5505
+     "h24": 3934,
+     "usual": 5503
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1543,
-     "usual": 1441
+     "h24": 1549,
+     "usual": 1437
     },
     {
      "name": "Google Gemini",
-     "h24": 1435,
-     "usual": 1398
+     "h24": 1428,
+     "usual": 1396
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1203,
-     "usual": 1847
+     "h24": 1200,
+     "usual": 1849
     }
    ],
-   "as_of": "2026-12-20T14:15:40+00:00",
+   "as_of": "2026-12-20T14:21:07+00:00",
    "requests_today": 100,
    "daily_cap": 150
   }
@@ -330,28 +334,28 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 35312,
+    "stars": 35325,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 4310,
+    "stars": 4311,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 2055,
+    "stars": 2057,
     "about": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1705,
+    "stars": 1707,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
@@ -372,7 +376,7 @@
    {
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 799,
+    "stars": 804,
     "about": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "created": "2026-12-14"
    },
