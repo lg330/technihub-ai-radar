@@ -2,14 +2,14 @@ service,category,status_now,answered_pct_30d,median_ms_30d,down_min_30d_measured
 OpenAI (ChatGPT),AI model makers,up,100.0,114,0,0,30,41,5,30.2,2026-11-10,357.7,117,1234,17,182,https://status.openai.com
 Anthropic (Claude),AI model makers,degraded,100.0,101,0,0,11,42,28,14.0,,505.6,73,9875,3,61,https://status.claude.com
 Google (Gemini),AI model makers,up,100.0,610,0,0,0,0,0,0.0,,,,,,,
-Mistral AI (Le Chat),AI model makers,up,99.8,177,0,0,6,24,8,8.0,,267.1,76,166,27,93,https://status.mistral.ai
+Mistral AI (Le Chat),AI model makers,up,99.8,177,0,0,6,23,8,7.7,,266.8,83,166,27,93,https://status.mistral.ai
 DeepSeek,AI model makers,up,100.0,338,0,0,8,20,7,6.7,,0.0,,,,,https://status.deepseek.com
 xAI (Grok),AI model makers,up,100.0,110,0,0,0,0,0,,,,,,2,35,
 Perplexity,AI model makers,up,100.0,150,0,0,2,3,0,1.0,,297.8,2932,14899,,,https://status.perplexity.com
 Cohere,AI model makers,up,100.0,238,0,0,0,0,0,0.0,,,,,,,https://status.cohere.com
 Moonshot AI (Kimi),AI model makers,up,99.93,356,0,0,0,50,50,19.0,2026-10-02,60.9,31,460,,,https://status.moonshot.cn
 MiniMax,AI model makers,up,100.0,232,0,0,15,54,0,18.0,,0.0,,,,,https://status.minimax.io
-Alibaba Cloud (Qwen),AI model makers,up,100.0,917,0,0,0,0,0,,,,,,,,
+Alibaba Cloud (Qwen),AI model makers,up,100.0,916,0,0,0,0,0,,,,,,,,
 Z.ai (GLM),AI model makers,up,100.0,434,0,0,0,0,0,,,,,,,,
 AI21 Labs,AI model makers,up,99.93,180,0,0,0,0,0,,,,,,,,https://status.ai21.com
 NVIDIA (NIM API),AI model clouds (inference),up,100.0,370,0,0,0,0,0,,,,,,,,
@@ -20,7 +20,7 @@ Replicate,AI model clouds (inference),up,100.0,76,0,0,0,0,0,,,,,,,,
 Hugging Face,AI model clouds (inference),up,100.0,156,0,0,0,3,1,1.0,,90.1,957,957,,,https://status.huggingface.co
 OpenRouter,AI model clouds (inference),up,99.87,75,0,0,5,10,3,3.4,2026-09-23,53.3,82,98,,,https://status.openrouter.ai
 Cerebras,AI model clouds (inference),up,99.93,136,0,0,1,4,1,1.3,,7.5,226,298,,,https://status.cerebras.ai
-SambaNova,AI model clouds (inference),up,99.8,223,0,0,0,0,0,0.0,,,,,,,https://status.sambanova.ai
+SambaNova,AI model clouds (inference),up,99.8,222,0,0,0,0,0,0.0,,,,,,,https://status.sambanova.ai
 DeepInfra,AI model clouds (inference),up,100.0,358,0,0,0,0,0,,,,,,,,
 Baseten,AI model clouds (inference),up,,,0,0,12,30,8,10.0,,29.5,38,101,,,https://status.baseten.co
 Modal,AI model clouds (inference),unknown,,,0,0,7,18,3,6.0,,5.6,11,24,,,https://status.modal.com
@@ -34,14 +34,14 @@ Luma AI,"AI apps (voice, image, video, writing)",unknown,,,0,0,0,0,0,0.0,,,,,,,h
 Ideogram,"AI apps (voice, image, video, writing)",up,,,0,0,0,9,9,3.0,,8.3,22,162,,,https://status.ideogram.ai
 HeyGen,"AI apps (voice, image, video, writing)",up,,,0,0,4,10,1,3.3,,43.1,74,185,,,https://status.heygen.com
 Synthesia,"AI apps (voice, image, video, writing)",up,,,0,0,0,0,0,0.0,,,,,,,https://status.synthesia.io
-Descript,"AI apps (voice, image, video, writing)",up,,,0,0,7,12,6,4.0,,142.9,88,337,,,https://status.descript.com
+Descript,"AI apps (voice, image, video, writing)",degraded,,,0,0,7,12,6,4.0,,142.9,88,337,,,https://status.descript.com
 Jasper,"AI apps (voice, image, video, writing)",unknown,,,0,0,1,1,1,0.3,,70.4,4226,4226,,,https://status.jasper.ai
 Grammarly,"AI apps (voice, image, video, writing)",up,,,0,0,4,7,5,2.3,,11.9,102,235,,,https://status.grammarly.com
 Otter.ai,"AI apps (voice, image, video, writing)",up,,,0,0,3,7,4,2.3,,39.4,258,1076,,,https://status.otter.ai
 Notion (Notion AI),"AI apps (voice, image, video, writing)",up,,,0,0,6,26,5,8.7,,535.5,180,1197,,,https://www.notion-status.com
 Poe,"AI apps (voice, image, video, writing)",up,,,0,0,0,0,0,,,,,,,,https://status.poe.com
 Microsoft Copilot,"AI apps (voice, image, video, writing)",up,100.0,198,0,0,0,0,0,,,,,,,,
-GitHub Copilot,AI coding tools,up,,,0,0,5,14,4,7.3,2026-10-23,9.2,36,75,,,https://www.githubstatus.com
+GitHub Copilot,AI coding tools,up,,,0,0,5,14,4,7.2,2026-10-23,9.2,36,75,,,https://www.githubstatus.com
 Cursor,AI coding tools,up,,,0,0,16,55,13,22.0,2026-10-06,258.2,62,118,,,https://status.cursor.com
 Windsurf,AI coding tools,up,,,0,0,0,0,0,0.0,,,,,,,https://status.windsurf.com
 Replit,AI coding tools,up,,,0,0,8,25,16,8.3,,431.5,114,18647,,,https://status.replit.com
