@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:31:02+00:00",
+ "generated_at": "2026-12-20T03:46:00+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -10,24 +10,17 @@
    "country": "US",
    "lat": 37.77,
    "lng": -122.42,
-   "status": "down",
-   "basis": "provider statement",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": {
-    "indicator": "major",
-    "description": "Partial System Outage",
-    "incidents": [
-     {
-      "name": "Elevated errors and latency across several APIs",
-      "impact": "major",
-      "status": "monitoring",
-      "updated": "2026-12-20T01:18:34Z"
-     }
-    ]
+    "indicator": "none",
+    "description": "All Systems Operational",
+    "incidents": []
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 110,
+    "latency_ms": 92,
     "error": null,
     "keyless": true
    }
@@ -56,7 +49,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 196,
+    "latency_ms": 69,
     "error": null,
     "keyless": true
    }
@@ -78,7 +71,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 117,
+    "latency_ms": 173,
     "error": null
    }
   },
@@ -95,7 +88,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 615,
+    "latency_ms": 270,
     "error": null
    }
   },
@@ -112,7 +105,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 408,
+    "latency_ms": 519,
     "error": null,
     "keyless": true
    }

@@ -2,8 +2,8 @@
  "providers": {
   "openai": [
    "OpenAI",
-   "down",
-   "provider statement"
+   "up",
+   "our measurement (API answered; no key used)"
   ],
   "anthropic": [
    "Anthropic",
@@ -27,8 +27,7 @@
   ]
  },
  "p_incidents": [
-  "Anthropic: Some users unable to sign in with Apple on the Claude iOS app",
-  "OpenAI: Elevated errors and latency across several APIs"
+  "Anthropic: Some users unable to sign in with Apple on the Claude iOS app"
  ],
  "cloud": {
   "cloudflare": [
