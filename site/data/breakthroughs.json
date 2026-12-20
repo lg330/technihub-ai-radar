@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-20T07:17:42+00:00",
+ "generated_at": "2026-12-20T08:17:57+00:00",
  "checked": "2026-12-03",
  "curated": [
+  {
+   "date": "2026-12-19",
+   "area": "Science",
+   "title": "OpenAI says its AI model proved the rank part of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, for every elliptic curve over the rational numbers",
+   "basis": "company announcement",
+   "src": "https://github.com/openai/math/blob/main/CONTENTS.md#family-386",
+   "src2": "https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture",
+   "place": "San Francisco, USA (OpenAI HQ)",
+   "ll": [
+    37.76,
+    -122.41
+   ],
+   "where_basis": "company headquarters",
+   "why": "On 19 Dec 2026 OpenAI's public mathematics repository added a model-generated preprint claiming that, for every elliptic curve over the rational numbers, the rank of its group of rational points equals the order of vanishing of its L-function at 1; the repository says this \"resolves the Birch and Swinnerton-Dyer conjecture in its Millennium Prize formulation\". The same entry also claims the Riemann hypothesis for these curves and all their symmetric powers, and finite Tate-Shafarevich groups for every abelian variety over a number field. OfficeChai (via trade press) reports the rank paper runs to 896 pages, credits no human author and was produced by an unnamed internal OpenAI model; before it, the rank equality was proven only when the order of vanishing is zero or one.",
+   "also": "No outside mathematicians had checked the proof and it is not peer-reviewed, OfficeChai reports; its Lean formal-proof files had not been shown to compile, and the Clay Mathematics Institute recognises a solution only after publication and broad acceptance. OfficeChai notes that an earlier OpenAI paper on the conjecture, in October, was conditional, and number theorist Pierre Colmez called it \"pure PR\".",
+   "editor": "TechniHub editor"
+  },
   {
    "date": "2026-12-17",
    "area": "Science",
@@ -241,7 +258,7 @@
    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "task": "image-text-to-text",
    "created": "2026-12-12",
-   "likes": 4137,
+   "likes": 4147,
    "downloads": 110420
   },
   {
@@ -249,7 +266,7 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "task": "image-text-to-text",
    "created": "2026-12-16",
-   "likes": 1819,
+   "likes": 1824,
    "downloads": 15516
   },
   {
@@ -257,7 +274,7 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
    "created": "2026-12-03",
-   "likes": 10790,
+   "likes": 10796,
    "downloads": 423983
   },
   {
@@ -265,7 +282,7 @@
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "task": "image-text-to-text",
    "created": "2026-12-10",
-   "likes": 872,
+   "likes": 882,
    "downloads": 4645
   },
   {
@@ -273,7 +290,7 @@
    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
    "task": "image-text-to-text",
    "created": "2026-12-16",
-   "likes": 673,
+   "likes": 676,
    "downloads": 4434
   }
  ],
