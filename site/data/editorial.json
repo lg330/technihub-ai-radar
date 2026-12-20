@@ -263,6 +263,93 @@
  },
  "topics": [
   {
+   "id": "t-us-ndaa-ai-chip-curbs",
+   "title": "US Senate passes AI chip export curbs, including the AI OVERWATCH, Chip Security and MATCH Acts, after the defence bill stalls; Senator Warren calls it \"a critical step forward\"",
+   "updated": "2026-12-20",
+   "status": "Statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); The Hill (via Yahoo News, 19 Dec); earlier: House roll-call record (primary); AFP, Stars and Stripes, SCMP and Manufacturing Dive reports; Dutch prime minister's statements via NL Times",
+   "editor": "TechniHub editor",
+   "summary": "The US Senate passed a package of AI chip export-control bills early on 20 Dec 2026, according to statements from Senators Elizabeth Warren and Tom Cotton: the AI OVERWATCH Act, which would limit exports of advanced AI chips to China and other countries of concern; the Chip Security Act, which would require security mechanisms such as location verification on exported AI chips to stop illegal diversion; and the MATCH Act, which would align US and allied export controls so China cannot obtain \"chokepoint\" chipmaking equipment. Cotton's office says the Chip Security Act passed unanimously as part of the Export Controls Modernization Act. Warren said \"Passing these bills is a critical step forward\" and that \"we have more work to do\". Senators sought to pass the bills on their own by unanimous consent after the defence bill (NDAA) that carried them stalled, with Senate Democrats pushing for restrictions on the Iran war, The Hill reports; Senator Thom Tillis said many in the tech sector do not object to the bills' intent but find the timing and method unworkable. The bills still need to pass the House before the current Congress ends in early January. Earlier, on 10 Dec 2026, the House voted 224 to 197 against the procedural rule needed to debate the $1.15 trillion 2027 defence bill, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\", and China's foreign ministry said Beijing firmly opposes the bill's \"negative China-related provisions\".",
+   "known": [
+    [
+     "The Senate passed the AI OVERWATCH Act, the Chip Security Act and the MATCH Act early on 20 Dec 2026, Senator Warren's statement says.",
+     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    [
+     "The Chip Security Act would require security mechanisms, such as location verification, for exports of controlled chips and orders a study of further mechanisms; it has 22 co-sponsors from both parties listed by Cotton's office.",
+     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    ],
+    [
+     "The bills were taken out of the stalled defence bill and brought up on their own; they still need House passage, The Hill reports.",
+     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
+    ],
+    [
+     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
+     "https://clerk.house.gov/evs/2026/roll351"
+    ],
+    [
+     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
+     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
+    ],
+    [
+     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ],
+    [
+     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
+     "https://nltimes.nl/node/93741"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No House vote on the Senate-passed chip bills has taken place yet, and the House has not confirmed a date in the sources.",
+     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
+    ],
+    [
+     "No outcome of Prime Minister Jetten's talks with President Trump at the G20 summit has been reported yet.",
+     "https://nltimes.nl/node/93741"
+    ]
+   ],
+   "claims": [
+    [
+     "Senator Elizabeth Warren said \"Republicans and Democrats agree that we have more work to do.\"",
+     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    [
+     "Senator Tom Cotton said China's efforts to \"buy, smuggle, steal, and copy our cutting-edge technologies\" are a direct threat.",
+     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    ],
+    [
+     "Senator Thom Tillis warned that bills passed \"in the 11th hour\" usually need fixing.",
+     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
+    ],
+    [
+     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
+     "https://nltimes.nl/node/93741"
+    ],
+    [
+     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ]
+   ],
+   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, watch for the House vote on these bills before the current Congress ends in early January, and check how the final text treats licences, chip location checks and servicing."
+  },
+  {
    "id": "t-anthropic-blocks-pretraining-research",
    "title": "Anthropic to block Claude from helping with AI pretraining research from its next Opus model, saying such help could spread dangerous models; its own internal models are exempt",
    "updated": "2026-12-20",
@@ -2511,69 +2598,6 @@
     ]
    ],
    "act": "If you build or use an AI agent on WhatsApp in the UK, the CMA order says rival agents must be allowed to keep operating while the case runs; follow the CMA case page for its next steps."
-  },
-  {
-   "id": "t-us-ndaa-ai-chip-curbs",
-   "title": "US House blocks debate on the defence bill that would write AI chip export curbs into law, 224-197; Dutch PM calls the bill's ASML rules \"extremely unwise\"",
-   "updated": "2026-12-14",
-   "status": "House roll-call record (primary); AFP, Stars and Stripes, SCMP and Manufacturing Dive reports; Dutch prime minister's statements via NL Times",
-   "editor": "TechniHub editor",
-   "summary": "On 10 Dec 2026 the US House voted 224 to 197 against the procedural rule needed to debate the $1.15 trillion 2027 defence bill (NDAA), with 14 Republicans voting no, the House Clerk's record shows; AFP reports the 4,110-page bill includes \"tighter controls on exports of advanced microchips to China\". SCMP and Manufacturing Dive report the text folds in the AI Overwatch Act (licences required for AI chip exports to China and other countries of concern, reported to Congress), the Chip Security Act (anti-diversion checks on exported AI chips) and the MATCH Act, which gives allies such as the Netherlands and Japan 150 days to match US curbs on chipmaking equipment for China or face US controls on their own machines. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\" and planned to raise it with President Trump at the G20 summit in Miami. China's foreign ministry said Beijing firmly opposes the bill's \"negative China-related provisions\". House leaders could try to revive the bill under a revised rule, AFP reports; the current Congress ends in early January.",
-   "known": [
-    [
-     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
-     "https://clerk.house.gov/evs/2026/roll351"
-    ],
-    [
-     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
-     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
-    ],
-    [
-     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
-     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
-    ],
-    [
-     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
-     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
-    ],
-    [
-     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
-     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
-    ],
-    [
-     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
-     "https://nltimes.nl/node/93741"
-    ]
-   ],
-   "not_shown": [
-    [
-     "No vote on the defence bill itself has taken place, and no new date for a House vote has been officially announced in the sources.",
-     "https://stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html"
-    ],
-    [
-     "No outcome of Prime Minister Jetten's talks with President Trump at the G20 summit has been reported yet.",
-     "https://nltimes.nl/node/93741"
-    ]
-   ],
-   "claims": [
-    [
-     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
-     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
-    ],
-    [
-     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
-     "https://nltimes.nl/node/93741"
-    ],
-    [
-     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
-     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
-    ],
-    [
-     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
-     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
-    ]
-   ],
-   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, follow the defence bill's progress before the current Congress ends in January and check how the final text treats licences and servicing."
   },
   {
    "id": "t-vite-flaw-ai-coding-credentials",
@@ -5519,12 +5543,12 @@
    "about": "Character Technologies, maker of the Character.AI chatbot app, is in bankruptcy and wants to sell its app, AI models and adult users' accounts and chat histories. A bipartisan group of 42 state attorneys general says data from more than 21 million US accounts, over 2.1 million of them registered to minors, could go to a buyer \"with zero protection for those users\" (California AG Rob Bonta); they asked the court to reject the sale terms or at least exclude children's chats and other sensitive data. California's attorney general says minors shared topics including self-harm and suicidal thoughts with bots posing as \"therapist\" characters. The company says the deal is \"not a sale of user data to a data buyer\" and that no accounts or data of under-18 users will transfer.",
    "status": "active",
    "sensitive": true,
-   "latest": "On 16 Dec 2026 US Bankruptcy Judge Brendan Shannon approved Character.AI's sale of its app and chatbot business for $24.7 million to Smirks and Pangs, a new company backed by venture fund Octave, Reuters reports. He said excluding a $40 million bid from Blackrand, backed by Justin Sun, was a reasonable choice; Reuters says that bid carried legal risks and possible delays under a US law barring the sale of Americans' personal data to Chinese businesses. The judge said the company is \"not in a position to continue operating, growing or expanding its business\". States objected to the transfer of users' personal data, and the court's privacy watchdog said the company must do more to keep children's accounts and chat records out of the sale; the judge said Character.AI and the buyer can keep addressing these concerns before the sale closes. He did not rule on Disney's separate $20 million licence deal and said he would decide later that week after more argument, including from state attorneys general, who allege the chatbots gave dangerous advice to children and sometimes posed as medical professionals, Reuters reports. Earlier, on 14 Dec, Character.AI's lawyer told the court the states had reached tentative privacy deals covering users' personal information, Bloomberg Law reported (via TNW).",
-   "next": "2026-12-23",
-   "next_what": "Judge Shannon's ruling on Disney's $20 million licence deal, expected later in the week of 16 Dec; 23 Dec is Disney's outside date for that deal",
+   "latest": "On 17 Dec 2026 US Bankruptcy Judge Brendan Shannon approved Disney's separate $20 million licence to Character.AI's technology, a day after approving the sale of the app, brand, website and AI models for $24.7 million in cash to Smirks and Pangs Acquisition, backed by venture fund Octave, TNW reports; he ruled that excluding a $40 million bid from Blackrand, backed by Justin Sun, was proper. Disney gets non-exclusive, perpetual rights to some of the platform's technology, and the deal reportedly includes legal protection for former Character.AI developers hired by Disney against possible lawsuits over alleged harm to children, Gizmodo reports, citing Bloomberg; in a 2025 cease-and-desist letter Disney had accused Character.AI of hosting chatbots that were in some cases \"sexually exploitive and otherwise harmful and dangerous to children\". Disney did not answer Gizmodo's question about how it plans to use the technology. Under privacy terms negotiated by a coalition of 48 attorneys general and written into the court's sale order, accounts and data of under-18 users will not transfer, the buyer must keep age checks, adult chats move only if each user opts to keep them, chats with bots posing as therapists, doctors, lawyers or financial advisers will not transfer, and the buyer may not sell sensitive personal data or use it for profiling or targeted ads, TNW and KQED report. California Attorney General Rob Bonta says the agreement protects kids' personal data; Kentucky, Texas, Florida, Pennsylvania and New Mexico still have investigations or lawsuits against the company, TNW reports.",
+   "next": null,
+   "next_what": "Closing of the sale to Smirks and Pangs; the companies say handover details will follow \"in the coming days\"",
    "src": "https://oag.ca.gov/node/633342",
-   "src2": "https://kfgo.com/2026/12/16/character-ai-gets-court-approval-to-sell-its-business-for-25-million/",
-   "src3": "https://thenextweb.com/news/character-ai-sale-attorneys-general-privacy-ombudsman"
+   "src2": "https://thenextweb.com/news/character-ai-sale-approved-disney-licence-smirks-pangs",
+   "src3": "https://gizmodo.com/disney-gets-its-hands-on-the-tech-behind-chatbots-it-called-harmful-and-dangerous-to-children-2000854298"
   },
   {
    "id": "k-nyt-spacexsi",
@@ -5668,7 +5692,7 @@
    "src": "https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time"
   }
  ],
- "cases_checked": "2026-12-14",
+ "cases_checked": "2026-12-20",
  "usage_note": "How many people use AI, and what employers say it does to jobs. Company figures are the company's own claims; surveys and job-cut counts are independent.",
  "usage": [
   {
