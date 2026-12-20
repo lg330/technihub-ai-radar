@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-20T05:24:10+00:00",
+ "generated_at": "2026-12-20T06:18:21+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 826,
+   "stories_24h": 824,
    "stories_7d": 7906,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     27
+     26
     ],
     [
      "OpenAI / ChatGPT",
@@ -20,11 +20,11 @@
      4
     ],
     [
-     "Google Gemini",
-     4
+     "DeepSeek",
+     3
     ],
     [
-     "DeepSeek",
+     "Google Gemini",
      3
     ],
     [
@@ -32,23 +32,27 @@
      2
     ]
    ],
-   "as_of": "2026-12-20T05:24:10+00:00"
+   "as_of": "2026-12-20T06:18:21+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 338,
    "sample_seconds": 120,
-   "posts_sampled": 2192,
-   "ai_posts_per_hour": 180,
+   "posts_sampled": 1977,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     60
+     150
     ],
     [
      "Nvidia",
+     120
+    ],
+    [
+     "Anthropic / Claude",
      60
     ],
     [
@@ -56,23 +60,19 @@
      30
     ],
     [
-     "xAI / Grok",
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-20T05:24:10+00:00"
+   "as_of": "2026-12-20T06:18:21+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-13T03:00:00+00:00",
+    "start": "2026-12-13T07:00:00+00:00",
     "hourly": [
-     1,
-     2,
-     1,
-     0,
      0,
      0,
      0,
@@ -227,7 +227,7 @@
      6,
      7,
      4,
-     11,
+     10,
      5,
      1,
      3,
@@ -236,6 +236,10 @@
      1,
      1,
      6,
+     0,
+     0,
+     1,
+     0,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -244,76 +248,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1540
+     1288
     ],
     [
      "OpenAI / ChatGPT",
-     1296
+     1165
     ],
     [
      "Anthropic / Claude",
-     1223
+     1165
     ],
     [
      "Nvidia",
-     542
+     325
     ],
     [
      "DeepSeek",
-     113
+     175
     ],
     [
-     "Qwen (Alibaba)",
-     59
+     "Google Gemini",
+     49
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 117101,
-   "mentions_usual_day": 117800,
+   "mentions_24h": 118857,
+   "mentions_usual_day": 118501,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 33678,
-     "usual": 38654
+     "h24": 33338,
+     "usual": 38810
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 32462,
-     "usual": 20847
+     "h24": 32998,
+     "usual": 21141
     },
     {
      "name": "xAI / Grok",
-     "h24": 28662,
-     "usual": 27676
+     "h24": 30537,
+     "usual": 27729
     },
     {
      "name": "Nvidia",
-     "h24": 11654,
-     "usual": 18829
+     "h24": 11431,
+     "usual": 18933
     },
     {
      "name": "DeepSeek",
-     "h24": 3968,
-     "usual": 5389
+     "h24": 4046,
+     "usual": 5430
     },
     {
      "name": "Google Gemini",
-     "h24": 1863,
-     "usual": 1300
+     "h24": 1741,
+     "usual": 1332
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1579,
-     "usual": 1428
+     "h24": 1547,
+     "usual": 1434
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1317,
-     "usual": 1833
+     "h24": 1305,
+     "usual": 1838
     }
    ],
-   "as_of": "2026-12-20T02:18:33+00:00",
-   "requests_today": 25,
+   "as_of": "2026-12-20T06:18:21+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
@@ -326,49 +330,49 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 34256,
+    "stars": 34383,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 4094,
+    "stars": 4110,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1649,
+    "stars": 1652,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 1501,
+    "stars": 1566,
     "about": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1078,
+    "stars": 1086,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 840,
+    "stars": 843,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 703,
+    "stars": 712,
     "about": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "created": "2026-12-14"
    },
