@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-20T13:22:36+00:00",
+ "generated_at": "2026-12-20T14:15:40+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
    "stories_24h": 869,
-   "stories_7d": 7870,
+   "stories_7d": 7872,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     25
+     24
     ],
     [
      "OpenAI / ChatGPT",
      10
     ],
     [
-     "DeepSeek",
-     3
+     "Nvidia",
+     4
     ],
     [
-     "Nvidia",
+     "DeepSeek",
      3
     ],
     [
@@ -32,55 +32,47 @@
      2
     ]
    ],
-   "as_of": "2026-12-20T13:22:36+00:00"
+   "as_of": "2026-12-20T14:15:40+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 338,
    "sample_seconds": 120,
-   "posts_sampled": 2684,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 3058,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     180
+     "Google Gemini",
+     90
     ],
     [
      "Anthropic / Claude",
      90
     ],
     [
-     "Nvidia",
+     "Mistral AI",
      60
     ],
     [
-     "Hugging Face",
+     "Nvidia",
      30
     ],
     [
-     "Google Gemini",
-     30
-    ],
-    [
-     "Google Gemini",
+     "OpenAI / ChatGPT",
      30
     ]
    ],
-   "as_of": "2026-12-20T13:22:36+00:00"
+   "as_of": "2026-12-20T14:15:40+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-13T11:00:00+00:00",
+    "start": "2026-12-13T15:00:00+00:00",
     "hourly": [
-     0,
-     2,
-     2,
-     1,
      1,
      2,
      3,
@@ -244,6 +236,10 @@
      3,
      0,
      2,
+     1,
+     1,
+     1,
+     3,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -251,77 +247,77 @@
    },
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     1156
+     "OpenAI / ChatGPT",
+     1668
     ],
     [
-     "OpenAI / ChatGPT",
-     1144
+     "Anthropic / Claude",
+     1456
     ],
     [
      "xAI / Grok",
-     791
+     1210
     ],
     [
      "Nvidia",
-     316
+     701
     ],
     [
      "DeepSeek",
-     137
+     201
     ],
     [
-     "Google Gemini",
-     44
+     "Qwen (Alibaba)",
+     70
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 118688,
-   "mentions_usual_day": 119252,
+   "mentions_24h": 119076,
+   "mentions_usual_day": 119682,
    "talked_about": [
     {
      "name": "Anthropic / Claude",
-     "h24": 33470,
-     "usual": 21466
+     "h24": 33431,
+     "usual": 21841
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32743,
-     "usual": 38969
+     "h24": 32621,
+     "usual": 38985
     },
     {
      "name": "xAI / Grok",
-     "h24": 31042,
-     "usual": 27798
+     "h24": 31319,
+     "usual": 27785
     },
     {
      "name": "Nvidia",
-     "h24": 11232,
-     "usual": 19022
+     "h24": 11796,
+     "usual": 18997
     },
     {
      "name": "DeepSeek",
-     "h24": 3920,
-     "usual": 5476
-    },
-    {
-     "name": "Google Gemini",
-     "h24": 1630,
-     "usual": 1362
+     "h24": 3936,
+     "usual": 5505
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1542,
-     "usual": 1445
+     "h24": 1543,
+     "usual": 1441
+    },
+    {
+     "name": "Google Gemini",
+     "h24": 1435,
+     "usual": 1398
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1233,
-     "usual": 1849
+     "h24": 1203,
+     "usual": 1847
     }
    ],
-   "as_of": "2026-12-20T10:18:12+00:00",
-   "requests_today": 75,
+   "as_of": "2026-12-20T14:15:40+00:00",
+   "requests_today": 100,
    "daily_cap": 150
   }
  },
@@ -334,35 +330,35 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 35201,
+    "stars": 35312,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 4284,
+    "stars": 4310,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 2006,
+    "stars": 2055,
     "about": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1702,
+    "stars": 1705,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1138,
+    "stars": 1141,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
@@ -376,14 +372,14 @@
    {
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 792,
+    "stars": 799,
     "about": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "created": "2026-12-14"
    },
    {
     "name": "A7s-AI/a7s-builder",
     "url": "https://github.com/A7s-AI/a7s-builder",
-    "stars": 699,
+    "stars": 700,
     "about": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics.",
     "created": "2026-12-14"
    }
