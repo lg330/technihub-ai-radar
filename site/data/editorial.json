@@ -263,12 +263,126 @@
  },
  "topics": [
   {
-   "id": "t-anthropic-hunger-strike",
-   "title": "AI safety activist Elliot Callender, 22, on hunger strike outside Anthropic for more than three weeks, demanding a halt to AI that improves itself; Anthropic has not responded",
-   "updated": "2026-12-19",
-   "status": "Mission Local reports (2 and 17 Dec, interviews with the striker on record) and The Guardian (19 Dec); Anthropic did not respond to Mission Local",
+   "id": "t-anthropic-blocks-pretraining-research",
+   "title": "Anthropic to block Claude from helping with AI pretraining research from its next Opus model, saying such help could spread dangerous models; its own internal models are exempt",
+   "updated": "2026-12-20",
+   "status": "Company announcement (Anthropic, 18 Dec); XDA Developers, Unite.AI and OfficeChai (trade press, 18-19 Dec); TechCrunch (19 Dec)",
    "editor": "TechniHub editor",
-   "summary": "Elliot Callender, 22, a former AI safety mathematics researcher, has been on hunger strike outside Anthropic's San Francisco headquarters since 23 Nov 2026, Mission Local reported on 17 Dec, when he had gone 24 days without food; The Guardian reported on 19 Dec that he is nearing his fourth week and quotes him saying \"It's empowering\". His conditions centre on halting AI advances toward recursive self-improvement, where AI systems are used to build better AI, and one asks Anthropic to put a disclaimer on Claude chats saying future AI models may pose catastrophic risks. Mission Local reports he says he will stop if his health falls below limits he has set, and that he aims to last 30 to 40 days. Anthropic did not respond to Mission Local's request for comment, and chief executive Dario Amodei has not commented publicly on the strike.",
+   "summary": "Anthropic announced on 18 Dec 2026 that, starting with its next Claude Opus model, it will \"block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes\" for all users by default, with blocked requests falling back to an earlier Claude model, XDA Developers and Unite.AI report. Co-founder and Responsible Scaling Officer Sam McCandlish said breakthroughs that let AI models do more with fewer chips spread quickly once found, which could help spread dangerous models, let AI gains outpace human control and help Chinese labs erode US leads. Anthropic's own internal research models are not subject to the limits; McCandlish said \"I understand the suspicion, but we place these limits on released models for safety\".",
+   "known": [
+    [
+     "Training changes introduced with Claude Fable 5.2 in November 2026 are meant to limit how much each successive model improves at developing pretraining methods, AI architectures and GPU kernels, Unite.AI reports.",
+     "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/"
+    ],
+    [
+     "Non-LLM machine learning work is not targeted, and most reinforcement learning and kernel work stays unblocked, XDA Developers reports.",
+     "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+    ],
+    [
+     "Anthropic expects some overblocking of legitimate and unrelated work and says it is working to improve accuracy, Unite.AI reports.",
+     "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/"
+    ],
+    [
+     "Anthropic delayed its next major pretraining run by at least six weeks and is testing a 14-day waiting period before new frontier models are used in AI-capabilities research, Unite.AI reports.",
+     "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Neither XDA Developers nor Unite.AI describes any programme letting outside researchers be exempted from the block.",
+     "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/"
+    ]
+   ],
+   "claims": [
+    [
+     "McCandlish said he would prefer mandatory rules for all frontier developers, possibly including 60 to 90-day waiting periods and government power to halt training runs or releases, Unite.AI reports.",
+     "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/"
+    ],
+    [
+     "McCandlish says released models differ from internal ones because Anthropic can guard, test and slow down internal work, XDA Developers reports.",
+     "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+    ],
+    [
+     "Elon Musk, Epic Games chief Tim Sweeney, Hugging Face chief Clem Delangue and Nvidia's AI account criticised the policy, OfficeChai reports; Delangue called it \"a very bad decision\".",
+     "https://officechai.com/ai/elon-musk-nvidia-tim-sweeney-and-others-criticize-anthropics-policy-of-disallowing-ai-pretraining-research-in-future-models/"
+    ],
+    [
+     "An XDA Developers writer says the move looks like Anthropic \"taking the lead, then pulling up the ladder\".",
+     "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/"
+    ],
+    [
+     "TechCrunch asks whether the restriction is for safety or to \"kneecap\" competitors.",
+     "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    ]
+   ],
+   "act": "Developers and researchers who use Claude for LLM training work should expect such requests to be blocked or routed to an older model once Anthropic's next Opus model is released."
+  },
+  {
+   "id": "t-faa-smart-whistleblower",
+   "title": "FAA whistleblower tells Congress the agency's AI flight-routing tool poses \"a substantial and specific danger to the safety of the flying public\"",
+   "updated": "2026-12-20",
+   "status": "Whistleblower disclosure to Congress (18 Dec) reported by NPR, CBS News, FedScoop and TechCrunch; FAA, Transportation Secretary and vendor responses",
+   "editor": "TechniHub editor",
+   "summary": "An FAA air traffic controller of more than a decade, now a traffic management specialist at the FAA's national command centre, told Congress in a disclosure made public on 18 Dec 2026 that the \"hasty integration\" of SMART, an AI tool from Air Space Intelligence that suggests flight routes, has left controllers \"confused and frustrated\" and poses \"a substantial and specific danger to the safety of the flying public\", NPR and CBS News report. The disclosure says the system \"is substantially increasing the risk\" of serious incidents and warns of a \"significantly increased risk that planes will crash into other planes\", according to NPR and FedScoop; NPR says it compares conditions to those before the January 2025 midair collision near Reagan National Airport, which killed 67 people. Transportation Secretary Sean Duffy said he does not think the system was rolled out too quickly, that humans remain in control, and that he would review the claims, CBS News reports.",
+   "known": [
+    [
+     "SMART (Strategic Management of Airspace, Routes, and Trajectories) went live in limited mode around Washington, D.C. in September 2026 and expanded to all 22 FAA centres about 50 days later, FedScoop reports.",
+     "https://fedscoop.com/?p=92967"
+    ],
+    [
+     "The disclosure cites four instances where local controllers sought clarity on or overrode SMART's recommendations, and two Fort Lauderdale departures whose routes were rejected because they would enter a weather advisory area, NPR reports.",
+     "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/"
+    ],
+    [
+     "The whistleblower first raised concerns with supervisors and the US Office of Special Counsel before his lawyers at the Government Accountability Project sent the disclosure to Congress, NPR reports.",
+     "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/"
+    ],
+    [
+     "Air Space Intelligence holds a 12-year FAA contract worth about $875 million, NPR reports.",
+     "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Duffy said he would review the whistleblower's claims; no outcome of that review has been reported.",
+     "https://cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety"
+    ],
+    [
+     "The FAA and Air Space Intelligence say a 13 Nov telecom outage that grounded thousands of flights did not involve SMART, and the disclosure does not mention that outage, NPR reports.",
+     "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/"
+    ]
+   ],
+   "claims": [
+    [
+     "An FAA spokesperson said the agency encourages reporting and \"thoroughly investigate[s] all reports\".",
+     "https://fedscoop.com/?p=92967"
+    ],
+    [
+     "FAA Administrator Bryan Bedford has strongly backed SMART, saying \"This is what the future looks like\", NPR reports.",
+     "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/"
+    ],
+    [
+     "Air Space Intelligence says SMART only recommends routes, that human operators review every route and that it does not separate aircraft.",
+     "https://fedscoop.com/?p=92967"
+    ],
+    [
+     "The whistleblower's lawyers urged lawmakers to \"act with extreme urgency\", NPR reports.",
+     "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/"
+    ],
+    [
+     "TechCrunch reports the whistleblower says the AI rollout is leaving controllers \"confused and frustrated\".",
+     "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    ]
+   ],
+   "act": "Watch for Congress's response and the outcome of the Transportation Secretary's review of the claims."
+  },
+  {
+   "id": "t-anthropic-hunger-strike",
+   "title": "AI safety activist Elliot Callender, 22, ends his hunger strike outside Anthropic after about four weeks and is taken to hospital; Anthropic has not publicly responded to his demands",
+   "updated": "2026-12-20",
+   "status": "The Guardian (19 Dec) and KTVU (19 Dec) report the strike's end; earlier Mission Local reports (2 and 17 Dec, interviews with the striker on record); Anthropic did not respond to Mission Local",
+   "editor": "TechniHub editor",
+   "summary": "Elliot Callender, 22, has ended the hunger strike he began outside Anthropic's San Francisco headquarters on 23 Nov 2026, The Guardian reported on 19 Dec under the headline that the \"four-week hunger strike\" over AI safety \"comes to an end\"; Bay Area broadcaster KTVU reports he was taken to hospital after 26 days. His conditions centred on halting AI advances toward recursive self-improvement, where AI systems are used to build better AI, and one asked Anthropic to put a disclaimer on Claude chats saying future AI models may pose catastrophic risks. Mission Local had reported he would stop if his health fell below limits he had set. Anthropic did not respond to Mission Local's request for comment, and chief executive Dario Amodei has not commented publicly on the strike.",
    "known": [
     [
      "More than 100 young demonstrators protested outside Anthropic's headquarters on 19 Nov 2026, the morning of its stock-market listing, calling for a ban on recursive self-improvement; four Stop AI members who sat at the front doors were arrested.",
@@ -291,12 +405,16 @@
    ],
    "claims": [
     [
-     "Callender asks Anthropic to warn users in Claude chats that future AI models may pose catastrophic risks.",
+     "Callender asked Anthropic to warn users in Claude chats that future AI models may pose catastrophic risks.",
      "https://missionlocal.org/2026/12/anthropic-ai-hunger-strike-elliot-callender/"
     ],
     [
-     "The Guardian reports the San Francisco hunger striker is nearing his fourth week outside Anthropic.",
+     "The Guardian reports that the four-week hunger strike in San Francisco over AI safety standards has come to an end.",
      "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic"
+    ],
+    [
+     "KTVU reports the AI safety advocate was hospitalised after a 26-day hunger strike.",
+     "https://www.ktvu.com/news/ai-safety-advocate-hospitalized-after-26-day-hunger-strike"
     ]
    ],
    "act": "Watch for any response from Anthropic to the protesters' demands."

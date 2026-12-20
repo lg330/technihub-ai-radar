@@ -3,6 +3,23 @@
  "checked": "2026-12-03",
  "items": [
   {
+   "date": "2026-12-19",
+   "area": "Science",
+   "title": "OpenAI says its AI model proved the rank part of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, for every elliptic curve over the rational numbers",
+   "basis": "company announcement",
+   "src": "https://github.com/openai/math/blob/main/CONTENTS.md#family-386",
+   "src2": "https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture",
+   "place": "San Francisco, USA (OpenAI HQ)",
+   "ll": [
+    37.76,
+    -122.41
+   ],
+   "where_basis": "company headquarters",
+   "why": "On 19 Dec 2026 OpenAI's public mathematics repository added a model-generated preprint claiming that, for every elliptic curve over the rational numbers, the rank of its group of rational points equals the order of vanishing of its L-function at 1; the repository says this \"resolves the Birch and Swinnerton-Dyer conjecture in its Millennium Prize formulation\". The same entry also claims the Riemann hypothesis for these curves and all their symmetric powers, and finite Tate-Shafarevich groups for every abelian variety over a number field. OfficeChai (via trade press) reports the rank paper runs to 896 pages, credits no human author and was produced by an unnamed internal OpenAI model; before it, the rank equality was proven only when the order of vanishing is zero or one.",
+   "also": "No outside mathematicians had checked the proof and it is not peer-reviewed, OfficeChai reports; its Lean formal-proof files had not been shown to compile, and the Clay Mathematics Institute recognises a solution only after publication and broad acceptance. OfficeChai notes that an earlier OpenAI paper on the conjecture, in October, was conditional, and number theorist Pierre Colmez called it \"pure PR\".",
+   "editor": "TechniHub editor"
+  },
+  {
    "date": "2026-12-17",
    "area": "Science",
    "title": "Anthropic says thousands of Claude agents found tens of thousands of possible biology discoveries, and publishes hundreds as unverified \"Claude Conjectures\" for scientists to test",
