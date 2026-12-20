@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:20:49+00:00",
+ "generated_at": "2026-12-20T01:31:04+00:00",
  "services_watched": 48,
  "people_down": {
   "start": "2026-12-12T23:00:00+00:00",
@@ -198,8 +198,8 @@
   "model": {
    "name": "AI model makers",
    "services": 13,
-   "incidents_90d": 234,
-   "major_90d": 97
+   "incidents_90d": 235,
+   "major_90d": 98
   },
   "cloud": {
    "name": "AI model clouds (inference)",
@@ -241,17 +241,17 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 114,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 18.6
+    "company_trouble_pct": 18.7
    },
    "reported_30d": {
-    "incidents": 29,
-    "major": 2,
-    "per_30d": 29.0,
+    "incidents": 30,
+    "major": 3,
+    "per_30d": 30.0,
     "since": null,
     "hours": 226.6,
     "median_fix_min": 84,
@@ -266,9 +266,9 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 40,
-    "major": 4,
-    "per_30d": 30.1,
+    "incidents": 41,
+    "major": 5,
+    "per_30d": 30.9,
     "since": "2026-11-10",
     "hours": 354.9,
     "median_fix_min": 116,
@@ -283,13 +283,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
-    "start": "2026-12-18T19:57:15+00:00",
-    "minutes": 50,
-    "impact": "minor",
-    "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
+    "title": "Elevated errors and latency across several APIs",
+    "start": "2026-12-20T01:03:17+00:00",
+    "minutes": null,
+    "impact": "major",
+    "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ"
    },
-   "history_items": 40,
+   "history_items": 41,
    "history_from": "2026-11-10T04:42:21+00:00",
    "retirement_notice": {
     "models": 17,
@@ -311,12 +311,12 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
-    "median_ms": 100,
+    "median_ms": 102,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 3.4
+    "company_trouble_pct": 3.5
    },
    "reported_30d": {
     "incidents": 11,
@@ -381,7 +381,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1404,
+    "checks": 1405,
     "answered_pct": 100.0,
     "median_ms": 610,
     "down_min": 0,
@@ -435,7 +435,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 99.79,
     "median_ms": 176,
     "down_min": 0,
@@ -505,9 +505,9 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
-    "median_ms": 338,
+    "median_ms": 340,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -559,7 +559,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 110,
     "down_min": 0,
@@ -611,7 +611,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 151,
     "down_min": 0,
@@ -677,7 +677,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 238,
     "down_min": 0,
@@ -731,7 +731,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 99.93,
     "median_ms": 355,
     "down_min": 0,
@@ -797,9 +797,9 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
-    "median_ms": 230,
+    "median_ms": 234,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -851,7 +851,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 916,
     "down_min": 0,
@@ -899,7 +899,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 432,
     "down_min": 0,
@@ -947,7 +947,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 99.93,
     "median_ms": 180,
     "down_min": 0,
@@ -995,7 +995,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 370,
     "down_min": 0,
@@ -1043,7 +1043,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 115,
     "down_min": 0,
@@ -1103,7 +1103,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 122,
     "down_min": 0,
@@ -1151,7 +1151,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 59,
     "down_min": 0,
@@ -1217,9 +1217,9 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
-    "median_ms": 75,
+    "median_ms": 76,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1265,7 +1265,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1405,
+    "checks": 1406,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -1325,7 +1325,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 99.86,
     "median_ms": 74,
     "down_min": 0,
@@ -1391,8 +1391,8 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1333,
-    "answered_pct": 99.92,
+    "checks": 1334,
+    "answered_pct": 99.93,
     "median_ms": 136,
     "down_min": 0,
     "unreported_min": 0,
@@ -1457,7 +1457,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 99.79,
     "median_ms": 223,
     "down_min": 0,
@@ -1511,7 +1511,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 358,
     "down_min": 0,
@@ -1811,7 +1811,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 282,
     "down_min": 0,
@@ -1877,7 +1877,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 226,
     "down_min": 0,
@@ -1943,7 +1943,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 155,
     "down_min": 0,
@@ -2675,7 +2675,7 @@
    },
    "measured": {
     "days": 14,
-    "checks": 1406,
+    "checks": 1407,
     "answered_pct": 100.0,
     "median_ms": 198,
     "down_min": 0,
