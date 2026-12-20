@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:01:05+00:00",
+ "generated_at": "2026-12-20T03:13:54+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -20,7 +20,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 144,
+    "latency_ms": 95,
     "ai_failed": null,
     "ai_note": null
    },
@@ -45,7 +45,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 97,
+    "latency_ms": 118,
     "ai_failed": null,
     "ai_note": null
    },
@@ -63,7 +63,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 764,
+    "latency_ms": 589,
     "ai_failed": null,
     "ai_note": null
    },
@@ -81,7 +81,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 203,
+    "latency_ms": 277,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -99,7 +99,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 316,
+    "latency_ms": 366,
     "ai_failed": null,
     "ai_note": null
    },
@@ -117,7 +117,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 117,
+    "latency_ms": 119,
     "ai_failed": null,
     "ai_note": null
    },
@@ -135,7 +135,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 165,
+    "latency_ms": 197,
     "ai_failed": null,
     "ai_note": null
    },
@@ -153,7 +153,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 88,
+    "latency_ms": 90,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 429: rate limit or quota"
    },
@@ -171,7 +171,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 203,
+    "latency_ms": 389,
     "ai_failed": null,
     "ai_note": null
    },
@@ -189,7 +189,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 399,
+    "latency_ms": 197,
     "ai_failed": null,
     "ai_note": null
    },
@@ -207,7 +207,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 669,
+    "latency_ms": 1194,
     "ai_failed": null,
     "ai_note": null
    },
@@ -225,7 +225,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 406,
+    "latency_ms": 500,
     "ai_failed": null,
     "ai_note": null
    },
@@ -243,7 +243,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 136,
+    "latency_ms": 345,
     "ai_failed": null,
     "ai_note": null
    },
@@ -261,7 +261,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 313,
+    "latency_ms": 642,
     "ai_failed": null,
     "ai_note": null
    },
@@ -279,7 +279,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 40,
+    "latency_ms": 188,
     "ai_failed": null,
     "ai_note": null
    },
@@ -297,7 +297,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 66,
+    "latency_ms": 154,
     "ai_failed": null,
     "ai_note": null
    },
@@ -308,21 +308,14 @@
    "id": "fireworks",
    "name": "Fireworks AI",
    "cat": "cloud",
-   "status": "degraded",
-   "basis": "provider statement",
-   "company": "minor",
-   "incidents": [
-    {
-     "name": "Service Degradation for\u00a0GLM 5.3 Flash",
-     "impact": "minor",
-     "status": "investigating",
-     "updated": "2026-12-20T02:35:15Z"
-    }
-   ],
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
+   "company": "none",
+   "incidents": [],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 13,
+    "latency_ms": 130,
     "ai_failed": null,
     "ai_note": null
    },
@@ -340,7 +333,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 41,
+    "latency_ms": 149,
     "ai_failed": null,
     "ai_note": null
    },
@@ -358,7 +351,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 255,
+    "latency_ms": 207,
     "ai_failed": null,
     "ai_note": null
    },
@@ -376,7 +369,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 62,
+    "latency_ms": 70,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 429: rate limit or quota"
    },
@@ -394,7 +387,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 104,
+    "latency_ms": 207,
     "ai_failed": null,
     "ai_note": null
    },
@@ -412,7 +405,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 189,
+    "latency_ms": 328,
     "ai_failed": null,
     "ai_note": null
    },
@@ -430,7 +423,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 196,
+    "latency_ms": 313,
     "ai_failed": null,
     "ai_note": null
    },
@@ -503,7 +496,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 454,
+    "latency_ms": 380,
     "ai_failed": null,
     "ai_note": null
    },
@@ -521,7 +514,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 213,
+    "latency_ms": 282,
     "ai_failed": null,
     "ai_note": null
    },
@@ -539,7 +532,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 72,
+    "latency_ms": 279,
     "ai_failed": null,
     "ai_note": null
    },
@@ -689,7 +682,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 347,
+    "latency_ms": 184,
     "ai_failed": null,
     "ai_note": null
    },
