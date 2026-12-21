@@ -1,20 +1,6 @@
 {
  "events": [
   {
-   "kind": "agents",
-   "level": "info",
-   "text": "Tools for AI agents: 81,920 (+382 since last count)",
-   "link": null,
-   "t": "2026-12-04T06:13:49+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "Provider reports incident - OpenAI: Intermittent errors starting and resuming Codex Cloud tasks",
-   "link": null,
-   "t": "2026-12-04T19:59:35+00:00"
-  },
-  {
    "kind": "security",
    "level": "alert",
    "text": "New CRITICAL AI-software vulnerability CVE-2026-145153 (langchain)",
@@ -2799,7 +2785,21 @@
    "text": "New HIGH AI-software vulnerability CVE-2026-151927 (llm)",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151927",
    "t": "2026-12-21T11:36:00+00:00"
+  },
+  {
+   "kind": "health",
+   "level": "info",
+   "text": "Anthropic: degraded → up (our measurement (API answered; no key used))",
+   "link": null,
+   "t": "2026-12-21T16:31:05+00:00"
+  },
+  {
+   "kind": "health",
+   "level": "info",
+   "text": "Incident closed - Anthropic: Some users unable to sign in with Apple on the Claude iOS app",
+   "link": null,
+   "t": "2026-12-21T16:31:05+00:00"
   }
  ],
- "generated_at": "2026-12-21T16:28:26+00:00"
+ "generated_at": "2026-12-21T16:31:05+00:00"
 }
