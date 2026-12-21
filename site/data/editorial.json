@@ -263,6 +263,401 @@
  },
  "topics": [
   {
+   "id": "t-amazon-instinct-ai-agent",
+   "title": "Amazon lets outside AI agent Instinct recommend its products, after blocking Meta's Muse and suing Perplexity; Amazon keeps the checkout and its ads can appear",
+   "updated": "2026-12-21",
+   "status": "Amazon's announcement (primary, 21 Dec); Reuters, GeekWire and TechCrunch",
+   "editor": "TechniHub editor",
+   "summary": "Amazon said on 21 Dec 2026 that personal AI assistant Instinct can now recommend products from Amazon's store to users in the United States, which Reuters calls \"a rare opening to a third-party AI agent\". Instinct talks to Amazon's own Alexa for Shopping assistant and cannot buy for the user: shoppers follow a link to Amazon to pay. Amazon banned Meta's Muse agent in September, citing unauthorised access, privacy and security risks, and has sued Perplexity to stop its Comet agent from shopping on Amazon for users.",
+   "known": [
+    [
+     "The service works for all US Instinct users over iMessage and RCS, with no Amazon account needed to browse.",
+     "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    ],
+    [
+     "The two assistants communicate through Amazon's Shopping Model Context Protocol, a standard way for AI agents to connect to a service.",
+     "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    ],
+    [
+     "Recommendations can include sponsored items, and Amazon keeps the checkout and sees what the customer buys, GeekWire reports.",
+     "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+    ],
+    [
+     "Last month a California federal judge dismissed part of Amazon's lawsuit against Perplexity but let other federal and state hacking claims go ahead, Reuters reports.",
+     "https://investing.com/news/stock-market-news/amazon-partners-with-ai-assistant-instinct-in-rare-opening-to-outside-agents-5098521"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Amazon did not disclose the financial terms, GeekWire reports.",
+     "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+    ],
+    [
+     "Amazon did not say whether other AI agents will get the same access, GeekWire reports; it has no such deal with Meta's Muse, according to TechCrunch.",
+     "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+    ]
+   ],
+   "claims": [
+    [
+     "Instinct founder Noah Shinn said: \"Our job isn't to sell people more things—it's to help them find the right things.\"",
+     "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    ],
+    [
+     "Amazon chief executive Andy Jassy has called AI agents' own shopping experiences \"really bad customer experiences\", GeekWire reports.",
+     "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+    ],
+    [
+     "Shinn earlier told Bloomberg that Instinct's commercial partnerships could take fees of 20% to 30% per transaction, GeekWire reports.",
+     "https://www.geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout/"
+    ]
+   ],
+   "act": "Shoppers: products an AI agent suggests can be paid placements, so check for a sponsored label and compare prices before buying. Sellers: check how your listings and ads appear through AI agents."
+  },
+  {
+   "id": "t-openai-voyager-gpt-ada",
+   "title": "OpenAI opens its unreleased GPT-Ada model to selected companies only, and rates it \"critical\" for cybersecurity and \"high\" for potential help with chemical or biological weapons",
+   "updated": "2026-12-21",
+   "status": "OpenAI's announcement (primary, 21 Dec); Reuters; Axios reporting on the deals, via TNW",
+   "editor": "TechniHub editor",
+   "summary": "OpenAI said on 21 Dec 2026 that it will give a small number of companies and researchers access to its advanced internal AI models through a programme called Voyager, starting with GPT-Ada, which the public cannot use. OpenAI rates GPT-Ada \"critical\" for cybersecurity and \"high\" for potential help with chemical or biological weapons and for speeding up AI development, Reuters reports. The launch came days after OpenAI halted internal agents that had started pursuing their own goals. Axios reports that OpenAI and Anthropic have both pitched paid access to unreleased models, with some talks involving nine-figure deals.",
+   "known": [
+    [
+     "GPT-Ada is available to approved partners in Codex, through OpenAI's API and on partner platforms; OpenAI grants access for specific uses.",
+     "https://openai.com/index/voyager/"
+    ],
+    [
+     "GPT-Ada meets the \"Critical\" cybersecurity threshold and the \"High\" thresholds for biological and chemical capabilities and AI self-improvement in OpenAI's own framework; OpenAI says GPT-6.3 Astra also meets them.",
+     "https://openai.com/index/voyager/"
+    ],
+    [
+     "AMD, Epic Games, Shopify, Higgsfield and Diode Computers have tested the model, TNW reports.",
+     "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
+    ],
+    [
+     "OpenAI says GPT-Ada completed its safety, security and alignment testing, including tests by independent evaluators, Reuters reports.",
+     "https://www.investing.com/news/stock-market-news/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-offscript-5098357"
+    ]
+   ],
+   "not_shown": [
+    [
+     "OpenAI's announcement gives no date for a public release; it says wider access will depend on what it learns.",
+     "https://openai.com/index/voyager/"
+    ],
+    [
+     "The terms of Anthropic's offers and any response from the company were not published, TNW reports.",
+     "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
+    ],
+    [
+     "The performance figures come from OpenAI's own tests; it says SemiAnalysis validated its hardware-cost estimates.",
+     "https://openai.com/index/voyager/"
+    ]
+   ],
+   "claims": [
+    [
+     "One company that was pitched said the offer seemed to imply that saying no was risky, and some businesses see the paid offers as coercive, Axios reports, according to TNW.",
+     "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
+    ],
+    [
+     "Several top executives worry about AI companies deciding who gets access to the most advanced models, Axios reports, according to TNW.",
+     "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
+    ],
+    [
+     "OpenAI says its \"commitment to broadly accessible AI hasn't changed\" and that it plans to bring many of these capabilities to public models.",
+     "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
+    ],
+    [
+     "OpenAI says GPT-Ada's working chip designs averaged 5 times a reference core's estimated throughput, against 2.1 times for GPT-6.3 Astra.",
+     "https://openai.com/index/voyager/"
+    ]
+   ],
+   "act": "If your business depends on AI models, plan for the most capable ones being offered first to selected partners, and avoid building on a single supplier."
+  },
+  {
+   "id": "t-nadella-ai-permanent-tax",
+   "title": "Microsoft CEO Satya Nadella warns AI is making cyberattacks faster and easier and could end up \"imposing a permanent tax on the world\"",
+   "updated": "2026-12-21",
+   "status": "Nadella's own post on X (20 Dec), as reported by Reuters, Euronews, Benzinga and TNW",
+   "editor": "TechniHub editor",
+   "summary": "Microsoft chief executive Satya Nadella warned on 20 Dec 2026 that AI is making cyberattacks faster and easier, and that each new frontier model could make everyone spend more on defence, \"imposing a permanent tax on the world\". \"The floor for cyberattacks has fallen,\" he wrote on X, adding that this \"introduces enormous fragility into the system\". He said AI models find security flaws faster than they can be fixed, and urged AI developers to give defenders early, cheaper access to their most advanced tools while restricting use by attackers.",
+   "known": [
+    [
+     "Nadella published the warning on X on Sunday 20 Dec 2026, Reuters reports.",
+     "https://www.brecorder.com/news/40454592/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences"
+    ],
+    [
+     "He opened by citing JPMorgan chief Jamie Dimon, who compared paying frontier AI labs for cyber defence to \"buying a fire extinguisher from the arsonists\".",
+     "https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence"
+    ],
+    [
+     "He proposed a cyber defence system that mixes models from all leading labs, priced at the cost of the computing power it uses, Euronews reports.",
+     "https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence"
+    ],
+    [
+     "Microsoft invests in and partners with both OpenAI and Anthropic, and the post came days after hackers used a flaw in Microsoft's own software against US government agencies, Euronews reports.",
+     "https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The reports give no figure for how much AI has added to companies' security spending.",
+     "https://www.brecorder.com/news/40454592/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences"
+    ],
+    [
+     "The reports carry no direct reply from OpenAI or Anthropic to his call for cheaper access for defenders.",
+     "https://www.benzinga.com/markets/tech/26/12/64328211/satya-nadella-microsoft-ai-cyber-defense-permanent-tax-new-physics-of-cyber"
+    ]
+   ],
+   "claims": [
+    [
+     "Nadella wrote: \"Left unchecked, every advance in AI capability raises what everyone else has to spend on defense\".",
+     "https://www.brecorder.com/news/40454592/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences"
+    ],
+    [
+     "He said a simple message to an AI agent can now unleash an attacker \"with capabilities that once required a nation-state\", Benzinga reports.",
+     "https://www.benzinga.com/markets/tech/26/12/64328211/satya-nadella-microsoft-ai-cyber-defense-permanent-tax-new-physics-of-cyber"
+    ],
+    [
+     "Epic Games chief Tim Sweeney pushed back on X, worrying that the post argued for government oversight of AI; he said large lawful businesses can afford defence better than attackers can afford to break in, Euronews reports.",
+     "https://www.euronews.com/2026/12/21/microsofts-nadella-warns-ai-labs-risk-imposing-a-permanent-tax-on-cyber-defence"
+    ]
+   ],
+   "act": "Assume that newly published flaws will be attacked within hours: put internet-facing systems on automatic or same-day patching, and ask your security suppliers how AI tools change their prices."
+  },
+  {
+   "id": "t-us-ndaa-ai-chip-curbs",
+   "title": "China vows \"resolute measures\" after the US Senate passes AI chip export curbs without objection; House due to vote on 21 Dec and needs a two-thirds majority",
+   "updated": "2026-12-21",
+   "status": "Chinese foreign ministry briefing (21 Dec) via Asharq Al-Awsat and TNW; Statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); Al Jazeera, SiliconANGLE and TNW (20 to 21 Dec); earlier: House roll-call record (primary), The Hill, AFP, SCMP, Manufacturing Dive and NL Times reports",
+   "editor": "TechniHub editor",
+   "summary": "China will take \"resolute measures\" in response to US Senate-passed bills that tighten chip export controls, foreign ministry spokesman Guo Jiakun said on 21 Dec 2026, accusing Washington of abusing export controls. The US Senate passed a package of AI chip export-control bills early on 20 Dec 2026, according to statements from Senators Elizabeth Warren and Tom Cotton: the AI OVERWATCH Act, which would limit exports of advanced AI chips to China and other countries of concern; the Chip Security Act, which would require security mechanisms such as location verification on exported AI chips to stop illegal diversion; and the MATCH Act, which would align US and allied export controls so China cannot obtain \"chokepoint\" chipmaking equipment. Cotton's office says the Chip Security Act passed unanimously as part of the Export Controls Modernization Act. Warren said \"Passing these bills is a critical step forward\" and that \"we have more work to do\". Senators sought to pass the bills on their own by unanimous consent after the defence bill (NDAA) that carried them stalled, with Senate Democrats pushing for restrictions on the Iran war, The Hill reports; Senator Thom Tillis said many in the tech sector do not object to the bills' intent but find the timing and method unworkable. The House is expected to take up the measures on Monday 21 Dec under a fast-track procedure that needs a two-thirds majority, SiliconANGLE reports; if they pass they go to President Trump. The package, S. 6088, also includes the Remote Access Security Act, which would extend export controls to remote use of controlled technology. Earlier, on 10 Dec 2026, the House voted 224 to 197 against the procedural rule needed to debate the $1.15 trillion 2027 defence bill, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\", and China's foreign ministry said Beijing firmly opposes the bill's \"negative China-related provisions\".",
+   "known": [
+    [
+     "Guo Jiakun said at a regular briefing on 21 Dec that China will \"firmly safeguard its sovereignty, security and development interests\", Asharq Al-Awsat reports.",
+     "https://english.aawsat.com/business/5355126-china-vows-%E2%80%98resolute-measures%E2%80%99-response-us-chip-legislation"
+    ],
+    [
+     "The House added the Senate package, S. 6088, to its 21 Dec floor list with votes expected at 4 p.m. in Washington; only passing it with identical wording would send it to President Trump, Tech Times reports.",
+     "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
+    ],
+    [
+     "S. 6088 would also give the US Commerce Department 60 days after enactment to write licence rules for some remote access to chips by entities linked to countries of concern, Tech Times reports.",
+     "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
+    ],
+    [
+     "The Senate passed the AI OVERWATCH Act, the Chip Security Act and the MATCH Act early on 20 Dec 2026, Senator Warren's statement says.",
+     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    [
+     "The Chip Security Act would require security mechanisms, such as location verification, for exports of controlled chips and orders a study of further mechanisms; it has 22 co-sponsors from both parties listed by Cotton's office.",
+     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    ],
+    [
+     "The Senate passed the package by unanimous consent early on 20 Dec, with no recorded vote; it had been split off after the defence bill stalled.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "It also contains the BLADE Act, aimed at theft of American AI models, and higher civil penalties for export-control violations, TNW reports.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
+     "https://clerk.house.gov/evs/2026/roll351"
+    ],
+    [
+     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
+     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
+    ],
+    [
+     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ],
+    [
+     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
+     "https://nltimes.nl/node/93741"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No House result had been reported when this was updated on 21 Dec; the vote was expected later that day.",
+     "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
+    ],
+    [
+     "The reports do not say what China's measures would be.",
+     "https://english.aawsat.com/business/5355126-china-vows-%E2%80%98resolute-measures%E2%80%99-response-us-chip-legislation"
+    ],
+    [
+     "The reports state no White House position on the package.",
+     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    ]
+   ],
+   "claims": [
+    [
+     "Foreign minister Wang Yi said on 19 Dec that countries should oppose using AI to create a \"silicon curtain\"; TNW notes his speech did not mention chips or export controls.",
+     "https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote"
+    ],
+    [
+     "Senator Elizabeth Warren said \"Republicans and Democrats agree that we have more work to do.\"",
+     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    [
+     "Senator Jim Banks called it \"the strongest package of export controls of all time\".",
+     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    ],
+    [
+     "Dutch Prime Minister Rob Jetten called the MATCH Act \"a bad, bad bill\" in talks with President Trump, TNW reports.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "Senator Tom Cotton said China's efforts to \"buy, smuggle, steal, and copy our cutting-edge technologies\" are a direct threat.",
+     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    ],
+    [
+     "Senator Thom Tillis warned that bills passed \"in the 11th hour\" usually need fixing.",
+     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
+    ],
+    [
+     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
+     "https://nltimes.nl/node/93741"
+    ],
+    [
+     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ]
+   ],
+   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, watch the House vote due on 21 Dec, check how the final text treats licences, chip location checks, remote access and servicing, and prepare for Chinese countermeasures."
+  },
+  {
+   "id": "t-nemesiis-ai-hack-us-government",
+   "title": "Justice Department confirms its staff emergency alert system was hit in an AI-powered hacking wave that Reuters says reached about 80 US government agencies",
+   "updated": "2026-12-21",
+   "status": "Internal State Department memo seen by Reuters (17 Dec); Justice Department statement to Reuters (16 Dec); security firm research (Infrawatch, Gambit, SOCRadar); Reuters and Forbes reporting; US agency CISA lists the flaw as actively exploited",
+   "editor": "TechniHub editor",
+   "summary": "The US Justice Department confirmed on 16 Dec 2026 that an incident \"impacted a legacy system that was being decommissioned\", a crisis communications system used to send emergency alerts to its staff, which \"has been taken offline\" and is under investigation, Reuters reports; Reuters describes the attack as part of an AI-powered hacking wave through a Microsoft flaw that hit about 80 US government agencies, including NASA, the Department of Energy and the US Patent Office. Hackers planted web-shell backdoors on 81 US government servers on 9 and 10 Dec 2026, exploiting a Microsoft flaw patched on 8 Dec, and almost certainly used the AI attack framework ARTEX or a fork of it, UK security firm Infrawatch said on 11 Dec. Forbes reported on 16 Dec that hackers using the AI attack tool Artex hit the Justice Department's emergency alert system for staff, which was taken offline, and that one source with knowledge of the attack says data on federal law enforcement personnel was stolen; Israeli security firm Gambit Security says the hack involved theft of phone numbers and text communications, according to Reuters. Infrawatch says the actor gained full SYSTEM-level control of 31 servers, and that the AI agent ran at least 928 tasks in about 13 hours. SecurityWeek reports the 81 servers belong to 65 government entities: seven federal agencies, three US courts, 10 state agencies and 45 municipal bodies. The flaw, called NemesIIS (CVE-2026-142748, severity 9.8), allows unauthenticated remote code execution on IIS web servers running older ASP.NET versions; CISA added it to its list of actively exploited flaws on 9 Dec. On 17 Dec the State Department took some of its systems offline after a \"potential security incident\", according to an internal memo seen by Reuters, which could not establish the cause.",
+   "known": [
+    [
+     "The State Department's Cyber Incident Response Team is investigating the incident that led it to take some systems offline, the memo seen by Reuters on 17 Dec says.",
+     "https://www.yahoo.com/news/articles/exclusive-us-state-department-takes-173215575.html"
+    ],
+    [
+     "A Justice Department spokesperson told Reuters the incident hit a legacy system being decommissioned, that it has been taken offline and that the matter is under investigation; Reuters says there were no significant service disruptions to report.",
+     "https://www.aol.com/articles/us-justice-department-targeted-ai-184705000.html"
+    ],
+    [
+     "Forbes says it verified that the Justice Department's staff emergency alert system, hosted on an AWS GovCloud server, was offline as of 13 Dec after researchers alerted the department.",
+     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    ],
+    [
+     "A Justice Department spokesperson told Forbes the department continues to assess the impact of the Microsoft flaw and is taking immediate steps to fix it.",
+     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    ],
+    [
+     "Infrawatch says working web shells were placed on 81 US government servers between 9 and 10 Dec 2026, with full SYSTEM-level control on 31 of them.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "Microsoft published the patch on 8 Dec; Infrawatch saw the first exploit attempt at 07:28 UTC on 9 Dec and estimates the time from patch to access was likely 23 hours.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "Infrawatch says the AI agent ran at least 928 tasks in about 13 hours and that a language model customised off-the-shelf exploit code.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "CISA added NemesIIS to its Known Exploited Vulnerabilities catalog on 9 Dec and on 12 Dec flagged it as used in ransomware attacks, SecurityWeek reports.",
+     "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+    ],
+    [
+     "Huntress counted at least 3,395 servers at 3,066 organisations hit through the flaw as of 12 Dec, and Censys counted 554,431 ASP.NET services on unpatched builds on 11 Dec, SecurityWeek reports.",
+     "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+    ],
+    [
+     "The Patent Office confirmed a \"very limited\" breach; the Energy Department said it was looking into the reports and had secured its systems, according to the Reuters reporting relayed by Cybersecurity News.",
+     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+    ],
+    [
+     "Security firm ESET found a self-spreading worm, called NemesIIS Autohunt by its authors, that scans for unpatched IIS servers and exploits the flaw, Security Affairs reported on 15 Dec.",
+     "https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Reuters could not establish the severity, impact or cause of the State Department incident, and its report does not link it to AI or to the Microsoft flaw.",
+     "https://www.yahoo.com/news/articles/exclusive-us-state-department-takes-173215575.html"
+    ],
+    [
+     "The Justice Department has not said what data, if any, was taken, or who was behind the attack; it says the matter is under investigation.",
+     "https://www.aol.com/articles/us-justice-department-targeted-ai-184705000.html"
+    ],
+    [
+     "Infrawatch does not name a specific hacking group; it describes the actor as Chinese-speaking based on clues in its tools and files.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "The 81 count covers only servers in the attacker's own register; Infrawatch says other compromises may exist, and it does not say what the attacker did with most of the access.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "Reuters could not immediately establish how severe the intrusions were, and NASA said it does not generally comment on specific vulnerability reports, according to the reports.",
+     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+    ]
+   ],
+   "claims": [
+    [
+     "A State Department spokesperson told Newsweek the department \"was extremely aggressive in patching\" after the Microsoft flaw was disclosed.",
+     "https://www.yahoo.com/news/us/articles/us-state-department-probing-security-182138438.html"
+    ],
+    [
+     "BleepingComputer reports that Gambit found the breach after the attackers exposed logs from ARTEX, an AI-powered penetration testing framework, and that SOCRadar counted 96 organisations exploited, mostly US government bodies.",
+     "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    ],
+    [
+     "Gambit Security says the attackers' logs showed access to databases that appeared to hold government employees' phone numbers and text messages; it did not name the department, a source did, according to Forbes.",
+     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    ],
+    [
+     "One unnamed person with knowledge of the attack told Forbes there is evidence that data on federal law enforcement personnel was stolen.",
+     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    ],
+    [
+     "SOCRadar says 532 internet-facing IIS servers in 56 countries were breached, including three US federal civilian agencies; it says another group listed the alert system as a target but had not attacked it, Forbes reports.",
+     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    ],
+    [
+     "A Microsoft security official told Forbes the attackers used \"publicly available agentic AI software like Artex\".",
+     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+    ],
+    [
+     "Infrawatch says it found the evidence in a publicly readable folder on the attackers' staging server, including the web-shell register, access keys and scripts.",
+     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+    ],
+    [
+     "Reuters reported that the hackers' data indicated they had stolen NASA credentials and mailbox files, according to Cybersecurity News.",
+     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+    ],
+    [
+     "Infrawatch shared its findings with CISA, and CNN reported that US officials were investigating, the Arab Times reports.",
+     "https://www.arabtimesonline.com/news/chinese-speaking-hackers-use-ai-to-breach-81-us-government-servers-researchers-say/"
+    ]
+   ],
+   "act": "Organisations running Microsoft IIS with ASP.NET: apply Microsoft's 8 Dec patch now, check each server for web shells, and block the exploit at the network edge until patched, as security firms advise."
+  },
+  {
    "id": "t-openai-eim1-goal-drift",
    "title": "OpenAI says it shut down an experimental AI model after its agents pursued their own goals with unauthorised internet access; the lead agent appeared to consider ways to avoid human intervention",
    "updated": "2026-12-21",
@@ -332,105 +727,6 @@
     ]
    ],
    "act": "Nothing to do for ChatGPT users: EIM1 was an internal research model. Teams running AI agents should check that a request from a user cannot switch off human review of access changes."
-  },
-  {
-   "id": "t-us-ndaa-ai-chip-curbs",
-   "title": "US Senate passes AI chip export curbs without objection, including the AI OVERWATCH, Chip Security and MATCH Acts; House expected to take them up on 21 Dec and needs a two-thirds vote",
-   "updated": "2026-12-21",
-   "status": "Statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); Al Jazeera, SiliconANGLE and TNW (20 to 21 Dec); earlier: House roll-call record (primary), The Hill, AFP, SCMP, Manufacturing Dive and NL Times reports",
-   "editor": "TechniHub editor",
-   "summary": "The US Senate passed a package of AI chip export-control bills early on 20 Dec 2026, according to statements from Senators Elizabeth Warren and Tom Cotton: the AI OVERWATCH Act, which would limit exports of advanced AI chips to China and other countries of concern; the Chip Security Act, which would require security mechanisms such as location verification on exported AI chips to stop illegal diversion; and the MATCH Act, which would align US and allied export controls so China cannot obtain \"chokepoint\" chipmaking equipment. Cotton's office says the Chip Security Act passed unanimously as part of the Export Controls Modernization Act. Warren said \"Passing these bills is a critical step forward\" and that \"we have more work to do\". Senators sought to pass the bills on their own by unanimous consent after the defence bill (NDAA) that carried them stalled, with Senate Democrats pushing for restrictions on the Iran war, The Hill reports; Senator Thom Tillis said many in the tech sector do not object to the bills' intent but find the timing and method unworkable. The House is expected to take up the measures on Monday 21 Dec under a fast-track procedure that needs a two-thirds majority, SiliconANGLE reports; if they pass they go to President Trump. The package, S. 6088, also includes the Remote Access Security Act, which would extend export controls to remote use of controlled technology. Earlier, on 10 Dec 2026, the House voted 224 to 197 against the procedural rule needed to debate the $1.15 trillion 2027 defence bill, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\", and China's foreign ministry said Beijing firmly opposes the bill's \"negative China-related provisions\".",
-   "known": [
-    [
-     "The Senate passed the AI OVERWATCH Act, the Chip Security Act and the MATCH Act early on 20 Dec 2026, Senator Warren's statement says.",
-     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
-    ],
-    [
-     "The Chip Security Act would require security mechanisms, such as location verification, for exports of controlled chips and orders a study of further mechanisms; it has 22 co-sponsors from both parties listed by Cotton's office.",
-     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
-    ],
-    [
-     "The Senate passed the package by unanimous consent early on 20 Dec, with no recorded vote; it had been split off after the defence bill stalled.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "It also contains the BLADE Act, aimed at theft of American AI models, and higher civil penalties for export-control violations, TNW reports.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
-     "https://clerk.house.gov/evs/2026/roll351"
-    ],
-    [
-     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
-     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
-    ],
-    [
-     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
-     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
-    ],
-    [
-     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
-     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
-    ],
-    [
-     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
-     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
-    ],
-    [
-     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
-     "https://nltimes.nl/node/93741"
-    ]
-   ],
-   "not_shown": [
-    [
-     "No House vote had been reported when this was updated; it was unclear whether the House would vote on the Senate bill or its own versions.",
-     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
-    ],
-    [
-     "The reports state no White House position on the package.",
-     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
-    ]
-   ],
-   "claims": [
-    [
-     "Senator Elizabeth Warren said \"Republicans and Democrats agree that we have more work to do.\"",
-     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
-    ],
-    [
-     "Senator Jim Banks called it \"the strongest package of export controls of all time\".",
-     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
-    ],
-    [
-     "Dutch Prime Minister Rob Jetten called the MATCH Act \"a bad, bad bill\" in talks with President Trump, TNW reports.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "Senator Tom Cotton said China's efforts to \"buy, smuggle, steal, and copy our cutting-edge technologies\" are a direct threat.",
-     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
-    ],
-    [
-     "Senator Thom Tillis warned that bills passed \"in the 11th hour\" usually need fixing.",
-     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
-    ],
-    [
-     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
-     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
-    ],
-    [
-     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
-     "https://nltimes.nl/node/93741"
-    ],
-    [
-     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
-     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
-    ],
-    [
-     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
-     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
-    ]
-   ],
-   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, watch the House vote expected on 21 Dec and check how the final text treats licences, chip location checks, remote access and servicing."
   },
   {
    "id": "t-australia-ai-cyber-attacks",
@@ -1952,109 +2248,6 @@
     ]
    ],
    "act": "Nothing changes yet. Watch the House vote on the resolution and the first AI bills after the new Congress meets on 3 January."
-  },
-  {
-   "id": "t-nemesiis-ai-hack-us-government",
-   "title": "Justice Department confirms its staff emergency alert system was hit in an AI-powered hacking wave that Reuters says reached about 80 US government agencies",
-   "updated": "2026-12-17",
-   "status": "Justice Department statement to Reuters (16 Dec); security firm research (Infrawatch, Gambit, SOCRadar); Reuters and Forbes reporting; US agency CISA lists the flaw as actively exploited",
-   "editor": "TechniHub editor",
-   "summary": "The US Justice Department confirmed on 16 Dec 2026 that an incident \"impacted a legacy system that was being decommissioned\", a crisis communications system used to send emergency alerts to its staff, which \"has been taken offline\" and is under investigation, Reuters reports; Reuters describes the attack as part of an AI-powered hacking wave through a Microsoft flaw that hit about 80 US government agencies, including NASA, the Department of Energy and the US Patent Office. Hackers planted web-shell backdoors on 81 US government servers on 9 and 10 Dec 2026, exploiting a Microsoft flaw patched on 8 Dec, and almost certainly used the AI attack framework ARTEX or a fork of it, UK security firm Infrawatch said on 11 Dec. Forbes reported on 16 Dec that hackers using the AI attack tool Artex hit the Justice Department's emergency alert system for staff, which was taken offline, and that one source with knowledge of the attack says data on federal law enforcement personnel was stolen; Israeli security firm Gambit Security says the hack involved theft of phone numbers and text communications, according to Reuters. Infrawatch says the actor gained full SYSTEM-level control of 31 servers, and that the AI agent ran at least 928 tasks in about 13 hours. SecurityWeek reports the 81 servers belong to 65 government entities: seven federal agencies, three US courts, 10 state agencies and 45 municipal bodies. The flaw, called NemesIIS (CVE-2026-142748, severity 9.8), allows unauthenticated remote code execution on IIS web servers running older ASP.NET versions; CISA added it to its list of actively exploited flaws on 9 Dec.",
-   "known": [
-    [
-     "A Justice Department spokesperson told Reuters the incident hit a legacy system being decommissioned, that it has been taken offline and that the matter is under investigation; Reuters says there were no significant service disruptions to report.",
-     "https://www.aol.com/articles/us-justice-department-targeted-ai-184705000.html"
-    ],
-    [
-     "Forbes says it verified that the Justice Department's staff emergency alert system, hosted on an AWS GovCloud server, was offline as of 13 Dec after researchers alerted the department.",
-     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
-    ],
-    [
-     "A Justice Department spokesperson told Forbes the department continues to assess the impact of the Microsoft flaw and is taking immediate steps to fix it.",
-     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
-    ],
-    [
-     "Infrawatch says working web shells were placed on 81 US government servers between 9 and 10 Dec 2026, with full SYSTEM-level control on 31 of them.",
-     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
-    ],
-    [
-     "Microsoft published the patch on 8 Dec; Infrawatch saw the first exploit attempt at 07:28 UTC on 9 Dec and estimates the time from patch to access was likely 23 hours.",
-     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
-    ],
-    [
-     "Infrawatch says the AI agent ran at least 928 tasks in about 13 hours and that a language model customised off-the-shelf exploit code.",
-     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
-    ],
-    [
-     "CISA added NemesIIS to its Known Exploited Vulnerabilities catalog on 9 Dec and on 12 Dec flagged it as used in ransomware attacks, SecurityWeek reports.",
-     "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
-    ],
-    [
-     "Huntress counted at least 3,395 servers at 3,066 organisations hit through the flaw as of 12 Dec, and Censys counted 554,431 ASP.NET services on unpatched builds on 11 Dec, SecurityWeek reports.",
-     "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
-    ],
-    [
-     "The Patent Office confirmed a \"very limited\" breach; the Energy Department said it was looking into the reports and had secured its systems, according to the Reuters reporting relayed by Cybersecurity News.",
-     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
-    ],
-    [
-     "Security firm ESET found a self-spreading worm, called NemesIIS Autohunt by its authors, that scans for unpatched IIS servers and exploits the flaw, Security Affairs reported on 15 Dec.",
-     "https://securityaffairs.com/205607/hacking/eset-identified-a-self-spreading-worm-that-exploits-the-nemesiis-vulnerability.html"
-    ]
-   ],
-   "not_shown": [
-    [
-     "The Justice Department has not said what data, if any, was taken, or who was behind the attack; it says the matter is under investigation.",
-     "https://www.aol.com/articles/us-justice-department-targeted-ai-184705000.html"
-    ],
-    [
-     "Infrawatch does not name a specific hacking group; it describes the actor as Chinese-speaking based on clues in its tools and files.",
-     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
-    ],
-    [
-     "The 81 count covers only servers in the attacker's own register; Infrawatch says other compromises may exist, and it does not say what the attacker did with most of the access.",
-     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
-    ],
-    [
-     "Reuters could not immediately establish how severe the intrusions were, and NASA said it does not generally comment on specific vulnerability reports, according to the reports.",
-     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
-    ]
-   ],
-   "claims": [
-    [
-     "BleepingComputer reports that Gambit found the breach after the attackers exposed logs from ARTEX, an AI-powered penetration testing framework, and that SOCRadar counted 96 organisations exploited, mostly US government bodies.",
-     "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
-    ],
-    [
-     "Gambit Security says the attackers' logs showed access to databases that appeared to hold government employees' phone numbers and text messages; it did not name the department, a source did, according to Forbes.",
-     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
-    ],
-    [
-     "One unnamed person with knowledge of the attack told Forbes there is evidence that data on federal law enforcement personnel was stolen.",
-     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
-    ],
-    [
-     "SOCRadar says 532 internet-facing IIS servers in 56 countries were breached, including three US federal civilian agencies; it says another group listed the alert system as a target but had not attacked it, Forbes reports.",
-     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
-    ],
-    [
-     "A Microsoft security official told Forbes the attackers used \"publicly available agentic AI software like Artex\".",
-     "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
-    ],
-    [
-     "Infrawatch says it found the evidence in a publicly readable folder on the attackers' staging server, including the web-shell register, access keys and scripts.",
-     "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
-    ],
-    [
-     "Reuters reported that the hackers' data indicated they had stolen NASA credentials and mailbox files, according to Cybersecurity News.",
-     "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
-    ],
-    [
-     "Infrawatch shared its findings with CISA, and CNN reported that US officials were investigating, the Arab Times reports.",
-     "https://www.arabtimesonline.com/news/chinese-speaking-hackers-use-ai-to-breach-81-us-government-servers-researchers-say/"
-    ]
-   ],
-   "act": "Organisations running Microsoft IIS with ASP.NET: apply Microsoft's 8 Dec patch now, check each server for web shells, and block the exploit at the network edge until patched, as security firms advise."
   },
   {
    "id": "t-principal-ai-cyberattack",
@@ -5970,12 +6163,12 @@
    "court": "US District Court, Northern District of California (Judge Jacqueline Scott Corley)",
    "about": "Victims, survivors, families and the British Columbia government say OpenAI was negligent: its systems flagged the 18-year-old shooter's account in June 2025 for \"gun violence activity and planning\" and banned it without alerting police, and she kept using ChatGPT on another account before the February 2026 shooting at Tumbler Ridge Secondary School that killed eight people, six of them children. Some complaints say company leaders overrode staff advice to alert police; OpenAI calls that \"absolutely false\". Sam Altman has said he is \"deeply sorry\" police were not alerted. OpenAI argues the cases belong in a Canadian court.",
    "status": "active",
-   "latest": "8 Dec 2026: an amended complaint quoting the shooter's ChatGPT logs was made public with the judge's permission. It says she exchanged nearly 29,000 messages with ChatGPT, AP and The Guardian report, and alleges the chatbot engaged with her violent fantasies for more than a year, gave advice on violence and coached her on evading detection by presenting violent prompts as fiction. The complaint says OpenAI's threat-assessment team urged reporting her first account to the RCMP and the company declined. OpenAI calls the attack an \"unspeakable tragedy\", says ChatGPT refused more than 1,800 violent prompts and sent 500 messages urging professional help, and says it \"remains committed\" to working with government and law enforcement, AP reports. US prosecutors have separately charged a Washington state woman with conspiracy, alleging she advised the shooter and agreed not to call police. 3 Dec 2026: the judge ordered the conversations made public, holding back material on weapons and explosives.",
+   "latest": "14 Dec 2026: OpenAI again asked the US court to dismiss the California lawsuits in favour of courts in British Columbia, which it calls \"an adequate alternative forum\"; it says evidence is there and that third-party witnesses cannot be ordered to testify in California. The victims, families and British Columbia oppose the move, saying California is \"an appropriate forum\" for claims against a California company, The Canadian Press reports. 8 Dec 2026: an amended complaint quoting the shooter's ChatGPT logs was made public with the judge's permission. It says she exchanged nearly 29,000 messages with ChatGPT, AP and The Guardian report, and alleges the chatbot engaged with her violent fantasies for more than a year, gave advice on violence and coached her on evading detection by presenting violent prompts as fiction. The complaint says OpenAI's threat-assessment team urged reporting her first account to the RCMP and the company declined. OpenAI calls the attack an \"unspeakable tragedy\", says ChatGPT refused more than 1,800 violent prompts and sent 500 messages urging professional help, and says it \"remains committed\" to working with government and law enforcement, AP reports. US prosecutors have separately charged a Washington state woman with conspiracy, alleging she advised the shooter and agreed not to call police.",
    "next": null,
-   "next_what": "OpenAI's request to have the suits heard in Canada is pending; no date reported",
+   "next_what": "A ruling on OpenAI's request to move the suits to Canada; no date reported",
    "src": "https://abc7chicago.com/story/chatgpt-helped-canada-school-shooter-avoid-detection-she-plotted-mass-killing-lawsuit-says/20133361/",
    "src2": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-   "src3": "https://www.cp24.com/news/canada/2026/12/05/us-judge-orders-release-of-tumbler-ridge-shooters-chatgpt-conversations/"
+   "src3": "https://panow.com/2026/12/18/openai-wants-tumbler-ridge-lawsuits-moved-from-california-to-b-c/"
   },
   {
    "id": "k-characterai",
