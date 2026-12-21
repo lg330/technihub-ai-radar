@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:17:55+00:00",
+ "generated_at": "2026-12-21T19:18:04+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,12 +70,12 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 44,
- "headlines_7d_sample": 339,
+ "headlines_24h": 49,
+ "headlines_7d_sample": 338,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
-   "lift": 23.1,
+   "lift": 20.7,
    "examples": [
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -114,7 +114,7 @@
    "term": "passes",
    "count": 3,
    "prev": 0,
-   "lift": 23.1,
+   "lift": 20.7,
    "examples": [
     {
      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
@@ -134,10 +134,33 @@
    ]
   },
   {
+   "term": "experimental",
+   "count": 3,
+   "prev": 0,
+   "lift": 20.7,
+   "examples": [
+    {
+     "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
+     "url": "https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "instinct",
    "count": 3,
    "prev": 3,
-   "lift": 5.8,
+   "lift": 5.2,
    "examples": [
     {
      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -160,7 +183,7 @@
    "term": "against",
    "count": 3,
    "prev": 3,
-   "lift": 5.8,
+   "lift": 5.2,
    "examples": [
     {
      "title": "China vows measures against US laws to restrict AI chip exports",
@@ -183,7 +206,7 @@
    "term": "data",
    "count": 3,
    "prev": 10,
-   "lift": 2.1,
+   "lift": 1.9,
    "examples": [
     {
      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -204,10 +227,15 @@
   },
   {
    "term": "nvidia",
-   "count": 5,
+   "count": 6,
    "prev": 32,
-   "lift": 1.2,
+   "lift": 1.3,
    "examples": [
+    {
+     "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+     "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
@@ -217,10 +245,28 @@
      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
      "domain": "Wired"
+    }
+   ]
+  },
+  {
+   "term": "anthropic",
+   "count": 3,
+   "prev": 20,
+   "lift": 1.0,
+   "examples": [
+    {
+     "title": "Anthropic debuts new models with controversial restrictions on AI research",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "domain": "The Verge"
     },
     {
-     "title": "Nvidia customer Megaspeed could face further action in Singapore",
-     "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+     "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
      "domain": "CNBC"
     }
    ]
