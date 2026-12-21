@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:18:04+00:00",
+ "generated_at": "2026-12-21T20:17:11+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 17
+   "items": 19
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 49,
- "headlines_7d_sample": 338,
+ "headlines_24h": 54,
+ "headlines_7d_sample": 339,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
-   "lift": 20.7,
+   "lift": 18.8,
    "examples": [
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "sonnet",
+   "count": 3,
+   "prev": 0,
+   "lift": 18.8,
+   "examples": [
+    {
+     "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, despite 6-week slowdown",
+     "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "passes",
    "count": 3,
    "prev": 0,
-   "lift": 20.7,
+   "lift": 18.8,
    "examples": [
     {
      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
@@ -137,7 +160,7 @@
    "term": "experimental",
    "count": 3,
    "prev": 0,
-   "lift": 20.7,
+   "lift": 18.8,
    "examples": [
     {
      "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
@@ -160,7 +183,7 @@
    "term": "instinct",
    "count": 3,
    "prev": 3,
-   "lift": 5.2,
+   "lift": 4.7,
    "examples": [
     {
      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -183,7 +206,7 @@
    "term": "against",
    "count": 3,
    "prev": 3,
-   "lift": 5.2,
+   "lift": 4.7,
    "examples": [
     {
      "title": "China vows measures against US laws to restrict AI chip exports",
@@ -206,7 +229,7 @@
    "term": "data",
    "count": 3,
    "prev": 10,
-   "lift": 1.9,
+   "lift": 1.7,
    "examples": [
     {
      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -227,47 +250,47 @@
   },
   {
    "term": "nvidia",
-   "count": 6,
+   "count": 7,
    "prev": 32,
    "lift": 1.3,
    "examples": [
     {
+     "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+     "domain": "The New York Times"
+    },
+    {
      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-     "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-     "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-     "domain": "Wired"
     }
    ]
   },
   {
-   "term": "anthropic",
+   "term": "google",
    "count": 3,
-   "prev": 20,
-   "lift": 1.0,
+   "prev": 31,
+   "lift": 0.6,
    "examples": [
     {
-     "title": "Anthropic debuts new models with controversial restrictions on AI research",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-     "domain": "The Verge"
+     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-     "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-     "domain": "CNBC"
+     "title": "Another AI employee leaves Google over frontier pacing concerns",
+     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+     "domain": "TechCrunch"
     },
     {
-     "title": "Anthropic to block Claude from being used to pretrain new AI models",
-     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-     "domain": "CNBC"
+     "title": "Proton takes on Google Translate with a privacy-focused translation service",
+     "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+     "domain": "TechCrunch"
     }
    ]
   }
