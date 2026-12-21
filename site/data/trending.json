@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:32:38+00:00",
+ "generated_at": "2026-12-21T16:25:15+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 12
+   "items": 13
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 37,
- "headlines_7d_sample": 342,
+ "headlines_24h": 38,
+ "headlines_7d_sample": 339,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
-   "lift": 27.7,
+   "lift": 26.8,
    "examples": [
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -114,7 +114,7 @@
    "term": "passes",
    "count": 3,
    "prev": 0,
-   "lift": 27.7,
+   "lift": 26.8,
    "examples": [
     {
      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
@@ -137,7 +137,7 @@
    "term": "instinct",
    "count": 3,
    "prev": 3,
-   "lift": 6.9,
+   "lift": 6.7,
    "examples": [
     {
      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -160,17 +160,17 @@
    "term": "against",
    "count": 3,
    "prev": 3,
-   "lift": 6.9,
+   "lift": 6.7,
    "examples": [
-    {
-     "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-     "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-     "domain": "CNBC"
-    },
     {
      "title": "China vows measures against US laws to restrict AI chip exports",
      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
+    },
+    {
+     "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+     "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+     "domain": "CNBC"
     },
     {
      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -183,7 +183,7 @@
    "term": "data",
    "count": 3,
    "prev": 10,
-   "lift": 2.5,
+   "lift": 2.4,
    "examples": [
     {
      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -204,10 +204,15 @@
   },
   {
    "term": "nvidia",
-   "count": 4,
-   "prev": 33,
-   "lift": 1.1,
+   "count": 5,
+   "prev": 32,
+   "lift": 1.4,
    "examples": [
+    {
+     "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+     "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
@@ -217,11 +222,6 @@
      "title": "Nvidia customer Megaspeed could face further action in Singapore",
      "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "US Senate passes export-control bill amid Nvidia concerns",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-     "domain": "The Guardian"
     }
    ]
   }
