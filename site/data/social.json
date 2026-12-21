@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-21T17:23:37+00:00",
+ "generated_at": "2026-12-21T18:18:28+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1022,
-   "stories_7d": 7919,
+   "stories_24h": 1060,
+   "stories_7d": 7916,
    "spikes": {
     "openai+shutdown": {
-     "now": 4,
+     "now": 5,
      "usual": 0.1,
-     "lift": 3.5,
+     "lift": 4.4,
      "unit": "stories today",
      "examples": [
       {
@@ -33,74 +33,62 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     37
+     39
     ],
     [
      "Anthropic / Claude",
-     34
+     37
     ],
     [
      "Nvidia",
-     11
+     12
     ],
     [
      "Hugging Face",
      3
     ],
     [
-     "Qwen (Alibaba)",
+     "DeepSeek",
      2
     ],
     [
-     "DeepSeek",
+     "Qwen (Alibaba)",
      2
     ]
    ],
-   "as_of": "2026-12-21T17:23:37+00:00"
+   "as_of": "2026-12-21T18:18:28+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 338,
-   "sample_seconds": 120,
-   "posts_sampled": 4225,
-   "ai_posts_per_hour": 1140,
-   "spikes": {
-    "openai": {
-     "now": 510,
-     "usual": 120,
-     "lift": 3.4,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "samples_in_baseline": 337,
+   "sample_seconds": 121,
+   "posts_sampled": 4397,
+   "ai_posts_per_hour": 625,
+   "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     510
-    ],
-    [
-     "Anthropic / Claude",
-     210
+     298
     ],
     [
      "Nvidia",
-     150
+     149
+    ],
+    [
+     "Anthropic / Claude",
+     89
     ],
     [
      "Hugging Face",
-     90
-    ],
-    [
-     "DeepSeek",
      60
     ],
     [
-     "Microsoft Copilot",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-21T17:23:37+00:00"
+   "as_of": "2026-12-21T18:18:28+00:00"
   },
   "x": {
    "ok": true,
@@ -364,9 +352,9 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 4,
+     "now": 5,
      "usual": 0.1,
-     "lift": 3.5,
+     "lift": 4.4,
      "unit": "stories today",
      "examples": [
       {
@@ -387,28 +375,10 @@
      ]
     }
    },
-   "lift": 3.5,
+   "lift": 4.4,
    "serious": false,
    "urgent": false,
-   "score": 3.5
-  },
-  {
-   "key": "openai",
-   "label": "OpenAI / ChatGPT",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 510,
-     "usual": 120,
-     "lift": 3.4,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.4,
-   "serious": false,
-   "urgent": false,
-   "score": 3.4
+   "score": 4.4
   }
  ],
  "urgent": [],
@@ -419,56 +389,56 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 38096,
+    "stars": 38173,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 4876,
+    "stars": 4886,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 2734,
+    "stars": 2756,
     "about": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
-    "stars": 1968,
+    "stars": 1975,
     "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for",
     "created": "2026-12-14"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1588,
+    "stars": 1595,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1278,
+    "stars": 1281,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 1031,
+    "stars": 1038,
     "about": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "created": "2026-12-14"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 915,
+    "stars": 917,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    }
