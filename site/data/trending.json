@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:47:48+00:00",
+ "generated_at": "2026-12-21T01:48:01+00:00",
  "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -59,7 +59,7 @@
   {
    "outlet": "The Register",
    "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "outlet": "ZDNET",
@@ -74,7 +74,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 14
+   "items": 15
   },
   {
    "outlet": "Engadget",
@@ -82,7 +82,7 @@
    "items": 2
   }
  ],
- "headlines_24h": 18,
+ "headlines_24h": 20,
  "headlines_7d_sample": 340,
  "baseline_note": null,
  "rising": [
@@ -90,7 +90,7 @@
    "term": "senate",
    "count": 3,
    "prev": 3,
-   "lift": 14.2,
+   "lift": 12.8,
    "examples": [
     {
      "title": "US Senate passes export-control bill amid Nvidia concerns",
@@ -106,6 +106,29 @@
      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
      "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "openai",
+   "count": 3,
+   "prev": 16,
+   "lift": 3.0,
+   "examples": [
+    {
+     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "domain": "The Verge"
+    },
+    {
+     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+     "domain": "Wired"
     }
    ]
   }
