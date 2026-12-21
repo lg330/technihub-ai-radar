@@ -263,6 +263,54 @@
  },
  "topics": [
   {
+   "id": "t-carnegie-mellon-ai-cyberattack",
+   "title": "Carnegie Mellon University tells staff and students it believes an AI-based cyberattack hit its systems, citing \"the speed of compromise and spread\"; several networks taken offline",
+   "updated": "2026-12-21",
+   "status": "Carnegie Mellon's campus email as obtained by one outlet (WPXI); NBC News and WJPA repeat it; the outage is also on the university's status page, per HOL",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "Carnegie Mellon University in Pittsburgh said in a campus-wide email on 19 Dec 2026 that it believes a cyberattack on its computer systems is AI-based, WPXI reports. The attack spread to more systems overnight from 18 to 19 Dec, and the university took several networks offline, leaving many technology services unavailable. The email called \"the speed of compromise and spread\" and other factors \"strong indicators\" of an AI-based attack, NBC News reports.",
+   "known": [
+    [
+     "The attacker appears to be trying to get login information and access to the university's computer systems, officials said, according to WPXI.",
+     "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/"
+    ],
+    [
+     "The university's status page said \"service restoration will take time\", and by 21 Dec said remote access to critical on-campus services was back, HOL reports.",
+     "https://hol.org/blog/duke-carnegie-mellon-weekend-cyberattacks"
+    ],
+    [
+     "Duke University also restricted access to its business school's online services and its store website after weekend cyberattacks, NBC News reports; Duke did not mention AI.",
+     "https://www.yahoo.com/news/us/articles/cyberattacks-disrupt-online-services-duke-152300522.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Carnegie Mellon has not named any AI tool or technical trace behind its conclusion, HOL reports.",
+     "https://hol.org/blog/duke-carnegie-mellon-weekend-cyberattacks"
+    ],
+    [
+     "Neither university has said whether data was taken, and nothing published links the two incidents, HOL reports.",
+     "https://hol.org/blog/duke-carnegie-mellon-weekend-cyberattacks"
+    ],
+    [
+     "Neither university has publicly named an attacker or a motive, NBC News reports.",
+     "https://www.yahoo.com/news/us/articles/cyberattacks-disrupt-online-services-duke-152300522.html"
+    ]
+   ],
+   "claims": [
+    [
+     "The email also listed \"the innovative persistence mechanisms\" (ways an attacker keeps access) as an indicator of AI, WPXI reports.",
+     "https://www.wpxi.com/news/local/carnegie-mellon-university-dealing-with-suspected-ai-powered-cyberattack-email-shows/Y3U6ARM43FBMTC4YVBVDCWSPQY/"
+    ],
+    [
+     "The university's public status page describes the outage as \"proactive maintenance\" and does not use the word \"cyberattack\", CyberSIXT reports.",
+     "https://cybersixt.com/originals/carnegie-mellon-cyberattack"
+    ]
+   ],
+   "act": "If you have a Carnegie Mellon or Duke account, follow the university's own IT notices and be wary of messages asking you to log in or reset a password."
+  },
+  {
    "id": "t-us-unemployment-ai-attacks",
    "title": "Kansas declares a disaster after an \"AI-driven cyberattack\" on its unemployment system; the state says an AI agent \"accessed and obtained\" personal information and over 30 other states were targeted",
    "updated": "2026-12-21",
