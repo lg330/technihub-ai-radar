@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:22:51+00:00",
+ "generated_at": "2026-12-21T21:17:38+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   {
    "outlet": "TechCrunch",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 55,
- "headlines_7d_sample": 339,
+ "headlines_24h": 58,
+ "headlines_7d_sample": 340,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
-   "lift": 18.5,
+   "lift": 17.6,
    "examples": [
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -111,56 +111,10 @@
    ]
   },
   {
-   "term": "sonnet",
-   "count": 3,
-   "prev": 0,
-   "lift": 18.5,
-   "examples": [
-    {
-     "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, despite 6-week slowdown",
-     "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
-     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "passes",
-   "count": 3,
-   "prev": 0,
-   "lift": 18.5,
-   "examples": [
-    {
-     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-     "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "US Senate passes export-control bill amid Nvidia concerns",
-     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "US Senate passes new chip export controls",
-     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
    "term": "experimental",
    "count": 3,
    "prev": 0,
-   "lift": 18.5,
+   "lift": 17.6,
    "examples": [
     {
      "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
@@ -180,10 +134,33 @@
    ]
   },
   {
+   "term": "concerns",
+   "count": 3,
+   "prev": 2,
+   "lift": 5.9,
+   "examples": [
+    {
+     "title": "Another AI employee leaves Google over frontier pacing concerns",
+     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+     "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "US Senate passes export-control bill amid Nvidia concerns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+     "domain": "The Guardian"
+    }
+   ]
+  },
+  {
    "term": "instinct",
    "count": 3,
    "prev": 3,
-   "lift": 4.6,
+   "lift": 4.4,
    "examples": [
     {
      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -206,7 +183,7 @@
    "term": "against",
    "count": 3,
    "prev": 3,
-   "lift": 4.6,
+   "lift": 4.4,
    "examples": [
     {
      "title": "China vows measures against US laws to restrict AI chip exports",
@@ -229,7 +206,7 @@
    "term": "jensen huang",
    "count": 3,
    "prev": 8,
-   "lift": 2.1,
+   "lift": 2.0,
    "examples": [
     {
      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
@@ -249,10 +226,33 @@
    ]
   },
   {
+   "term": "chip",
+   "count": 3,
+   "prev": 9,
+   "lift": 1.8,
+   "examples": [
+    {
+     "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+     "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
    "term": "data",
    "count": 3,
    "prev": 10,
-   "lift": 1.7,
+   "lift": 1.6,
    "examples": [
     {
      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -272,10 +272,33 @@
    ]
   },
   {
+   "term": "anthropic",
+   "count": 5,
+   "prev": 21,
+   "lift": 1.3,
+   "examples": [
+    {
+     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+     "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "google",
    "count": 3,
    "prev": 31,
-   "lift": 0.6,
+   "lift": 0.5,
    "examples": [
     {
      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
