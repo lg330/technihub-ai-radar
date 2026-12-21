@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:32:41+00:00",
+ "generated_at": "2026-12-21T12:32:42+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 26,
- "headlines_7d_sample": 342,
+ "headlines_24h": 28,
+ "headlines_7d_sample": 343,
  "baseline_note": null,
  "rising": [
   {
    "term": "senate",
    "count": 3,
    "prev": 3,
-   "lift": 9.9,
+   "lift": 9.2,
    "examples": [
     {
      "title": "US Senate passes export-control bill amid Nvidia concerns",
@@ -111,20 +111,66 @@
    ]
   },
   {
-   "term": "openai",
-   "count": 4,
-   "prev": 17,
-   "lift": 2.9,
+   "term": "against",
+   "count": 3,
+   "prev": 3,
+   "lift": 9.2,
    "examples": [
     {
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+     "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
     },
+    {
+     "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+     "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "data",
+   "count": 3,
+   "prev": 10,
+   "lift": 3.3,
+   "examples": [
+    {
+     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+     "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Why People Hate Data Centers This Time Around",
+     "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+     "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+     "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "openai",
+   "count": 3,
+   "prev": 18,
+   "lift": 1.9,
+   "examples": [
     {
      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
      "domain": "CNBC"
+    },
+    {
+     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
