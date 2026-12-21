@@ -1,6 +1,6 @@
 {
- "_note": "Model graveyard: retired and retiring AI models, copied from each provider's official deprecation page (provider statements). Dates are the provider's own; partner clouds (Bedrock, Vertex, Azure) can differ. Re-check every week in the improvement session; Mistral, Google, xAI and Cohere added 7 Dec 2026 ('history' = already retired, kept for notice statistics; Google and Cohere publish no announcement dates). DeepSeek next. 'retires' null = date not yet announced.",
- "checked": "2026-12-14",
+ "_note": "Model graveyard: retired and retiring AI models, copied from each provider's official deprecation page (provider statements). Dates are the provider's own; partner clouds (Bedrock, Vertex, Azure) can differ. Re-check every week in the improvement session; Mistral, Google, xAI and Cohere added 7 Dec 2026 ('history' = already retired, kept for notice statistics; Google and Cohere publish no announcement dates). DeepSeek added 21 Dec 2026. 'retires' null = date not yet announced.",
+ "checked": "2026-12-21",
  "sources": {
   "Anthropic": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
   "OpenAI": "https://developers.openai.com/api/docs/deprecations",
@@ -8,7 +8,8 @@
   "Google": "https://aistudio.google.com/docs/deprecations",
   "xAI": "https://docs.x.ai/developers/migration/may-15-retirement",
   "xAI (image)": "https://docs.x.ai/developers/migration/imagine-image-quality-nov-2",
-  "Cohere": "https://docs.cohere.com/docs/deprecations"
+  "Cohere": "https://docs.cohere.com/docs/deprecations",
+  "DeepSeek": "https://api-docs.deepseek.com/updates/"
  },
  "models": [
   {
@@ -215,6 +216,49 @@
    "retires": "2027-03-15",
    "replacement": "gemini-3.1-flash-lite-image",
    "note": "earliest shutdown date; Google's page gives no announcement date"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-realtime, gpt-realtime-mini, gpt-audio, gpt-audio-mini",
+   "announced": "2026-07-20",
+   "retires": "2027-01-20",
+   "replacement": "gpt-realtime-2.1, gpt-realtime-2.1-mini or gpt-audio-1.5"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "tts-1-hd and gpt-4o-mini-tts",
+   "announced": "2026-10-01",
+   "retires": "2027-01-06",
+   "replacement": "gpt-realtime-2.1-mini"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-4o-transcribe, gpt-4o-mini-transcribe, gpt-4o-transcribe-diarize",
+   "announced": "2026-08-26",
+   "retires": "2027-02-26",
+   "replacement": "gpt-live-transcribe or gpt-transcribe"
+  },
+  {
+   "provider": "OpenAI",
+   "model": "gpt-5.4-nano",
+   "announced": "2026-10-01",
+   "retires": "2027-04-01",
+   "replacement": "gpt-6-luna"
+  },
+  {
+   "provider": "Cohere",
+   "model": "parse-v5.0",
+   "announced": "2026-12-16",
+   "retires": "2027-02-15",
+   "replacement": "parse-v5.1"
+  },
+  {
+   "provider": "Google",
+   "model": "gemini-embedding-001",
+   "announced": null,
+   "retires": "2028-05-14",
+   "replacement": "gemini-embedding-2",
+   "note": "earliest shutdown date; Google's page gives no announcement date"
   }
  ],
  "history": [
@@ -302,7 +346,7 @@
    "model": "gemini-2.0-flash",
    "announced": null,
    "retires": "2026-06-01",
-   "replacement": "gemini-3.5-flash",
+   "replacement": "gemini-3.6-flash",
    "note": "earliest shutdown date; Google's page gives no announcement date"
   },
   {
@@ -326,14 +370,6 @@
    "announced": "2026-03-31",
    "retires": "2026-06-30",
    "replacement": "Mistral Moderation 2"
-  },
-  {
-   "provider": "Google",
-   "model": "gemini-embedding-001",
-   "announced": null,
-   "retires": "2026-07-14",
-   "replacement": "gemini-embedding-2",
-   "note": "earliest shutdown date; Google's page gives no announcement date"
   },
   {
    "provider": "Mistral AI",
@@ -436,6 +472,22 @@
    "retires": "2026-11-17",
    "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
    "note": "earliest shutdown date; Google's page gives no announcement date"
+  },
+  {
+   "provider": "DeepSeek",
+   "model": "deepseek-chat and deepseek-reasoner (API names)",
+   "announced": "2026-04-24",
+   "retires": "2026-07-24",
+   "replacement": null,
+   "note": "discontinuation date given in DeepSeek's change log"
+  },
+  {
+   "provider": "DeepSeek",
+   "model": "DeepSeek-V4-Flash and V4-Flash-Vision-Exp",
+   "announced": null,
+   "retires": "2026-09-10",
+   "replacement": "DeepSeek-V4.1-Flash",
+   "note": "DeepSeek gives only the retirement date; old names temporarily routed to V4.1 Flash"
   }
  ]
 }
