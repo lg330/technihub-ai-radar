@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T23:15:48+00:00",
+ "generated_at": "2026-12-21T23:20:59+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1161,
-   "stories_7d": 7940,
+   "stories_24h": 1164,
+   "stories_7d": 7938,
    "spikes": {
     "openai+shutdown": {
      "now": 6,
@@ -56,35 +56,31 @@
      2
     ]
    ],
-   "as_of": "2026-12-21T23:15:48+00:00"
+   "as_of": "2026-12-21T23:20:59+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
    "sample_seconds": 120,
-   "posts_sampled": 4209,
-   "ai_posts_per_hour": 630,
+   "posts_sampled": 3767,
+   "ai_posts_per_hour": 540,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     330
-    ],
-    [
-     "Nvidia",
-     90
+     240
     ],
     [
      "Anthropic / Claude",
-     90
+     150
     ],
     [
-     "Microsoft Copilot",
-     60
+     "Nvidia",
+     120
     ],
     [
-     "xAI / Grok",
+     "Hugging Face",
      30
     ],
     [
@@ -92,7 +88,7 @@
      30
     ]
    ],
-   "as_of": "2026-12-21T23:15:48+00:00"
+   "as_of": "2026-12-21T23:20:59+00:00"
   },
   "x": {
    "ok": true,
@@ -419,21 +415,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 38465,
+    "stars": 38472,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 4959,
+    "stars": 4963,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 2806,
+    "stars": 2807,
     "about": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no de",
     "created": "2026-12-18"
    },
@@ -447,7 +443,7 @@
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1631,
+    "stars": 1632,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
@@ -461,7 +457,7 @@
    {
     "name": "rustyardorg/rustyard",
     "url": "https://github.com/rustyardorg/rustyard",
-    "stars": 1068,
+    "stars": 1070,
     "about": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
     "created": "2026-12-14"
    },
