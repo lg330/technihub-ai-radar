@@ -263,6 +263,65 @@
  },
  "topics": [
   {
+   "id": "t-csg-ai-assisted-cyberattack",
+   "title": "US billing firm CSG says it was hit by what it believes was a \"sophisticated, AI-assisted cyberattack\", disrupting bill payments for utilities, counties and telecom customers across the US",
+   "updated": "2026-12-21",
+   "status": "CSG's 18 Dec statement as quoted by Valley News, ForeThreat and HOL; CSG's service update (primary, 20 Dec); notices from DC Water and Mecklenburg County (primary)",
+   "editor": "TechniHub editor",
+   "summary": "CSG, a US billing and payments company, said on 18 Dec 2026 it had been hit by \"what we believe to be a sophisticated, AI-assisted cyberattack\", ForeThreat and HOL report. The attack disrupted payments through its CSG Forte platform from the night of 16 to 17 Dec, affecting water bills, county services and town tax payments, and Cord Cutters News reports that Comcast, DISH and Spectrum customers were also hit. CSG said late on 20 Dec that services \"are beginning to come back online in stages\".",
+   "known": [
+    [
+     "CSG said on 20 Dec that the timing of restoration \"will vary by customer and platform\".",
+     "https://www.csgi.com/csg-service-update"
+    ],
+    [
+     "Washington's water utility, DC Water, said it cannot print or mail bills and has suspended late fees and disconnections for nonpayment; drinking water is not affected.",
+     "https://www.dcwater.com/about-dc-water/media/news/dc-water-update-nationwide-billing-services-disruption"
+    ],
+    [
+     "Mecklenburg County, North Carolina, said card and e-check payments were unavailable for some services, including recycling centres, a landfill and air quality fees.",
+     "https://news.mecknc.gov/news/update-electronic-payment-outage-continues-affect-some-mecklenburg-county-services"
+    ],
+    [
+     "On Long Island, New York, the outage hit some electronic payments in Brookhaven, Riverhead and Southold, Long Island Guide reports.",
+     "https://www.longislandguide.com/2026/12/21/cyberattack-disrupts-municipal-payment-systems-across-long-island/"
+    ],
+    [
+     "CSG said on 19 Dec it is working with the FBI and other federal authorities, Valley News reports.",
+     "https://myvalleynews.com/blog/2026/12/18/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "CSG has not explained what made the attack AI-assisted, ForeThreat reports; its 20 Dec update does not mention AI.",
+     "https://forethreat.com/news/csg-forte-security-outage-dec-2026/"
+    ],
+    [
+     "CSG has not said how the attackers got in or who was responsible, HOL reports.",
+     "https://hol.org/blog/csg-forte-cyberattack-outage"
+    ],
+    [
+     "CSG has not said whether customer data was compromised, Valley News reports. DC Water says it has no indication that its customers' data or payment information was.",
+     "https://myvalleynews.com/blog/2026/12/18/security-incident-at-major-payment-vendor-disrupts-isp-billing-equipment-activations-and-online-portals/"
+    ]
+   ],
+   "claims": [
+    [
+     "CSG handles billing, customer care and payments for more than 900 companies, Cord Cutters News reports.",
+     "https://cordcuttersnews.com/massive-cyberattack-that-hit-comcast-dish-spectrum-is-still-causing-issues-even-as-systems-come-back-online/"
+    ],
+    [
+     "Forte says it serves about 175,000 merchants and handles more than $195 billion in payments a year, HOL reports.",
+     "https://hol.org/blog/csg-forte-cyberattack-outage"
+    ],
+    [
+     "26 of the 30 parts of Forte's payment platform were still degraded early on 21 Dec, ForeThreat reports, citing the company's status page.",
+     "https://forethreat.com/news/csg-forte-security-outage-dec-2026/"
+    ]
+   ],
+   "act": "If you could not pay a US bill online, check the biller's own website for other ways to pay and whether late fees are paused, and be wary of messages offering a new payment link."
+  },
+  {
    "id": "t-bangladesh-banks-cyberattacks",
    "title": "Bangladesh's central bank bars lenders from restarting digital banking until it is \"100 percent safe\" after at least 25 banks curb services over cyberattack threats; official says AI agents hit the national savings system",
    "updated": "2026-12-21",
