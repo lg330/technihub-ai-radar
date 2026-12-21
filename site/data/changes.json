@@ -1,34 +1,6 @@
 {
  "events": [
   {
-   "kind": "system",
-   "level": "info",
-   "text": "Change log started (baseline recorded)",
-   "link": null,
-   "t": "2026-12-03T17:51:38+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-143270 (llm)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143270",
-   "t": "2026-12-04T06:13:49+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-143210 (llm)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143210",
-   "t": "2026-12-04T06:13:49+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-143161 (llm)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143161",
-   "t": "2026-12-04T06:13:49+00:00"
-  },
-  {
    "kind": "security",
    "level": "watch",
    "text": "New HIGH AI-software vulnerability CVE-2026-143138 (llm)",
@@ -2785,7 +2757,49 @@
    "text": "Tools for AI agents: 100,391 (+1,215 since last count)",
    "link": null,
    "t": "2026-12-21T03:08:49+00:00"
+  },
+  {
+   "kind": "graveyard",
+   "level": "info",
+   "text": "Retirement announced: Cohere parse-v5.0",
+   "link": null,
+   "t": "2026-12-21T08:16:24+00:00"
+  },
+  {
+   "kind": "graveyard",
+   "level": "info",
+   "text": "Retirement announced: Google gemini-embedding-001",
+   "link": null,
+   "t": "2026-12-21T08:16:24+00:00"
+  },
+  {
+   "kind": "graveyard",
+   "level": "info",
+   "text": "Retirement announced: OpenAI gpt-4o-transcribe, gpt-4o-mini-transcribe, gpt-4o-transcribe-diarize",
+   "link": null,
+   "t": "2026-12-21T08:16:24+00:00"
+  },
+  {
+   "kind": "graveyard",
+   "level": "info",
+   "text": "Retirement announced: OpenAI gpt-5.4-nano",
+   "link": null,
+   "t": "2026-12-21T08:16:24+00:00"
+  },
+  {
+   "kind": "graveyard",
+   "level": "info",
+   "text": "Retirement announced: OpenAI gpt-realtime, gpt-realtime-mini, gpt-audio, gpt-audio-mini",
+   "link": null,
+   "t": "2026-12-21T08:16:24+00:00"
+  },
+  {
+   "kind": "graveyard",
+   "level": "info",
+   "text": "Retirement announced: OpenAI tts-1-hd and gpt-4o-mini-tts",
+   "link": null,
+   "t": "2026-12-21T08:16:24+00:00"
   }
  ],
- "generated_at": "2026-12-21T08:09:39+00:00"
+ "generated_at": "2026-12-21T08:16:24+00:00"
 }
