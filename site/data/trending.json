@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:37:36+00:00",
+ "generated_at": "2026-12-21T14:33:19+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,12 +70,12 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 12
+   "items": 13
   },
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 16
+   "items": 17
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 29,
- "headlines_7d_sample": 343,
+ "headlines_24h": 34,
+ "headlines_7d_sample": 344,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
-   "lift": 35.5,
+   "lift": 30.4,
    "examples": [
     {
      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
@@ -114,7 +114,7 @@
    "term": "passes",
    "count": 3,
    "prev": 0,
-   "lift": 35.5,
+   "lift": 30.4,
    "examples": [
     {
      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
@@ -137,10 +137,10 @@
    "term": "against",
    "count": 3,
    "prev": 3,
-   "lift": 8.9,
+   "lift": 7.6,
    "examples": [
     {
-     "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+     "title": "China threatens measures against US laws to restrict AI chip exports",
      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
     },
@@ -160,7 +160,7 @@
    "term": "data",
    "count": 3,
    "prev": 10,
-   "lift": 3.2,
+   "lift": 2.8,
    "examples": [
     {
      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -183,7 +183,7 @@
    "term": "nvidia",
    "count": 4,
    "prev": 33,
-   "lift": 1.4,
+   "lift": 1.2,
    "examples": [
     {
      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
