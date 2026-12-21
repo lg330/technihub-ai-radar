@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:32:42+00:00",
+ "generated_at": "2026-12-21T13:32:06+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,19 +80,47 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 3
   }
  ],
- "headlines_24h": 28,
+ "headlines_24h": 29,
  "headlines_7d_sample": 343,
  "baseline_note": null,
  "rising": [
   {
-   "term": "senate",
+   "term": "openai shuts",
    "count": 3,
-   "prev": 3,
-   "lift": 9.2,
+   "prev": 0,
+   "lift": 35.5,
    "examples": [
+    {
+     "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+     "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
+   "term": "passes",
+   "count": 3,
+   "prev": 0,
+   "lift": 35.5,
+   "examples": [
+    {
+     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+     "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+     "domain": "Engadget"
+    },
     {
      "title": "US Senate passes export-control bill amid Nvidia concerns",
      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
@@ -102,11 +130,6 @@
      "title": "US Senate passes new chip export controls",
      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
      "domain": "TechCrunch"
-    },
-    {
-     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-     "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-     "domain": "CNBC"
     }
    ]
   },
@@ -114,17 +137,17 @@
    "term": "against",
    "count": 3,
    "prev": 3,
-   "lift": 9.2,
+   "lift": 8.9,
    "examples": [
-    {
-     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-     "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-     "domain": "Ars Technica"
-    },
     {
      "title": "China threatens 'measures' against US laws to restrict AI chip exports",
      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
+    },
+    {
+     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+     "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "domain": "Ars Technica"
     },
     {
      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
@@ -137,7 +160,7 @@
    "term": "data",
    "count": 3,
    "prev": 10,
-   "lift": 3.3,
+   "lift": 3.2,
    "examples": [
     {
      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
@@ -157,25 +180,25 @@
    ]
   },
   {
-   "term": "openai",
-   "count": 3,
-   "prev": 18,
-   "lift": 1.9,
+   "term": "nvidia",
+   "count": 4,
+   "prev": 33,
+   "lift": 1.4,
    "examples": [
     {
-     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+     "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+     "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Nvidia customer Megaspeed could face further action in Singapore",
+     "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
      "domain": "CNBC"
     },
     {
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-     "domain": "The Verge"
+     "title": "US Senate passes export-control bill amid Nvidia concerns",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+     "domain": "The Guardian"
     }
    ]
   }
