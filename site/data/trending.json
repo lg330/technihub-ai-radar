@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T01:48:01+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-21T02:47:34+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -74,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 15
+   "items": 16
   },
   {
    "outlet": "Engadget",
@@ -82,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 20,
- "headlines_7d_sample": 340,
+ "headlines_24h": 21,
+ "headlines_7d_sample": 341,
  "baseline_note": null,
  "rising": [
   {
    "term": "senate",
    "count": 3,
    "prev": 3,
-   "lift": 12.8,
+   "lift": 12.2,
    "examples": [
     {
      "title": "US Senate passes export-control bill amid Nvidia concerns",
@@ -111,10 +112,15 @@
   },
   {
    "term": "openai",
-   "count": 3,
+   "count": 4,
    "prev": 16,
-   "lift": 3.0,
+   "lift": 3.8,
    "examples": [
+    {
+     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "domain": "The Verge"
+    },
     {
      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
@@ -124,11 +130,6 @@
      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
      "domain": "The Verge"
-    },
-    {
-     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-     "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-     "domain": "Wired"
     }
    ]
   }
