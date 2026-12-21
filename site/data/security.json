@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:32:34+00:00",
+ "generated_at": "2026-12-21T11:31:07+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -37,6 +37,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155266"
   },
   {
+   "id": "CVE-2026-155368",
+   "keyword": "llm",
+   "published": "2026-12-17T23:21:13.877",
+   "severity": [
+    "HIGH",
+    7.2
+   ],
+   "summary": "Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authenticated tenant member access. Attackers with minimal roles can request lighthouse-configurations or lighthouse/providers ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368"
+  },
+  {
    "id": "CVE-2026-142469",
    "keyword": "openai",
    "published": "2026-12-17T15:23:23.263",
@@ -70,6 +81,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-154156"
   },
   {
+   "id": "CVE-2026-154377",
+   "keyword": "llm",
+   "published": "2026-12-16T18:19:29.553",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "AxonHub before 1.0.0-rc.6 contains a missing authorization vulnerability that allows authenticated users to read other projects' RequestExecution data by querying the GraphQL node resolver. Attackers with any account or service account API key can enumerate sequential RequestExec",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-154377"
+  },
+  {
    "id": "CVE-2026-154355",
    "keyword": "vllm",
    "published": "2026-12-16T18:19:20.510",
@@ -81,12 +103,207 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-154355"
   },
   {
+   "id": "CVE-2026-146221",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:46.283",
+   "severity": [
+    "HIGH",
+    8.1
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not pass a BPF reqsk to an MPTCP listener\n\nA slab-out-of-bounds write and a panic can occur if a tc BPF program\nthat validates SYN cookies assigns an ACK to a TCP listener, and the ACK\nthen goes to an MP",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146221"
+  },
+  {
    "id": "CVE-2026-146215",
    "keyword": "openai",
    "published": "2026-12-16T16:19:45.530",
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nocfs2: don't free a NULL chunk in ocfs2_local_quota_add_chunk()\n\nocfs2_local_quota_add_chunk() allocates the in-memory chunk only after the\nlocal quota file has been extended.  If ocfs2_extend_no_holes() or\nocfs",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146215"
+  },
+  {
+   "id": "CVE-2026-146206",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:44.377",
+   "severity": [
+    "HIGH",
+    7.7
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: openvswitch: make transport checksums writable\n\nOVS can still rewrite an IP address after transport-header extraction\nfails. The checksum helpers check skb->len, which includes non-linear\ndata, before direc",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146206"
+  },
+  {
+   "id": "CVE-2026-146197",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:42.490",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nhugetlbfs: fix unmapping folios from private VMAs\n\nhugetlb_unmap_file_folio() assumes vm_private_data points to a struct\nhugetlb_vma_lock when hugetlb_vma_trylock_write() fails. Since hugetlb VMA\nlocking was ext",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146197"
+  },
+  {
+   "id": "CVE-2026-146162",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:34.580",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: pm: don't let listeners pin their netns\n\nFor a \"signal\" endpoint with a port, the in-kernel path manager creates a\nlistening MPTCP socket with sock_create_kern(). This socket is released\nwhen the endpoint",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146162"
+  },
+  {
+   "id": "CVE-2026-146158",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:34.100",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nblock: bounce user PI when writes may remap reference tags\n\nOn an io_uring O_DIRECT write, bio_integrity_map_user() can attach the\ncaller's protection information (PI) buffer directly to the bio. The\nblock layer",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146158"
+  },
+  {
+   "id": "CVE-2026-146132",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:30.497",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: free a replaced child\n\nWhen an associated child retransmits an ASSOC REQ, the coordinator\nremoves the old entry from the list but never frees it.  It also\nincrements wpan_dev->nchildren even though th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146132"
+  },
+  {
+   "id": "CVE-2026-146131",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:30.303",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmac802154: look up children by extended address\n\nThe source address of an ASSOC REQ is always an extended address, but\nmac802154_process_association_req() builds the lookup key with the\naddress mode chosen for t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146131"
+  },
+  {
+   "id": "CVE-2026-146097",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:25.313",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA: FCP: avoid leaking uninitialized heap memory in fcp_ioctl_cmd()\n\nfcp_ioctl_cmd() allocates the request/response buffer with kmalloc(). If\nuserspace invokes FCP_IOCTL_CMD with opcode == FCP_USB_REBOOT,\nreq_",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146097"
+  },
+  {
+   "id": "CVE-2026-146093",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:24.820",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure\n\nalloc_branch_attr() gets the branch attribute from\nmlx5e_clone_flow_attr_for_post_act(), which also allocates its\nparse_attr. When the branch acti",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146093"
+  },
+  {
+   "id": "CVE-2026-146074",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:22.240",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not BUG on an unreadable urgent byte\n\ntcp_urg() checks that the urgent byte offset is within skb->len and\nthen calls skb_copy_bits(). The byte can still lie in an unreadable\nDevice Memory fragment. In th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146074"
+  },
+  {
+   "id": "CVE-2026-146043",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:18.380",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: drain the queues of a listen() that fails\n\nIf listen() fails on a TCP socket that has listened before, the sockets\nof connections from the earlier listen() can leak, together with their\nnetwork namespace.\n\n",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146043"
+  },
+  {
+   "id": "CVE-2026-146033",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:17.163",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack\n\nct_seq_show() takes a reference on a conntrack it found by a lockless\nwalk of the hash table, but never checks that the conntrack is\nconf",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146033"
+  },
+  {
+   "id": "CVE-2026-146023",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:15.857",
+   "severity": [
+    "HIGH",
+    7.5
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: do not wait for a running gc in ip6_dst_gc()\n\nWith more than net.ipv6.route.gc_thresh cached routes, CPUs that\nallocate an IPv6 route while the route garbage collector runs can stall\nfor as many gc runs as",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146023"
+  },
+  {
+   "id": "CVE-2026-146016",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:15.017",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: fix zero-length, MSG_OOB and MSG_ERRQUEUE reads\n\nOn a vsock socket in a sockmap, vsock_bpf_recvmsg() sends zero-length,\nMSG_OOB and MSG_ERRQUEUE reads down the sockmap path whenever the psock\nqueue ha",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146016"
+  },
+  {
+   "id": "CVE-2026-146015",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:14.897",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: release sock lock while waiting for data in recvmsg\n\nvsock_bpf_recvmsg() sleeps in vsock_msg_wait_data() with the socket lock\nheld, so the virtio delivery worker, which needs that lock, deadlocks\nwith",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146015"
+  },
+  {
+   "id": "CVE-2026-146014",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:14.750",
+   "severity": [
+    "HIGH",
+    7.0
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: clear inet_opt in the child of an IPv6 listener\n\nWith SELinux, an IPv6 MPTCP listener and its children can cause a double\nfree of one CIPSO option, and then a use-after-free read of it, if\nNetLabel uses C",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146014"
+  },
+  {
+   "id": "CVE-2026-146011",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:14.363",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: drain the queues of a listen() that fails\n\nSockets and their network namespace can leak, if a handshake completes\nwhile listen() fails on an MPTCP socket that has listened before.\n\nmptcp_listen() passes t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146011"
+  },
+  {
+   "id": "CVE-2026-146010",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:14.223",
+   "severity": [
+    "HIGH",
+    8.2
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: fix dummy mapping of overlapping segments\n\nAn MPTCP socket that has fallen back to TCP can silently lose received\ndata if a segment partly overlaps data received earlier, and recv() then\nblocks, returning",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146010"
+  },
+  {
+   "id": "CVE-2026-146008",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:13.990",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: initialize drop_req in subflow_init_req()\n\nWith CONFIG_MPTCP and SO_REUSEPORT migration, which\nnet.ipv4.tcp_migrate_req=1 or a BPF program enables, TCP sockets can\nleak until reboot, and each keeps its ne",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146008"
+  },
+  {
+   "id": "CVE-2026-146007",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:13.877",
+   "severity": [
+    "HIGH",
+    7.5
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: leave an orphan's DATA_FIN to the worker\n\nClosed MPTCP sockets can leak until reboot, with the data in their\nreceive queues, which can exhaust tcp_mem and stall other TCP\nconnections.\n\nOnce close() has re",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146007"
+  },
+  {
+   "id": "CVE-2026-145930",
+   "keyword": "llm",
+   "published": "2026-12-16T16:19:03.337",
+   "severity": [
+    "HIGH",
+    7.8
+   ],
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930"
   },
   {
    "id": "CVE-2026-135413",
@@ -120,6 +337,28 @@
    ],
    "summary": "AudioMuse-AI 3.7.0 before 3.8.1 contains a server-side request forgery vulnerability that allows authenticated users to send server-side POST requests via the ollama_server_url parameter. Attackers can append /api/generate to a query string in chatPlaylist requests to bypass vali",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-152623"
+  },
+  {
+   "id": "CVE-2026-151927",
+   "keyword": "llm",
+   "published": "2026-12-14T22:19:27.947",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "BaaRai ARTEX before 0.7.1 runs the agent command executor as root in the server's container and PID namespace, allowing agent shell code to read server secrets and signing keys. Attackers achieving shell execution through prompt injection can read /proc/<server-pid>/environ and /",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151927"
+  },
+  {
+   "id": "CVE-2026-151891",
+   "keyword": "llm",
+   "published": "2026-12-14T22:19:22.353",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "BaaRai ARTEX before 0.7.2 contains a server-side request forgery vulnerability that allows authenticated operators to bypass the model-URL guard by saving LLM profiles with internal base_url values. Agent task completions via providerForProfile and applyLLM POST to the unvalidate",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-151891"
   },
   {
    "id": "CVE-2026-151245",
