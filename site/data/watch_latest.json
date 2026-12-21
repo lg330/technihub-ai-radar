@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:31:04+00:00",
+ "generated_at": "2026-12-21T16:46:15+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 80,
+    "latency_ms": 68,
     "ai_failed": null,
     "ai_note": null
    },
@@ -26,12 +26,12 @@
    "cat": "model",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "unknown",
+   "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 102,
+    "latency_ms": 133,
     "ai_failed": null,
     "ai_note": null
    },
@@ -67,7 +67,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 202,
+    "latency_ms": 194,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -85,7 +85,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 281,
+    "latency_ms": 293,
     "ai_failed": null,
     "ai_note": null
    },
@@ -103,7 +103,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 142,
+    "latency_ms": 71,
     "ai_failed": null,
     "ai_note": null
    },
@@ -121,7 +121,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 156,
+    "latency_ms": 141,
     "ai_failed": null,
     "ai_note": null
    },
@@ -139,7 +139,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 110,
+    "latency_ms": 93,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 429: rate limit or quota"
    },
@@ -152,12 +152,12 @@
    "cat": "model",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "unknown",
+   "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 230,
+    "latency_ms": 255,
     "ai_failed": null,
     "ai_note": null
    },
@@ -175,7 +175,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 425,
+    "latency_ms": 124,
     "ai_failed": null,
     "ai_note": null
    },
@@ -193,7 +193,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 534,
+    "latency_ms": 727,
     "ai_failed": null,
     "ai_note": null
    },
@@ -211,7 +211,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 282,
+    "latency_ms": 412,
     "ai_failed": null,
     "ai_note": null
    },
@@ -224,12 +224,12 @@
    "cat": "model",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "unknown",
+   "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 203,
+    "latency_ms": 136,
     "ai_failed": null,
     "ai_note": null
    },
@@ -247,7 +247,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 658,
+    "latency_ms": 268,
     "ai_failed": null,
     "ai_note": null
    },
@@ -265,7 +265,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 109,
+    "latency_ms": 42,
     "ai_failed": null,
     "ai_note": null
    },
@@ -283,7 +283,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 59,
+    "latency_ms": 51,
     "ai_failed": null,
     "ai_note": null
    },
@@ -301,7 +301,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 25,
+    "latency_ms": 15,
     "ai_failed": null,
     "ai_note": null
    },
@@ -319,7 +319,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 86,
+    "latency_ms": 50,
     "ai_failed": null,
     "ai_note": null
    },
@@ -330,14 +330,14 @@
    "id": "huggingface",
    "name": "Hugging Face",
    "cat": "cloud",
-   "status": "unknown",
-   "basis": "no data",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
    "company": null,
    "incidents": [],
    "api": {
-    "state": "probe_issue",
-    "http": 429,
-    "latency_ms": null,
+    "state": "ok",
+    "http": 200,
+    "latency_ms": 146,
     "ai_failed": null,
     "ai_note": null
    },
@@ -355,7 +355,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 31,
+    "latency_ms": 63,
     "ai_failed": null,
     "ai_note": null
    },
@@ -368,12 +368,12 @@
    "cat": "cloud",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "unknown",
+   "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 141,
+    "latency_ms": 102,
     "ai_failed": null,
     "ai_note": null
    },
@@ -386,12 +386,12 @@
    "cat": "cloud",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "unknown",
+   "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 37,
+    "latency_ms": 220,
     "ai_failed": null,
     "ai_note": null
    },
@@ -409,7 +409,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 257,
+    "latency_ms": 196,
     "ai_failed": null,
     "ai_note": null
    },
@@ -420,9 +420,9 @@
    "id": "baseten",
    "name": "Baseten",
    "cat": "cloud",
-   "status": "unknown",
-   "basis": "no data",
-   "company": "unknown",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
    "incidents": [],
    "api": null,
    "check": null,
@@ -468,14 +468,21 @@
    "id": "deepgram",
    "name": "Deepgram",
    "cat": "app",
-   "status": "up",
-   "basis": "our measurement (API answered; no key used)",
-   "company": "unknown",
-   "incidents": [],
+   "status": "degraded",
+   "basis": "provider statement",
+   "company": "minor",
+   "incidents": [
+    {
+     "name": "Voice Agent third-party provider instability (Google)",
+     "impact": "major",
+     "status": "investigating",
+     "updated": "2026-12-11T21:00:20.467Z"
+    }
+   ],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 412,
+    "latency_ms": 99,
     "ai_failed": null,
     "ai_note": null
    },
@@ -488,12 +495,12 @@
    "cat": "app",
    "status": "up",
    "basis": "our measurement (API answered; no key used)",
-   "company": "unknown",
+   "company": "none",
    "incidents": [],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 267,
+    "latency_ms": 173,
     "ai_failed": null,
     "ai_note": null
    },
@@ -511,7 +518,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 90,
+    "latency_ms": 62,
     "ai_failed": null,
     "ai_note": null
    },
@@ -522,9 +529,9 @@
    "id": "runway",
    "name": "Runway",
    "cat": "app",
-   "status": "unknown",
-   "basis": "no data",
-   "company": "unknown",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
    "incidents": [],
    "api": null,
    "check": null,
@@ -546,9 +553,9 @@
    "id": "ideogram",
    "name": "Ideogram",
    "cat": "app",
-   "status": "unknown",
-   "basis": "no data",
-   "company": "unknown",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
    "incidents": [],
    "api": null,
    "check": null,
@@ -570,9 +577,9 @@
    "id": "synthesia",
    "name": "Synthesia",
    "cat": "app",
-   "status": "unknown",
-   "basis": "no data",
-   "company": "unknown",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
    "incidents": [],
    "api": null,
    "check": null,
@@ -613,9 +620,9 @@
    "id": "grammarly",
    "name": "Grammarly",
    "cat": "app",
-   "status": "unknown",
-   "basis": "no data",
-   "company": "unknown",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
    "incidents": [],
    "api": null,
    "check": null,
@@ -668,7 +675,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 56,
+    "latency_ms": 331,
     "ai_failed": null,
     "ai_note": null
    },
@@ -679,9 +686,9 @@
    "id": "github_copilot",
    "name": "GitHub Copilot",
    "cat": "code",
-   "status": "unknown",
-   "basis": "no data",
-   "company": "unknown",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
    "incidents": [],
    "api": null,
    "check": null,
@@ -703,9 +710,9 @@
    "id": "windsurf",
    "name": "Windsurf",
    "cat": "code",
-   "status": "unknown",
-   "basis": "no data",
-   "company": "unknown",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
    "incidents": [],
    "api": null,
    "check": null,
@@ -739,9 +746,9 @@
    "id": "pinecone",
    "name": "Pinecone",
    "cat": "infra",
-   "status": "unknown",
-   "basis": "no data",
-   "company": "unknown",
+   "status": "up",
+   "basis": "provider statement",
+   "company": "none",
    "incidents": [],
    "api": null,
    "check": null,
