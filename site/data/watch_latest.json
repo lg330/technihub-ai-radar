@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:16:03+00:00",
+ "generated_at": "2026-12-22T15:31:04+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 141,
+    "latency_ms": 117,
     "ai_failed": null,
     "ai_note": null
    },
@@ -31,7 +31,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 123,
+    "latency_ms": 104,
     "ai_failed": null,
     "ai_note": null
    },
@@ -49,7 +49,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 1169,
+    "latency_ms": 478,
     "ai_failed": null,
     "ai_note": null
    },
@@ -60,14 +60,21 @@
    "id": "mistral",
    "name": "Mistral AI (Le Chat)",
    "cat": "model",
-   "status": "up",
-   "basis": "our measurement (API answered; no key used)",
-   "company": "none",
-   "incidents": [],
+   "status": "degraded",
+   "basis": "provider statement",
+   "company": "minor",
+   "incidents": [
+    {
+     "name": "Kong connections dropped twice on 22.12.2026",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2026-12-22T07:27:32-08:00"
+    }
+   ],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 209,
+    "latency_ms": 203,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -85,7 +92,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 373,
+    "latency_ms": 286,
     "ai_failed": null,
     "ai_note": null
    },
@@ -103,7 +110,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 149,
+    "latency_ms": 125,
     "ai_failed": null,
     "ai_note": null
    },
@@ -121,7 +128,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 161,
+    "latency_ms": 162,
     "ai_failed": null,
     "ai_note": null
    },
@@ -139,7 +146,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 89,
+    "latency_ms": 80,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 429: rate limit or quota"
    },
@@ -157,7 +164,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 359,
+    "latency_ms": 207,
     "ai_failed": null,
     "ai_note": null
    },
@@ -175,7 +182,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 383,
+    "latency_ms": 188,
     "ai_failed": null,
     "ai_note": null
    },
@@ -193,7 +200,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 796,
+    "latency_ms": 623,
     "ai_failed": null,
     "ai_note": null
    },
@@ -211,7 +218,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 416,
+    "latency_ms": 444,
     "ai_failed": null,
     "ai_note": null
    },
@@ -229,7 +236,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 317,
+    "latency_ms": 157,
     "ai_failed": null,
     "ai_note": null
    },
@@ -247,7 +254,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 214,
+    "latency_ms": 249,
     "ai_failed": null,
     "ai_note": null
    },
@@ -265,7 +272,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 282,
+    "latency_ms": 118,
     "ai_failed": null,
     "ai_note": null
    },
@@ -283,7 +290,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 172,
+    "latency_ms": 72,
     "ai_failed": null,
     "ai_note": null
    },
@@ -301,7 +308,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 88,
+    "latency_ms": 63,
     "ai_failed": null,
     "ai_note": null
    },
@@ -319,7 +326,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 157,
+    "latency_ms": 99,
     "ai_failed": null,
     "ai_note": null
    },
@@ -337,7 +344,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 214,
+    "latency_ms": 205,
     "ai_failed": null,
     "ai_note": null
    },
@@ -355,7 +362,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 67,
+    "latency_ms": 58,
     "ai_failed": null,
     "ai_note": null
    },
@@ -373,7 +380,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 94,
+    "latency_ms": 198,
     "ai_failed": null,
     "ai_note": null
    },
@@ -391,7 +398,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 290,
+    "latency_ms": 112,
     "ai_failed": null,
     "ai_note": null
    },
@@ -409,7 +416,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 265,
+    "latency_ms": 348,
     "ai_failed": null,
     "ai_note": null
    },
@@ -489,7 +496,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 179,
+    "latency_ms": 462,
     "ai_failed": null,
     "ai_note": null
    },
@@ -507,7 +514,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 225,
+    "latency_ms": 321,
     "ai_failed": null,
     "ai_note": null
    },
@@ -525,7 +532,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 309,
+    "latency_ms": 53,
     "ai_failed": null,
     "ai_note": null
    },
@@ -682,7 +689,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 252,
+    "latency_ms": 263,
     "ai_failed": null,
     "ai_note": null
    },
