@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:17:40+00:00",
+ "generated_at": "2026-12-22T16:18:21+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,38 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 62,
- "headlines_7d_sample": 345,
+ "headlines_24h": 61,
+ "headlines_7d_sample": 343,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "chip exports",
-   "count": 3,
-   "prev": 1,
-   "lift": 8.3,
-   "examples": [
-    {
-     "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
-     "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Nvidia scandal propels Congress to crack down on chip exports",
-     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "domain": "The Verge"
-    },
-    {
-     "title": "China vows measures against US laws to restrict AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
   {
    "term": "restrictions",
    "count": 3,
    "prev": 1,
-   "lift": 8.3,
+   "lift": 8.4,
    "examples": [
     {
      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -135,9 +112,9 @@
   },
   {
    "term": "house",
-   "count": 4,
+   "count": 3,
    "prev": 2,
-   "lift": 7.4,
+   "lift": 5.6,
    "examples": [
     {
      "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -145,14 +122,37 @@
      "domain": "CNBC"
     },
     {
-     "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-     "domain": "The Guardian"
-    },
-    {
      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
      "domain": "The Guardian"
+    },
+    {
+     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "talk",
+   "count": 3,
+   "prev": 3,
+   "lift": 4.2,
+   "examples": [
+    {
+     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+     "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Meta Muses can now talk to each other",
+     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "domain": "The Verge"
     }
    ]
   },
@@ -160,7 +160,7 @@
    "term": "congress",
    "count": 3,
    "prev": 4,
-   "lift": 3.3,
+   "lift": 3.4,
    "examples": [
     {
      "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -203,29 +203,6 @@
    ]
   },
   {
-   "term": "openai",
-   "count": 9,
-   "prev": 22,
-   "lift": 2.2,
-   "examples": [
-    {
-     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
-  {
    "term": "jensen huang",
    "count": 3,
    "prev": 7,
@@ -245,6 +222,52 @@
      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
      "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
      "domain": "The New York Times"
+    }
+   ]
+  },
+  {
+   "term": "openai",
+   "count": 8,
+   "prev": 23,
+   "lift": 1.9,
+   "examples": [
+    {
+     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
+   "term": "muse",
+   "count": 3,
+   "prev": 12,
+   "lift": 1.3,
+   "examples": [
+    {
+     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+     "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+     "domain": "Engadget"
     }
    ]
   },
