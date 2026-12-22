@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-22T02:16:21+00:00",
+ "generated_at": "2026-12-22T03:16:27+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-156593",
+   "keyword": "openai",
+   "published": "2026-12-22T02:19:13.790",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A flaw has been found in sgl-project SGLang up to 1.0.1. This vulnerability affects the function decode_reasoning_state of the file python/sglang/srt/entrypoints/openai/responses_adapters.py of the component OpenAI Responses API. This manipulation of the argument encrypted_conten",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156593"
+  },
   {
    "id": "CVE-2026-115855",
    "keyword": "model context protocol",
