@@ -1,8 +1,112 @@
 {
- "generated_at": "2026-12-22T14:16:07+00:00",
+ "generated_at": "2026-12-22T15:16:06+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-157623",
+   "keyword": "llm",
+   "published": "2026-12-22T14:21:07.830",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracepoint: Defer static call switching for faultable tracepoints\n\nClosing a perf event on a system call tracepoint can crash a task that\nis entering a system call at the same time.  With perf and ftrace both\ntr",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157623"
+  },
+  {
+   "id": "CVE-2026-157615",
+   "keyword": "llm",
+   "published": "2026-12-22T14:21:06.890",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nperf: Fix use-after-free read of ctx->task in event_function_call()\n\nevent_function_call() loads ctx->task without taking a reference and\npasses the pointer to task_function_call(), which reads task_cpu() of\nit ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157615"
+  },
+  {
+   "id": "CVE-2026-157554",
+   "keyword": "llm",
+   "published": "2026-12-22T14:20:58.407",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: dcb: flush rewrite table on device unregister\n\nIn dcbnl_flush_dev(), which is called upon NETDEV_UNREGISTER for net\ndevices with dcbnl_ops, only entries in dcb_app_list matching\ndev->ifindex are freed. The ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157554"
+  },
+  {
+   "id": "CVE-2026-157553",
+   "keyword": "llm",
+   "published": "2026-12-22T14:20:58.287",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nteam: validate the length of U32 and S32 option data\n\nIn team_nl_options_set_doit(), the policy for TEAM_ATTR_OPTION_DATA in\nteam_attr_option_nl_policy is NLA_BINARY because the payload layout\nvaries with the op",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157553"
+  },
+  {
+   "id": "CVE-2026-157524",
+   "keyword": "llm",
+   "published": "2026-12-22T14:20:54.810",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: don't let __tcp_set_rto() return 0\n\ntcp_retransmit_timer() backs off by doubling icsk_rto, so the backoff\nonly works if icsk_rto is nonzero.\n\n__tcp_set_rto() adds srtt_us >> 3 and rttvar_us with no lower bo",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157524"
+  },
+  {
+   "id": "CVE-2026-157523",
+   "keyword": "llm",
+   "published": "2026-12-22T14:20:54.663",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: bound the rto_min of a route in tcp_rto_min()\n\nFor a route with a locked RTAX_RTO_MIN, tcp_rto_min() returns the metric\nas it is, and that can be any 32-bit number of milliseconds. All other\nways to set the",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157523"
+  },
+  {
+   "id": "CVE-2026-157443",
+   "keyword": "llm",
+   "published": "2026-12-22T14:20:45.003",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ncan: j1939: avoid address-claim timer deadlock\n\nj1939_ac_process() holds priv->lock while synchronously canceling an\nECU's address-claim hrtimer. The timer callback takes the same lock. If the\ncallback starts on",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157443"
+  },
+  {
+   "id": "CVE-2026-157434",
+   "keyword": "llm",
+   "published": "2026-12-22T14:20:43.910",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: libfc: Fix rport kref leak in fc_rport_enter_ready()\n\nfc_rport_enter_ready() takes a reference on the rport unconditionally, but\nonly queues event_work, whose handler drops that reference, when no event\nis",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157434"
+  },
+  {
+   "id": "CVE-2026-157357",
+   "keyword": "anthropic",
+   "published": "2026-12-22T14:20:35.067",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: do not count psock->ingress_skb as data to read\n\nA blocking recv() on a vsock socket in a sockmap can keep sleeping\nafter its data has become readable, until its timeout or a signal.\n\nvsock_sk_has_dat",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157357"
+  },
+  {
+   "id": "CVE-2026-146363",
+   "keyword": "llm",
+   "published": "2026-12-22T14:19:44.390",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nfirewire: core: defer old_rom assignment until kmemdup() succeeds\n\nIn read_config_rom(), old_rom is declared with __free(kfree) and assigned\ndevice->config_rom before calling kmemdup(). If kmemdup() fails and re",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146363"
+  },
+  {
+   "id": "CVE-2026-146287",
+   "keyword": "llm",
+   "published": "2026-12-22T14:19:35.057",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: don't charge a shared page twice at accept()\n\naccept() of an MPTCP connection that has already received data can leak\none page of memory cgroup charge, and the leaked charges can get the\nserver OOM killed",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146287"
+  },
+  {
+   "id": "CVE-2026-146286",
+   "keyword": "llm",
+   "published": "2026-12-22T14:19:34.947",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: don't charge the backlog twice at accept()\n\naccept() can permanently overcharge the memory cgroup of an MPTCP\nserver, so the server can be OOM killed, if the new connection received\ndata while its MPTCP s",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146286"
+  },
+  {
+   "id": "CVE-2026-146285",
+   "keyword": "llm",
+   "published": "2026-12-22T14:19:34.820",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: reclaim forward memory after coalescing skbs\n\nIf MPTCP sockets receive many small segments whose data stays queued,\nTCP can stall on the whole host, and an MPTCP server can be OOM killed\nin its memory cgr",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146285"
+  },
   {
    "id": "CVE-2026-156593",
    "keyword": "openai",
@@ -272,115 +376,6 @@
    ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: do not wait for a running gc in ip6_dst_gc()\n\nWith more than net.ipv6.route.gc_thresh cached routes, CPUs that\nallocate an IPv6 route while the route garbage collector runs can stall\nfor as many gc runs as",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146023"
-  },
-  {
-   "id": "CVE-2026-146016",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:15.017",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: fix zero-length, MSG_OOB and MSG_ERRQUEUE reads\n\nOn a vsock socket in a sockmap, vsock_bpf_recvmsg() sends zero-length,\nMSG_OOB and MSG_ERRQUEUE reads down the sockmap path whenever the psock\nqueue ha",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146016"
-  },
-  {
-   "id": "CVE-2026-146015",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:14.897",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: release sock lock while waiting for data in recvmsg\n\nvsock_bpf_recvmsg() sleeps in vsock_msg_wait_data() with the socket lock\nheld, so the virtio delivery worker, which needs that lock, deadlocks\nwith",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146015"
-  },
-  {
-   "id": "CVE-2026-146014",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:14.750",
-   "severity": [
-    "HIGH",
-    7.0
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: clear inet_opt in the child of an IPv6 listener\n\nWith SELinux, an IPv6 MPTCP listener and its children can cause a double\nfree of one CIPSO option, and then a use-after-free read of it, if\nNetLabel uses C",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146014"
-  },
-  {
-   "id": "CVE-2026-146011",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:14.363",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: drain the queues of a listen() that fails\n\nSockets and their network namespace can leak, if a handshake completes\nwhile listen() fails on an MPTCP socket that has listened before.\n\nmptcp_listen() passes t",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146011"
-  },
-  {
-   "id": "CVE-2026-146010",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:14.223",
-   "severity": [
-    "HIGH",
-    8.2
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: fix dummy mapping of overlapping segments\n\nAn MPTCP socket that has fallen back to TCP can silently lose received\ndata if a segment partly overlaps data received earlier, and recv() then\nblocks, returning",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146010"
-  },
-  {
-   "id": "CVE-2026-146008",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:13.990",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: initialize drop_req in subflow_init_req()\n\nWith CONFIG_MPTCP and SO_REUSEPORT migration, which\nnet.ipv4.tcp_migrate_req=1 or a BPF program enables, TCP sockets can\nleak until reboot, and each keeps its ne",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146008"
-  },
-  {
-   "id": "CVE-2026-146007",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:13.877",
-   "severity": [
-    "HIGH",
-    7.5
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: leave an orphan's DATA_FIN to the worker\n\nClosed MPTCP sockets can leak until reboot, with the data in their\nreceive queues, which can exhaust tcp_mem and stall other TCP\nconnections.\n\nOnce close() has re",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146007"
-  },
-  {
-   "id": "CVE-2026-145930",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:03.337",
-   "severity": [
-    "HIGH",
-    7.8
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: set the copy cursor before cloning plaintext\n\ntls_sw_sendmsg_locked() copies into the open record by cloning space\nwith tls_clone_plaintext_msg() and filling it with\nsk_msg_memcopy_from_iter(), which starts",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-145930"
-  },
-  {
-   "id": "CVE-2026-135413",
-   "keyword": "model context protocol",
-   "published": "2026-12-15T22:19:40.553",
-   "severity": [
-    "MEDIUM",
-    5.9
-   ],
-   "summary": "An issue in the Okta Open Source Model Context Protocol (MCP) Server (okta-mcp-server) allows text strings within Okta System Log fields (such as the User-Agent header) to be processed by a connected Large Language Model (LLM) without demarcated content boundaries. When an admini",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-135413"
-  },
-  {
-   "id": "CVE-2026-152635",
-   "keyword": "openai",
-   "published": "2026-12-15T16:19:01.200",
-   "severity": [
-    "MEDIUM",
-    6.9
-   ],
-   "summary": "Schmitech ORBIT before 2.23.2 contains a missing authentication vulnerability in the /ws/voice/{adapter_name} WebSocket endpoint that allows unauthenticated attackers to open voice sessions without an API key. Attackers can omit the api_key query parameter to consume paid OpenAI ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-152635"
-  },
-  {
-   "id": "CVE-2026-152623",
-   "keyword": "ollama",
-   "published": "2026-12-15T16:18:58.920",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "AudioMuse-AI 3.7.0 before 3.8.1 contains a server-side request forgery vulnerability that allows authenticated users to send server-side POST requests via the ollama_server_url parameter. Attackers can append /api/generate to a query string in chatPlaylist requests to bypass vali",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-152623"
   }
  ]
 }
