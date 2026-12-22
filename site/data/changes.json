@@ -2,13 +2,6 @@
  "events": [
   {
    "kind": "security",
-   "level": "alert",
-   "text": "New CRITICAL AI-software vulnerability CVE-2026-145153 (langchain)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
-   "t": "2026-12-04T19:59:35+00:00"
-  },
-  {
-   "kind": "security",
    "level": "watch",
    "text": "New HIGH AI-software vulnerability CVE-2026-145073 (ollama)",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145073",
@@ -2799,7 +2792,14 @@
    "text": "Incident closed - Anthropic: Some users unable to sign in with Apple on the Claude iOS app",
    "link": null,
    "t": "2026-12-21T16:31:05+00:00"
+  },
+  {
+   "kind": "agents",
+   "level": "info",
+   "text": "Tools for AI agents: 101,769 (+1,378 since last count)",
+   "link": null,
+   "t": "2026-12-22T03:07:58+00:00"
   }
  ],
- "generated_at": "2026-12-22T02:54:39+00:00"
+ "generated_at": "2026-12-22T03:07:58+00:00"
 }

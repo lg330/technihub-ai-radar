@@ -191,6 +191,12 @@
   "what": "an independent score combining many tests of reasoning, knowledge, coding and agent tasks",
   "top": [
    [
+    "Claude Opus 5.6",
+    "Anthropic",
+    65,
+    "Max"
+   ],
+   [
     "Claude Fable 5.2",
     "Anthropic",
     62,
@@ -207,6 +213,12 @@
     "Google",
     59,
     "Xhigh"
+   ],
+   [
+    "Claude Sonnet 5.6",
+    "Anthropic",
+    59,
+    "Max"
    ],
    [
     "Gemini 4 Carbon",
@@ -237,21 +249,9 @@
     "Anthropic",
     52,
     "Max"
-   ],
-   [
-    "Gemini 4 Hydrogen",
-    "Google",
-    50,
-    "Xhigh"
-   ],
-   [
-    "GPT-6.1 Terra",
-    "OpenAI",
-    47,
-    "Max"
    ]
   ],
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "src": "https://artificialanalysis.ai/leaderboards/models",
   "note": "Scores are for each model's highest effort setting (shown next to each name); the same model scores lower on cheaper settings. Ties keep the source's order. One index, not the final word: human-preference rankings such as LMArena can order models differently.",
   "src2": "https://arena.ai/leaderboard/text",
