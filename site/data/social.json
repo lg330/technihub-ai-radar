@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T08:18:34+00:00",
+ "generated_at": "2026-12-22T09:18:23+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1210,
-   "stories_7d": 7905,
+   "stories_24h": 1214,
+   "stories_7d": 7900,
    "spikes": {
     "openai+shutdown": {
      "now": 6,
@@ -32,12 +32,12 @@
    },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      39
     ],
     [
-     "Anthropic / Claude",
-     39
+     "OpenAI / ChatGPT",
+     37
     ],
     [
      "Nvidia",
@@ -56,35 +56,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-22T08:18:34+00:00"
+   "as_of": "2026-12-22T09:18:23+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
-   "sample_seconds": 121,
-   "posts_sampled": 1879,
-   "ai_posts_per_hour": 179,
+   "sample_seconds": 120,
+   "posts_sampled": 2008,
+   "ai_posts_per_hour": 450,
    "spikes": {},
    "most_mentioned": [
+    [
+     "OpenAI / ChatGPT",
+     150
+    ],
+    [
+     "Nvidia",
+     90
+    ],
+    [
+     "Microsoft Copilot",
+     60
+    ],
+    [
+     "Google Gemini",
+     60
+    ],
     [
      "Anthropic / Claude",
      60
     ],
     [
-     "OpenAI / ChatGPT",
-     60
-    ],
-    [
-     "Mistral AI",
-     30
-    ],
-    [
-     "Nvidia",
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-22T08:18:34+00:00"
+   "as_of": "2026-12-22T09:18:23+00:00"
   },
   "x": {
    "ok": true,
@@ -385,42 +393,42 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 39128,
+    "stars": 39211,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 5065,
+    "stars": 5083,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 2910,
+    "stars": 2919,
     "about": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no de",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1697,
+    "stars": 1701,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
-    "stars": 1332,
+    "stars": 1338,
     "about": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unloc",
     "created": "2026-12-16"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1315,
+    "stars": 1321,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
@@ -432,19 +440,140 @@
     "created": "2026-12-16"
    },
    {
-    "name": "EschatiaLabs/localdive",
-    "url": "https://github.com/EschatiaLabs/localdive",
-    "stars": 570,
-    "about": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answe",
-    "created": "2026-12-15"
+    "name": "qybaihe/skyphone",
+    "url": "https://github.com/qybaihe/skyphone",
+    "stars": 604,
+    "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
+    "created": "2026-12-20"
    }
   ]
  },
  "arxiv": {
   "ok": true,
   "papers_sampled": 1500,
-  "rising": [],
-  "fetched_at": "2026-12-21T12:33:20+00:00"
+  "rising": [
+   {
+    "term": "robots",
+    "count": 4,
+    "lift": 6.4,
+    "examples": [
+     {
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "url": "http://arxiv.org/abs/2612.35352v1"
+     },
+     {
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "url": "http://arxiv.org/abs/2612.35217v1"
+     }
+    ]
+   },
+   {
+    "term": "rag",
+    "count": 4,
+    "lift": 6.4,
+    "examples": [
+     {
+      "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+      "url": "http://arxiv.org/abs/2612.35420v1"
+     },
+     {
+      "title": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
+      "url": "http://arxiv.org/abs/2612.35317v1"
+     }
+    ]
+   },
+   {
+    "term": "fact",
+    "count": 4,
+    "lift": 6.4,
+    "examples": [
+     {
+      "title": "When Accuracy Misleads: Distribution Sensitivity and Metric Reliability in Training-Free Fact Verification",
+      "url": "http://arxiv.org/abs/2612.35199v1"
+     },
+     {
+      "title": "Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere",
+      "url": "http://arxiv.org/abs/2612.34841v1"
+     }
+    ]
+   },
+   {
+    "term": "emotion",
+    "count": 4,
+    "lift": 6.4,
+    "examples": [
+     {
+      "title": "When the Population Prior Is the Ceiling: On the Recoverability of Individual Affective Differences in EEG-fNIRS Continuous Emotion Regression under Small-Cohor",
+      "url": "http://arxiv.org/abs/2612.35404v1"
+     },
+     {
+      "title": "Utilizing Explainable AI Concepts for Audio Emotion detection",
+      "url": "http://arxiv.org/abs/2612.35203v1"
+     }
+    ]
+   },
+   {
+    "term": "differential",
+    "count": 4,
+    "lift": 6.4,
+    "examples": [
+     {
+      "title": "Federated Multi-Relational Data Synthesis with Differential Privacy",
+      "url": "http://arxiv.org/abs/2612.35274v1"
+     },
+     {
+      "title": "Modern Optimizers as Noise-Shaping Mechanisms: A Stochastic Differential Equation Perspective",
+      "url": "http://arxiv.org/abs/2612.35045v1"
+     }
+    ]
+   },
+   {
+    "term": "temporal",
+    "count": 8,
+    "lift": 4.3,
+    "examples": [
+     {
+      "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
+      "url": "http://arxiv.org/abs/2612.35202v1"
+     },
+     {
+      "title": "Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding",
+      "url": "http://arxiv.org/abs/2612.34834v1"
+     }
+    ]
+   },
+   {
+    "term": "social",
+    "count": 5,
+    "lift": 4.0,
+    "examples": [
+     {
+      "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+      "url": "http://arxiv.org/abs/2612.35473v1"
+     },
+     {
+      "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
+      "url": "http://arxiv.org/abs/2612.35202v1"
+     }
+    ]
+   },
+   {
+    "term": "hallucinations",
+    "count": 5,
+    "lift": 4.0,
+    "examples": [
+     {
+      "title": "Standard Evaluation Metrics for Generative Image Models Do Not Isolate and May Reward Hallucinations",
+      "url": "http://arxiv.org/abs/2612.34588v1"
+     },
+     {
+      "title": "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
+      "url": "http://arxiv.org/abs/2612.34542v1"
+     }
+    ]
+   }
+  ],
+  "fetched_at": "2026-12-22T09:18:23+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
