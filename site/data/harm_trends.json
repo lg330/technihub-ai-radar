@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T04:01:21+00:00",
+ "generated_at": "2026-12-22T04:01:03+00:00",
  "v": 2,
- "export": "20261214",
- "file_url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261214.xlsx",
+ "export": "20261221",
+ "file_url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261221.xlsx",
  "source_url": "https://incidentdatabase.ai/research/snapshots/",
  "source": "AI Incident Database (Responsible AI Collaborative), weekly export of all numbered incidents",
- "incidents_in_export": 1880,
+ "incidents_in_export": 1897,
  "months": [
   {
    "m": "2025-01",
@@ -52,16 +52,16 @@
    "Autonomous vehicles and robots": 0,
    "Mental health and chatbots": 6,
    "Privacy and surveillance": 2,
-   "Bias and discrimination": 0,
+   "Bias and discrimination": 1,
    "Misinformation and errors": 7,
    "Security and outages": 6,
    "Jobs, copyright and economy": 0,
    "Courts and legal": 0,
-   "Other": 4
+   "Other": 3
   },
   {
    "m": "2025-05",
-   "Deepfakes, scams and fraud": 18,
+   "Deepfakes, scams and fraud": 19,
    "Autonomous vehicles and robots": 0,
    "Mental health and chatbots": 5,
    "Privacy and surveillance": 1,
@@ -210,7 +210,7 @@
    "Privacy and surveillance": 0,
    "Bias and discrimination": 0,
    "Misinformation and errors": 4,
-   "Security and outages": 4,
+   "Security and outages": 5,
    "Jobs, copyright and economy": 0,
    "Courts and legal": 1,
    "Other": 10
@@ -218,7 +218,7 @@
   {
    "m": "2026-05",
    "Deepfakes, scams and fraud": 16,
-   "Autonomous vehicles and robots": 1,
+   "Autonomous vehicles and robots": 2,
    "Mental health and chatbots": 1,
    "Privacy and surveillance": 1,
    "Bias and discrimination": 0,
@@ -239,7 +239,7 @@
    "Security and outages": 0,
    "Jobs, copyright and economy": 5,
    "Courts and legal": 3,
-   "Other": 6
+   "Other": 7
   },
   {
    "m": "2026-07",
@@ -258,7 +258,7 @@
    "m": "2026-08",
    "Deepfakes, scams and fraud": 6,
    "Autonomous vehicles and robots": 0,
-   "Mental health and chatbots": 1,
+   "Mental health and chatbots": 2,
    "Privacy and surveillance": 0,
    "Bias and discrimination": 0,
    "Misinformation and errors": 1,
@@ -275,7 +275,7 @@
    "Privacy and surveillance": 1,
    "Bias and discrimination": 0,
    "Misinformation and errors": 5,
-   "Security and outages": 7,
+   "Security and outages": 8,
    "Jobs, copyright and economy": 1,
    "Courts and legal": 0,
    "Other": 4
@@ -285,7 +285,7 @@
    "Deepfakes, scams and fraud": 7,
    "Autonomous vehicles and robots": 3,
    "Mental health and chatbots": 2,
-   "Privacy and surveillance": 3,
+   "Privacy and surveillance": 4,
    "Bias and discrimination": 0,
    "Misinformation and errors": 3,
    "Security and outages": 6,
@@ -298,10 +298,10 @@
    "Deepfakes, scams and fraud": 3,
    "Autonomous vehicles and robots": 4,
    "Mental health and chatbots": 0,
-   "Privacy and surveillance": 1,
+   "Privacy and surveillance": 2,
    "Bias and discrimination": 0,
    "Misinformation and errors": 0,
-   "Security and outages": 5,
+   "Security and outages": 6,
    "Jobs, copyright and economy": 1,
    "Courts and legal": 2,
    "Other": 7
@@ -309,15 +309,15 @@
   {
    "m": "2026-12",
    "Deepfakes, scams and fraud": 4,
-   "Autonomous vehicles and robots": 1,
+   "Autonomous vehicles and robots": 2,
    "Mental health and chatbots": 0,
-   "Privacy and surveillance": 0,
+   "Privacy and surveillance": 2,
    "Bias and discrimination": 0,
    "Misinformation and errors": 0,
-   "Security and outages": 2,
+   "Security and outages": 5,
    "Jobs, copyright and economy": 0,
    "Courts and legal": 0,
-   "Other": 0
+   "Other": 1
   }
  ],
  "categories": [
@@ -341,9 +341,9 @@
   },
   {
    "cat": "Security and outages",
-   "recent": 18,
+   "recent": 20,
    "year_ago": 4,
-   "ratio": 4.5
+   "ratio": 5.0
   }
  ],
  "rising_window": {
@@ -359,17 +359,17 @@
   ]
  },
  "last12": {
-  "incidents": 376,
+  "incidents": 390,
   "by_category": {
-   "Deepfakes, scams and fraud": 117,
-   "Other": 67,
-   "Security and outages": 46,
+   "Deepfakes, scams and fraud": 116,
+   "Other": 69,
+   "Security and outages": 52,
    "Misinformation and errors": 40,
    "Jobs, copyright and economy": 29,
-   "Autonomous vehicles and robots": 26,
-   "Mental health and chatbots": 19,
+   "Autonomous vehicles and robots": 28,
+   "Mental health and chatbots": 20,
    "Courts and legal": 18,
-   "Privacy and surveillance": 12,
+   "Privacy and surveillance": 16,
    "Bias and discrimination": 2
   },
   "developers": [
@@ -379,19 +379,19 @@
    },
    {
     "name": "Anthropic",
-    "n": 30
+    "n": 31
+   },
+   {
+    "name": "Google",
+    "n": 18
    },
    {
     "name": "xAI",
     "n": 17
    },
    {
-    "name": "Google",
-    "n": 17
-   },
-   {
     "name": "Waymo",
-    "n": 11
+    "n": 12
    },
    {
     "name": "Meta",
@@ -402,15 +402,15 @@
     "n": 5
    },
    {
+    "name": "Autumn 27",
+    "n": 5
+   },
+   {
+    "name": "DeepSeek",
+    "n": 4
+   },
+   {
     "name": "Peter Steinberger",
-    "n": 3
-   },
-   {
-    "name": "Tesla",
-    "n": 3
-   },
-   {
-    "name": "Flock Safety",
     "n": 3
    }
   ],
@@ -421,11 +421,11 @@
    },
    {
     "name": "Waymo",
-    "n": 11
+    "n": 12
    },
    {
     "name": "Anthropic",
-    "n": 9
+    "n": 10
    },
    {
     "name": "xAI",
@@ -462,32 +462,32 @@
     "n": 83
    },
    {
+    "name": "AI agent system deployers",
+    "n": 71
+   },
+   {
     "name": "Deepfake creators",
     "n": 68
    },
    {
     "name": "Scammers",
-    "n": 65
+    "n": 64
    },
    {
-    "name": "AI agent system deployers",
-    "n": 62
+    "name": "Cybercriminals",
+    "n": 53
    },
    {
     "name": "Information manipulation actors",
     "n": 46
    },
    {
-    "name": "Cybercriminals",
-    "n": 42
-   },
-   {
     "name": "Threat actors",
-    "n": 22
+    "n": 33
    },
    {
-    "name": "Chatbot users",
-    "n": 17
+    "name": "Agentic threat actors",
+    "n": 25
    }
   ],
   "sectors": [],
@@ -495,18 +495,18 @@
   "risk_domains": [
    {
     "name": "Malicious Actors & Misuse",
-    "n": 172
+    "n": 182
    },
    {
     "name": "AI system safety, failures, and limitations",
-    "n": 86
-   },
-   {
-    "name": "Misinformation",
-    "n": 35
+    "n": 87
    },
    {
     "name": "Privacy & Security",
+    "n": 37
+   },
+   {
+    "name": "Misinformation",
     "n": 35
    },
    {
@@ -519,7 +519,7 @@
    },
    {
     "name": "Human-Computer Interaction",
-    "n": 12
+    "n": 14
    }
   ]
  },
