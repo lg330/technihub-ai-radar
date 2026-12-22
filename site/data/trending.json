@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:18:21+00:00",
+ "generated_at": "2026-12-22T17:17:35+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 61,
- "headlines_7d_sample": 343,
+ "headlines_24h": 60,
+ "headlines_7d_sample": 341,
  "baseline_note": null,
  "rising": [
   {
    "term": "restrictions",
    "count": 3,
    "prev": 1,
-   "lift": 8.4,
+   "lift": 8.5,
    "examples": [
     {
      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -112,23 +112,23 @@
   },
   {
    "term": "house",
-   "count": 3,
+   "count": 4,
    "prev": 2,
-   "lift": 5.6,
+   "lift": 7.6,
    "examples": [
     {
-     "title": "Chip stocks fall after House passes bill tightening AI export controls",
-     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-     "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+     "title": "Trump says Red Cross headquarters will be acquired by his foundation and will become part of White House – live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
      "domain": "The Guardian"
     },
     {
      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Chip stocks fall after House passes bill tightening AI export controls",
+     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
      "domain": "CNBC"
     }
    ]
@@ -137,7 +137,7 @@
    "term": "talk",
    "count": 3,
    "prev": 3,
-   "lift": 4.2,
+   "lift": 4.3,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -153,6 +153,29 @@
      "title": "Meta Muses can now talk to each other",
      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "search",
+   "count": 3,
+   "prev": 4,
+   "lift": 3.4,
+   "examples": [
+    {
+     "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+     "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+     "domain": "TechCrunch"
     }
    ]
   },
@@ -203,6 +226,29 @@
    ]
   },
   {
+   "term": "microsoft",
+   "count": 3,
+   "prev": 5,
+   "lift": 2.8,
+   "examples": [
+    {
+     "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
+     "url": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+     "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
    "term": "jensen huang",
    "count": 3,
    "prev": 7,
@@ -227,9 +273,9 @@
   },
   {
    "term": "openai",
-   "count": 8,
-   "prev": 23,
-   "lift": 1.9,
+   "count": 7,
+   "prev": 24,
+   "lift": 1.6,
    "examples": [
     {
      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
@@ -251,8 +297,8 @@
   {
    "term": "muse",
    "count": 3,
-   "prev": 12,
-   "lift": 1.3,
+   "prev": 10,
+   "lift": 1.6,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -268,52 +314,6 @@
      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
      "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "chatgpt",
-   "count": 3,
-   "prev": 12,
-   "lift": 1.3,
-   "examples": [
-    {
-     "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-     "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
-     "url": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "More ChatGPT users can try Skydive AI agent for free, with some caveats",
-     "url": "https://www.zdnet.com/innovation/chatgpt-plus-business-standard-users-skydive-ai-agent-access/",
-     "domain": "ZDNET"
-    }
-   ]
-  },
-  {
-   "term": "google",
-   "count": 4,
-   "prev": 31,
-   "lift": 0.7,
-   "examples": [
-    {
-     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Another AI employee leaves Google over frontier pacing concerns",
-     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-     "domain": "TechCrunch"
     }
    ]
   }
