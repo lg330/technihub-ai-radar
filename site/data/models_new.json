@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-22T18:27:37+00:00",
+ "generated_at": "2026-12-22T19:21:08+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 438,
- "new_7d": 14,
- "new_14d": 21,
- "free_models": 7,
+ "models_listed": 440,
+ "new_7d": 16,
+ "new_14d": 23,
+ "free_models": 6,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
- "median_price_out": 1.98,
+ "median_price_out": 1.99,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -118,6 +118,27 @@
    "url": "https://openrouter.ai/openai/gpt-6.2-cyber"
   },
   {
+   "id": "anthropic/claude-sonnet-5.6:batch",
+   "name": "Claude Sonnet 5.6 (batch)",
+   "maker": "Anthropic",
+   "org": "anthropic",
+   "added": "2026-12-21",
+   "in": 1.0,
+   "out": 5.0,
+   "free": false,
+   "context": 1000000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch"
+  },
+  {
    "id": "anthropic/claude-sonnet-5.6",
    "name": "Claude Sonnet 5.6",
    "maker": "Anthropic",
@@ -137,6 +158,27 @@
     "text"
    ],
    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+  },
+  {
+   "id": "anthropic/claude-opus-5.6:batch",
+   "name": "Claude Opus 5.6 (batch)",
+   "maker": "Anthropic",
+   "org": "anthropic",
+   "added": "2026-12-21",
+   "in": 2.0,
+   "out": 10.0,
+   "free": false,
+   "context": 1000000,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "file"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch"
   },
   {
    "id": "anthropic/claude-opus-5.6",
@@ -306,14 +348,14 @@
    "url": "https://openrouter.ai/mistralai/mistral-5-flash"
   },
   {
-   "id": "scaledown/toolcall-fast:free",
-   "name": "Toolcall Fast (free)",
+   "id": "scaledown/toolcall-fast",
+   "name": "Toolcall Fast",
    "maker": "ScaleDown",
    "org": "scaledown",
    "added": "2026-12-15",
-   "in": 0.0,
+   "in": 0.04,
    "out": 0.0,
-   "free": true,
+   "free": false,
    "context": 100000,
    "open": false,
    "inputs": [
@@ -392,7 +434,7 @@
    "org": "deepseek",
    "added": "2026-12-14",
    "in": 0.045,
-   "out": 0.134,
+   "out": 0.147,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -446,51 +488,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/openai/gpt-6.3-astra:batch"
-  },
-  {
-   "id": "openai/gpt-6.3-astra",
-   "name": "GPT-6.3 Astra",
-   "maker": "OpenAI",
-   "org": "openai",
-   "added": "2026-12-11",
-   "in": 8.0,
-   "out": 40.0,
-   "free": false,
-   "context": 1050000,
-   "open": false,
-   "inputs": [
-    "file",
-    "image",
-    "text",
-    "audio"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/openai/gpt-6.3-astra"
-  },
-  {
-   "id": "meta/muse-ember-1.1",
-   "name": "Muse Ember 1.1",
-   "maker": "Meta",
-   "org": "meta",
-   "added": "2026-12-08",
-   "in": 0.07,
-   "out": 0.35,
-   "free": false,
-   "context": 1048576,
-   "open": false,
-   "inputs": [
-    "text",
-    "image",
-    "video",
-    "file",
-    "audio"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/meta/muse-ember-1.1"
   }
  ],
  "newest_by_company": [

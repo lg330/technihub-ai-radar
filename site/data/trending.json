@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:24:14+00:00",
+ "generated_at": "2026-12-22T19:17:55+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,30 +83,30 @@
    "items": 1
   }
  ],
- "headlines_24h": 58,
- "headlines_7d_sample": 341,
+ "headlines_24h": 57,
+ "headlines_7d_sample": 337,
  "baseline_note": null,
  "rising": [
   {
-   "term": "restrictions",
+   "term": "humans",
    "count": 3,
    "prev": 1,
-   "lift": 8.8,
+   "lift": 8.9,
    "examples": [
     {
-     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-     "domain": "TechCrunch"
+     "title": "Machines aren’t out of control right now, humans are",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+     "domain": "The Guardian"
     },
     {
-     "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
-     "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-     "domain": "ZDNET"
+     "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+     "domain": "The Guardian"
     },
     {
-     "title": "Anthropic debuts new models with controversial restrictions on AI research",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-     "domain": "The Verge"
+     "title": "When AI can outthink us, what still makes humans special?",
+     "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+     "domain": "Ars Technica"
     }
    ]
   },
@@ -113,7 +114,7 @@
    "term": "house",
    "count": 4,
    "prev": 2,
-   "lift": 7.8,
+   "lift": 7.9,
    "examples": [
     {
      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
@@ -228,7 +229,7 @@
    "term": "microsoft",
    "count": 3,
    "prev": 5,
-   "lift": 2.9,
+   "lift": 3.0,
    "examples": [
     {
      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
@@ -244,29 +245,6 @@
      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
-    }
-   ]
-  },
-  {
-   "term": "jensen huang",
-   "count": 3,
-   "prev": 7,
-   "lift": 2.2,
-   "examples": [
-    {
-     "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-     "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-     "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
-     "domain": "The New York Times"
     }
    ]
   },
@@ -296,8 +274,8 @@
   {
    "term": "muse",
    "count": 3,
-   "prev": 10,
-   "lift": 1.6,
+   "prev": 9,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -313,6 +291,29 @@
      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
      "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "anthropic",
+   "count": 6,
+   "prev": 20,
+   "lift": 1.7,
+   "examples": [
+    {
+     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+     "domain": "Wired"
+    },
+    {
+     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+     "domain": "The Guardian"
     }
    ]
   }
