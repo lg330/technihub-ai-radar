@@ -1,47 +1,23 @@
 {
- "generated_at": "2026-12-22T10:19:21+00:00",
+ "generated_at": "2026-12-22T11:18:28+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1213,
-   "stories_7d": 7911,
-   "spikes": {
-    "openai+shutdown": {
-     "now": 6,
-     "usual": 0.3,
-     "lift": 4.7,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "OpenAI shuts down model: agents wrote poetry, create a 'daughter', held wedding",
-       "url": "https://news.ycombinator.com/item?id=50994367",
-       "points": 7
-      },
-      {
-       "title": "OpenAI shuts down model after creates 'daughter', holds wedding, writes poetry",
-       "url": "https://news.ycombinator.com/item?id=50990283",
-       "points": 7
-      },
-      {
-       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-       "url": "https://news.ycombinator.com/item?id=50988722",
-       "points": 6
-      }
-     ]
-    }
-   },
+   "stories_24h": 1200,
+   "stories_7d": 7919,
+   "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     42
+     41
     ],
     [
      "OpenAI / ChatGPT",
-     36
+     33
     ],
     [
      "Nvidia",
-     11
+     10
     ],
     [
      "DeepSeek",
@@ -56,27 +32,27 @@
      2
     ]
    ],
-   "as_of": "2026-12-22T10:19:21+00:00"
+   "as_of": "2026-12-22T11:18:28+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
    "sample_seconds": 120,
-   "posts_sampled": 2032,
-   "ai_posts_per_hour": 150,
+   "posts_sampled": 2330,
+   "ai_posts_per_hour": 120,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     90
+     "Nvidia",
+     60
     ],
     [
-     "Nvidia",
+     "Anthropic / Claude",
      60
     ]
    ],
-   "as_of": "2026-12-22T10:19:21+00:00"
+   "as_of": "2026-12-22T11:18:28+00:00"
   },
   "x": {
    "ok": true,
@@ -333,42 +309,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "openai+shutdown",
-   "label": "OpenAI / ChatGPT · shutdown or retirement",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "hacker_news": {
-     "now": 6,
-     "usual": 0.3,
-     "lift": 4.7,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "OpenAI shuts down model: agents wrote poetry, create a 'daughter', held wedding",
-       "url": "https://news.ycombinator.com/item?id=50994367",
-       "points": 7
-      },
-      {
-       "title": "OpenAI shuts down model after creates 'daughter', holds wedding, writes poetry",
-       "url": "https://news.ycombinator.com/item?id=50990283",
-       "points": 7
-      },
-      {
-       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-       "url": "https://news.ycombinator.com/item?id=50988722",
-       "points": 6
-      }
-     ]
-    }
-   },
-   "lift": 4.7,
-   "serious": false,
-   "urgent": false,
-   "score": 4.7
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -377,56 +318,56 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 39290,
+    "stars": 39367,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 5102,
+    "stars": 5111,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 2923,
-    "about": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no de",
+    "stars": 2933,
+    "about": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB fil",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1701,
+    "stars": 1704,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
-    "stars": 1346,
+    "stars": 1352,
     "about": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unloc",
     "created": "2026-12-16"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1328,
+    "stars": 1329,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 868,
+    "stars": 877,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 628,
+    "stars": 648,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    }
