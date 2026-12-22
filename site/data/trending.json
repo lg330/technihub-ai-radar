@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:17:36+00:00",
+ "generated_at": "2026-12-22T22:17:14+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 49,
- "headlines_7d_sample": 342,
+ "headlines_24h": 45,
+ "headlines_7d_sample": 345,
  "baseline_note": null,
  "rising": [
   {
    "term": "house",
    "count": 3,
    "prev": 2,
-   "lift": 7.0,
+   "lift": 7.7,
    "examples": [
     {
      "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -114,7 +114,7 @@
    "term": "talk",
    "count": 3,
    "prev": 3,
-   "lift": 5.2,
+   "lift": 5.8,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -134,33 +134,10 @@
    ]
   },
   {
-   "term": "congress",
-   "count": 3,
-   "prev": 5,
-   "lift": 3.5,
-   "examples": [
-    {
-     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-     "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Nvidia scandal propels Congress to crack down on chip exports",
-     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-     "domain": "Wired"
-    }
-   ]
-  },
-  {
    "term": "muse",
    "count": 3,
    "prev": 8,
-   "lift": 2.3,
+   "lift": 2.6,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -180,25 +157,25 @@
    ]
   },
   {
-   "term": "openai",
-   "count": 5,
-   "prev": 24,
-   "lift": 1.4,
+   "term": "chip",
+   "count": 3,
+   "prev": 11,
+   "lift": 1.9,
    "examples": [
     {
-     "title": "Mathematicians challenge OpenAI to show its receipts",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "title": "Chip stocks fall after House passes bill tightening AI export controls",
+     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
      "domain": "The Verge"
-    },
-    {
-     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-     "domain": "CNBC"
     }
    ]
   },
@@ -206,7 +183,7 @@
    "term": "anthropic",
    "count": 4,
    "prev": 22,
-   "lift": 1.2,
+   "lift": 1.3,
    "examples": [
     {
      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
@@ -226,11 +203,39 @@
    ]
   },
   {
-   "term": "google",
-   "count": 3,
-   "prev": 30,
-   "lift": 0.7,
+   "term": "openai",
+   "count": 4,
+   "prev": 25,
+   "lift": 1.2,
    "examples": [
+    {
+     "title": "Mathematicians challenge OpenAI to show its receipts",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "domain": "The Verge"
+    },
+    {
+     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "google",
+   "count": 4,
+   "prev": 30,
+   "lift": 1.0,
+   "examples": [
+    {
+     "title": "I tried Google Home’s big December update – now Santa is a command away",
+     "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+     "domain": "ZDNET"
+    },
     {
      "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
      "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
@@ -240,11 +245,6 @@
      "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
      "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
      "domain": "Engadget"
-    },
-    {
-     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "domain": "The Verge"
     }
    ]
   }
