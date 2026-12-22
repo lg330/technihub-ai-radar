@@ -263,6 +263,53 @@
  },
  "topics": [
   {
+   "id": "t-ivanti-itsm-ai-attack",
+   "title": "Ivanti shuts down all its cloud IT service management environments after an attack it says used AI tools; Microsoft says stolen app credentials were used to reach customers' Microsoft 365 data",
+   "updated": "2026-12-22",
+   "status": "Ivanti advisory and Microsoft statement as reported by BleepingComputer, The Hacker News and Cyber Security News (via trade press)",
+   "editor": "TechniHub editor",
+   "summary": "Software company Ivanti suspended all its cloud-hosted IT service management (ITSM) environments on 21 Dec 2026 after an attack in which, it says, the attackers used AI tools including a framework called ARTEX, BleepingComputer reports. Microsoft said on 21 Dec that it tracks the related activity as Storm-3429, which \"involved unauthorized access and use of application credentials\" to reach Microsoft Graph, the gateway to Microsoft 365 data. Ivanti said: \"We are only aware of a handful of customers whose data may have been impacted.\"",
+   "known": [
+    [
+     "Ivanti says the attack was first detected on 17 Dec and spread to more environments around 20 Dec, and that it does not believe a zero-day flaw was involved.",
+     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    ],
+    [
+     "Suspicious logins came from Hong Kong, China and Singapore, and Ivanti also stopped its VPN, BIDS and Anonymous User services as a precaution, The Hacker News reports.",
+     "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    ],
+    [
+     "Ivanti says the incident is limited to ITSM, which runs in its own cloud environment and does not share code with its other products.",
+     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    ],
+    [
+     "Microsoft says it has seen activity against Ivanti service principals in Entra ID tenants since 19 Dec.",
+     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Ivanti has not given a date for restoring the service: \"we do not want to give you a date we cannot stand behind\".",
+     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    ],
+    [
+     "Microsoft has not said how many mailboxes were searched or whether messages were taken, and neither company says which steps the ARTEX tool performed, Cyber Security News reports.",
+     "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/"
+    ]
+   ],
+   "claims": [
+    [
+     "Ivanti customers reported that stolen client secrets were used to get into their Entra ID tenants, search mailboxes and keep access, BleepingComputer reports.",
+     "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    ],
+    [
+     "Microsoft assessed that the attackers used an \"agentic offensive framework\", a tool that automates parts of an attack, according to Cyber Security News and The Hacker News.",
+     "https://cybersecuritynews.com/ivanti-cloud-itsm-security-incident/"
+    ]
+   ],
+   "act": "If your organisation uses Ivanti's cloud ITSM, rotate the credentials listed in Ivanti's advisory now and check Microsoft Entra sign-in and audit logs for the apps linked to it."
+  },
+  {
    "id": "t-ippr-ai-tax-hole",
    "title": "AI could \"blow £110bn hole\" in Britain's public finances by 2036-37, UK think tank IPPR warns, as firms replacing workers shift income from taxed wages to profits",
    "updated": "2026-12-22",
