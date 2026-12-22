@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:23:07+00:00",
+ "generated_at": "2026-12-22T12:18:05+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "outlet": "TechCrunch",
@@ -83,16 +83,21 @@
    "items": 3
   }
  ],
- "headlines_24h": 67,
- "headlines_7d_sample": 342,
+ "headlines_24h": 65,
+ "headlines_7d_sample": 339,
  "baseline_note": null,
  "rising": [
   {
    "term": "chip exports",
-   "count": 4,
+   "count": 5,
    "prev": 0,
-   "lift": 20.4,
+   "lift": 26.1,
    "examples": [
+    {
+     "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "domain": "The Guardian"
+    },
     {
      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
@@ -102,11 +107,6 @@
      "title": "Nvidia scandal propels Congress to crack down on chip exports",
      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
      "domain": "The Verge"
-    },
-    {
-     "title": "China vows measures against US laws to restrict AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
     }
    ]
   },
@@ -114,7 +114,7 @@
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
-   "lift": 15.3,
+   "lift": 15.6,
    "examples": [
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -137,7 +137,7 @@
    "term": "restrictions",
    "count": 3,
    "prev": 1,
-   "lift": 7.7,
+   "lift": 7.8,
    "examples": [
     {
      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -160,7 +160,7 @@
    "term": "passes",
    "count": 4,
    "prev": 2,
-   "lift": 6.8,
+   "lift": 7.0,
    "examples": [
     {
      "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -180,33 +180,10 @@
    ]
   },
   {
-   "term": "against",
-   "count": 4,
-   "prev": 3,
-   "lift": 5.1,
-   "examples": [
-    {
-     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-     "domain": "Wired"
-    },
-    {
-     "title": "China vows measures against US laws to restrict AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-     "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "instinct",
    "count": 3,
    "prev": 3,
-   "lift": 3.8,
+   "lift": 3.9,
    "examples": [
     {
      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -222,6 +199,29 @@
      "title": "Instinct is the first AI agent given access to Amazon listings",
      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "against",
+   "count": 3,
+   "prev": 3,
+   "lift": 3.9,
+   "examples": [
+    {
+     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "domain": "Wired"
+    },
+    {
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+     "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+     "domain": "CNBC"
     }
    ]
   },
@@ -275,7 +275,7 @@
    "term": "jensen huang",
    "count": 3,
    "prev": 7,
-   "lift": 1.9,
+   "lift": 2.0,
    "examples": [
     {
      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
@@ -295,25 +295,25 @@
    ]
   },
   {
-   "term": "google",
-   "count": 3,
-   "prev": 31,
-   "lift": 0.5,
+   "term": "trump",
+   "count": 4,
+   "prev": 11,
+   "lift": 1.7,
    "examples": [
     {
-     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-     "domain": "TechCrunch"
+     "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "domain": "The Guardian"
     },
     {
-     "title": "Another AI employee leaves Google over frontier pacing concerns",
-     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-     "domain": "TechCrunch"
+     "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+     "domain": "The Guardian"
     },
     {
-     "title": "Proton takes on Google Translate with a privacy-focused translation service",
-     "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-     "domain": "TechCrunch"
+     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
     }
    ]
   }
