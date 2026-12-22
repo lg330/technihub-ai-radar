@@ -582,7 +582,8 @@
 "2135344846743433525": "digest",
 "2135344847745900900": "digest-link",
 "2135388272989724736": "news",
-"2135405300920566075": "news"
+"2135405300920566075": "news",
+"2135450601521549617": "outage"
 },
 "out_days": {
 "2026-12-07": 4,
@@ -599,7 +600,8 @@
 "2026-12-18": 8,
 "2026-12-19": 1,
 "2026-12-20": 2,
-"2026-12-21": 1
+"2026-12-21": 1,
+"2026-12-22": 1
 },
 "out": {
 "watch:deepgram|Voice Agent third-party provider instability (Google)": {
@@ -613,6 +615,18 @@ null,
 ],
 "at": "2026-12-21T16:46:21.464205+00:00",
 "id": "2135054277186036082"
+},
+"watch:replit|ChatGPT MCP Clients cannot use core MCP tools": {
+"v": [
+"replit",
+"Replit",
+"Replit",
+"ChatGPT MCP Clients cannot use core MCP tools",
+null,
+"major"
+],
+"at": "2026-12-22T19:01:12.416165+00:00",
+"id": "2135450601521549617"
 }
 },
 "link_days": {
