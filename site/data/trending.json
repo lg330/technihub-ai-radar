@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:22:54+00:00",
+ "generated_at": "2026-12-22T23:17:41+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 45,
- "headlines_7d_sample": 345,
+ "headlines_24h": 43,
+ "headlines_7d_sample": 347,
  "baseline_note": null,
  "rising": [
   {
    "term": "house",
    "count": 3,
    "prev": 2,
-   "lift": 7.7,
+   "lift": 8.1,
    "examples": [
     {
      "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -114,7 +114,7 @@
    "term": "talk",
    "count": 3,
    "prev": 3,
-   "lift": 5.8,
+   "lift": 6.1,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -134,10 +134,33 @@
    ]
   },
   {
+   "term": "control",
+   "count": 3,
+   "prev": 4,
+   "lift": 4.8,
+   "examples": [
+    {
+     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Machines aren’t out of control right now, humans are",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
    "term": "muse",
    "count": 3,
    "prev": 8,
-   "lift": 2.6,
+   "lift": 2.7,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -159,9 +182,14 @@
   {
    "term": "chip",
    "count": 3,
-   "prev": 11,
+   "prev": 12,
    "lift": 1.9,
    "examples": [
+    {
+     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Chip stocks fall after House passes bill tightening AI export controls",
      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
@@ -171,57 +199,6 @@
      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
      "domain": "The Guardian"
-    },
-    {
-     "title": "Nvidia scandal propels Congress to crack down on chip exports",
-     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "anthropic",
-   "count": 4,
-   "prev": 22,
-   "lift": 1.3,
-   "examples": [
-    {
-     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-     "domain": "Wired"
-    },
-    {
-     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
-   "term": "openai",
-   "count": 4,
-   "prev": 25,
-   "lift": 1.2,
-   "examples": [
-    {
-     "title": "Mathematicians challenge OpenAI to show its receipts",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "domain": "The Verge"
-    },
-    {
-     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-     "domain": "CNBC"
     }
    ]
   },
@@ -245,6 +222,29 @@
      "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
      "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
      "domain": "Engadget"
+    }
+   ]
+  },
+  {
+   "term": "anthropic",
+   "count": 3,
+   "prev": 23,
+   "lift": 1.0,
+   "examples": [
+    {
+     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+     "domain": "Wired"
+    },
+    {
+     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+     "domain": "The Guardian"
     }
    ]
   }
