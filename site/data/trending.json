@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T01:17:38+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-22T02:18:06+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -83,15 +82,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 63,
- "headlines_7d_sample": 343,
+ "headlines_24h": 62,
+ "headlines_7d_sample": 344,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
-   "lift": 16.3,
+   "lift": 16.6,
    "examples": [
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -114,7 +113,7 @@
    "term": "chip exports",
    "count": 3,
    "prev": 0,
-   "lift": 16.3,
+   "lift": 16.6,
    "examples": [
     {
      "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -134,33 +133,10 @@
    ]
   },
   {
-   "term": "experimental",
-   "count": 3,
-   "prev": 0,
-   "lift": 16.3,
-   "examples": [
-    {
-     "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
-     "url": "https://www.zdnet.com/tech/openai-eim1-unauthorized-internet-access/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-     "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
    "term": "restrictions",
    "count": 3,
    "prev": 1,
-   "lift": 8.2,
+   "lift": 8.3,
    "examples": [
     {
      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -183,7 +159,7 @@
    "term": "against",
    "count": 4,
    "prev": 3,
-   "lift": 5.4,
+   "lift": 5.5,
    "examples": [
     {
      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
@@ -206,7 +182,7 @@
    "term": "passes",
    "count": 3,
    "prev": 2,
-   "lift": 5.4,
+   "lift": 5.5,
    "examples": [
     {
      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
@@ -229,7 +205,7 @@
    "term": "instinct",
    "count": 3,
    "prev": 3,
-   "lift": 4.1,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -275,7 +251,7 @@
    "term": "work",
    "count": 3,
    "prev": 5,
-   "lift": 2.7,
+   "lift": 2.8,
    "examples": [
     {
      "title": "Meta launches Muse Network, letting users' personal AI agents work together",
@@ -298,7 +274,7 @@
    "term": "microsoft",
    "count": 3,
    "prev": 6,
-   "lift": 2.3,
+   "lift": 2.4,
    "examples": [
     {
      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -314,6 +290,29 @@
      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
      "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "jensen huang",
+   "count": 3,
+   "prev": 8,
+   "lift": 1.8,
+   "examples": [
+    {
+     "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+     "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+     "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+     "domain": "The New York Times"
     }
    ]
   }
