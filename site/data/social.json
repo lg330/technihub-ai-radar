@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T06:18:16+00:00",
+ "generated_at": "2026-12-22T07:18:26+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
    "stories_24h": 1191,
-   "stories_7d": 7904,
+   "stories_7d": 7911,
    "spikes": {
     "openai+shutdown": {
      "now": 7,
@@ -37,7 +37,7 @@
     ],
     [
      "Anthropic / Claude",
-     38
+     37
     ],
     [
      "Nvidia",
@@ -56,35 +56,31 @@
      2
     ]
    ],
-   "as_of": "2026-12-22T06:18:16+00:00"
+   "as_of": "2026-12-22T07:18:26+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
    "sample_seconds": 120,
-   "posts_sampled": 1985,
-   "ai_posts_per_hour": 270,
+   "posts_sampled": 1900,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
     [
+     "OpenAI / ChatGPT",
+     180
+    ],
+    [
      "Anthropic / Claude",
-     90
+     150
     ],
     [
      "Nvidia",
-     90
-    ],
-    [
-     "OpenAI / ChatGPT",
      60
-    ],
-    [
-     "Perplexity",
-     30
     ]
    ],
-   "as_of": "2026-12-22T06:18:16+00:00"
+   "as_of": "2026-12-22T07:18:26+00:00"
   },
   "x": {
    "ok": true,
@@ -385,56 +381,56 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 38943,
+    "stars": 39032,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 5046,
+    "stars": 5053,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 2889,
+    "stars": 2901,
     "about": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no de",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1688,
+    "stars": 1692,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
-    "stars": 1314,
+    "stars": 1323,
     "about": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unloc",
     "created": "2026-12-16"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1305,
+    "stars": 1310,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 854,
+    "stars": 858,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "EschatiaLabs/localdive",
     "url": "https://github.com/EschatiaLabs/localdive",
-    "stars": 569,
+    "stars": 570,
     "about": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answe",
     "created": "2026-12-15"
    }
