@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:46:20+00:00",
+ "generated_at": "2026-12-22T15:51:34+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -13,7 +13,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 76,
+    "latency_ms": 84,
     "ai_failed": null,
     "ai_note": null
    },
@@ -31,7 +31,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 124,
+    "latency_ms": 120,
     "ai_failed": null,
     "ai_note": null
    },
@@ -49,7 +49,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 626,
+    "latency_ms": 10304,
     "ai_failed": null,
     "ai_note": null
    },
@@ -65,16 +65,16 @@
    "company": "major",
    "incidents": [
     {
-     "name": "Kong connections dropped twice on 22.12.2026",
+     "name": "API Service Degradation",
      "impact": "major",
      "status": "investigating",
-     "updated": "2026-12-22T07:36:37-08:00"
+     "updated": "2026-12-22T07:49:17-08:00"
     }
    ],
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 201,
+    "latency_ms": 200,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -92,7 +92,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 281,
+    "latency_ms": 269,
     "ai_failed": null,
     "ai_note": null
    },
@@ -110,7 +110,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 112,
+    "latency_ms": 98,
     "ai_failed": null,
     "ai_note": null
    },
@@ -128,7 +128,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 141,
+    "latency_ms": 134,
     "ai_failed": null,
     "ai_note": null
    },
@@ -146,7 +146,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 87,
+    "latency_ms": 83,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 429: rate limit or quota"
    },
@@ -164,7 +164,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 208,
+    "latency_ms": 193,
     "ai_failed": null,
     "ai_note": null
    },
@@ -182,7 +182,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 156,
+    "latency_ms": 133,
     "ai_failed": null,
     "ai_note": null
    },
@@ -200,7 +200,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 840,
+    "latency_ms": 807,
     "ai_failed": null,
     "ai_note": null
    },
@@ -218,7 +218,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 372,
+    "latency_ms": 869,
     "ai_failed": null,
     "ai_note": null
    },
@@ -236,7 +236,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 177,
+    "latency_ms": 225,
     "ai_failed": null,
     "ai_note": null
    },
@@ -254,7 +254,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 213,
+    "latency_ms": 193,
     "ai_failed": null,
     "ai_note": null
    },
@@ -272,7 +272,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 49,
+    "latency_ms": 43,
     "ai_failed": null,
     "ai_note": null
    },
@@ -308,7 +308,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 8,
+    "latency_ms": 9,
     "ai_failed": null,
     "ai_note": null
    },
@@ -326,7 +326,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 42,
+    "latency_ms": 36,
     "ai_failed": null,
     "ai_note": null
    },
@@ -344,7 +344,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 160,
+    "latency_ms": 142,
     "ai_failed": null,
     "ai_note": null
    },
@@ -362,7 +362,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 76,
+    "latency_ms": 62,
     "ai_failed": null,
     "ai_note": null
    },
@@ -380,7 +380,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 93,
+    "latency_ms": 114,
     "ai_failed": null,
     "ai_note": null
    },
@@ -398,7 +398,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 100,
+    "latency_ms": 87,
     "ai_failed": null,
     "ai_note": null
    },
@@ -416,7 +416,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 216,
+    "latency_ms": 214,
     "ai_failed": null,
     "ai_note": null
    },
@@ -471,7 +471,7 @@
      "name": "Elevated Latency and Error Rate for ElevenCreative",
      "impact": "minor",
      "status": "investigating",
-     "updated": "2026-12-22T14:44:23Z"
+     "updated": "2026-12-22T15:50:02Z"
     }
    ],
    "api": null,
@@ -496,7 +496,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 372,
+    "latency_ms": 93,
     "ai_failed": null,
     "ai_note": null
    },
@@ -514,7 +514,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 10,
+    "latency_ms": 178,
     "ai_failed": null,
     "ai_note": null
    },
@@ -532,7 +532,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 59,
+    "latency_ms": 104,
     "ai_failed": null,
     "ai_note": null
    },
@@ -689,7 +689,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 321,
+    "latency_ms": 242,
     "ai_failed": null,
     "ai_note": null
    },
