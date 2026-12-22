@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:01:20+00:00",
+ "generated_at": "2026-12-22T18:21:16+00:00",
  "services_watched": 48,
  "people_down": {
   "start": "2026-12-15T17:00:00+00:00",
@@ -210,7 +210,7 @@
   "app": {
    "name": "AI apps (voice, image, video, writing)",
    "services": 16,
-   "incidents_90d": 141,
+   "incidents_90d": 142,
    "major_90d": 45
   },
   "code": {
@@ -241,7 +241,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 112,
     "down_min": 0,
@@ -311,7 +311,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 101,
     "down_min": 0,
@@ -381,7 +381,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1717,
+    "checks": 1718,
     "answered_pct": 100.0,
     "median_ms": 616,
     "down_min": 0,
@@ -429,13 +429,13 @@
    "feed": "statuspage",
    "status_page": "https://status.mistral.ai",
    "now": {
-    "status": "down",
-    "basis": "provider statement",
-    "company": "major"
+    "status": "up",
+    "basis": "our measurement (API answered; no key used)",
+    "company": "none"
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 99.83,
     "median_ms": 178,
     "down_min": 0,
@@ -447,15 +447,15 @@
     "major": 4,
     "per_30d": 7.0,
     "since": null,
-    "hours": 27.4,
-    "median_fix_min": 94,
+    "hours": 30.6,
+    "median_fix_min": 97,
     "durations": "company times",
     "longest": {
-     "title": "Vibe intermittently unavailable",
-     "minutes": 141,
-     "start": "2026-11-24T08:58:10+00:00",
-     "url": "https://status.mistral.ai/incidents/41c4c95f-4b03-474b-838e-2053bf84bbc4",
-     "impact": "critical"
+     "title": "API Service Degradation",
+     "minutes": 192,
+     "start": "2026-12-22T15:04:04+00:00",
+     "url": "https://status.mistral.ai/incidents/99b360a5-ef77-443e-87cf-8fa240fcda5e",
+     "impact": "major"
     },
     "uniform_label": null
    },
@@ -464,22 +464,22 @@
     "major": 8,
     "per_30d": 7.3,
     "since": null,
-    "hours": 265.7,
-    "median_fix_min": 92,
+    "hours": 268.9,
+    "median_fix_min": 94,
     "durations": "company times",
     "longest": {
-     "title": "Elevated error rate on some of our services",
-     "minutes": 166,
-     "start": "2026-09-29T12:48:01+00:00",
-     "url": "https://status.mistral.ai/incidents/fcc64184-7c9a-45d8-9fb4-e2c862f7e195",
-     "impact": "critical"
+     "title": "API Service Degradation",
+     "minutes": 192,
+     "start": "2026-12-22T15:04:04+00:00",
+     "url": "https://status.mistral.ai/incidents/99b360a5-ef77-443e-87cf-8fa240fcda5e",
+     "impact": "major"
     },
     "uniform_label": null
    },
    "last_incident": {
     "title": "API Service Degradation",
     "start": "2026-12-22T15:04:04+00:00",
-    "minutes": null,
+    "minutes": 192,
     "impact": "major",
     "url": "https://status.mistral.ai/incidents/99b360a5-ef77-443e-87cf-8fa240fcda5e"
    },
@@ -505,7 +505,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 338,
     "down_min": 0,
@@ -563,7 +563,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 110,
     "down_min": 0,
@@ -615,7 +615,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 150,
     "down_min": 0,
@@ -681,7 +681,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 224,
     "down_min": 0,
@@ -739,7 +739,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 99.94,
     "median_ms": 356,
     "down_min": 0,
@@ -799,7 +799,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 231,
     "down_min": 0,
@@ -853,9 +853,9 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
-    "median_ms": 915,
+    "median_ms": 913,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -901,7 +901,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 435,
     "down_min": 0,
@@ -949,7 +949,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 99.94,
     "median_ms": 180,
     "down_min": 0,
@@ -997,7 +997,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 391,
     "down_min": 0,
@@ -1045,7 +1045,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 115,
     "down_min": 0,
@@ -1105,7 +1105,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 121,
     "down_min": 0,
@@ -1153,7 +1153,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 59,
     "down_min": 0,
@@ -1219,7 +1219,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 76,
     "down_min": 0,
@@ -1267,7 +1267,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1717,
+    "checks": 1718,
     "answered_pct": 100.0,
     "median_ms": 156,
     "down_min": 0,
@@ -1327,7 +1327,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 99.88,
     "median_ms": 75,
     "down_min": 0,
@@ -1393,7 +1393,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1633,
+    "checks": 1634,
     "answered_pct": 99.94,
     "median_ms": 136,
     "down_min": 0,
@@ -1459,7 +1459,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 99.83,
     "median_ms": 223,
     "down_min": 0,
@@ -1513,7 +1513,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 356,
     "down_min": 0,
@@ -1752,12 +1752,12 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 1.0
+    "company_trouble_pct": 1.1
    },
    "reported_30d": {
-    "incidents": 6,
+    "incidents": 7,
     "major": 1,
-    "per_30d": 6.0,
+    "per_30d": 7.0,
     "since": null,
     "hours": 24.5,
     "median_fix_min": 61,
@@ -1772,9 +1772,9 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 26,
+    "incidents": 27,
     "major": 8,
-    "per_30d": 12.6,
+    "per_30d": 13.1,
     "since": "2026-10-21",
     "hours": 36.1,
     "median_fix_min": 108,
@@ -1789,13 +1789,13 @@
     "uniform_label": null
    },
    "last_incident": {
-    "title": "Elevated Latency and Error Rate for ElevenCreative",
-    "start": "2026-12-22T14:44:23+00:00",
+    "title": "Intermittent high TTS latency",
+    "start": "2026-12-22T17:19:02+00:00",
     "minutes": null,
     "impact": "minor",
-    "url": "https://status.elevenlabs.io/incidents/01MAF3BTHBAATPVZXVHEEGSJ9E"
+    "url": "https://status.elevenlabs.io/incidents/01MAFC709288C4G1Z0A1VNNFZG"
    },
-   "history_items": 26,
+   "history_items": 27,
    "history_from": "2026-10-21T17:30:25+00:00",
    "retirement_notice": null
   },
@@ -1813,9 +1813,9 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
-    "median_ms": 281,
+    "median_ms": 282,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": 73.3
@@ -1879,7 +1879,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 226,
     "down_min": 0,
@@ -1939,7 +1939,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 155,
     "down_min": 0,
@@ -2671,7 +2671,7 @@
    },
    "measured": {
     "days": 16,
-    "checks": 1719,
+    "checks": 1720,
     "answered_pct": 100.0,
     "median_ms": 201,
     "down_min": 0,
@@ -2845,9 +2845,9 @@
    "feed": "statuspage",
    "status_page": "https://status.windsurf.com",
    "now": {
-    "status": "unknown",
-    "basis": "no data",
-    "company": "unknown"
+    "status": "up",
+    "basis": "provider statement",
+    "company": "none"
    },
    "measured": {
     "days": 16,

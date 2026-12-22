@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T17:17:35+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-22T18:18:08+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -80,10 +79,10 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 1
   }
  ],
- "headlines_24h": 60,
+ "headlines_24h": 58,
  "headlines_7d_sample": 341,
  "baseline_note": null,
  "rising": [
@@ -91,7 +90,7 @@
    "term": "restrictions",
    "count": 3,
    "prev": 1,
-   "lift": 8.5,
+   "lift": 8.8,
    "examples": [
     {
      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -114,22 +113,45 @@
    "term": "house",
    "count": 4,
    "prev": 2,
-   "lift": 7.6,
+   "lift": 7.8,
    "examples": [
     {
-     "title": "Trump says Red Cross headquarters will be acquired by his foundation and will become part of White House – live",
+     "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
      "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
      "domain": "The Guardian"
-    },
-    {
-     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-     "domain": "CNBC"
     },
     {
      "title": "Chip stocks fall after House passes bill tightening AI export controls",
      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
      "domain": "CNBC"
+    },
+    {
+     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "congress",
+   "count": 4,
+   "prev": 4,
+   "lift": 4.7,
+   "examples": [
+    {
+     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+     "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+     "domain": "Ars Technica"
+    },
+    {
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "domain": "Wired"
     }
    ]
   },
@@ -137,7 +159,7 @@
    "term": "talk",
    "count": 3,
    "prev": 3,
-   "lift": 4.3,
+   "lift": 4.4,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -157,56 +179,10 @@
    ]
   },
   {
-   "term": "search",
-   "count": 3,
-   "prev": 4,
-   "lift": 3.4,
-   "examples": [
-    {
-     "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-     "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-     "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "congress",
-   "count": 3,
-   "prev": 4,
-   "lift": 3.4,
-   "examples": [
-    {
-     "title": "Nvidia scandal propels Congress to crack down on chip exports",
-     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
    "term": "work",
    "count": 3,
-   "prev": 5,
-   "lift": 2.8,
+   "prev": 4,
+   "lift": 3.5,
    "examples": [
     {
      "title": "AI changed work in 2026 – just not how most predicted",
@@ -226,10 +202,33 @@
    ]
   },
   {
+   "term": "search",
+   "count": 3,
+   "prev": 4,
+   "lift": 3.5,
+   "examples": [
+    {
+     "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+     "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+     "domain": "TechCrunch"
+    }
+   ]
+  },
+  {
    "term": "microsoft",
    "count": 3,
    "prev": 5,
-   "lift": 2.8,
+   "lift": 2.9,
    "examples": [
     {
      "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
@@ -252,7 +251,7 @@
    "term": "jensen huang",
    "count": 3,
    "prev": 7,
-   "lift": 2.1,
+   "lift": 2.2,
    "examples": [
     {
      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
@@ -272,25 +271,25 @@
    ]
   },
   {
-   "term": "openai",
-   "count": 7,
-   "prev": 24,
-   "lift": 1.6,
+   "term": "chip",
+   "count": 4,
+   "prev": 10,
+   "lift": 2.1,
    "examples": [
     {
-     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+     "title": "Chip stocks fall after House passes bill tightening AI export controls",
+     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
      "domain": "CNBC"
     },
     {
-     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-     "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-     "domain": "CNBC"
+     "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+     "domain": "The Guardian"
     },
     {
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "domain": "The Verge"
     }
    ]
   },
