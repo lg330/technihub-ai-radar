@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T03:18:01+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-22T04:17:38+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -87,6 +88,29 @@
  "baseline_note": null,
  "rising": [
   {
+   "term": "chip exports",
+   "count": 4,
+   "prev": 0,
+   "lift": 22.2,
+   "examples": [
+    {
+     "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "domain": "The Verge"
+    },
+    {
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
@@ -106,29 +130,6 @@
      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
      "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "chip exports",
-   "count": 3,
-   "prev": 0,
-   "lift": 16.6,
-   "examples": [
-    {
-     "title": "Nvidia scandal propels Congress to crack down on chip exports",
-     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-     "domain": "The Verge"
-    },
-    {
-     "title": "China vows measures against US laws to restrict AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-     "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-     "domain": "Engadget"
     }
    ]
   },
