@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-22T20:18:33+00:00",
+ "generated_at": "2026-12-22T21:18:11+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1234,
-   "stories_7d": 7910,
+   "stories_24h": 1233,
+   "stories_7d": 7898,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     45
+     48
     ],
     [
      "OpenAI / ChatGPT",
-     14
+     11
     ],
     [
      "Nvidia",
-     8
+     9
     ],
     [
      "DeepSeek",
@@ -32,31 +32,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-22T20:18:33+00:00"
+   "as_of": "2026-12-22T21:18:11+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 3989,
-   "ai_posts_per_hour": 330,
+   "sample_seconds": 121,
+   "posts_sampled": 4060,
+   "ai_posts_per_hour": 476,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     150
+     "Nvidia",
+     179
     ],
     [
      "Anthropic / Claude",
-     90
+     119
     ],
     [
-     "Nvidia",
-     90
+     "xAI / Grok",
+     60
+    ],
+    [
+     "OpenAI / ChatGPT",
+     60
+    ],
+    [
+     "Meta AI / Llama",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-22T20:18:33+00:00"
+   "as_of": "2026-12-22T21:18:11+00:00"
   },
   "x": {
    "ok": true,
@@ -322,21 +334,21 @@
    {
     "name": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 40036,
+    "stars": 40081,
     "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "created": "2026-12-15"
    },
    {
     "name": "lymvista/DeskDive",
     "url": "https://github.com/lymvista/DeskDive",
-    "stars": 5346,
+    "stars": 5374,
     "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
     "created": "2026-12-15"
    },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3020,
+    "stars": 3027,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -357,21 +369,21 @@
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1334,
+    "stars": 1335,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 796,
+    "stars": 797,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 766,
+    "stars": 768,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    }

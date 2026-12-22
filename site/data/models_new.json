@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-22T20:21:08+00:00",
+ "generated_at": "2026-12-22T21:20:41+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 440,
- "new_7d": 16,
- "new_14d": 23,
+ "models_listed": 439,
+ "new_7d": 15,
+ "new_14d": 22,
  "free_models": 6,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
- "median_price_out": 1.99,
+ "median_price_out": 2.0,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -348,25 +348,6 @@
    "url": "https://openrouter.ai/mistralai/mistral-5-flash"
   },
   {
-   "id": "scaledown/toolcall-fast",
-   "name": "Toolcall Fast",
-   "maker": "ScaleDown",
-   "org": "scaledown",
-   "added": "2026-12-15",
-   "in": 0.04,
-   "out": 0.0,
-   "free": false,
-   "context": 100000,
-   "open": false,
-   "inputs": [
-    "text"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/scaledown/toolcall-fast"
-  },
-  {
    "id": "juice/juice-1",
    "name": "Juice 1",
    "maker": "MagicPath",
@@ -434,7 +415,7 @@
    "org": "deepseek",
    "added": "2026-12-14",
    "in": 0.045,
-   "out": 0.141,
+   "out": 0.174,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -488,6 +469,28 @@
     "text"
    ],
    "url": "https://openrouter.ai/openai/gpt-6.3-astra:batch"
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "name": "GPT-6.3 Astra",
+   "maker": "OpenAI",
+   "org": "openai",
+   "added": "2026-12-11",
+   "in": 8.0,
+   "out": 40.0,
+   "free": false,
+   "context": 1050000,
+   "open": false,
+   "inputs": [
+    "file",
+    "image",
+    "text",
+    "audio"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/openai/gpt-6.3-astra"
   }
  ],
  "newest_by_company": [
