@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:18:11+00:00",
+ "generated_at": "2026-12-22T01:17:38+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -75,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 20
+   "items": 19
   },
   {
    "outlet": "Engadget",
@@ -83,15 +83,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 64,
- "headlines_7d_sample": 341,
+ "headlines_24h": 63,
+ "headlines_7d_sample": 343,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai shuts",
    "count": 3,
    "prev": 0,
-   "lift": 16.0,
+   "lift": 16.3,
    "examples": [
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "chip exports",
+   "count": 3,
+   "prev": 0,
+   "lift": 16.3,
+   "examples": [
+    {
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "domain": "The Verge"
+    },
+    {
+     "title": "China vows measures against US laws to restrict AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
+    {
+     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+     "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
    "term": "experimental",
    "count": 3,
    "prev": 0,
-   "lift": 16.0,
+   "lift": 16.3,
    "examples": [
     {
      "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
@@ -134,33 +157,10 @@
    ]
   },
   {
-   "term": "passes",
-   "count": 4,
-   "prev": 1,
-   "lift": 10.7,
-   "examples": [
-    {
-     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
-     "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
-     "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-     "domain": "Engadget"
-    }
-   ]
-  },
-  {
    "term": "restrictions",
    "count": 3,
    "prev": 1,
-   "lift": 8.0,
+   "lift": 8.2,
    "examples": [
     {
      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -183,7 +183,7 @@
    "term": "against",
    "count": 4,
    "prev": 3,
-   "lift": 5.3,
+   "lift": 5.4,
    "examples": [
     {
      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
@@ -203,10 +203,33 @@
    ]
   },
   {
+   "term": "passes",
+   "count": 3,
+   "prev": 2,
+   "lift": 5.4,
+   "examples": [
+    {
+     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+     "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+     "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+     "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
    "term": "instinct",
    "count": 3,
    "prev": 3,
-   "lift": 4.0,
+   "lift": 4.1,
    "examples": [
     {
      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -222,6 +245,29 @@
      "title": "Instinct is the first AI agent given access to Amazon listings",
      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "congress",
+   "count": 3,
+   "prev": 4,
+   "lift": 3.3,
+   "examples": [
+    {
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+     "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+     "domain": "Wired"
+    },
+    {
+     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+     "domain": "The New York Times"
     }
    ]
   },
@@ -268,52 +314,6 @@
      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
      "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "jensen huang",
-   "count": 3,
-   "prev": 8,
-   "lift": 1.8,
-   "examples": [
-    {
-     "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-     "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-     "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
-     "domain": "The New York Times"
-    }
-   ]
-  },
-  {
-   "term": "data",
-   "count": 3,
-   "prev": 10,
-   "lift": 1.5,
-   "examples": [
-    {
-     "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-     "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Why People Hate Data Centers This Time Around",
-     "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-     "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-     "domain": "The New York Times"
     }
    ]
   }
