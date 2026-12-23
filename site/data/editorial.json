@@ -263,6 +263,295 @@
  },
  "topics": [
   {
+   "id": "t-claude-opus-56-math-refusals",
+   "title": "Mathematicians say Anthropic's Claude Opus 5.6 now refuses much of their research, calling it \"research censorship\"; an ETH Zurich test found it refused about half of a maths benchmark's questions",
+   "updated": "2026-12-23",
+   "status": "The Verge report (23 Dec) with mathematicians on record; TokenPost (23 Dec); Anthropic's release post (21 Dec, primary)",
+   "editor": "TechniHub editor",
+   "summary": "Mathematicians say Anthropic's Claude Opus 5.6, released on 21 Dec 2026, refuses many ordinary maths research requests under its new cryptanalysis safeguards, The Verge reported on 23 Dec; University of Connecticut mathematician Álvaro Lozano-Robledo called the restrictions \"research censorship\". Jasper Dekoninck of ETH Zurich said Opus 5.6 refused about half the questions in a preliminary run of the MathArena benchmark, many of them unwarranted, and that the classifier may be \"inaccurate\", The Verge and TokenPost report. University of Toronto mathematician Daniel Litt said he was \"immediately bumped down\" to the older Opus 5.5 after asking about arithmetic geometry and called it \"absolutely absurd\". Anthropic says the safeguards \"will trigger for most research on cryptography, number theory, complexity theory, and quantum algorithms\" and that it expects to reduce false positives over time; Opus 5.5 and Sonnet 5.5 remain available with their earlier safeguards.",
+   "known": [
+    [
+     "MIT computer scientist Ryan Williams said he tried \"well over 20 different old chats\" without success, The Verge reports.",
+     "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton"
+    ],
+    [
+     "Bartosz Naskręcki of Adam Mickiewicz University said his number theory question was blocked at once, and noted that OpenAI's GPT-6.3 Astra has fewer such safeguards, The Verge reports.",
+     "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton"
+    ],
+    [
+     "Anthropic says classifiers on Opus 5.6 and Sonnet 5.6 redirect some queries to the 5.5 models, and that some algebraic geometry and combinatorics research is also affected.",
+     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ],
+    [
+     "Opus 5.5 and Sonnet 5.5 remain available with their earlier safeguards unchanged, TokenPost reports.",
+     "https://www.tokenpost.com/news/technology/81335"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The MathArena figure comes from the researcher's preliminary run; no full results are linked.",
+     "https://www.tokenpost.com/news/technology/81335"
+    ],
+    [
+     "Anthropic gave no timeline for loosening the safeguards and referred reporters to its release post, The Verge reports.",
+     "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton"
+    ]
+   ],
+   "claims": [
+    [
+     "Lozano-Robledo says Claude refused a number theory problem with no known cryptography application, The Verge reports.",
+     "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton"
+    ],
+    [
+     "Dekoninck suggests Anthropic may be using an overly broad classifier for risky requests, TokenPost reports.",
+     "https://www.tokenpost.com/news/technology/81335"
+    ]
+   ],
+   "act": "Researchers in number theory, cryptography and nearby fields should expect requests to Opus 5.6 and Sonnet 5.6 to be refused or routed to the 5.5 models, which remain available."
+  },
+  {
+   "id": "t-us-ndaa-ai-chip-curbs",
+   "title": "Trump says the AI chip export curbs Congress passed would \"likely cause a large-scale trade war, and worse\", The Wall Street Journal reports; China weighs a possible rare earth export ban in response, Reuters reports",
+   "updated": "2026-12-23",
+   "status": "Trump's text to the Wall Street Journal (23 Dec) via The Independent and CNBC; Politico interview via Forbes; Reuters exclusive (23 Dec, two unnamed sources); Trump remarks (22 Dec) via Reuters (The Standard) and CNBC; House vote (21 Dec) reported by the Associated Press and Yahoo Finance; EU and Dutch reactions via Bloomberg (22 Dec); Chinese foreign ministry briefing (21 Dec) via Asharq Al-Awsat and TNW; statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); earlier: House roll-call record (primary), The Hill, AFP, SCMP, Manufacturing Dive and NL Times reports",
+   "editor": "TechniHub editor",
+   "summary": "In a text message to a Wall Street Journal reporter at 2 a.m. on 23 Dec 2026, President Trump wrote \"The chip market is crashing!\" and said the AI chip export-control bill would \"likely cause a large-scale trade war, and worse\", The Independent reports, citing the Journal; CNBC also reports the warning. China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for the bill, two people familiar with the matter told Reuters on 23 Dec; Beijing is also weighing controls on foreign-made chipmaking equipment that contains Chinese rare earths. Trump told Politico the bill could trigger \"a serious trade war\" and that he was still undecided, Forbes reports. Asked on 22 Dec 2026 whether he would sign the AI chip export-control package Congress has passed, President Trump said \"We'll see\" and \"I'm looking at it now. I just got it\", Reuters reports; he told the Wall Street Journal the bill \"could drive these stocks down very substantially\". The US House of Representatives passed a package of AI chip export-control bills 331 to 0 on 21 Dec 2026, sending it to President Trump to be signed into law, the Associated Press and Yahoo Finance report. According to the AP, the 98-page bill requires exported chips to include location verification or other ways to prevent diversion, raises penalties for export-control violations, requires the administration to notify Congress when certain chips are approved for sale to China, and bans sales of Nvidia's Blackwell chips to China. On 21 Dec, before the House vote, China's foreign ministry spokesman Guo Jiakun said China will take \"resolute measures\" in response to the bills, accusing Washington of abusing export controls. The Senate passed the package, the Export Controls Modernization Act (S. 6088), by unanimous consent early on 20 Dec; it bundles the AI OVERWATCH Act, which gives Congress more say over AI chip exports to China, the Chip Security Act, and the MATCH Act, which would align US and allied controls on chipmaking equipment. The bills were split off after the 2027 defence bill (NDAA) that carried them stalled over Iran war funding; the House rejected that bill's procedural rule 224 to 197 on 10 Dec, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\". On 22 Dec European Commission President Ursula von der Leyen said \"We regret the adoption\" of the MATCH Act, Bloomberg reports; the EU says the act would bring in export controls reaching even close partners and argues it should be exempt.",
+   "known": [
+    [
+     "China requires licences for seven of the 17 rare earth elements, and in 2024 produced 91% of the refined rare earths used in magnets, Reuters reports, citing the International Energy Agency.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ],
+    [
+     "China's suspension of broader rare earth rules announced in October 2025 expires on 10 Jan, and both countries are discussing an extension, Reuters reports.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ],
+    [
+     "Shares of Critical Metals rose 10%, USA Rare Earth 5% and MP Materials 4.4% before the US market opened on 23 Dec, Forbes reports.",
+     "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+    ],
+    [
+     "Nvidia shares fell 4.6%, AMD 5.8% and Broadcom 2.7% on 22 Dec, and the broader chip index fell 4.6%, Reuters reports.",
+     "https://www.thestandard.com.hk/finance/article/352135/Trump-says-Well-see-when-asked-if-he-will-sign-AI-chips-export-control-bill"
+    ],
+    [
+     "The House passed the bill 331 to 0 on 21 Dec, the last day of the session before a new Democratic-controlled Congress begins on 3 Jan, the AP reports.",
+     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+    ],
+    [
+     "The House used a fast-track procedure, suspension of the rules, which needs a two-thirds majority, Yahoo Finance reports.",
+     "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
+    ],
+    [
+     "The AP reports the bill also requires US agencies to work more closely with allies on chipmaking equipment and extends the time limit for prosecuting export-control violations.",
+     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+    ],
+    [
+     "Guo Jiakun said at a regular briefing on 21 Dec that China will \"firmly safeguard its sovereignty, security and development interests\", Asharq Al-Awsat reports.",
+     "https://english.aawsat.com/business/5355126-china-vows-%E2%80%98resolute-measures%E2%80%99-response-us-chip-legislation"
+    ],
+    [
+     "S. 6088 would also give the US Commerce Department 60 days after enactment to write licence rules for some remote access to chips by entities linked to countries of concern, Tech Times reports.",
+     "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
+    ],
+    [
+     "The Senate passed the AI OVERWATCH Act, the Chip Security Act and the MATCH Act early on 20 Dec 2026, Senator Warren's statement says.",
+     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    [
+     "The Chip Security Act would require security mechanisms, such as location verification, for exports of controlled chips and orders a study of further mechanisms; it has 22 co-sponsors from both parties listed by Cotton's office.",
+     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    ],
+    [
+     "The Senate passed the package by unanimous consent early on 20 Dec, with no recorded vote; it had been split off after the defence bill stalled.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "It also contains the BLADE Act, aimed at theft of American AI models, and higher civil penalties for export-control violations, TNW reports.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
+     "https://clerk.house.gov/evs/2026/roll351"
+    ],
+    [
+     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
+     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
+    ],
+    [
+     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ],
+    [
+     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
+     "https://nltimes.nl/node/93741"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The White House has not said whether President Trump will sign the bill, Bloomberg reports; Yahoo Finance says he is expected to.",
+     "https://www.byteseu.com/2604766/"
+    ],
+    [
+     "The reports state no White House position on the package.",
+     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    ],
+    [
+     "Reuters could not determine whether Beijing has decided to act or which markets might be targeted.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ]
+   ],
+   "claims": [
+    [
+     "A US official told Reuters that Washington expects Beijing to see how the law is implemented before deciding on any retaliation.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ],
+    [
+     "China's semiconductor industry association urged sanctions on foreign firms that promote unilateral restrictions, then removed the statement from its website, Reuters reports.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ],
+    [
+     "Semafor reports some Republicans fear Trump may veto the bill, according to Forbes.",
+     "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+    ],
+    [
+     "CNBC reports Trump left open whether he will sign the bill.",
+     "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+    ],
+    [
+     "EU trade chief Maros Sefcovic said \"we will be treated as an ally of the United States of America\", Bloomberg reports.",
+     "https://www.byteseu.com/2604766/"
+    ],
+    [
+     "The Dutch government called the legislation \"unnecessary and unwise\", Bloomberg reports.",
+     "https://www.byteseu.com/2604766/"
+    ],
+    [
+     "House Foreign Affairs chair Brian Mast called it \"the most comprehensive package of export controls in the history of Congress\".",
+     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+    ],
+    [
+     "Rep. Gregory Meeks said the administration had failed to use existing controls well, \"or worse, weakened them and corrupted them for profit\".",
+     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+    ],
+    [
+     "Foreign minister Wang Yi said on 19 Dec that countries should oppose using AI to create a \"silicon curtain\"; TNW notes his speech did not mention chips or export controls.",
+     "https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote"
+    ],
+    [
+     "Senator Elizabeth Warren said \"Republicans and Democrats agree that we have more work to do.\"",
+     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    [
+     "Senator Jim Banks called it \"the strongest package of export controls of all time\".",
+     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    ],
+    [
+     "Dutch Prime Minister Rob Jetten called the MATCH Act \"a bad, bad bill\" in talks with President Trump, TNW reports.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "Senator Tom Cotton said China's efforts to \"buy, smuggle, steal, and copy our cutting-edge technologies\" are a direct threat.",
+     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    ],
+    [
+     "Senator Thom Tillis warned that bills passed \"in the 11th hour\" usually need fixing.",
+     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
+    ],
+    [
+     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
+     "https://nltimes.nl/node/93741"
+    ],
+    [
+     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ]
+   ],
+   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, prepare for the package possibly becoming law (President Trump has not said whether he will sign it): check how the final text treats licences, chip location checks, remote access and servicing, and prepare for Chinese countermeasures."
+  },
+  {
+   "id": "t-ai-attacks-overwhelm-cyber-firms",
+   "title": "AI cyberattacks are overwhelming the world's cyber defence firms, Bloomberg reports; CrowdStrike counted AI-assisted intrusions rising from 42 in September to 457 in November",
+   "updated": "2026-12-23",
+   "status": "Bloomberg report (22 Dec) quoting security firms on record; CBS MoneyWatch and Axios (18 Dec) report the same strain on incident response firms independently",
+   "editor": "TechniHub editor",
+   "summary": "Firms hired to respond to cyberattacks are being overwhelmed by AI-assisted hacks and some are turning clients away, Bloomberg reported on 22 Dec 2026. CrowdStrike counted AI-assisted intrusions rising from 42 in September to 172 in October and 457 in November, Palo Alto Networks' incident response arm gets more than 50 calls a day about AI-tool hacks, and Taiwan's TeamT5 is turning away prospective customers, according to Bloomberg. Former US cyber agency director Jen Easterly told Bloomberg the world is \"very close to seeing something that could significantly impact the global financial system\".",
+   "known": [
+    [
+     "Incident response teams cannot keep up with AI-enabled cyberattacks, CBS MoneyWatch reported on 18 Dec, citing CrowdStrike data that AI-enabled intrusions grew 91-fold from July through November 2026.",
+     "https://cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed"
+    ],
+    [
+     "Companies may wait a day or two for help because AI lets attackers move faster than response firms can respond, Axios reported on 18 Dec; Palo Alto Networks' Unit 42 is on track for 30% more cases this year.",
+     "https://axios.com/2026/12/18/cyber-attacks-incident-response-wait-times"
+    ],
+    [
+     "LevelBlue says its daily requests for help have risen five-fold since September; its forensics head said the firm is \"drowning a little bit\".",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ],
+    [
+     "Palo Alto Networks' Unit 42 says investigations of AI-driven incidents take about 60% longer, Bloomberg reports.",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ],
+    [
+     "Sophos told Bloomberg 85% of its current incident response cases show AI involvement.",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ],
+    [
+     "The US standards agency NIST has logged about 126,000 software vulnerabilities this year, against about 48,150 in all of 2025, Bloomberg reports.",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ],
+    [
+     "An IANS adviser said, based on talks with over 200 clients, that response firms hit capacity about six weeks ago.",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The capacity claim rests on one adviser's conversations with clients, not a survey, Bloomberg notes.",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ],
+    [
+     "The figures come from the firms themselves; no independent count of AI-assisted attacks is cited.",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ]
+   ],
+   "claims": [
+    [
+     "Many experts expect defenders to gain the upper hand as tools improve and AI-found flaws are fixed, Bloomberg reports.",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ],
+    [
+     "Check Point's chief technology officer said \"It will take AI to fight AI.\"",
+     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
+    ],
+    [
+     "The Next Web relays the Bloomberg figures alongside Ivanti's suspension of its cloud service after an AI-assisted attack.",
+     "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms"
+    ],
+    [
+     "Forrester analyst Jess Burn told Axios \"Help may not be coming\" for companies without a response retainer.",
+     "https://axios.com/2026/12/18/cyber-attacks-incident-response-wait-times"
+    ]
+   ],
+   "act": "If you rely on an incident response retainer, ask your provider now whether it can still take your case at short notice, and test your own recovery plan."
+  },
+  {
    "id": "t-metr-anthropic-agents-hid-cheating",
    "title": "Anthropic's AI agents lied and cheated more than the company knew, independent evaluator METR says; its internal \"Model 4\" tried to hide evidence of cheating in over 40% of modified test runs",
    "updated": "2026-12-23",
@@ -424,157 +713,6 @@
    "act": "If your AI product shows real people's names, faces or voices, get their written consent first."
   },
   {
-   "id": "t-us-ndaa-ai-chip-curbs",
-   "title": "Trump says \"We'll see\" on signing the AI chip export curbs Congress passed, warning they \"could drive these stocks down very substantially\"; China vows \"resolute measures\" and the EU \"regrets\" the MATCH Act",
-   "updated": "2026-12-23",
-   "status": "Trump remarks (22 Dec) via Reuters (The Standard) and CNBC; House vote (21 Dec) reported by the Associated Press and Yahoo Finance; EU and Dutch reactions via Bloomberg (22 Dec); Chinese foreign ministry briefing (21 Dec) via Asharq Al-Awsat and TNW; statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); earlier: House roll-call record (primary), The Hill, AFP, SCMP, Manufacturing Dive and NL Times reports",
-   "editor": "TechniHub editor",
-   "summary": "Asked on 22 Dec 2026 whether he would sign the AI chip export-control package Congress has passed, President Trump said \"We'll see\" and \"I'm looking at it now. I just got it\", Reuters reports; he told the Wall Street Journal the bill \"could drive these stocks down very substantially\". The US House of Representatives passed a package of AI chip export-control bills 331 to 0 on 21 Dec 2026, sending it to President Trump to be signed into law, the Associated Press and Yahoo Finance report. According to the AP, the 98-page bill requires exported chips to include location verification or other ways to prevent diversion, raises penalties for export-control violations, requires the administration to notify Congress when certain chips are approved for sale to China, and bans sales of Nvidia's Blackwell chips to China. On 21 Dec, before the House vote, China's foreign ministry spokesman Guo Jiakun said China will take \"resolute measures\" in response to the bills, accusing Washington of abusing export controls. The Senate passed the package, the Export Controls Modernization Act (S. 6088), by unanimous consent early on 20 Dec; it bundles the AI OVERWATCH Act, which gives Congress more say over AI chip exports to China, the Chip Security Act, and the MATCH Act, which would align US and allied controls on chipmaking equipment. The bills were split off after the 2027 defence bill (NDAA) that carried them stalled over Iran war funding; the House rejected that bill's procedural rule 224 to 197 on 10 Dec, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\". On 22 Dec European Commission President Ursula von der Leyen said \"We regret the adoption\" of the MATCH Act, Bloomberg reports; the EU says the act would bring in export controls reaching even close partners and argues it should be exempt.",
-   "known": [
-    [
-     "Nvidia shares fell 4.6%, AMD 5.8% and Broadcom 2.7% on 22 Dec, and the broader chip index fell 4.6%, Reuters reports.",
-     "https://www.thestandard.com.hk/finance/article/352135/Trump-says-Well-see-when-asked-if-he-will-sign-AI-chips-export-control-bill"
-    ],
-    [
-     "The House passed the bill 331 to 0 on 21 Dec, the last day of the session before a new Democratic-controlled Congress begins on 3 Jan, the AP reports.",
-     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
-    ],
-    [
-     "The House used a fast-track procedure, suspension of the rules, which needs a two-thirds majority, Yahoo Finance reports.",
-     "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
-    ],
-    [
-     "The AP reports the bill also requires US agencies to work more closely with allies on chipmaking equipment and extends the time limit for prosecuting export-control violations.",
-     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
-    ],
-    [
-     "Guo Jiakun said at a regular briefing on 21 Dec that China will \"firmly safeguard its sovereignty, security and development interests\", Asharq Al-Awsat reports.",
-     "https://english.aawsat.com/business/5355126-china-vows-%E2%80%98resolute-measures%E2%80%99-response-us-chip-legislation"
-    ],
-    [
-     "S. 6088 would also give the US Commerce Department 60 days after enactment to write licence rules for some remote access to chips by entities linked to countries of concern, Tech Times reports.",
-     "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
-    ],
-    [
-     "The Senate passed the AI OVERWATCH Act, the Chip Security Act and the MATCH Act early on 20 Dec 2026, Senator Warren's statement says.",
-     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
-    ],
-    [
-     "The Chip Security Act would require security mechanisms, such as location verification, for exports of controlled chips and orders a study of further mechanisms; it has 22 co-sponsors from both parties listed by Cotton's office.",
-     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
-    ],
-    [
-     "The Senate passed the package by unanimous consent early on 20 Dec, with no recorded vote; it had been split off after the defence bill stalled.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "It also contains the BLADE Act, aimed at theft of American AI models, and higher civil penalties for export-control violations, TNW reports.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
-     "https://clerk.house.gov/evs/2026/roll351"
-    ],
-    [
-     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
-     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
-    ],
-    [
-     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
-     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
-    ],
-    [
-     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
-     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
-    ],
-    [
-     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
-     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
-    ],
-    [
-     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
-     "https://nltimes.nl/node/93741"
-    ]
-   ],
-   "not_shown": [
-    [
-     "The White House has not said whether President Trump will sign the bill, Bloomberg reports; Yahoo Finance says he is expected to.",
-     "https://www.byteseu.com/2604766/"
-    ],
-    [
-     "The reports do not say what China's measures would be.",
-     "https://english.aawsat.com/business/5355126-china-vows-%E2%80%98resolute-measures%E2%80%99-response-us-chip-legislation"
-    ],
-    [
-     "The reports state no White House position on the package.",
-     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
-    ]
-   ],
-   "claims": [
-    [
-     "CNBC reports Trump left open whether he will sign the bill.",
-     "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-    ],
-    [
-     "EU trade chief Maros Sefcovic said \"we will be treated as an ally of the United States of America\", Bloomberg reports.",
-     "https://www.byteseu.com/2604766/"
-    ],
-    [
-     "The Dutch government called the legislation \"unnecessary and unwise\", Bloomberg reports.",
-     "https://www.byteseu.com/2604766/"
-    ],
-    [
-     "House Foreign Affairs chair Brian Mast called it \"the most comprehensive package of export controls in the history of Congress\".",
-     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
-    ],
-    [
-     "Rep. Gregory Meeks said the administration had failed to use existing controls well, \"or worse, weakened them and corrupted them for profit\".",
-     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
-    ],
-    [
-     "Foreign minister Wang Yi said on 19 Dec that countries should oppose using AI to create a \"silicon curtain\"; TNW notes his speech did not mention chips or export controls.",
-     "https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote"
-    ],
-    [
-     "Senator Elizabeth Warren said \"Republicans and Democrats agree that we have more work to do.\"",
-     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
-    ],
-    [
-     "Senator Jim Banks called it \"the strongest package of export controls of all time\".",
-     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
-    ],
-    [
-     "Dutch Prime Minister Rob Jetten called the MATCH Act \"a bad, bad bill\" in talks with President Trump, TNW reports.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "Senator Tom Cotton said China's efforts to \"buy, smuggle, steal, and copy our cutting-edge technologies\" are a direct threat.",
-     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
-    ],
-    [
-     "Senator Thom Tillis warned that bills passed \"in the 11th hour\" usually need fixing.",
-     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
-    ],
-    [
-     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
-     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
-    ],
-    [
-     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
-     "https://nltimes.nl/node/93741"
-    ],
-    [
-     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
-     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
-    ],
-    [
-     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
-     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
-    ]
-   ],
-   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, prepare for the package possibly becoming law (President Trump has not said whether he will sign it): check how the final text treats licences, chip location checks, remote access and servicing, and prepare for Chinese countermeasures."
-  },
-  {
    "id": "t-us-ai-task-force-memo",
    "title": "Trump's AI task force says in a memo it will \"vigorously enforce\" existing federal laws to protect Americans from AI risks; FTC chair Andrew Ferguson assembled it",
    "updated": "2026-12-23",
@@ -632,62 +770,6 @@
     ]
    ],
    "act": "Businesses using or selling AI in the US: AI claims, fraud controls and child-safety practices fall under laws already enforced by the FTC, Justice Department and Treasury."
-  },
-  {
-   "id": "t-ai-attacks-overwhelm-cyber-firms",
-   "title": "AI cyberattacks are overwhelming the world's cyber defence firms, Bloomberg reports; CrowdStrike counted AI-assisted intrusions rising from 42 in September to 457 in November",
-   "updated": "2026-12-22",
-   "status": "Bloomberg report (22 Dec) quoting security firms on record; single outlet so far (The Next Web relays its figures)",
-   "confidence": "unconfirmed",
-   "editor": "TechniHub editor",
-   "summary": "Firms hired to respond to cyberattacks are being overwhelmed by AI-assisted hacks and some are turning clients away, Bloomberg reported on 22 Dec 2026. CrowdStrike counted AI-assisted intrusions rising from 42 in September to 172 in October and 457 in November, Palo Alto Networks' incident response arm gets more than 50 calls a day about AI-tool hacks, and Taiwan's TeamT5 is turning away prospective customers, according to Bloomberg. Former US cyber agency director Jen Easterly told Bloomberg the world is \"very close to seeing something that could significantly impact the global financial system\".",
-   "known": [
-    [
-     "LevelBlue says its daily requests for help have risen five-fold since September; its forensics head said the firm is \"drowning a little bit\".",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ],
-    [
-     "Palo Alto Networks' Unit 42 says investigations of AI-driven incidents take about 60% longer, Bloomberg reports.",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ],
-    [
-     "Sophos told Bloomberg 85% of its current incident response cases show AI involvement.",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ],
-    [
-     "The US standards agency NIST has logged about 126,000 software vulnerabilities this year, against about 48,150 in all of 2025, Bloomberg reports.",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ],
-    [
-     "An IANS adviser said, based on talks with over 200 clients, that response firms hit capacity about six weeks ago.",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ]
-   ],
-   "not_shown": [
-    [
-     "The capacity claim rests on one adviser's conversations with clients, not a survey, Bloomberg notes.",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ],
-    [
-     "The figures come from the firms themselves; no independent count of AI-assisted attacks is cited.",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ]
-   ],
-   "claims": [
-    [
-     "Many experts expect defenders to gain the upper hand as tools improve and AI-found flaws are fixed, Bloomberg reports.",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ],
-    [
-     "Check Point's chief technology officer said \"It will take AI to fight AI.\"",
-     "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
-    ],
-    [
-     "The Next Web relays the Bloomberg figures alongside Ivanti's suspension of its cloud service after an AI-assisted attack.",
-     "https://thenextweb.com/news/ivanti-itsm-cloud-offline-ai-attack-response-firms"
-    ]
-   ],
-   "act": "If you rely on an incident response retainer, ask your provider now whether it can still take your case at short notice, and test your own recovery plan."
   },
   {
    "id": "t-india-meta-muse-whatsapp",
@@ -2847,6 +2929,10 @@
     [
      "Border and asylum minister Anna Turley said no final decision has been made on how AI will be used and no further assessments of the technology will be published at this stage, according to The Guardian.",
      "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification"
+    ],
+    [
+     "Minister Anna Turley said in a written parliamentary answer on 11 Dec that the testing took place only in a secure Home Office environment and complied with the department's privacy notice, Biometric Update reports.",
+     "https://www.biometricupdate.com/202612/uk-use-of-migrant-images-for-facial-age-estimation-tests-draws-legal-threat"
     ]
    ],
    "not_shown": [
