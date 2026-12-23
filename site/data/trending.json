@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:17:41+00:00",
+ "generated_at": "2026-12-23T10:17:36+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 6
+   "items": 5
   },
   {
    "outlet": "TechCrunch",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 13
+   "items": 14
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 44,
- "headlines_7d_sample": 343,
+ "headlines_24h": 45,
+ "headlines_7d_sample": 342,
  "baseline_note": null,
  "rising": [
   {
    "term": "house",
    "count": 3,
    "prev": 1,
-   "lift": 11.7,
+   "lift": 11.4,
    "examples": [
     {
      "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -112,10 +112,15 @@
   },
   {
    "term": "talk",
-   "count": 3,
+   "count": 4,
    "prev": 3,
-   "lift": 5.8,
+   "lift": 7.6,
    "examples": [
+    {
+     "title": "Are We Starting to Talk Like Chatbots?",
+     "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
@@ -125,11 +130,6 @@
      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
      "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
      "domain": "The Guardian"
-    },
-    {
-     "title": "Meta Muses can now talk to each other",
-     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-     "domain": "The Verge"
     }
    ]
   },
@@ -137,7 +137,7 @@
    "term": "control",
    "count": 3,
    "prev": 4,
-   "lift": 4.7,
+   "lift": 4.6,
    "examples": [
     {
      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -152,6 +152,29 @@
     {
      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
      "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
+   "term": "chip",
+   "count": 3,
+   "prev": 12,
+   "lift": 1.8,
+   "examples": [
+    {
+     "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
+     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Chip stocks fall after House passes bill tightening AI export controls",
+     "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
      "domain": "CNBC"
     }
    ]
@@ -182,7 +205,7 @@
   {
    "term": "google",
    "count": 4,
-   "prev": 30,
+   "prev": 29,
    "lift": 1.0,
    "examples": [
     {
