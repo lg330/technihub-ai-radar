@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T00:18:45+00:00",
+ "generated_at": "2026-12-23T00:24:40+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1248,
+   "stories_24h": 1252,
    "stories_7d": 7904,
    "spikes": {},
    "most_mentioned": [
@@ -32,15 +32,15 @@
      2
     ]
    ],
-   "as_of": "2026-12-23T00:18:45+00:00"
+   "as_of": "2026-12-23T00:24:40+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3771,
-   "ai_posts_per_hour": 300,
+   "posts_sampled": 3639,
+   "ai_posts_per_hour": 330,
    "spikes": {},
    "most_mentioned": [
     [
@@ -48,19 +48,15 @@
      120
     ],
     [
-     "Nvidia",
-     90
+     "OpenAI / ChatGPT",
+     120
     ],
     [
      "Anthropic / Claude",
-     60
-    ],
-    [
-     "Google Gemini",
-     30
+     90
     ]
    ],
-   "as_of": "2026-12-23T00:18:45+00:00"
+   "as_of": "2026-12-23T00:24:40+00:00"
   },
   "x": {
    "ok": true,
@@ -244,7 +240,7 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     2038
+     2037
     ],
     [
      "Anthropic / Claude",
@@ -268,22 +264,22 @@
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 144407,
+   "mentions_24h": 144401,
    "mentions_usual_day": 125629,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 40871,
+     "h24": 40870,
      "usual": 38437
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 40377,
+     "h24": 40375,
      "usual": 28761
     },
     {
      "name": "xAI / Grok",
-     "h24": 31838,
+     "h24": 31835,
      "usual": 29163
     },
     {
@@ -312,7 +308,7 @@
      "usual": 1019
     }
    ],
-   "as_of": "2026-12-23T00:18:45+00:00",
+   "as_of": "2026-12-23T00:24:40+00:00",
    "requests_today": 25,
    "daily_cap": 150
   }
@@ -326,7 +322,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3049,
+    "stars": 3052,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -361,7 +357,7 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 780,
+    "stars": 781,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
