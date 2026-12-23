@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T05:18:18+00:00",
+ "generated_at": "2026-12-23T06:18:59+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1241,
-   "stories_7d": 7881,
+   "stories_24h": 1250,
+   "stories_7d": 7879,
    "spikes": {},
    "most_mentioned": [
     [
@@ -12,55 +12,55 @@
      47
     ],
     [
-     "Nvidia",
-     11
-    ],
-    [
      "OpenAI / ChatGPT",
      10
     ],
     [
-     "DeepSeek",
-     3
+     "Nvidia",
+     10
     ],
     [
      "Mistral AI",
      3
     ],
     [
+     "DeepSeek",
+     2
+    ],
+    [
      "Hugging Face",
      2
     ]
    ],
-   "as_of": "2026-12-23T05:18:18+00:00"
+   "as_of": "2026-12-23T06:18:59+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 336,
+   "samples_in_baseline": 337,
    "sample_seconds": 120,
-   "posts_sampled": 2494,
-   "ai_posts_per_hour": 270,
+   "posts_sampled": 2179,
+   "ai_posts_per_hour": 510,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     90
+     210
+    ],
+    [
+     "OpenAI / ChatGPT",
+     210
     ],
     [
      "Nvidia",
-     90
-    ],
-    [
-     "Perplexity",
      60
     ],
     [
-     "Google Gemini",
+     "Hugging Face",
      30
     ]
    ],
-   "as_of": "2026-12-23T05:18:18+00:00"
+   "as_of": "2026-12-23T06:18:59+00:00"
   },
   "x": {
    "ok": true,
@@ -353,49 +353,49 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3151,
+    "stars": 3187,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1740,
+    "stars": 1741,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
-    "stars": 1380,
+    "stars": 1382,
     "about": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unloc",
     "created": "2026-12-16"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1354,
+    "stars": 1358,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 841,
+    "stars": 858,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 813,
+    "stars": 817,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "JoasASantos/artex-arsenal-kit",
     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-    "stars": 654,
+    "stars": 658,
     "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
     "created": "2026-12-18"
    },
@@ -409,7 +409,7 @@
   ]
  },
  "arxiv": {
-  "ok": true,
+  "ok": false,
   "papers_sampled": 1500,
   "rising": [
    {
@@ -535,7 +535,9 @@
   ],
   "fetched_at": "2026-12-22T09:18:23+00:00"
  },
- "errors": {},
+ "errors": {
+  "arxiv": "HTTP Error 429: Too Many Requests"
+ },
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
  "source_urls": {
   "hacker_news": "https://hn.algolia.com/api",
