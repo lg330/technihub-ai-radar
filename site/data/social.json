@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T11:18:25+00:00",
+ "generated_at": "2026-12-23T11:23:59+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1244,
-   "stories_7d": 7898,
+   "stories_24h": 1240,
+   "stories_7d": 7901,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,35 +32,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-23T11:18:25+00:00"
+   "as_of": "2026-12-23T11:23:59+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
    "sample_seconds": 121,
-   "posts_sampled": 2220,
-   "ai_posts_per_hour": 208,
+   "posts_sampled": 2162,
+   "ai_posts_per_hour": 506,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     119
+     "Anthropic / Claude",
+     179
     ],
     [
-     "Anthropic / Claude",
-     30
+     "DeepSeek",
+     89
+    ],
+    [
+     "Nvidia",
+     89
+    ],
+    [
+     "OpenAI / ChatGPT",
+     60
     ],
     [
      "Google Gemini",
-     30
+     60
     ],
     [
      "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-23T11:18:25+00:00"
+   "as_of": "2026-12-23T11:23:59+00:00"
   },
   "x": {
    "ok": true,
@@ -354,7 +362,7 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 905,
+    "stars": 906,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
