@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T13:17:47+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-23T14:18:15+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -83,15 +82,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 47,
- "headlines_7d_sample": 339,
+ "headlines_24h": 44,
+ "headlines_7d_sample": 338,
  "baseline_note": null,
  "rising": [
   {
    "term": "export",
    "count": 5,
    "prev": 2,
-   "lift": 12.0,
+   "lift": 12.8,
    "examples": [
     {
      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
@@ -111,33 +110,10 @@
    ]
   },
   {
-   "term": "talk",
-   "count": 3,
-   "prev": 4,
-   "lift": 4.3,
-   "examples": [
-    {
-     "title": "Are We Starting to Talk Like Chatbots?",
-     "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-     "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "anthropic",
    "count": 5,
-   "prev": 25,
-   "lift": 1.4,
+   "prev": 24,
+   "lift": 1.5,
    "examples": [
     {
      "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
@@ -157,33 +133,10 @@
    ]
   },
   {
-   "term": "google",
-   "count": 4,
-   "prev": 28,
-   "lift": 1.0,
-   "examples": [
-    {
-     "title": "I tried Google Home’s big December update – now Gemini gets to the point",
-     "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
-     "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-     "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-     "domain": "Engadget"
-    }
-   ]
-  },
-  {
    "term": "openai",
    "count": 3,
-   "prev": 27,
-   "lift": 0.8,
+   "prev": 26,
+   "lift": 0.9,
    "examples": [
     {
      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
@@ -199,6 +152,29 @@
      "title": "Mathematicians challenge OpenAI to show its receipts",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "google",
+   "count": 3,
+   "prev": 29,
+   "lift": 0.8,
+   "examples": [
+    {
+     "title": "I tried Google Home’s big December update – now Gemini gets to the point",
+     "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "This free EFF tool blocks AI summaries from Google and Bing – how to try it",
+     "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+     "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+     "domain": "Engadget"
     }
    ]
   }
