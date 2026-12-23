@@ -1,8 +1,16 @@
 {
- "generated_at": "2026-12-23T06:16:06+00:00",
+ "generated_at": "2026-12-23T07:16:02+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-157695",
+   "keyword": "llm",
+   "published": "2026-12-23T06:18:19.543",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/mremap: fix moving PUD leaves\n\npud_none_or_clear_bad() only really works on page tables. PUD leaves\nconfuse the check and make us clear the page table entry and print a\nwarning.\n\nSince commit aed877c2b4257 (\"",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
+  },
   {
    "id": "CVE-2026-158483",
    "keyword": "llama",
@@ -109,7 +117,10 @@
    "id": "CVE-2026-146287",
    "keyword": "llm",
    "published": "2026-12-22T14:19:35.057",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.5
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: don't charge a shared page twice at accept()\n\naccept() of an MPTCP connection that has already received data can leak\none page of memory cgroup charge, and the leaked charges can get the\nserver OOM killed",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146287"
   },
@@ -117,7 +128,10 @@
    "id": "CVE-2026-146286",
    "keyword": "llm",
    "published": "2026-12-22T14:19:34.947",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.5
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: don't charge the backlog twice at accept()\n\naccept() can permanently overcharge the memory cgroup of an MPTCP\nserver, so the server can be OOM killed, if the new connection received\ndata while its MPTCP s",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146286"
   },
@@ -125,7 +139,10 @@
    "id": "CVE-2026-146285",
    "keyword": "llm",
    "published": "2026-12-22T14:19:34.820",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.5
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: reclaim forward memory after coalescing skbs\n\nIf MPTCP sockets receive many small segments whose data stays queued,\nTCP can stall on the whole host, and an MPTCP server can be OOM killed\nin its memory cgr",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146285"
   },
@@ -371,14 +388,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not BUG on an unreadable urgent byte\n\ntcp_urg() checks that the urgent byte offset is within skb->len and\nthen calls skb_copy_bits(). The byte can still lie in an unreadable\nDevice Memory fragment. In th",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146074"
-  },
-  {
-   "id": "CVE-2026-146043",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:18.380",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: drain the queues of a listen() that fails\n\nIf listen() fails on a TCP socket that has listened before, the sockets\nof connections from the earlier listen() can leak, together with their\nnetwork namespace.\n\n",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146043"
   }
  ]
 }

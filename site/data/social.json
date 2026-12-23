@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-23T06:18:59+00:00",
+ "generated_at": "2026-12-23T07:18:09+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1250,
-   "stories_7d": 7879,
+   "stories_24h": 1260,
+   "stories_7d": 7883,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     47
+     50
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,35 +32,35 @@
      2
     ]
    ],
-   "as_of": "2026-12-23T06:18:59+00:00"
+   "as_of": "2026-12-23T07:18:09+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 337,
+   "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2179,
-   "ai_posts_per_hour": 510,
+   "posts_sampled": 1890,
+   "ai_posts_per_hour": 330,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     210
-    ],
-    [
-     "OpenAI / ChatGPT",
-     210
+     120
     ],
     [
      "Nvidia",
-     60
+     90
     ],
     [
      "Hugging Face",
-     30
+     60
+    ],
+    [
+     "OpenAI / ChatGPT",
+     60
     ]
    ],
-   "as_of": "2026-12-23T06:18:59+00:00"
+   "as_of": "2026-12-23T07:18:09+00:00"
   },
   "x": {
    "ok": true,
@@ -353,49 +353,49 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3187,
+    "stars": 3213,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1741,
+    "stars": 1743,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
-    "stars": 1382,
+    "stars": 1385,
     "about": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unloc",
     "created": "2026-12-16"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1358,
+    "stars": 1361,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 858,
+    "stars": 869,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 817,
+    "stars": 818,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "JoasASantos/artex-arsenal-kit",
     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-    "stars": 658,
+    "stars": 662,
     "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
     "created": "2026-12-18"
    },
@@ -409,135 +409,133 @@
   ]
  },
  "arxiv": {
-  "ok": false,
+  "ok": true,
   "papers_sampled": 1500,
   "rising": [
    {
-    "term": "robots",
-    "count": 4,
-    "lift": 6.4,
-    "examples": [
-     {
-      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
-      "url": "http://arxiv.org/abs/2612.35352v1"
-     },
-     {
-      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
-      "url": "http://arxiv.org/abs/2612.35217v1"
-     }
-    ]
-   },
-   {
-    "term": "rag",
-    "count": 4,
-    "lift": 6.4,
-    "examples": [
-     {
-      "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
-      "url": "http://arxiv.org/abs/2612.35420v1"
-     },
-     {
-      "title": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
-      "url": "http://arxiv.org/abs/2612.35317v1"
-     }
-    ]
-   },
-   {
-    "term": "fact",
-    "count": 4,
-    "lift": 6.4,
-    "examples": [
-     {
-      "title": "When Accuracy Misleads: Distribution Sensitivity and Metric Reliability in Training-Free Fact Verification",
-      "url": "http://arxiv.org/abs/2612.35199v1"
-     },
-     {
-      "title": "Confirming a Known Fact Can Cost Language Models Correct Answers Elsewhere",
-      "url": "http://arxiv.org/abs/2612.34841v1"
-     }
-    ]
-   },
-   {
-    "term": "emotion",
-    "count": 4,
-    "lift": 6.4,
-    "examples": [
-     {
-      "title": "When the Population Prior Is the Ceiling: On the Recoverability of Individual Affective Differences in EEG-fNIRS Continuous Emotion Regression under Small-Cohor",
-      "url": "http://arxiv.org/abs/2612.35404v1"
-     },
-     {
-      "title": "Utilizing Explainable AI Concepts for Audio Emotion detection",
-      "url": "http://arxiv.org/abs/2612.35203v1"
-     }
-    ]
-   },
-   {
-    "term": "differential",
-    "count": 4,
-    "lift": 6.4,
-    "examples": [
-     {
-      "title": "Federated Multi-Relational Data Synthesis with Differential Privacy",
-      "url": "http://arxiv.org/abs/2612.35274v1"
-     },
-     {
-      "title": "Modern Optimizers as Noise-Shaping Mechanisms: A Stochastic Differential Equation Perspective",
-      "url": "http://arxiv.org/abs/2612.35045v1"
-     }
-    ]
-   },
-   {
-    "term": "temporal",
-    "count": 8,
-    "lift": 4.3,
-    "examples": [
-     {
-      "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
-      "url": "http://arxiv.org/abs/2612.35202v1"
-     },
-     {
-      "title": "Whose Gain Is It? Separating Protocol from Method in Video Temporal Grounding",
-      "url": "http://arxiv.org/abs/2612.34834v1"
-     }
-    ]
-   },
-   {
     "term": "social",
-    "count": 5,
-    "lift": 4.0,
+    "count": 11,
+    "lift": 10.2,
     "examples": [
      {
-      "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
-      "url": "http://arxiv.org/abs/2612.35473v1"
+      "title": "BASH@GermEval Shared Task 2026: Transformer Ensembles for German Harmful Content Detection in Social Media",
+      "url": "http://arxiv.org/abs/2612.36733v1"
      },
      {
-      "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
-      "url": "http://arxiv.org/abs/2612.35202v1"
+      "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+      "url": "http://arxiv.org/abs/2612.36631v1"
      }
     ]
    },
    {
-    "term": "hallucinations",
-    "count": 5,
-    "lift": 4.0,
+    "term": "user",
+    "count": 8,
+    "lift": 7.4,
     "examples": [
      {
-      "title": "Standard Evaluation Metrics for Generative Image Models Do Not Isolate and May Reward Hallucinations",
-      "url": "http://arxiv.org/abs/2612.34588v1"
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "http://arxiv.org/abs/2612.37610v1"
      },
      {
-      "title": "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
-      "url": "http://arxiv.org/abs/2612.34542v1"
+      "title": "When the Rule Is Clear but the Case Isn't: How User Claims Shape LLM Advice",
+      "url": "http://arxiv.org/abs/2612.37107v1"
+     }
+    ]
+   },
+   {
+    "term": "real-time",
+    "count": 10,
+    "lift": 4.6,
+    "examples": [
+     {
+      "title": "AvatarSR: One-Step DiT for Real-Time Real-World Video Super-Resolution of Audio-Driven Talking Heads",
+      "url": "http://arxiv.org/abs/2612.36901v1"
+     },
+     {
+      "title": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
+      "url": "http://arxiv.org/abs/2612.36767v1"
+     }
+    ]
+   },
+   {
+    "term": "motion",
+    "count": 5,
+    "lift": 4.6,
+    "examples": [
+     {
+      "title": "WhereMoves: Informative and Efficient Point Trajectory WAMs by Anticipating Where Motion Will Occur",
+      "url": "http://arxiv.org/abs/2612.36837v1"
+     },
+     {
+      "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
+      "url": "http://arxiv.org/abs/2612.36514v1"
+     }
+    ]
+   },
+   {
+    "term": "media",
+    "count": 5,
+    "lift": 4.6,
+    "examples": [
+     {
+      "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+      "url": "http://arxiv.org/abs/2612.37678v1"
+     },
+     {
+      "title": "BASH@GermEval Shared Task 2026: Transformer Ensembles for German Harmful Content Detection in Social Media",
+      "url": "http://arxiv.org/abs/2612.36733v1"
+     }
+    ]
+   },
+   {
+    "term": "brain",
+    "count": 5,
+    "lift": 4.6,
+    "examples": [
+     {
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "url": "http://arxiv.org/abs/2612.35823v1"
+     },
+     {
+      "title": "Does the Video Come from the Brain? Evaluating and Preserving Brain Information in Brain-to-Video Reconstruction",
+      "url": "http://arxiv.org/abs/2612.34589v1"
+     }
+    ]
+   },
+   {
+    "term": "graphs",
+    "count": 9,
+    "lift": 4.2,
+    "examples": [
+     {
+      "title": "Separating Online and Private Learnability Using Random Graphs",
+      "url": "http://arxiv.org/abs/2612.36889v1"
+     },
+     {
+      "title": "MAGOS: An Autonomous Megakernel Agent for Jointly Optimizing Task Graphs, Operators, and Schedules",
+      "url": "http://arxiv.org/abs/2612.36795v1"
+     }
+    ]
+   },
+   {
+    "term": "who",
+    "count": 4,
+    "lift": 3.7,
+    "examples": [
+     {
+      "title": "Who Thinks What About Whom? Recursive Mental Models of Other Agents in Human-Agent Interaction",
+      "url": "http://arxiv.org/abs/2612.36963v1"
+     },
+     {
+      "title": "Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability",
+      "url": "http://arxiv.org/abs/2612.36559v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-22T09:18:23+00:00"
+  "fetched_at": "2026-12-23T07:18:09+00:00"
  },
- "errors": {
-  "arxiv": "HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
  "source_urls": {
   "hacker_news": "https://hn.algolia.com/api",
