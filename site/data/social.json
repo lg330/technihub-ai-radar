@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T23:18:18+00:00",
+ "generated_at": "2026-12-23T00:18:45+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1257,
-   "stories_7d": 7896,
+   "stories_24h": 1248,
+   "stories_7d": 7904,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,23 +32,23 @@
      2
     ]
    ],
-   "as_of": "2026-12-22T23:18:18+00:00"
+   "as_of": "2026-12-23T00:18:45+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 337,
+   "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3781,
-   "ai_posts_per_hour": 360,
+   "posts_sampled": 3771,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
-     "Nvidia",
+     "OpenAI / ChatGPT",
      120
     ],
     [
-     "OpenAI / ChatGPT",
+     "Nvidia",
      90
     ],
     [
@@ -56,30 +56,22 @@
      60
     ],
     [
-     "xAI / Grok",
-     60
-    ],
-    [
-     "Microsoft Copilot",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-22T23:18:18+00:00"
+   "as_of": "2026-12-23T00:18:45+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-15T21:00:00+00:00",
+    "start": "2026-12-16T01:00:00+00:00",
     "hourly": [
-     2,
-     1,
-     1,
-     2,
      1,
      4,
-     2,
+     1,
      2,
      2,
      3,
@@ -240,7 +232,11 @@
      0,
      3,
      4,
-     0
+     1,
+     1,
+     1,
+     0,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -248,76 +244,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     2012
-    ],
-    [
-     "OpenAI / ChatGPT",
-     1968
+     2038
     ],
     [
      "Anthropic / Claude",
-     1803
+     1683
+    ],
+    [
+     "OpenAI / ChatGPT",
+     1537
     ],
     [
      "Nvidia",
-     1066
+     989
     ],
     [
      "DeepSeek",
-     173
+     131
     ],
     [
      "Microsoft Copilot",
-     111
+     69
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 145999,
-   "mentions_usual_day": 124406,
+   "mentions_24h": 144407,
+   "mentions_usual_day": 125629,
    "talked_about": [
     {
-     "name": "Anthropic / Claude",
-     "h24": 42391,
-     "usual": 27581
+     "name": "OpenAI / ChatGPT",
+     "h24": 40871,
+     "usual": 38437
     },
     {
-     "name": "OpenAI / ChatGPT",
-     "h24": 42315,
-     "usual": 38166
+     "name": "Anthropic / Claude",
+     "h24": 40377,
+     "usual": 28761
     },
     {
      "name": "xAI / Grok",
-     "h24": 30667,
-     "usual": 29328
+     "h24": 31838,
+     "usual": 29163
     },
     {
      "name": "Nvidia",
-     "h24": 19285,
-     "usual": 18251
+     "h24": 20105,
+     "usual": 18184
     },
     {
      "name": "DeepSeek",
-     "h24": 4269,
-     "usual": 4413
+     "h24": 4174,
+     "usual": 4396
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1943,
-     "usual": 1705
-    },
-    {
-     "name": "Hugging Face",
-     "h24": 1540,
-     "usual": 988
+     "h24": 1895,
+     "usual": 1704
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1395,
-     "usual": 1435
+     "h24": 1464,
+     "usual": 1433
+    },
+    {
+     "name": "Hugging Face",
+     "h24": 1443,
+     "usual": 1019
     }
    ],
-   "as_of": "2026-12-22T20:18:33+00:00",
-   "requests_today": 150,
+   "as_of": "2026-12-23T00:18:45+00:00",
+   "requests_today": 25,
    "daily_cap": 150
   }
  },
@@ -325,33 +321,19 @@
  "urgent": [],
  "github": {
   "ok": true,
-  "since": "2026-12-15",
+  "since": "2026-12-16",
   "repos": [
-   {
-    "name": "walidboulanouar/freefall",
-    "url": "https://github.com/walidboulanouar/freefall",
-    "stars": 40150,
-    "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "created": "2026-12-15"
-   },
-   {
-    "name": "lymvista/DeskDive",
-    "url": "https://github.com/lymvista/DeskDive",
-    "stars": 5424,
-    "about": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any mo",
-    "created": "2026-12-15"
-   },
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3043,
+    "stars": 3049,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1731,
+    "stars": 1732,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
@@ -365,23 +347,37 @@
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1339,
+    "stars": 1340,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 798,
+    "stars": 800,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 774,
+    "stars": 780,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
+   },
+   {
+    "name": "JoasASantos/artex-arsenal-kit",
+    "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+    "stars": 636,
+    "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
+    "created": "2026-12-18"
+   },
+   {
+    "name": "khang99kl/orca",
+    "url": "https://github.com/khang99kl/orca",
+    "stars": 513,
+    "about": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile f",
+    "created": "2026-12-18"
    }
   ]
  },

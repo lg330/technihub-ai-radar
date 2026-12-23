@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:17:41+00:00",
+ "generated_at": "2026-12-23T00:18:02+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 43,
- "headlines_7d_sample": 347,
+ "headlines_24h": 42,
+ "headlines_7d_sample": 348,
  "baseline_note": null,
  "rising": [
   {
    "term": "house",
    "count": 3,
    "prev": 2,
-   "lift": 8.1,
+   "lift": 8.3,
    "examples": [
     {
      "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -114,7 +114,7 @@
    "term": "talk",
    "count": 3,
    "prev": 3,
-   "lift": 6.1,
+   "lift": 6.2,
    "examples": [
     {
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -137,7 +137,7 @@
    "term": "control",
    "count": 3,
    "prev": 4,
-   "lift": 4.8,
+   "lift": 5.0,
    "examples": [
     {
      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -157,33 +157,10 @@
    ]
   },
   {
-   "term": "muse",
-   "count": 3,
-   "prev": 8,
-   "lift": 2.7,
-   "examples": [
-    {
-     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-     "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-     "domain": "Engadget"
-    }
-   ]
-  },
-  {
    "term": "chip",
    "count": 3,
-   "prev": 12,
-   "lift": 1.9,
+   "prev": 11,
+   "lift": 2.1,
    "examples": [
     {
      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -203,10 +180,33 @@
    ]
   },
   {
+   "term": "anthropic",
+   "count": 4,
+   "prev": 23,
+   "lift": 1.4,
+   "examples": [
+    {
+     "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+     "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+     "domain": "Wired"
+    },
+    {
+     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+     "domain": "CNBC"
+    }
+   ]
+  },
+  {
    "term": "google",
    "count": 4,
    "prev": 30,
-   "lift": 1.0,
+   "lift": 1.1,
    "examples": [
     {
      "title": "I tried Google Home’s big December update – now Santa is a command away",
@@ -222,29 +222,6 @@
      "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
      "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
      "domain": "Engadget"
-    }
-   ]
-  },
-  {
-   "term": "anthropic",
-   "count": 3,
-   "prev": 23,
-   "lift": 1.0,
-   "examples": [
-    {
-     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-     "domain": "Wired"
-    },
-    {
-     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-     "domain": "The Guardian"
     }
    ]
   }
