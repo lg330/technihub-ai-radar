@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-23T00:22:23+00:00",
+ "generated_at": "2026-12-23T01:16:06+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-157949",
+   "keyword": "model context protocol",
+   "published": "2026-12-23T00:19:02.760",
+   "severity": [
+    "MEDIUM",
+    6.5
+   ],
+   "summary": "The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients. A flaw in how the server tracks these requests allows one client to answer a request intended for another client. By sending a specially crafted message with a predicted ID, ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157949"
+  },
   {
    "id": "CVE-2026-157623",
    "keyword": "llm",
@@ -365,17 +376,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: conntrack: skip unconfirmed entries in /proc/net/nf_conntrack\n\nct_seq_show() takes a reference on a conntrack it found by a lockless\nwalk of the hash table, but never checks that the conntrack is\nconf",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146033"
-  },
-  {
-   "id": "CVE-2026-146023",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:15.857",
-   "severity": [
-    "HIGH",
-    7.5
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: do not wait for a running gc in ip6_dst_gc()\n\nWith more than net.ipv6.route.gc_thresh cached routes, CPUs that\nallocate an IPv6 route while the route garbage collector runs can stall\nfor as many gc runs as",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146023"
   }
  ]
 }

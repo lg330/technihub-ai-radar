@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:23:58+00:00",
+ "generated_at": "2026-12-23T01:18:20+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,7 +84,7 @@
   }
  ],
  "headlines_24h": 42,
- "headlines_7d_sample": 348,
+ "headlines_7d_sample": 347,
  "baseline_note": null,
  "rising": [
   {
@@ -181,10 +181,15 @@
   },
   {
    "term": "anthropic",
-   "count": 4,
+   "count": 5,
    "prev": 23,
-   "lift": 1.4,
+   "lift": 1.7,
    "examples": [
+    {
+     "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+     "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+     "domain": "The Guardian"
+    },
     {
      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
@@ -194,11 +199,6 @@
      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
      "domain": "Wired"
-    },
-    {
-     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-     "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-     "domain": "CNBC"
     }
    ]
   },
