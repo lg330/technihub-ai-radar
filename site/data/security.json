@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:16:37+00:00",
+ "generated_at": "2026-12-23T15:16:16+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -19,7 +19,7 @@
     "HIGH",
     8.8
    ],
-   "summary": "llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests pla",
+   "summary": "llama.cpp through b13656 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests pla",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483"
   },
   {
@@ -209,7 +209,7 @@
     "CRITICAL",
     9.3
    ],
-   "summary": "llama.cpp b12658 through b13638 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w",
+   "summary": "llama.cpp b12658 through b13656 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920"
   },
   {
