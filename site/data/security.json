@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-23T21:16:08+00:00",
+ "generated_at": "2026-12-23T22:15:21+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-146708",
+   "keyword": "tensorflow",
+   "published": "2026-12-23T21:18:40.160",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in cc/core/impl/aggregation/core/ in Google TensorFlow Federated (google-parfait/tensorflow-federated) from commit 3d8fa0d before commit 24ac024 allows an observer",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146708"
+  },
   {
    "id": "CVE-2026-158945",
    "keyword": "llm",
@@ -288,17 +299,6 @@
    ],
    "summary": "The WP Wand \u2013 AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.1.2 This is due to the plugin not properly verifying that a user is authorized to perform an acti",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-140282"
-  },
-  {
-   "id": "CVE-2026-154156",
-   "keyword": "pytorch",
-   "published": "2026-12-16T21:22:23.537",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A flaw has been found in PyTorch TorchServe up to 0.12.0. Affected is the function handle of the file ts/torch_handler/densenet_handler.py of the component DenseNet Handler. This manipulation causes deserialization. The attack may be initiated remotely. The exploit has been publi",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-154156"
   }
  ]
 }

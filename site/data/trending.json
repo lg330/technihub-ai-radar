@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:17:42+00:00",
+ "generated_at": "2026-12-23T22:17:25+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,25 +83,25 @@
    "items": 2
   }
  ],
- "headlines_24h": 40,
- "headlines_7d_sample": 331,
+ "headlines_24h": 39,
+ "headlines_7d_sample": 329,
  "baseline_note": null,
  "rising": [
   {
-   "term": "export",
-   "count": 4,
-   "prev": 3,
-   "lift": 8.3,
+   "term": "trade",
+   "count": 3,
+   "prev": 1,
+   "lift": 12.7,
    "examples": [
     {
-     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-     "domain": "The Guardian"
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "domain": "CNBC"
     },
     {
-     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-     "domain": "CNBC"
+     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+     "domain": "Ars Technica"
     },
     {
      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
@@ -111,24 +111,24 @@
    ]
   },
   {
-   "term": "trump",
-   "count": 4,
-   "prev": 10,
-   "lift": 3.0,
+   "term": "bill",
+   "count": 3,
+   "prev": 8,
+   "lift": 2.8,
    "examples": [
     {
-     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-     "domain": "Ars Technica"
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+     "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+     "domain": "CNBC"
     },
     {
      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
      "domain": "CNBC"
     }
    ]
@@ -160,7 +160,7 @@
    "term": "anthropic",
    "count": 5,
    "prev": 23,
-   "lift": 1.7,
+   "lift": 1.8,
    "examples": [
     {
      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -182,7 +182,7 @@
   {
    "term": "nvidia",
    "count": 4,
-   "prev": 36,
+   "prev": 35,
    "lift": 0.9,
    "examples": [
     {
