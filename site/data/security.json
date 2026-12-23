@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-23T15:16:16+00:00",
+ "generated_at": "2026-12-23T16:16:23+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-158877",
+   "keyword": "llm",
+   "published": "2026-12-23T15:18:54.140",
+   "severity": [
+    "MEDIUM",
+    6.8
+   ],
+   "summary": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining file",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158877"
+  },
+  {
+   "id": "CVE-2026-158833",
+   "keyword": "openai",
+   "published": "2026-12-23T15:18:53.610",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "Blackboard LMS from commit e5caf2c through commit 9fe7d64 contains a missing authentication vulnerability in the Chatwoot webhook endpoint that skips authentication, CSRF, and signature checks. Remote attackers can guess the numeric account id and POST forged payloads to /webhook",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158833"
+  },
   {
    "id": "CVE-2026-157695",
    "keyword": "llm",
@@ -372,22 +394,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nALSA: FCP: avoid leaking uninitialized heap memory in fcp_ioctl_cmd()\n\nfcp_ioctl_cmd() allocates the request/response buffer with kmalloc(). If\nuserspace invokes FCP_IOCTL_CMD with opcode == FCP_USB_REBOOT,\nreq_",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146097"
-  },
-  {
-   "id": "CVE-2026-146093",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:24.820",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5e: TC, Fix parse_attr leak on branch attr alloc failure\n\nalloc_branch_attr() gets the branch attribute from\nmlx5e_clone_flow_attr_for_post_act(), which also allocates its\nparse_attr. When the branch acti",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146093"
-  },
-  {
-   "id": "CVE-2026-146074",
-   "keyword": "llm",
-   "published": "2026-12-16T16:19:22.240",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: do not BUG on an unreadable urgent byte\n\ntcp_urg() checks that the urgent byte offset is within skb->len and\nthen calls skb_copy_bits(). The byte can still lie in an unreadable\nDevice Memory fragment. In th",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146074"
   }
  ]
 }

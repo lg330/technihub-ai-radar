@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-23T15:18:26+00:00",
+ "generated_at": "2026-12-23T16:18:30+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1234,
-   "stories_7d": 7850,
+   "stories_24h": 1199,
+   "stories_7d": 7859,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     46
+     47
     ],
     [
      "Nvidia",
@@ -24,59 +24,59 @@
      4
     ],
     [
-     "Mistral AI",
+     "Hugging Face",
      3
     ],
     [
-     "Hugging Face",
-     3
+     "Mistral AI",
+     2
     ]
    ],
-   "as_of": "2026-12-23T15:18:26+00:00"
+   "as_of": "2026-12-23T16:18:30+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 336,
+   "samples_in_baseline": 337,
    "sample_seconds": 120,
-   "posts_sampled": 3960,
-   "ai_posts_per_hour": 450,
+   "posts_sampled": 4092,
+   "ai_posts_per_hour": 480,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     210
+     180
     ],
     [
      "OpenAI / ChatGPT",
-     90
+     120
     ],
     [
      "Nvidia",
-     60
+     90
     ],
     [
      "Google Gemini",
-     60
+     30
     ],
     [
-     "xAI / Grok",
+     "Mistral AI",
+     30
+    ],
+    [
+     "Qwen (Alibaba)",
      30
     ]
    ],
-   "as_of": "2026-12-23T15:18:26+00:00"
+   "as_of": "2026-12-23T16:18:30+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-16T13:00:00+00:00",
+    "start": "2026-12-16T17:00:00+00:00",
     "hourly": [
-     1,
-     2,
-     1,
-     4,
      1,
      1,
      1,
@@ -240,6 +240,10 @@
      1,
      4,
      0,
+     1,
+     1,
+     0,
+     3,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -247,77 +251,77 @@
    },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     1344
+     "Anthropic / Claude",
+     2080
     ],
     [
-     "Anthropic / Claude",
-     1341
+     "OpenAI / ChatGPT",
+     1986
     ],
     [
      "xAI / Grok",
-     944
+     1695
     ],
     [
      "Nvidia",
-     772
+     1389
     ],
     [
      "DeepSeek",
-     151
+     234
     ],
     [
-     "Google Gemini",
-     60
+     "Microsoft Copilot",
+     137
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 143372,
-   "mentions_usual_day": 126226,
+   "mentions_24h": 142751,
+   "mentions_usual_day": 126046,
    "talked_about": [
     {
      "name": "Anthropic / Claude",
-     "h24": 39403,
-     "usual": 30111
+     "h24": 39497,
+     "usual": 30399
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 38214,
-     "usual": 38637
+     "h24": 37321,
+     "usual": 38393
     },
     {
      "name": "xAI / Grok",
-     "h24": 32668,
-     "usual": 28801
+     "h24": 32709,
+     "usual": 28734
     },
     {
      "name": "Nvidia",
-     "h24": 22307,
-     "usual": 17708
+     "h24": 22489,
+     "usual": 17612
     },
     {
      "name": "DeepSeek",
-     "h24": 3930,
-     "usual": 4294
+     "h24": 3969,
+     "usual": 4227
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1841,
-     "usual": 1679
-    },
-    {
-     "name": "Qwen (Alibaba)",
-     "h24": 1394,
-     "usual": 1430
+     "h24": 1825,
+     "usual": 1684
     },
     {
      "name": "Google Gemini",
-     "h24": 1354,
-     "usual": 1469
+     "h24": 1362,
+     "usual": 1453
+    },
+    {
+     "name": "Qwen (Alibaba)",
+     "h24": 1335,
+     "usual": 1438
     }
    ],
-   "as_of": "2026-12-23T12:18:45+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-23T16:18:30+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -330,42 +334,42 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3369,
+    "stars": 3374,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1756,
+    "stars": 1757,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "yushu-ing/MacOverseas",
     "url": "https://github.com/yushu-ing/MacOverseas",
-    "stars": 1421,
+    "stars": 1430,
     "about": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unloc",
     "created": "2026-12-16"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1379,
+    "stars": 1384,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 937,
+    "stars": 947,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "huizhi-ai/AI-IAM",
     "url": "https://github.com/huizhi-ai/AI-IAM",
-    "stars": 839,
+    "stars": 841,
     "about": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
     "created": "2026-12-16"
    },

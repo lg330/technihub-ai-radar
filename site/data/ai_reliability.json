@@ -1,13 +1,9 @@
 {
- "generated_at": "2026-12-23T16:01:27+00:00",
+ "generated_at": "2026-12-23T16:21:04+00:00",
  "services_watched": 48,
  "people_down": {
-  "start": "2026-12-16T13:00:00+00:00",
+  "start": "2026-12-16T17:00:00+00:00",
   "hourly": [
-   1,
-   2,
-   1,
-   4,
    1,
    1,
    1,
@@ -170,7 +166,11 @@
    3,
    1,
    4,
-   0
+   0,
+   1,
+   1,
+   0,
+   3
   ],
   "usual_per_hour": 1,
   "spikes": [
@@ -190,7 +190,7 @@
  "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents.",
  "highlights": [
   "Most incidents reported: Fireworks AI, about 50.2 a month (55 since 20 Nov).",
-  "Longest major incident in 90 days: Replit, 310 h 47 min (GitHub connector may not be working for users).",
+  "Longest major incident in 90 days: Anthropic (Claude), 164 h 35 min (Claude for Microsoft 365 add-in missing for some users).",
   "Fastest typical fix (3+ incidents): Modal, 11 minutes.",
   "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Stability AI, Luma AI, Synthesia and others."
  ],
@@ -210,14 +210,14 @@
   "app": {
    "name": "AI apps (voice, image, video, writing)",
    "services": 16,
-   "incidents_90d": 142,
-   "major_90d": 45
+   "incidents_90d": 141,
+   "major_90d": 44
   },
   "code": {
    "name": "AI coding tools",
    "services": 5,
-   "incidents_90d": 120,
-   "major_90d": 39
+   "incidents_90d": 119,
+   "major_90d": 38
   },
   "infra": {
    "name": "AI developer infrastructure",
@@ -241,7 +241,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 111,
     "down_min": 0,
@@ -311,7 +311,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 101,
     "down_min": 0,
@@ -381,7 +381,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1823,
+    "checks": 1824,
     "answered_pct": 100.0,
     "median_ms": 613,
     "down_min": 0,
@@ -435,7 +435,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 99.84,
     "median_ms": 178,
     "down_min": 0,
@@ -505,7 +505,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 338,
     "down_min": 0,
@@ -563,7 +563,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 110,
     "down_min": 0,
@@ -615,7 +615,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 149,
     "down_min": 0,
@@ -681,7 +681,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 213,
     "down_min": 0,
@@ -739,7 +739,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 99.95,
     "median_ms": 356,
     "down_min": 0,
@@ -760,7 +760,7 @@
    "reported_90d": {
     "incidents": 50,
     "major": 50,
-    "per_30d": 18.4,
+    "per_30d": 18.3,
     "since": "2026-10-02",
     "hours": 60.9,
     "median_fix_min": 31,
@@ -799,7 +799,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 229,
     "down_min": 0,
@@ -853,7 +853,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 912,
     "down_min": 0,
@@ -901,7 +901,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 435,
     "down_min": 0,
@@ -949,7 +949,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 99.95,
     "median_ms": 180,
     "down_min": 0,
@@ -997,7 +997,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 350,
     "down_min": 0,
@@ -1045,7 +1045,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 115,
     "down_min": 0,
@@ -1105,7 +1105,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 121,
     "down_min": 0,
@@ -1153,7 +1153,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 59,
     "down_min": 0,
@@ -1219,7 +1219,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 76,
     "down_min": 0,
@@ -1267,7 +1267,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1823,
+    "checks": 1824,
     "answered_pct": 100.0,
     "median_ms": 154,
     "down_min": 0,
@@ -1327,7 +1327,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 99.89,
     "median_ms": 75,
     "down_min": 0,
@@ -1393,7 +1393,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1734,
+    "checks": 1735,
     "answered_pct": 99.94,
     "median_ms": 136,
     "down_min": 0,
@@ -1459,7 +1459,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 99.73,
     "median_ms": 222,
     "down_min": 0,
@@ -1513,7 +1513,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 357,
     "down_min": 0,
@@ -1813,12 +1813,12 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 282,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 74.8
+    "company_trouble_pct": 74.9
    },
    "reported_30d": {
     "incidents": 6,
@@ -1879,7 +1879,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 225,
     "down_min": 0,
@@ -1939,7 +1939,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 154,
     "down_min": 0,
@@ -2132,12 +2132,12 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 8,
-    "major": 8,
-    "per_30d": 2.7,
+    "incidents": 7,
+    "major": 7,
+    "per_30d": 2.3,
     "since": null,
-    "hours": 8.1,
-    "median_fix_min": 30,
+    "hours": 7.8,
+    "median_fix_min": 39,
     "durations": "company times",
     "longest": {
      "title": "Outage",
@@ -2671,7 +2671,7 @@
    },
    "measured": {
     "days": 17,
-    "checks": 1825,
+    "checks": 1826,
     "answered_pct": 100.0,
     "median_ms": 196,
     "down_min": 0,
@@ -2930,18 +2930,18 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 25,
-    "major": 17,
-    "per_30d": 8.3,
+    "incidents": 24,
+    "major": 16,
+    "per_30d": 8.0,
     "since": null,
-    "hours": 434.6,
-    "median_fix_min": 114,
+    "hours": 123.8,
+    "median_fix_min": 107,
     "durations": "company times",
     "longest": {
-     "title": "GitHub connector may not be working for users",
-     "minutes": 18647,
-     "start": "2026-09-24T16:05:29+00:00",
-     "url": "https://status.replit.com/incidents/edf53552-3bc7-4cc7-a8a8-75a29fba548e",
+     "title": "11",
+     "minutes": 1461,
+     "start": "2026-11-24T18:26:04+00:00",
+     "url": "https://status.replit.com/incidents/e9ea6409-2777-4f6b-818e-76f76b0d222a",
      "impact": "major"
     },
     "uniform_label": null

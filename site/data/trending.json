@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T15:17:50+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-23T16:17:58+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "outlet": "ZDNET",
@@ -80,19 +79,24 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 3
   }
  ],
- "headlines_24h": 42,
- "headlines_7d_sample": 341,
+ "headlines_24h": 43,
+ "headlines_7d_sample": 338,
  "baseline_note": null,
  "rising": [
   {
    "term": "export",
    "count": 5,
    "prev": 2,
-   "lift": 13.5,
+   "lift": 13.1,
    "examples": [
+    {
+     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
      "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
@@ -102,20 +106,20 @@
      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
      "domain": "The Guardian"
-    },
-    {
-     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-     "domain": "CNBC"
     }
    ]
   },
   {
    "term": "anthropic",
-   "count": 4,
+   "count": 5,
    "prev": 24,
-   "lift": 1.3,
+   "lift": 1.6,
    "examples": [
+    {
+     "title": "Anthropic’s AI models could get better at evading oversight, AI safety researchers warn",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "domain": "The Verge"
+    },
     {
      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
@@ -125,11 +129,6 @@
      "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
      "domain": "The Guardian"
-    },
-    {
-     "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-     "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-     "domain": "CNBC"
     }
    ]
   },
