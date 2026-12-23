@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T04:18:17+00:00",
+ "generated_at": "2026-12-23T04:24:07+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1239,
-   "stories_7d": 7891,
+   "stories_24h": 1244,
+   "stories_7d": 7889,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,17 +32,25 @@
      2
     ]
    ],
-   "as_of": "2026-12-23T04:18:17+00:00"
+   "as_of": "2026-12-23T04:24:07+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
-   "sample_seconds": 121,
-   "posts_sampled": 2819,
-   "ai_posts_per_hour": 119,
+   "sample_seconds": 120,
+   "posts_sampled": 2800,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
+    [
+     "Nvidia",
+     180
+    ],
+    [
+     "OpenAI / ChatGPT",
+     90
+    ],
     [
      "xAI / Grok",
      60
@@ -52,11 +60,11 @@
      30
     ],
     [
-     "Google Gemini",
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-23T04:18:17+00:00"
+   "as_of": "2026-12-23T04:24:07+00:00"
   },
   "x": {
    "ok": true,
@@ -240,7 +248,7 @@
      2,
      0,
      1,
-     0
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -252,7 +260,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     1352
+     1348
     ],
     [
      "xAI / Grok",
@@ -272,22 +280,22 @@
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 144250,
+   "mentions_24h": 144239,
    "mentions_usual_day": 125920,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 39732,
+     "h24": 39727,
      "usual": 38572
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 39674,
+     "h24": 39671,
      "usual": 29355
     },
     {
      "name": "xAI / Grok",
-     "h24": 32456,
+     "h24": 32455,
      "usual": 28981
     },
     {
@@ -297,7 +305,7 @@
     },
     {
      "name": "DeepSeek",
-     "h24": 4021,
+     "h24": 4020,
      "usual": 4369
     },
     {
@@ -316,7 +324,7 @@
      "usual": 1035
     }
    ],
-   "as_of": "2026-12-23T04:18:17+00:00",
+   "as_of": "2026-12-23T04:24:07+00:00",
    "requests_today": 50,
    "daily_cap": 150
   }
@@ -349,7 +357,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3120,
+    "stars": 3123,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
