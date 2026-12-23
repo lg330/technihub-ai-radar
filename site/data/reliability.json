@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:46:04+00:00",
+ "generated_at": "2026-12-23T09:01:12+00:00",
  "source": "rAIdar's own checks every 15 minutes (one US cloud data centre)",
  "method": "Every 15 minutes we send each service a small test request from one US cloud data centre. Answered: the share of those checks the service answered. Typical answer: the middle answer time, network distance included. Company reported a problem: the share of checks made while the company's own status page showed a problem of any size. Checks with no reading are left out. The ranking uses only what we measure (answered share, then speed); company-reported problems are shown but not ranked, because companies differ in how openly they report small issues. This tests whether a service is available, not how good its answers are.",
  "this_month": {
@@ -11,40 +11,40 @@
    {
     "id": "anthropic",
     "name": "Claude (Anthropic)",
-    "checks": 857,
+    "checks": 855,
     "days": 21,
     "answered_pct": 100.0,
     "down_checks": 0,
-    "trouble_pct": 26.6,
+    "trouble_pct": 26.7,
     "median_ms": 92,
     "rank": 1
    },
    {
     "id": "google",
     "name": "Gemini (Google)",
-    "checks": 857,
+    "checks": 855,
     "days": 21,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 119,
+    "median_ms": 120,
     "rank": 2
    },
    {
     "id": "mistral",
     "name": "Le Chat (Mistral AI)",
-    "checks": 856,
+    "checks": 854,
     "days": 20,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 394,
+    "median_ms": 392,
     "rank": 3
    },
    {
     "id": "deepseek",
     "name": "DeepSeek",
-    "checks": 856,
+    "checks": 854,
     "days": 20,
     "answered_pct": 100.0,
     "down_checks": 0,
@@ -55,7 +55,7 @@
    {
     "id": "openai",
     "name": "ChatGPT (OpenAI)",
-    "checks": 857,
+    "checks": 855,
     "days": 21,
     "answered_pct": 98.6,
     "down_checks": 12,
