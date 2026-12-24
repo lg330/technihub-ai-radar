@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T21:41:49+00:00",
+ "generated_at": "2026-12-24T22:49:07+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 999,
-   "stories_7d": 7697,
+   "stories_24h": 982,
+   "stories_7d": 7686,
    "spikes": {},
    "most_mentioned": [
     [
@@ -17,7 +17,7 @@
     ],
     [
      "Nvidia",
-     10
+     11
     ],
     [
      "Qwen (Alibaba)",
@@ -32,39 +32,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-24T21:41:49+00:00"
+   "as_of": "2026-12-24T22:49:07+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3806,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 3377,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
+     "OpenAI / ChatGPT",
      150
     ],
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      90
     ],
     [
-     "Nvidia",
-     90
+     "DeepSeek",
+     30
     ],
     [
      "xAI / Grok",
      30
     ],
     [
-     "Microsoft Copilot",
+     "Hugging Face",
+     30
+    ],
+    [
+     "Nvidia",
      30
     ]
    ],
-   "as_of": "2026-12-24T21:41:49+00:00"
+   "as_of": "2026-12-24T22:49:07+00:00"
   },
   "x": {
    "ok": true,
@@ -330,21 +334,21 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3810,
+    "stars": 3822,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1794,
+    "stars": 1795,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1433,
+    "stars": 1435,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
@@ -358,29 +362,29 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 763,
+    "stars": 768,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "JoasASantos/artex-arsenal-kit",
     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-    "stars": 724,
+    "stars": 725,
     "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
     "created": "2026-12-18"
    },
    {
-    "name": "erfanzar/inferrax",
-    "url": "https://github.com/erfanzar/inferrax",
-    "stars": 652,
-    "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "stars": 686,
+    "about": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group ",
     "created": "2026-12-22"
    },
    {
-    "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "stars": 618,
-    "about": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group ",
+    "name": "erfanzar/inferrax",
+    "url": "https://github.com/erfanzar/inferrax",
+    "stars": 658,
+    "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    }
   ]
