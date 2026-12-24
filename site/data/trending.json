@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:47:59+00:00",
+ "generated_at": "2026-12-24T17:48:11+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 9
+   "items": 8
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 31,
- "headlines_7d_sample": 316,
+ "headlines_24h": 27,
+ "headlines_7d_sample": 317,
  "baseline_note": null,
  "rising": [
   {
    "term": "inside",
    "count": 3,
    "prev": 1,
-   "lift": 15.3,
+   "lift": 17.6,
    "examples": [
     {
      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
@@ -107,29 +107,6 @@
      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
      "domain": "TechCrunch"
-    }
-   ]
-  },
-  {
-   "term": "chip",
-   "count": 4,
-   "prev": 15,
-   "lift": 2.5,
-   "examples": [
-    {
-     "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-     "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-     "domain": "Ars Technica"
     }
    ]
   }
