@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:16:02+00:00",
+ "generated_at": "2026-12-24T00:16:53+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -140,14 +140,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: libfc: Fix rport kref leak in fc_rport_enter_ready()\n\nfc_rport_enter_ready() takes a reference on the rport unconditionally, but\nonly queues event_work, whose handler drops that reference, when no event\nis",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157434"
-  },
-  {
-   "id": "CVE-2026-157357",
-   "keyword": "anthropic",
-   "published": "2026-12-22T14:20:35.067",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: do not count psock->ingress_skb as data to read\n\nA blocking recv() on a vsock socket in a sockmap can keep sleeping\nafter its data has become readable, until its timeout or a signal.\n\nvsock_sk_has_dat",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157357"
   },
   {
    "id": "CVE-2026-146363",
