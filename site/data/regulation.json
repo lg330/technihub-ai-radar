@@ -1,6 +1,6 @@
 {
  "_note": "v2 (3 Dec 2026): worldwide. Every item cites its source. 'binding' = law or regulation in force or enacted with a set date; 'executive' = executive order or action; 'guidance' = non-binding; 'draft' = bill or proposal, not law. Mostly secondary sources (law firms, trade bodies); summary only, not legal advice.",
- "checked": "2026-12-17",
+ "checked": "2026-12-24",
  "not_reviewed": "Canada, Singapore, African Union and others: not yet reviewed. Australia: only the automated-decision transparency rule so far.",
  "jurisdictions": [
   {
@@ -96,21 +96,25 @@
      "title": "Texas Responsible AI Governance Act (TRAIGA)",
      "status": "binding",
      "date": "2026-01-01",
-     "src": "https://www.venable.com/insights/publications/2025/11/state-ai-laws-continue-evolving-in-2025"
+     "src": "https://www.venable.com/insights/publications/2025/11/state-ai-laws-continue-evolving-in-2025",
+     "src2": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-ai-rights"
     },
     {
      "title": "New York RAISE Act (frontier AI models)",
      "status": "binding",
      "date": "2027-01-01",
-     "src": "https://fpf.org/blog/from-proposal-to-passage-enacted-u-s-ai-laws-2023-2025"
+     "src": "https://fpf.org/blog/from-proposal-to-passage-enacted-u-s-ai-laws-2023-2025",
+     "note": "A chapter amendment signed 27 Mar 2026 aligned the Act more closely with California SB 53 (Wiley)",
+     "src2": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
     },
     {
      "title": "Colorado: AI Act repealed and replaced by the Automated Decision-Making Technology Act (SB 189), signed 14 May 2026",
      "status": "binding",
      "date": "2027-01-01",
      "src": "https://www.gtlaw.com/en/insights/2026/5/colorado-repeals-and-replaces-the-colorado-ai-act",
-     "note": "Attorney General rules due by the same date; Skadden says the law takes effect only if they are finished by then",
-     "src2": "https://www.skadden.com/insights/publications/2026/06/colorado-repeals-and-replaces-its-ai-act"
+     "note": "The Attorney General adopted the implementing rules (4 CCR 904-6) on 19 Nov 2026 and filed them on 9 Dec 2026; Akerman says they are due to take effect 14 Jan 2027",
+     "src2": "https://coag.gov/resources/ai/",
+     "src3": "https://www.akerman.com/en/perspectives/colorado-adopts-automated-decision-making-technology-rules-is-your-business-covered.html"
     },
     {
      "title": "Commerce Department (BIS) rule \"Addressing Remote Access to Advanced Semiconductors\": formally rescinds the AI Diffusion Rule, adds export licence requirements for advanced AI chips to Brazil, Indonesia, Malaysia, Singapore and Thailand, and bars foreign data centres from providing large amounts of AI compute to companies headquartered in China and other D:5 countries or Macau without a licence",
@@ -137,12 +141,21 @@
      "src2": "https://qz.com/amazon-microsoft-join-white-house-ai-safety-accord-121726"
     },
     {
-     "title": "California AI Transparency Act (as amended by AB 853): large online platforms must let users see provenance data showing whether images, video and audio were made or altered by AI; AI providers' labelling and free detection-tool duties apply since August 2026",
+     "title": "California AI Transparency Act (as amended by AB 853 and SB 1000): large online platforms must let users see provenance data showing whether images, video and audio were made or altered by AI; AI providers' labelling duties apply since August 2026",
      "status": "binding",
      "date": "2027-01-01",
-     "note": "Platform and AI-hosting-platform duties from 1 Jan 2027; camera and other capture devices first sold from 1 Jan 2028; civil penalty of $5,000 per violation, each day a separate violation (Mayer Brown)",
-     "src": "https://sd13.senate.ca.gov/node/1169",
-     "src2": "https://mayerbrown.com/en/insights/publications/2025/10/new-obligations-under-the-california-ai-transparency-act-and-companion-chatbot-law-add-to-the-compliance-list"
+     "note": "SB 1000 (signed 30 Sep 2026, effective immediately) removed the one-million-user threshold and replaced the free AI detection tool with a disclosure verification tool (Morrison Foerster). Platform duties from 1 Jan 2027; capture devices first sold from 1 Jan 2028; civil penalty of $5,000 per violation, each day a separate violation (Mayer Brown)",
+     "src": "https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements",
+     "src2": "https://sd13.senate.ca.gov/node/1169",
+     "src3": "https://mayerbrown.com/en/insights/publications/2025/10/new-obligations-under-the-california-ai-transparency-act-and-companion-chatbot-law-add-to-the-compliance-list"
+    },
+    {
+     "title": "White House AI task force legal memo: agencies to \"vigorously enforce\" existing laws against AI harms and consider whether rules need updating",
+     "status": "guidance",
+     "date": "2026-12-22",
+     "note": "Assembled by FTC chair Andrew Ferguson; released 22 Dec 2026",
+     "src": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+     "src2": "https://broadbandbreakfast.com/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/"
     }
    ]
   },
@@ -177,10 +190,13 @@
      "src": "https://chambers.com/practice-guides/guides/ai-intellectual-property-2026/china/trends-and-developments"
     },
     {
-     "title": "Comprehensive AI law placed on the 2026 legislative agenda",
+     "title": "Draft AI law: China's top legislature (NPC Standing Committee) deliberates a draft AI law at its 28 to 31 Dec 2026 session",
      "status": "draft",
-     "date": null,
-     "src": "https://china-briefing.com/news/china-ai-regulation-2026-new-laws-rules"
+     "date": "2026-12-28",
+     "src": "https://en.people.cn/n3/2026/1222/c90000-20531601.html",
+     "note": "People's Daily calls it a significant step toward specialised AI legislation; first deliberation, not yet law",
+     "src2": "https://china-briefing.com/news/china-ai-regulation-2026-new-laws-rules",
+     "src3": "https://www.chinadaily.com.cn/a/202612/22/WS6b29d148e4b03ebf851a3ab0.html"
     }
    ]
   },
@@ -214,7 +230,10 @@
      "title": "AI Basic Plan adopted by the Cabinet",
      "status": "guidance",
      "date": "2025-12-23",
-     "src": "https://intelligence.dlapiper.com/artificial-intelligence?c=JP"
+     "src": "https://intelligence.dlapiper.com/artificial-intelligence?c=JP",
+     "note": "The Cabinet approved a revised AI Basic Plan in July 2026 (English translation dated 14 Jul 2026); it strengthens AI cyber defences and commits to reviewing the AI law, including possible penalties",
+     "src2": "https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_eng_20260714.pdf",
+     "src3": "https://asianews.network/japan-cabinet-approves-revision-to-ai-basic-plan/"
     }
    ]
   },
@@ -229,6 +248,14 @@
      "status": "binding",
      "date": "2026-02-20",
      "src": "https://chambers.com/articles/who-must-label-ai-content-in-india-it-rules-2026"
+    },
+    {
+     "title": "Draft child-safety guidelines from the child-rights watchdog NCPCR: AI chatbots and companion services switched off for ages 13 to 15; no algorithmic feeds or autoplay for under-18s",
+     "status": "draft",
+     "date": "2026-12-18",
+     "note": "Draft for public consultation, not adopted; platforms would get three and six months after final guidelines (Reuters)",
+     "src": "https://www.thestar.com.my/tech/tech-news/2026/12/19/india-watchdog-proposes-social-media-curbs-not-ban-for-children",
+     "src2": "https://swarajyamag.com/tech/india-proposes-sweeping-child-safety-guidelines-for-social-media-gaming-and-ai-platforms-seeks-public-feedback"
     }
    ]
   },
@@ -266,11 +293,13 @@
    "lng": -47.88,
    "items": [
     {
-     "title": "AI bill PL 2338/2023: passed the Senate Dec 2024; on 16 Dec 2026 the Chamber of Deputies approved urgency (298 to 154), sending it straight to a plenary vote without committee review",
+     "title": "AI bill PL 2338/2023: passed the Senate Dec 2024; the Chamber of Deputies approved urgency on 16 Dec 2026 (298 to 154), then on 21 Dec postponed the plenary vote to early February 2027",
      "status": "draft",
      "date": null,
-     "src": "https://www.mixvale.com.br/2026/12/16/camara-aprova-urgencia-da-ia-por-298-votos-a-154-contra/",
-     "note": "Vote on the bill itself pending; if the Chamber changes the text it returns to the Senate (Brazilian press)"
+     "src": "https://www.camara.leg.br/noticias/1331837-camara-adia-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-acompanhe",
+     "note": "Chamber president Hugo Motta said the full chamber must decide; if the Chamber changes the text it returns to the Senate (Brazilian press)",
+     "src2": "https://www.mixvale.com.br/2026/12/16/camara-aprova-urgencia-da-ia-por-298-votos-a-154-contra/",
+     "src3": "https://www.congressoemfoco.com.br/noticia/132686/sem-acordo-camara-adia-votacao-do-marco-da-ia-para-2027"
     }
    ]
   },

@@ -1,6 +1,6 @@
 {
  "_note": "Editorial content for the page: countdowns/milestones, risk signals, long-term risk views and per-category advice. Hand-kept and sourced; re-check weekly. Countdowns only for dates already set. Plain text only (the page escapes everything).",
- "checked": "2026-12-17",
+ "checked": "2026-12-24",
  "countdowns": [
   {
    "id": "c1",
@@ -69,8 +69,9 @@
     "Approved"
    ],
    "at": 2,
-   "foot": "Breakthrough tag (Sep 2024) is not approval; no registered human trial as of 2 Nov 2026.",
-   "src": "https://drug-dev.com/neuralinks-blindsight-vision-implant-faces-questions-over-clinical-readiness-and-human-trials/"
+   "foot": "Breakthrough tag (Sep 2024) is not approval. Neuralink says the device is ready for a first human implant once the FDA signs off; no human trial listed on ClinicalTrials.gov as of early Dec 2026 (Crypto Briefing, 22 Dec).",
+   "src": "https://drug-dev.com/neuralinks-blindsight-vision-implant-faces-questions-over-clinical-readiness-and-human-trials/",
+   "src2": "https://cryptobriefing.com/neuralink-blindsight-ready-human-implant-fda/"
   }
  ],
  "risk": [
@@ -90,7 +91,8 @@
    "text": "Electricity used by data centres worldwide, 2025 to 2030 (projection), about 3% of global demand by 2030. AI-focused data centres are the fastest-growing part.",
    "also": "Cooling also uses water, which matters in hot, dry regions.",
    "foot": "International Energy Agency.",
-   "src": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+   "src": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+   "src_also": "https://unu.edu/inweh/news/environmental-cost-of-AIs-Enrgy-use-carbon-water-and-land-footprints"
   }
  ],
  "long_term": [
@@ -103,11 +105,11 @@
    "range": [
     2026,
     2044,
-    2028.13,
-    2035.58,
-    2030.49
+    2028.11,
+    2035.54,
+    2030.39
    ],
-   "foot": "Metaculus community (about 1,900 forecasters), checked 17 Dec 2026: median 27 Jun 2030 (was 3 Jul on 10 Dec); bar shows the range the page gives, Feb 2028 to Aug 2035. Forecasts move often.",
+   "foot": "Metaculus community (about 1,900 forecasters), checked 24 Dec 2026: median 22 May 2030 (was 27 Jun on 17 Dec); bar shows the range the page gives, Feb 2028 to Jul 2035. Forecasts move often.",
    "src": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
   },
   {
@@ -263,6 +265,108 @@
  },
  "topics": [
   {
+   "id": "t-altman-federal-ai-agency",
+   "title": "OpenAI CEO Sam Altman says a new US federal agency will eventually have to \"place limits on how smart AI can be relative to people\", writing \"Models are now smarter than people in some important ways\"",
+   "updated": "2026-12-24",
+   "status": "Altman's post on X (23 Dec; primary) via TechCrunch and BSC News; CASRAI; OpenAI's 15 Dec proposal via FedScoop and Government Executive",
+   "editor": "TechniHub editor",
+   "summary": "OpenAI chief executive Sam Altman wrote on X on 23 Dec 2026 that \"Eventually, we believe this agency will have to place limits on how smart AI can be relative to people\", calling for a new US federal agency and saying \"Models are now smarter than people in some important ways\" and \"This is an urgent moment for AI\", BSC News and TechCrunch report. According to TechCrunch, the agency would focus only on the most advanced AI labs and \"only on systems reasonably capable of causing catastrophic harm\", which would have to follow common capability limits and meet safety case requirements before advancing beyond them; Altman said such limits could rise as human capability increases. On 15 Dec 2026 OpenAI had urged Congress and the Trump administration to create a federal agency that could set limits on the most powerful AI systems and inspect AI development, with a companion international body, FedScoop and Government Executive report.",
+   "known": [
+    [
+     "Altman's post was on X; Congress would have to create the agency, and no bill has been introduced, BSC News reports.",
+     "https://bsc.news/news/openai-altman-federal-ai-agency"
+    ],
+    [
+     "Under OpenAI's 15 Dec proposal, developers that do not meet the agency's safety standards would have to resolve the underlying risks before proceeding, Government Executive reports.",
+     "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/"
+    ],
+    [
+     "OpenAI's 15 Dec blog post says the government should \"move with urgency\" on mandatory safety standards, FedScoop reports.",
+     "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/"
+    ],
+    [
+     "Altman's post was published on his own X account.",
+     "https://x.com/sama/status/2135841878721589325"
+    ]
+   ],
+   "not_shown": [
+    [
+     "TechCrunch reports other AI leaders had not yet responded to Altman's post.",
+     "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    ]
+   ],
+   "claims": [
+    [
+     "Altman says science moves too fast for \"durable guidelines in fixed legislation\", but \"other legislative approaches could work\", CASRAI reports.",
+     "https://casrai.org/news/altman-federal-ai-agency-cap-intelligence-relative-people-2026"
+    ],
+    [
+     "The White House AI task force's 22 Dec memo argues existing laws already cover AI harms, while asking agencies to consider whether rules need updating, CASRAI notes.",
+     "https://casrai.org/news/altman-federal-ai-agency-cap-intelligence-relative-people-2026"
+    ],
+    [
+     "President Trump has repeatedly rejected calls for new AI regulation, CASRAI reports, citing Reuters.",
+     "https://casrai.org/news/altman-federal-ai-agency-cap-intelligence-relative-people-2026"
+    ]
+   ],
+   "act": "If you build or deploy frontier AI in the US, follow whether the new Congress takes up a federal AI agency in 2027; no bill exists yet."
+  },
+  {
+   "id": "t-ai-bots-uk-archives",
+   "title": "AI scraping bots are threatening public access to UK cultural archives, The Guardian reports; Oxford's research archive says \"We are in an arms race\" after one harvester made 500,000 requests in seven minutes",
+   "updated": "2026-12-24",
+   "status": "The Guardian (24 Dec; read via AOL), archive staff quoted on record; University of Edinburgh white paper Re:Commons (via Museums Association, 10 Nov)",
+   "editor": "TechniHub editor",
+   "summary": "Bots scraping data for AI are overwhelming the websites of UK archives, libraries and museums and threatening public access, The Guardian reported on 24 Dec 2026. The Oxford University Research Archive's services collapsed in 2025 after one harvester made 500,000 requests in seven minutes, the Wiener Holocaust Library's site has been unusable for days at a time since it launched digital scans in 2025, and requests to legislation.gov.uk rose from about 500,000 a month two years ago to nearly 2bn a month, according to the Guardian. A University of Edinburgh white paper, reported by the Museums Association in November, found AI scraping bots strain cultural heritage sites in ways sometimes comparable to cyberattacks, with costs it calls \"existential to the mission of these bodies\".",
+   "known": [
+    [
+     "Web traffic to Oxford's research archive rose 900% in five years, The Guardian reports.",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ],
+    [
+     "One crawler made more than 2.5m requests to the Wellcome Collection in four days this summer.",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ],
+    [
+     "Requests to the National Archives' Discovery catalogue tripled in November compared with a year earlier.",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ],
+    [
+     "Organisations have limited requests and in some cases banned entire countries, The Guardian reports.",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ],
+    [
+     "The Edinburgh research drew on 115 cultural heritage stakeholders and says blocking \"often fails to achieve its aim\".",
+     "https://www.museumsassociation.org/museums-journal/news/2026/11/sector-warned-of-acute-threat-of-ai-scraping-bots/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The Guardian reports no UK government response.",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ]
+   ],
+   "claims": [
+    [
+     "Most of the bot activity comes from smaller AI firms rather than industry leaders such as OpenAI and Anthropic, The Guardian reports.",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ],
+    [
+     "The National Archives' chief digital officer John Sheridan said it is willing to take \"quite draconian measures\" if it has to.",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ],
+    [
+     "Edinburgh white paper co-author Morgan Currie compared dealing with the bots to \"whack-a-mole\".",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ],
+    [
+     "Some have proposed charging for bulk requests, The Guardian reports.",
+     "https://www.aol.co.uk/articles/ai-bad-bots-threatening-public-070054000.html"
+    ]
+   ],
+   "act": "If you run a public archive or collection website, review rate limits and bot rules, track what scraping costs you, and consider gated or paid access for bulk downloads."
+  },
+  {
    "id": "t-holiday-govt-shutdowns-ai-attacks",
    "title": "Australia's regulator ASIC shuts its online registers and portals until 4 Jan on cyber agency advice; Swiss canton Basel-Stadt blocks foreign access, expecting more \"cyberattacks by AI agents\" over the holidays",
    "updated": "2026-12-23",
@@ -409,18 +513,22 @@
   },
   {
    "id": "t-us-ndaa-ai-chip-curbs",
-   "title": "Trump says the AI chip export curbs Congress passed would \"likely cause a large-scale trade war, and worse\", The Wall Street Journal reports; China weighs a possible rare earth export ban in response, Reuters reports",
-   "updated": "2026-12-23",
-   "status": "Trump's text to the Wall Street Journal (23 Dec) via The Independent and CNBC; Politico interview via Forbes; Reuters exclusive (23 Dec, two unnamed sources); Trump remarks (22 Dec) via Reuters (The Standard) and CNBC; House vote (21 Dec) reported by the Associated Press and Yahoo Finance; EU and Dutch reactions via Bloomberg (22 Dec); Chinese foreign ministry briefing (21 Dec) via Asharq Al-Awsat and TNW; statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); earlier: House roll-call record (primary), The Hill, AFP, SCMP, Manufacturing Dive and NL Times reports",
+   "title": "US and China extend their trade truce to 10 Jul 2027 while Trump weighs AI chip export curbs he says would \"likely cause a large-scale trade war\"; China weighs a possible rare earth export ban, Reuters reports",
+   "updated": "2026-12-24",
+   "status": "Joint statement by Treasury Secretary Bessent and Trade Representative Greer (23 Dec) via Quartz, NPR and CNBC; Trump's text to the Wall Street Journal (23 Dec) via The Independent and CNBC; Politico interview via Forbes; Reuters exclusive (23 Dec, two unnamed sources); Trump remarks (22 Dec) via Reuters (The Standard) and CNBC; House vote (21 Dec) reported by the Associated Press and Yahoo Finance; EU and Dutch reactions via Bloomberg (22 Dec); Chinese foreign ministry briefing (21 Dec) via Asharq Al-Awsat and TNW; statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); earlier: House roll-call record (primary), The Hill, AFP, SCMP, Manufacturing Dive and NL Times reports",
    "editor": "TechniHub editor",
-   "summary": "In a text message to a Wall Street Journal reporter at 2 a.m. on 23 Dec 2026, President Trump wrote \"The chip market is crashing!\" and said the AI chip export-control bill would \"likely cause a large-scale trade war, and worse\", The Independent reports, citing the Journal; CNBC also reports the warning. China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for the bill, two people familiar with the matter told Reuters on 23 Dec; Beijing is also weighing controls on foreign-made chipmaking equipment that contains Chinese rare earths. Trump told Politico the bill could trigger \"a serious trade war\" and that he was still undecided, Forbes reports. Asked on 22 Dec 2026 whether he would sign the AI chip export-control package Congress has passed, President Trump said \"We'll see\" and \"I'm looking at it now. I just got it\", Reuters reports; he told the Wall Street Journal the bill \"could drive these stocks down very substantially\". The US House of Representatives passed a package of AI chip export-control bills 331 to 0 on 21 Dec 2026, sending it to President Trump to be signed into law, the Associated Press and Yahoo Finance report. According to the AP, the 98-page bill requires exported chips to include location verification or other ways to prevent diversion, raises penalties for export-control violations, requires the administration to notify Congress when certain chips are approved for sale to China, and bans sales of Nvidia's Blackwell chips to China. On 21 Dec, before the House vote, China's foreign ministry spokesman Guo Jiakun said China will take \"resolute measures\" in response to the bills, accusing Washington of abusing export controls. The Senate passed the package, the Export Controls Modernization Act (S. 6088), by unanimous consent early on 20 Dec; it bundles the AI OVERWATCH Act, which gives Congress more say over AI chip exports to China, the Chip Security Act, and the MATCH Act, which would align US and allied controls on chipmaking equipment. The bills were split off after the 2027 defence bill (NDAA) that carried them stalled over Iran war funding; the House rejected that bill's procedural rule 224 to 197 on 10 Dec, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\". On 22 Dec European Commission President Ursula von der Leyen said \"We regret the adoption\" of the MATCH Act, Bloomberg reports; the EU says the act would bring in export controls reaching even close partners and argues it should be exempt.",
+   "summary": "The US and China agreed on 23 Dec 2026 to extend their trade truce by six months, to 10 Jul 2027, Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said in a joint statement, Quartz and NPR report; it had been due to expire on 10 Jan. President Trump, who is still weighing the AI chip export-control bill Congress passed, said \"Both sides will avoid further escalation\" and that the US would keep selling chips abroad \"at a little bit lower level\", NPR reports; asked again whether he will sign the bill, he said \"We'll see\", according to Quartz. In a text message to a Wall Street Journal reporter at 2 a.m. on 23 Dec 2026, President Trump wrote \"The chip market is crashing!\" and said the AI chip export-control bill would \"likely cause a large-scale trade war, and worse\", The Independent reports, citing the Journal; CNBC also reports the warning. China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for the bill, two people familiar with the matter told Reuters on 23 Dec; Beijing is also weighing controls on foreign-made chipmaking equipment that contains Chinese rare earths. Trump told Politico the bill could trigger \"a serious trade war\" and that he was still undecided, Forbes reports. Asked on 22 Dec 2026 whether he would sign the AI chip export-control package Congress has passed, President Trump said \"We'll see\" and \"I'm looking at it now. I just got it\", Reuters reports; he told the Wall Street Journal the bill \"could drive these stocks down very substantially\". The US House of Representatives passed a package of AI chip export-control bills 331 to 0 on 21 Dec 2026, sending it to President Trump to be signed into law, the Associated Press and Yahoo Finance report. According to the AP, the 98-page bill requires exported chips to include location verification or other ways to prevent diversion, raises penalties for export-control violations, requires the administration to notify Congress when certain chips are approved for sale to China, and bans sales of Nvidia's Blackwell chips to China. On 21 Dec, before the House vote, China's foreign ministry spokesman Guo Jiakun said China will take \"resolute measures\" in response to the bills, accusing Washington of abusing export controls. The Senate passed the package, the Export Controls Modernization Act (S. 6088), by unanimous consent early on 20 Dec; it bundles the AI OVERWATCH Act, which gives Congress more say over AI chip exports to China, the Chip Security Act, and the MATCH Act, which would align US and allied controls on chipmaking equipment. The bills were split off after the 2027 defence bill (NDAA) that carried them stalled over Iran war funding; the House rejected that bill's procedural rule 224 to 197 on 10 Dec, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\". On 22 Dec European Commission President Ursula von der Leyen said \"We regret the adoption\" of the MATCH Act, Bloomberg reports; the EU says the act would bring in export controls reaching even close partners and argues it should be exempt.",
    "known": [
     [
-     "China requires licences for seven of the 17 rare earth elements, and in 2024 produced 91% of the refined rare earths used in magnets, Reuters reports, citing the International Energy Agency.",
-     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+     "Under the extension both sides keep tariff rates low and ease export restrictions, including on China's rare earth elements; China's commerce ministry confirmed it, NPR reports.",
+     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
     ],
     [
-     "China's suspension of broader rare earth rules announced in October 2025 expires on 10 Jan, and both countries are discussing an extension, Reuters reports.",
+     "The bill Trump is weighing is the Export Controls Modernization Act of 2026, which would limit the administration's power to approve advanced AI chip sales to China, Quartz reports.",
+     "https://qz.com/us-china-extend-trade-truce-trump-ai-chip-bill-122326"
+    ],
+    [
+     "China requires licences for seven of the 17 rare earth elements, and in 2024 produced 91% of the refined rare earths used in magnets, Reuters reports, citing the International Energy Agency.",
      "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
     ],
     [
@@ -494,6 +602,10 @@
    ],
    "not_shown": [
     [
+     "NPR reports Trump gave no indication whether he would sign the bill; no signing deadline is given in the reports.",
+     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
+    ],
+    [
      "The White House has not said whether President Trump will sign the bill, Bloomberg reports; Yahoo Finance says he is expected to.",
      "https://www.byteseu.com/2604766/"
     ],
@@ -507,6 +619,10 @@
     ]
    ],
    "claims": [
+    [
+     "Beijing has warned of possible countermeasures to the chip bill that could upset the truce, NPR reports.",
+     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
+    ],
     [
      "A US official told Reuters that Washington expects Beijing to see how the law is implemented before deciding on any retaliation.",
      "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
@@ -584,12 +700,20 @@
   },
   {
    "id": "t-ai-attacks-overwhelm-cyber-firms",
-   "title": "AI cyberattacks are overwhelming the world's cyber defence firms, Bloomberg reports; CrowdStrike counted AI-assisted intrusions rising from 42 in September to 457 in November",
-   "updated": "2026-12-23",
-   "status": "Bloomberg report (22 Dec) quoting security firms on record; CBS MoneyWatch and Axios (18 Dec) report the same strain on incident response firms independently",
+   "title": "AI cyberattacks are overwhelming the world's cyber defence firms, Bloomberg reports; Cloudflare says incident response calls rose 3,000% since 1 Dec, and CrowdStrike counted AI-assisted intrusions rising from 42 in September to 457 in November",
+   "updated": "2026-12-24",
+   "status": "Bloomberg report (22 Dec) quoting security firms on record; CBS MoneyWatch and Axios (18 Dec) report the same strain on incident response firms independently; Cloudflare blog (22 Dec; primary) via TechCrunch",
    "editor": "TechniHub editor",
-   "summary": "Firms hired to respond to cyberattacks are being overwhelmed by AI-assisted hacks and some are turning clients away, Bloomberg reported on 22 Dec 2026. CrowdStrike counted AI-assisted intrusions rising from 42 in September to 172 in October and 457 in November, Palo Alto Networks' incident response arm gets more than 50 calls a day about AI-tool hacks, and Taiwan's TeamT5 is turning away prospective customers, according to Bloomberg. Former US cyber agency director Jen Easterly told Bloomberg the world is \"very close to seeing something that could significantly impact the global financial system\".",
+   "summary": "Firms hired to respond to cyberattacks are being overwhelmed by AI-assisted hacks and some are turning clients away, Bloomberg reported on 22 Dec 2026. CrowdStrike counted AI-assisted intrusions rising from 42 in September to 172 in October and 457 in November, Palo Alto Networks' incident response arm gets more than 50 calls a day about AI-tool hacks, and Taiwan's TeamT5 is turning away prospective customers, according to Bloomberg. Former US cyber agency director Jen Easterly told Bloomberg the world is \"very close to seeing something that could significantly impact the global financial system\". Cloudflare said on 22 Dec its incident response unit has seen a \"3,000% increase in incident response calls since December 1\" as it described defending against AI-powered attacks, TechCrunch reports.",
    "known": [
+    [
+     "Cloudflare says attackers mostly target staging, development, test and QA systems that lack edge defences, and are moving from SQL injection towards business-logic flaws and MFA bypasses.",
+     "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    ],
+    [
+     "Cloudflare's post does not give the baseline for its 3,000% figure.",
+     "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    ],
     [
      "Incident response teams cannot keep up with AI-enabled cyberattacks, CBS MoneyWatch reported on 18 Dec, citing CrowdStrike data that AI-enabled intrusions grew 91-fold from July through November 2026.",
      "https://cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed"
@@ -630,6 +754,10 @@
     ]
    ],
    "claims": [
+    [
+     "TechCrunch reports the Cloudflare figure as AI hacking \"takes off\".",
+     "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    ],
     [
      "Many experts expect defenders to gain the upper hand as tools improve and AI-found flaws are fixed, Bloomberg reports.",
      "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm"
