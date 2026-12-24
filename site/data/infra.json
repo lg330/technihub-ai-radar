@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-24T01:31:26+00:00",
+ "generated_at": "2026-12-24T02:31:05+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Elevated errors when creating Workers with static assets",
+     "impact": "minor",
+     "status": "identified",
+     "updated": "2026-12-24T02:19:41.305Z"
+    },
     {
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",

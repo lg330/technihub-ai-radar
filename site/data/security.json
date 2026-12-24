@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-24T01:31:26+00:00",
+ "generated_at": "2026-12-24T02:31:05+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-159204",
+   "keyword": "openai",
+   "published": "2026-12-24T02:18:35.407",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authentic",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204"
+  },
   {
    "id": "CVE-2026-146708",
    "keyword": "tensorflow",
