@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T05:30:04+00:00",
+ "generated_at": "2026-12-24T05:36:45+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1122,
-   "stories_7d": 7822,
+   "stories_24h": 1117,
+   "stories_7d": 7828,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,20 +32,24 @@
      1
     ]
    ],
-   "as_of": "2026-12-24T05:30:04+00:00"
+   "as_of": "2026-12-24T05:36:45+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 2289,
-   "ai_posts_per_hour": 270,
+   "sample_seconds": 121,
+   "posts_sampled": 2082,
+   "ai_posts_per_hour": 149,
    "spikes": {},
    "most_mentioned": [
     [
+     "OpenAI / ChatGPT",
+     60
+    ],
+    [
      "Anthropic / Claude",
-     120
+     30
     ],
     [
      "OpenAI / ChatGPT",
@@ -58,9 +62,13 @@
     [
      "Microsoft Copilot",
      30
+    ],
+    [
+     "xAI / Grok",
+     30
     ]
    ],
-   "as_of": "2026-12-24T05:30:04+00:00"
+   "as_of": "2026-12-24T05:36:45+00:00"
   },
   "x": {
    "ok": true,
@@ -326,7 +334,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3567,
+    "stars": 3568,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -347,7 +355,7 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1002,
+    "stars": 1003,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
@@ -361,7 +369,7 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 560,
+    "stars": 562,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
