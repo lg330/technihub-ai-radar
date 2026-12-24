@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:33:55+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-24T10:41:14+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -83,15 +82,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 39,
- "headlines_7d_sample": 328,
+ "headlines_24h": 38,
+ "headlines_7d_sample": 329,
  "baseline_note": null,
  "rising": [
   {
    "term": "trade",
    "count": 3,
    "prev": 1,
-   "lift": 12.6,
+   "lift": 13.0,
    "examples": [
     {
      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -114,7 +113,7 @@
    "term": "inside",
    "count": 3,
    "prev": 1,
-   "lift": 12.6,
+   "lift": 13.0,
    "examples": [
     {
      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
@@ -137,7 +136,7 @@
    "term": "bill",
    "count": 3,
    "prev": 8,
-   "lift": 2.8,
+   "lift": 2.9,
    "examples": [
     {
      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -160,7 +159,7 @@
    "term": "safety",
    "count": 3,
    "prev": 11,
-   "lift": 2.1,
+   "lift": 2.2,
    "examples": [
     {
      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -183,7 +182,7 @@
    "term": "data",
    "count": 3,
    "prev": 11,
-   "lift": 2.1,
+   "lift": 2.2,
    "examples": [
     {
      "title": "See the data behind our investigation of deaths at the border",
@@ -229,7 +228,7 @@
    "term": "nvidia",
    "count": 4,
    "prev": 35,
-   "lift": 0.9,
+   "lift": 1.0,
    "examples": [
     {
      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
