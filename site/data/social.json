@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-24T20:48:35+00:00",
+ "generated_at": "2026-12-24T21:41:49+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 994,
-   "stories_7d": 7707,
+   "stories_24h": 999,
+   "stories_7d": 7697,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     28
+     27
     ],
     [
      "OpenAI / ChatGPT",
@@ -17,7 +17,11 @@
     ],
     [
      "Nvidia",
-     13
+     10
+    ],
+    [
+     "Qwen (Alibaba)",
+     3
     ],
     [
      "DeepSeek",
@@ -26,26 +30,22 @@
     [
      "xAI / Grok",
      2
-    ],
-    [
-     "Hugging Face",
-     2
     ]
    ],
-   "as_of": "2026-12-24T20:48:35+00:00"
+   "as_of": "2026-12-24T21:41:49+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4057,
-   "ai_posts_per_hour": 360,
+   "posts_sampled": 3806,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     90
+     150
     ],
     [
      "OpenAI / ChatGPT",
@@ -53,14 +53,10 @@
     ],
     [
      "Nvidia",
-     60
+     90
     ],
     [
      "xAI / Grok",
-     30
-    ],
-    [
-     "Hugging Face",
      30
     ],
     [
@@ -68,7 +64,7 @@
      30
     ]
    ],
-   "as_of": "2026-12-24T20:48:35+00:00"
+   "as_of": "2026-12-24T21:41:49+00:00"
   },
   "x": {
    "ok": true,
@@ -334,7 +330,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3805,
+    "stars": 3810,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -348,7 +344,7 @@
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1432,
+    "stars": 1433,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
@@ -362,7 +358,7 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 760,
+    "stars": 763,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
@@ -376,14 +372,14 @@
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 648,
+    "stars": 652,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "stars": 565,
+    "stars": 618,
     "about": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group ",
     "created": "2026-12-22"
    }

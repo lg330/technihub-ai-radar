@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T20:48:05+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-24T21:41:13+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 27,
- "headlines_7d_sample": 302,
+ "headlines_24h": 26,
+ "headlines_7d_sample": 300,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai",
    "count": 3,
    "prev": 24,
-   "lift": 1.3,
+   "lift": 1.4,
    "examples": [
     {
      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
