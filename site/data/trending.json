@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:47:38+00:00",
+ "generated_at": "2026-12-24T12:47:37+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 12
+   "items": 11
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 40,
- "headlines_7d_sample": 325,
+ "headlines_24h": 37,
+ "headlines_7d_sample": 328,
  "baseline_note": null,
  "rising": [
   {
    "term": "inside",
    "count": 3,
    "prev": 1,
-   "lift": 12.2,
+   "lift": 13.3,
    "examples": [
     {
      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
@@ -114,7 +114,7 @@
    "term": "export",
    "count": 3,
    "prev": 5,
-   "lift": 4.1,
+   "lift": 4.4,
    "examples": [
     {
      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -134,79 +134,10 @@
    ]
   },
   {
-   "term": "data",
-   "count": 3,
-   "prev": 10,
-   "lift": 2.2,
-   "examples": [
-    {
-     "title": "See the data behind our investigation of deaths at the border",
-     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-     "domain": "MIT Technology Review"
-    },
-    {
-     "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-     "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-     "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-     "domain": "IEEE Spectrum"
-    }
-   ]
-  },
-  {
-   "term": "safety",
-   "count": 3,
-   "prev": 11,
-   "lift": 2.0,
-   "examples": [
-    {
-     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
-  {
-   "term": "anthropic",
-   "count": 3,
-   "prev": 25,
-   "lift": 0.9,
-   "examples": [
-    {
-     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-     "domain": "The Verge"
-    },
-    {
-     "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-     "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "nvidia",
    "count": 4,
    "prev": 35,
-   "lift": 0.9,
+   "lift": 1.0,
    "examples": [
     {
      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
