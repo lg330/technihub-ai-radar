@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:41:14+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-24T11:47:38+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,38 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 38,
- "headlines_7d_sample": 329,
+ "headlines_24h": 40,
+ "headlines_7d_sample": 325,
  "baseline_note": null,
  "rising": [
-  {
-   "term": "trade",
-   "count": 3,
-   "prev": 1,
-   "lift": 13.0,
-   "examples": [
-    {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-     "domain": "Ars Technica"
-    },
-    {
-     "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
   {
    "term": "inside",
    "count": 3,
    "prev": 1,
-   "lift": 13.0,
+   "lift": 12.2,
    "examples": [
     {
      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
@@ -133,10 +111,10 @@
    ]
   },
   {
-   "term": "bill",
+   "term": "export",
    "count": 3,
-   "prev": 8,
-   "lift": 2.9,
+   "prev": 5,
+   "lift": 4.1,
    "examples": [
     {
      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -144,9 +122,9 @@
      "domain": "CNBC"
     },
     {
-     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-     "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-     "domain": "CNBC"
+     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+     "domain": "The Guardian"
     },
     {
      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -156,32 +134,9 @@
    ]
   },
   {
-   "term": "safety",
-   "count": 3,
-   "prev": 11,
-   "lift": 2.2,
-   "examples": [
-    {
-     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    }
-   ]
-  },
-  {
    "term": "data",
    "count": 3,
-   "prev": 11,
+   "prev": 10,
    "lift": 2.2,
    "examples": [
     {
@@ -202,10 +157,33 @@
    ]
   },
   {
+   "term": "safety",
+   "count": 3,
+   "prev": 11,
+   "lift": 2.0,
+   "examples": [
+    {
+     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "domain": "The Verge"
+    },
+    {
+     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+     "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    }
+   ]
+  },
+  {
    "term": "anthropic",
    "count": 3,
    "prev": 25,
-   "lift": 1.0,
+   "lift": 0.9,
    "examples": [
     {
      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -228,7 +206,7 @@
    "term": "nvidia",
    "count": 4,
    "prev": 35,
-   "lift": 1.0,
+   "lift": 0.9,
    "examples": [
     {
      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
