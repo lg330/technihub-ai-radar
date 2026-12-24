@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:46:51+00:00",
+ "generated_at": "2026-12-24T23:46:07+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -288,17 +288,6 @@
    ],
    "summary": "hiyouga/llamafactory deserializes pickle objects insecurely, which can invoke any arbitrary Python callables named in the serialized object's reduce method. Loading a crafted pickle payload could result in arbitrary code execution with the privileges of the LlamaFactory process.",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155266"
-  },
-  {
-   "id": "CVE-2026-155368",
-   "keyword": "llm",
-   "published": "2026-12-17T23:21:13.877",
-   "severity": [
-    "HIGH",
-    7.2
-   ],
-   "summary": "Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authenticated tenant member access. Attackers with minimal roles can request lighthouse-configurations or lighthouse/providers ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368"
   }
  ]
 }
