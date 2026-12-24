@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:32:48+00:00",
+ "generated_at": "2026-12-24T10:33:55+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 13
+   "items": 12
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 2
   }
  ],
- "headlines_24h": 40,
- "headlines_7d_sample": 326,
+ "headlines_24h": 39,
+ "headlines_7d_sample": 328,
  "baseline_note": null,
  "rising": [
   {
    "term": "trade",
    "count": 3,
    "prev": 1,
-   "lift": 12.2,
+   "lift": 12.6,
    "examples": [
     {
      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -114,7 +114,7 @@
    "term": "inside",
    "count": 3,
    "prev": 1,
-   "lift": 12.2,
+   "lift": 12.6,
    "examples": [
     {
      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
@@ -137,7 +137,7 @@
    "term": "bill",
    "count": 3,
    "prev": 8,
-   "lift": 2.7,
+   "lift": 2.8,
    "examples": [
     {
      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -160,7 +160,7 @@
    "term": "safety",
    "count": 3,
    "prev": 11,
-   "lift": 2.0,
+   "lift": 2.1,
    "examples": [
     {
      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -183,7 +183,7 @@
    "term": "data",
    "count": 3,
    "prev": 11,
-   "lift": 2.0,
+   "lift": 2.1,
    "examples": [
     {
      "title": "See the data behind our investigation of deaths at the border",
@@ -204,9 +204,9 @@
   },
   {
    "term": "anthropic",
-   "count": 4,
-   "prev": 24,
-   "lift": 1.3,
+   "count": 3,
+   "prev": 25,
+   "lift": 1.0,
    "examples": [
     {
      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -227,10 +227,15 @@
   },
   {
    "term": "nvidia",
-   "count": 3,
+   "count": 4,
    "prev": 35,
-   "lift": 0.7,
+   "lift": 0.9,
    "examples": [
+    {
+     "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+     "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+     "domain": "The New York Times"
+    },
     {
      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
@@ -240,11 +245,6 @@
      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
      "domain": "CNBC"
-    },
-    {
-     "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-     "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-     "domain": "The Guardian"
     }
    ]
   }
