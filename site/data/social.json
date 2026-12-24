@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-24T04:31:30+00:00",
+ "generated_at": "2026-12-24T04:37:08+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1124,
-   "stories_7d": 7832,
+   "stories_24h": 1127,
+   "stories_7d": 7828,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     37
+     38
     ],
     [
      "Nvidia",
@@ -17,7 +17,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     9
+     10
     ],
     [
      "DeepSeek",
@@ -32,35 +32,31 @@
      1
     ]
    ],
-   "as_of": "2026-12-24T04:31:30+00:00"
+   "as_of": "2026-12-24T04:37:08+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2588,
-   "ai_posts_per_hour": 510,
+   "posts_sampled": 2517,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     210
-    ],
-    [
      "Anthropic / Claude",
-     150
+     240
     ],
     [
-     "Nvidia",
+     "OpenAI / ChatGPT",
      120
     ],
     [
-     "xAI / Grok",
+     "Nvidia",
      30
     ]
    ],
-   "as_of": "2026-12-24T04:31:30+00:00"
+   "as_of": "2026-12-24T04:37:08+00:00"
   },
   "x": {
    "ok": true,
@@ -244,75 +240,75 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1479
+     1478
     ],
     [
      "xAI / Grok",
-     1306
+     1307
     ],
     [
      "Anthropic / Claude",
-     962
+     964
     ],
     [
      "Nvidia",
-     523
+     526
     ],
     [
      "DeepSeek",
-     141
+     142
     ],
     [
      "Microsoft Copilot",
-     67
+     68
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 135126,
-   "mentions_usual_day": 128854,
+   "mentions_24h": 134884,
+   "mentions_usual_day": 128695,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 37515,
-     "usual": 38545
+     "h24": 37485,
+     "usual": 38524
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 34106,
-     "usual": 32132
+     "h24": 34044,
+     "usual": 32099
     },
     {
      "name": "xAI / Grok",
-     "h24": 30392,
-     "usual": 29588
+     "h24": 30303,
+     "usual": 29541
     },
     {
      "name": "Nvidia",
-     "h24": 22586,
-     "usual": 17736
+     "h24": 22575,
+     "usual": 17692
     },
     {
      "name": "DeepSeek",
-     "h24": 3862,
-     "usual": 4168
+     "h24": 3856,
+     "usual": 4166
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1870,
-     "usual": 1667
+     "h24": 1868,
+     "usual": 1668
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1355,
-     "usual": 1446
+     "h24": 1345,
+     "usual": 1443
     },
     {
      "name": "Google Gemini",
-     "h24": 1241,
+     "h24": 1235,
      "usual": 1417
     }
    ],
-   "as_of": "2026-12-24T04:31:30+00:00",
+   "as_of": "2026-12-24T04:37:08+00:00",
    "requests_today": 50,
    "daily_cap": 150
   }
@@ -361,7 +357,7 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 544,
+    "stars": 547,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
