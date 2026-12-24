@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T18:52:43+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-24T19:48:17+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -70,7 +69,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 8
+   "items": 9
   },
   {
    "outlet": "CNBC",
@@ -83,9 +82,33 @@
    "items": 1
   }
  ],
- "headlines_24h": 25,
- "headlines_7d_sample": 311,
+ "headlines_24h": 27,
+ "headlines_7d_sample": 306,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "openai",
+   "count": 3,
+   "prev": 24,
+   "lift": 1.4,
+   "examples": [
+    {
+     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "domain": "The Verge"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }
