@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T03:33:18+00:00",
+ "generated_at": "2026-12-24T04:31:30+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1118,
-   "stories_7d": 7835,
+   "stories_24h": 1124,
+   "stories_7d": 7832,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,70 +13,62 @@
     ],
     [
      "Nvidia",
-     11
+     12
     ],
     [
      "OpenAI / ChatGPT",
-     8
+     9
     ],
     [
      "DeepSeek",
      3
     ],
     [
-     "Hugging Face",
-     1
+     "Qwen (Alibaba)",
+     2
     ],
     [
-     "Qwen (Alibaba)",
+     "Hugging Face",
      1
     ]
    ],
-   "as_of": "2026-12-24T03:33:18+00:00"
+   "as_of": "2026-12-24T04:31:30+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2866,
-   "ai_posts_per_hour": 300,
+   "posts_sampled": 2588,
+   "ai_posts_per_hour": 510,
    "spikes": {},
    "most_mentioned": [
     [
-     "xAI / Grok",
-     120
-    ],
-    [
-     "Nvidia",
-     60
+     "OpenAI / ChatGPT",
+     210
     ],
     [
      "Anthropic / Claude",
-     60
+     150
     ],
     [
-     "OpenAI / ChatGPT",
-     30
+     "Nvidia",
+     120
     ],
     [
-     "Google Gemini",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-24T03:33:18+00:00"
+   "as_of": "2026-12-24T04:31:30+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-17T01:00:00+00:00",
+    "start": "2026-12-17T05:00:00+00:00",
     "hourly": [
-     0,
-     0,
-     0,
-     3,
      0,
      1,
      1,
@@ -237,87 +229,91 @@
      2,
      2,
      3,
-     2,
+     1,
      1,
      2,
-     1
+     1,
+     18,
+     5,
+     0,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "xAI / Grok",
-     1389
+     "OpenAI / ChatGPT",
+     1479
     ],
     [
-     "OpenAI / ChatGPT",
-     1316
+     "xAI / Grok",
+     1306
     ],
     [
      "Anthropic / Claude",
-     1149
+     962
     ],
     [
      "Nvidia",
-     806
+     523
     ],
     [
      "DeepSeek",
-     97
+     141
     ],
     [
      "Microsoft Copilot",
-     57
+     67
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 138475,
-   "mentions_usual_day": 127926,
+   "mentions_24h": 135126,
+   "mentions_usual_day": 128854,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 37164,
-     "usual": 38536
+     "h24": 37515,
+     "usual": 38545
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 35949,
-     "usual": 31623
+     "h24": 34106,
+     "usual": 32132
     },
     {
      "name": "xAI / Grok",
-     "h24": 31279,
-     "usual": 29296
+     "h24": 30392,
+     "usual": 29588
     },
     {
      "name": "Nvidia",
-     "h24": 23540,
-     "usual": 17597
+     "h24": 22586,
+     "usual": 17736
     },
     {
      "name": "DeepSeek",
-     "h24": 3885,
-     "usual": 4191
+     "h24": 3862,
+     "usual": 4168
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1828,
-     "usual": 1669
+     "h24": 1870,
+     "usual": 1667
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1343,
-     "usual": 1452
+     "h24": 1355,
+     "usual": 1446
     },
     {
      "name": "Google Gemini",
-     "h24": 1302,
-     "usual": 1420
+     "h24": 1241,
+     "usual": 1417
     }
    ],
-   "as_of": "2026-12-24T00:27:47+00:00",
-   "requests_today": 25,
+   "as_of": "2026-12-24T04:31:30+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
@@ -330,49 +326,49 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3545,
+    "stars": 3557,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1776,
+    "stars": 1777,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1397,
+    "stars": 1400,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 995,
+    "stars": 999,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "JoasASantos/artex-arsenal-kit",
     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-    "stars": 702,
+    "stars": 703,
     "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
     "created": "2026-12-18"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 518,
+    "stars": 544,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "khang99kl/orca",
     "url": "https://github.com/khang99kl/orca",
-    "stars": 512,
+    "stars": 513,
     "about": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile f",
     "created": "2026-12-18"
    },
