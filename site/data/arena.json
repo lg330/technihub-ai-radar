@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:10:14+00:00",
+ "generated_at": "2026-12-24T03:10:03+00:00",
  "source": "LMArena leaderboard dataset (official, on Hugging Face)",
  "source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
  "note": "Ranked by blind votes from the public comparing two answers side by side: what people prefer, not a test of accuracy or safety. Scores whose ranges overlap are close to a tie.",
@@ -186,7 +186,7 @@
    "id": "agent",
    "title": "AI agents",
    "what": "carrying out multi-step tasks with tools; a score from 0 to 1, not points",
-   "published": "2026-12-21",
+   "published": "2026-12-22",
    "rows": [
     {
      "rank": 1,
@@ -194,18 +194,18 @@
      "org": "Anthropic",
      "rating": 0.35,
      "low": 0.326,
-     "high": 0.373,
-     "votes": 15565,
+     "high": 0.374,
+     "votes": 15570,
      "open": false
     },
     {
      "rank": 2,
      "model": "GPT-6.3 Astra (Max)",
      "org": "OpenAI",
-     "rating": 0.297,
+     "rating": 0.296,
      "low": 0.271,
      "high": 0.322,
-     "votes": 9277,
+     "votes": 9269,
      "open": false
     },
     {
@@ -215,57 +215,57 @@
      "rating": 0.289,
      "low": 0.262,
      "high": 0.317,
-     "votes": 11177,
+     "votes": 11181,
      "open": false
     },
     {
      "rank": 4,
-     "model": "Gemini 4 Neon (xHigh)",
-     "org": "Google",
-     "rating": 0.238,
-     "low": 0.222,
-     "high": 0.255,
-     "votes": 15791,
+     "model": "Claude Sonnet 5.6 (Max)",
+     "org": "Anthropic",
+     "rating": 0.248,
+     "low": 0.213,
+     "high": 0.283,
+     "votes": 6902,
      "open": false
     },
     {
      "rank": 5,
+     "model": "Gemini 4 Neon (xHigh)",
+     "org": "Google",
+     "rating": 0.239,
+     "low": 0.222,
+     "high": 0.255,
+     "votes": 15784,
+     "open": false
+    },
+    {
+     "rank": 6,
      "model": "Gemini 4 Carbon (High)",
      "org": "Google",
      "rating": 0.216,
      "low": 0.208,
      "high": 0.224,
-     "votes": 65305,
+     "votes": 65269,
      "open": false
     },
     {
-     "rank": 6,
+     "rank": 7,
      "model": "GPT-6.3 Astra (Medium)",
      "org": "OpenAI",
      "rating": 0.213,
      "low": 0.189,
      "high": 0.238,
-     "votes": 5908,
-     "open": false
-    },
-    {
-     "rank": 7,
-     "model": "Claude Sonnet 5.5 (Max)",
-     "org": "Anthropic",
-     "rating": 0.195,
-     "low": 0.155,
-     "high": 0.235,
-     "votes": 6938,
+     "votes": 5912,
      "open": false
     },
     {
      "rank": 8,
-     "model": "Claude Opus 5.5 (High)",
+     "model": "Claude Sonnet 5.5 (Max)",
      "org": "Anthropic",
-     "rating": 0.189,
-     "low": 0.174,
-     "high": 0.204,
-     "votes": 22419,
+     "rating": 0.192,
+     "low": 0.152,
+     "high": 0.231,
+     "votes": 6946,
      "open": false
     }
    ],
@@ -364,7 +364,7 @@
    "id": "text_to_video",
    "title": "Video",
    "what": "making a video from a description",
-   "published": "2026-12-21",
+   "published": "2026-12-22",
    "rows": [
     {
      "rank": 1,
@@ -378,6 +378,16 @@
     },
     {
      "rank": 2,
+     "model": "Dreamina Seedance 2.6 (720p)",
+     "org": "ByteDance",
+     "rating": 1583,
+     "low": 1561,
+     "high": 1605,
+     "votes": 1784,
+     "open": false
+    },
+    {
+     "rank": 3,
      "model": "Gemini Omni 1.2 Flash",
      "org": "Google",
      "rating": 1539,
@@ -387,7 +397,7 @@
      "open": false
     },
     {
-     "rank": 3,
+     "rank": 4,
      "model": "Gemini Omni 1.1 Flash",
      "org": "Google",
      "rating": 1513,
@@ -397,7 +407,7 @@
      "open": false
     },
     {
-     "rank": 4,
+     "rank": 5,
      "model": "Gemini Omni Flash",
      "org": "Google",
      "rating": 1511,
@@ -407,7 +417,7 @@
      "open": false
     },
     {
-     "rank": 5,
+     "rank": 6,
      "model": "kling-4.0-20261103",
      "org": "Kling",
      "rating": 1507,
@@ -417,7 +427,7 @@
      "open": false
     },
     {
-     "rank": 6,
+     "rank": 7,
      "model": "Grok Imagine Video 1.5",
      "org": "xAI",
      "rating": 1487,
@@ -427,23 +437,13 @@
      "open": false
     },
     {
-     "rank": 7,
+     "rank": 8,
      "model": "Dreamina Seedance 2.5 (720p)",
      "org": "ByteDance",
      "rating": 1487,
      "low": 1478,
      "high": 1495,
      "votes": 43592,
-     "open": false
-    },
-    {
-     "rank": 8,
-     "model": "Dreamina Seedance 2.0 (720p)",
-     "org": "ByteDance",
-     "rating": 1479,
-     "low": 1472,
-     "high": 1487,
-     "votes": 85333,
      "open": false
     }
    ],
