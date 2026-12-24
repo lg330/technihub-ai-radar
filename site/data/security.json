@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:46:06+00:00",
+ "generated_at": "2026-12-24T18:45:59+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -24,6 +24,17 @@
    ],
    "summary": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authentic",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204"
+  },
+  {
+   "id": "CVE-2026-146708",
+   "keyword": "tensorflow",
+   "published": "2026-12-23T21:18:40.160",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in cc/core/impl/aggregation/core/ in Google TensorFlow Federated (google-parfait/tensorflow-federated) from commit 3d8fa0d before commit 24ac024 allows an observer",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146708"
   },
   {
    "id": "CVE-2026-158945",
