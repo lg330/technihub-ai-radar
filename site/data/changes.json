@@ -1,48 +1,6 @@
 {
  "events": [
   {
-   "kind": "health",
-   "level": "watch",
-   "text": "OpenAI: up → degraded (provider statement) - got worse",
-   "link": null,
-   "t": "2026-12-04T22:55:45+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "Provider reports incident - OpenAI: Elevated error rates in the Agents API",
-   "link": null,
-   "t": "2026-12-04T22:55:45+00:00"
-  },
-  {
-   "kind": "agents",
-   "level": "info",
-   "text": "Tools for AI agents: 82,792 (+123 since last count)",
-   "link": null,
-   "t": "2026-12-05T03:06:07+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-128876 (model context protocol)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-128876",
-   "t": "2026-12-05T07:51:16+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-128867 (model context protocol)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867",
-   "t": "2026-12-05T07:51:16+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-142491 (hugging face)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142491",
-   "t": "2026-12-05T07:51:16+00:00"
-  },
-  {
    "kind": "security",
    "level": "watch",
    "text": "New HIGH AI-software vulnerability CVE-2026-142196 (pytorch)",
@@ -2799,7 +2757,49 @@
    "text": "New HIGH AI-software vulnerability CVE-2026-158945 (llm)",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945",
    "t": "2026-12-23T18:26:18+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-158945 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945",
+   "t": "2026-12-24T01:36:09+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-146287 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146287",
+   "t": "2026-12-24T01:36:09+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-146286 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146286",
+   "t": "2026-12-24T01:36:09+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-146285 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146285",
+   "t": "2026-12-24T01:36:09+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-156291 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156291",
+   "t": "2026-12-24T01:36:09+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-155368 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368",
+   "t": "2026-12-24T01:36:09+00:00"
   }
  ],
- "generated_at": "2026-12-24T01:16:08+00:00"
+ "generated_at": "2026-12-24T01:36:09+00:00"
 }
