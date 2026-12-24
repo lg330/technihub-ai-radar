@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:16:53+00:00",
+ "generated_at": "2026-12-24T00:25:02+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -15,28 +15,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146708"
   },
   {
-   "id": "CVE-2026-158945",
-   "keyword": "llm",
-   "published": "2026-12-23T17:18:23.013",
-   "severity": [
-    "HIGH",
-    7.1
-   ],
-   "summary": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wildcard target origin. Attackers can open a provider authorization popup using 9router's public client_id and localhost c",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945"
-  },
-  {
-   "id": "CVE-2026-158877",
-   "keyword": "llm",
-   "published": "2026-12-23T15:18:54.140",
-   "severity": [
-    "MEDIUM",
-    6.8
-   ],
-   "summary": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining file",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158877"
-  },
-  {
    "id": "CVE-2026-158833",
    "keyword": "openai",
    "published": "2026-12-23T15:18:53.610",
@@ -46,14 +24,6 @@
    ],
    "summary": "Blackboard LMS from commit e5caf2c through commit 9fe7d64 contains a missing authentication vulnerability in the Chatwoot webhook endpoint that skips authentication, CSRF, and signature checks. Remote attackers can guess the numeric account id and POST forged payloads to /webhook",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158833"
-  },
-  {
-   "id": "CVE-2026-157695",
-   "keyword": "llm",
-   "published": "2026-12-23T06:18:19.543",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/mremap: fix moving PUD leaves\n\npud_none_or_clear_bad() only really works on page tables. PUD leaves\nconfuse the check and make us clear the page table entry and print a\nwarning.\n\nSince commit aed877c2b4257 (\"",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
   },
   {
    "id": "CVE-2026-158483",
@@ -78,109 +48,12 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157949"
   },
   {
-   "id": "CVE-2026-157623",
-   "keyword": "llm",
-   "published": "2026-12-22T14:21:07.830",
+   "id": "CVE-2026-157357",
+   "keyword": "anthropic",
+   "published": "2026-12-22T14:20:35.067",
    "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracepoint: Defer static call switching for faultable tracepoints\n\nClosing a perf event on a system call tracepoint can crash a task that\nis entering a system call at the same time.  With perf and ftrace both\ntr",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157623"
-  },
-  {
-   "id": "CVE-2026-157615",
-   "keyword": "llm",
-   "published": "2026-12-22T14:21:06.890",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nperf: Fix use-after-free read of ctx->task in event_function_call()\n\nevent_function_call() loads ctx->task without taking a reference and\npasses the pointer to task_function_call(), which reads task_cpu() of\nit ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157615"
-  },
-  {
-   "id": "CVE-2026-157554",
-   "keyword": "llm",
-   "published": "2026-12-22T14:20:58.407",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: dcb: flush rewrite table on device unregister\n\nIn dcbnl_flush_dev(), which is called upon NETDEV_UNREGISTER for net\ndevices with dcbnl_ops, only entries in dcb_app_list matching\ndev->ifindex are freed. The ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157554"
-  },
-  {
-   "id": "CVE-2026-157553",
-   "keyword": "llm",
-   "published": "2026-12-22T14:20:58.287",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nteam: validate the length of U32 and S32 option data\n\nIn team_nl_options_set_doit(), the policy for TEAM_ATTR_OPTION_DATA in\nteam_attr_option_nl_policy is NLA_BINARY because the payload layout\nvaries with the op",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157553"
-  },
-  {
-   "id": "CVE-2026-157524",
-   "keyword": "llm",
-   "published": "2026-12-22T14:20:54.810",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: don't let __tcp_set_rto() return 0\n\ntcp_retransmit_timer() backs off by doubling icsk_rto, so the backoff\nonly works if icsk_rto is nonzero.\n\n__tcp_set_rto() adds srtt_us >> 3 and rttvar_us with no lower bo",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157524"
-  },
-  {
-   "id": "CVE-2026-157523",
-   "keyword": "llm",
-   "published": "2026-12-22T14:20:54.663",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: bound the rto_min of a route in tcp_rto_min()\n\nFor a route with a locked RTAX_RTO_MIN, tcp_rto_min() returns the metric\nas it is, and that can be any 32-bit number of milliseconds. All other\nways to set the",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157523"
-  },
-  {
-   "id": "CVE-2026-157443",
-   "keyword": "llm",
-   "published": "2026-12-22T14:20:45.003",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ncan: j1939: avoid address-claim timer deadlock\n\nj1939_ac_process() holds priv->lock while synchronously canceling an\nECU's address-claim hrtimer. The timer callback takes the same lock. If the\ncallback starts on",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157443"
-  },
-  {
-   "id": "CVE-2026-157434",
-   "keyword": "llm",
-   "published": "2026-12-22T14:20:43.910",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: libfc: Fix rport kref leak in fc_rport_enter_ready()\n\nfc_rport_enter_ready() takes a reference on the rport unconditionally, but\nonly queues event_work, whose handler drops that reference, when no event\nis",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157434"
-  },
-  {
-   "id": "CVE-2026-146363",
-   "keyword": "llm",
-   "published": "2026-12-22T14:19:44.390",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nfirewire: core: defer old_rom assignment until kmemdup() succeeds\n\nIn read_config_rom(), old_rom is declared with __free(kfree) and assigned\ndevice->config_rom before calling kmemdup(). If kmemdup() fails and re",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146363"
-  },
-  {
-   "id": "CVE-2026-146287",
-   "keyword": "llm",
-   "published": "2026-12-22T14:19:35.057",
-   "severity": [
-    "HIGH",
-    7.5
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: don't charge a shared page twice at accept()\n\naccept() of an MPTCP connection that has already received data can leak\none page of memory cgroup charge, and the leaked charges can get the\nserver OOM killed",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146287"
-  },
-  {
-   "id": "CVE-2026-146286",
-   "keyword": "llm",
-   "published": "2026-12-22T14:19:34.947",
-   "severity": [
-    "HIGH",
-    7.5
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: don't charge the backlog twice at accept()\n\naccept() can permanently overcharge the memory cgroup of an MPTCP\nserver, so the server can be OOM killed, if the new connection received\ndata while its MPTCP s",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146286"
-  },
-  {
-   "id": "CVE-2026-146285",
-   "keyword": "llm",
-   "published": "2026-12-22T14:19:34.820",
-   "severity": [
-    "HIGH",
-    7.5
-   ],
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: reclaim forward memory after coalescing skbs\n\nIf MPTCP sockets receive many small segments whose data stays queued,\nTCP can stall on the whole host, and an MPTCP server can be OOM killed\nin its memory cgr",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146285"
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvsock/bpf: do not count psock->ingress_skb as data to read\n\nA blocking recv() on a vsock socket in a sockmap can keep sleeping\nafter its data has become readable, until its timeout or a signal.\n\nvsock_sk_has_dat",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157357"
   },
   {
    "id": "CVE-2026-156593",
@@ -205,17 +78,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-115855"
   },
   {
-   "id": "CVE-2026-156786",
-   "keyword": "llm",
-   "published": "2026-12-21T18:20:27.170",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "Octelium before 0.43.0 contains an IP-based policy bypass vulnerability that allows authenticated users to spoof their client IP address by supplying the X-Octelium-Client-Address header. Connected users sending requests over WireGuard tunnels can set this header to an allowed ad",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156786"
-  },
-  {
    "id": "CVE-2026-156567",
    "keyword": "langchain",
    "published": "2026-12-21T15:38:38.070",
@@ -225,17 +87,6 @@
    ],
    "summary": "langchain4j-aideepin before 3.34.0 contains an authorization bypass vulnerability that allows authenticated users to execute other users' private workflows via the POST /workflow/run/{wfUuid} endpoint. Attackers who know a workflow uuid can trigger the owner's HTTP, email, model ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156567"
-  },
-  {
-   "id": "CVE-2026-156291",
-   "keyword": "llm",
-   "published": "2026-12-21T09:50:49.417",
-   "severity": [
-    "HIGH",
-    7.1
-   ],
-   "summary": "Webclaw 0.4.0 before 0.7.4 contains a permissive cross-origin policy vulnerability in webclaw-server that allows any origin to access its local API in open mode without validating Origin or Host headers. Attackers can lure operators to malicious pages that call local /v1/* routes",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156291"
   },
   {
    "id": "CVE-2026-155920",
@@ -258,17 +109,6 @@
    ],
    "summary": "hiyouga/llamafactory deserializes pickle objects insecurely, which can invoke any arbitrary Python callables named in the serialized object's reduce method. Loading a crafted pickle payload could result in arbitrary code execution with the privileges of the LlamaFactory process.",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155266"
-  },
-  {
-   "id": "CVE-2026-155368",
-   "keyword": "llm",
-   "published": "2026-12-17T23:21:13.877",
-   "severity": [
-    "HIGH",
-    7.2
-   ],
-   "summary": "Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authenticated tenant member access. Attackers with minimal roles can request lighthouse-configurations or lighthouse/providers ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368"
   },
   {
    "id": "CVE-2026-142469",
