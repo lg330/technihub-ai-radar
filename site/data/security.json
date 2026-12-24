@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-24T14:46:19+00:00",
+ "generated_at": "2026-12-24T15:46:28+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-157950",
+   "keyword": "model context protocol",
+   "published": "2026-12-24T15:18:06.620",
+   "severity": [
+    "HIGH",
+    8.8
+   ],
+   "summary": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can expl",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950"
+  },
   {
    "id": "CVE-2026-159204",
    "keyword": "openai",
@@ -288,28 +299,6 @@
    ],
    "summary": "Prowler 5.8.0 through 5.55.0 contains a missing authorization vulnerability in Lighthouse AI viewsets that declare no required_permissions, allowing any authenticated tenant member access. Attackers with minimal roles can request lighthouse-configurations or lighthouse/providers ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368"
-  },
-  {
-   "id": "CVE-2026-142469",
-   "keyword": "openai",
-   "published": "2026-12-17T15:23:23.263",
-   "severity": [
-    "MEDIUM",
-    4.3
-   ],
-   "summary": "The WP Wand \u2013 AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.1.2 This is due to the plugin not properly verifying that a user is authorized to perform an acti",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-142469"
-  },
-  {
-   "id": "CVE-2026-140282",
-   "keyword": "openai",
-   "published": "2026-12-17T15:23:18.140",
-   "severity": [
-    "MEDIUM",
-    4.3
-   ],
-   "summary": "The WP Wand \u2013 AI Content Writer for OpenAI, Claude, Gemini, OpenRouter and Deepseek plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.1.2 This is due to the plugin not properly verifying that a user is authorized to perform an acti",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-140282"
   }
  ]
 }
