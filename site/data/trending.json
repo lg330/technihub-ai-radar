@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:48:01+00:00",
+ "generated_at": "2026-12-24T16:47:59+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 11
+   "items": 9
   },
   {
    "outlet": "CNBC",
@@ -80,10 +80,10 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 1
   }
  ],
- "headlines_24h": 35,
+ "headlines_24h": 31,
  "headlines_7d_sample": 316,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "inside",
    "count": 3,
    "prev": 1,
-   "lift": 13.5,
+   "lift": 15.3,
    "examples": [
     {
      "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
@@ -111,33 +111,10 @@
    ]
   },
   {
-   "term": "export",
-   "count": 3,
-   "prev": 5,
-   "lift": 4.5,
-   "examples": [
-    {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-     "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
-   "term": "nvidia",
-   "count": 3,
-   "prev": 35,
-   "lift": 0.8,
+   "term": "chip",
+   "count": 4,
+   "prev": 15,
+   "lift": 2.5,
    "examples": [
     {
      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
@@ -145,14 +122,14 @@
      "domain": "The New York Times"
     },
     {
-     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-     "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
      "domain": "CNBC"
     },
     {
-     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-     "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-     "domain": "CNBC"
+     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+     "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+     "domain": "Ars Technica"
     }
    ]
   }
