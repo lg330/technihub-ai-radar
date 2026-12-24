@@ -1,74 +1,82 @@
 {
- "generated_at": "2026-12-24T19:48:50+00:00",
+ "generated_at": "2026-12-24T20:48:35+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1022,
-   "stories_7d": 7696,
+   "stories_24h": 994,
+   "stories_7d": 7707,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     32
+     28
     ],
     [
      "OpenAI / ChatGPT",
-     25
+     26
     ],
     [
      "Nvidia",
-     12
+     13
     ],
     [
      "DeepSeek",
-     3
+     2
+    ],
+    [
+     "xAI / Grok",
+     2
     ],
     [
      "Hugging Face",
      2
-    ],
-    [
-     "Qwen (Alibaba)",
-     2
     ]
    ],
-   "as_of": "2026-12-24T19:48:50+00:00"
+   "as_of": "2026-12-24T20:48:35+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3861,
-   "ai_posts_per_hour": 210,
+   "posts_sampled": 4057,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
+     "Anthropic / Claude",
+     90
+    ],
+    [
      "OpenAI / ChatGPT",
-     120
+     90
     ],
     [
      "Nvidia",
      60
     ],
     [
-     "Anthropic / Claude",
+     "xAI / Grok",
+     30
+    ],
+    [
+     "Hugging Face",
+     30
+    ],
+    [
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-24T19:48:50+00:00"
+   "as_of": "2026-12-24T20:48:35+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-17T17:00:00+00:00",
+    "start": "2026-12-17T21:00:00+00:00",
     "hourly": [
-     4,
-     3,
-     3,
-     2,
      0,
      1,
      2,
@@ -232,7 +240,11 @@
      1,
      2,
      2,
-     4
+     4,
+     1,
+     0,
+     0,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -240,76 +252,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1947
-    ],
-    [
-     "Anthropic / Claude",
-     1530
+     1600
     ],
     [
      "xAI / Grok",
-     1483
+     1410
+    ],
+    [
+     "Anthropic / Claude",
+     1109
     ],
     [
      "Nvidia",
-     1272
+     1090
     ],
     [
      "DeepSeek",
-     201
+     137
     ],
     [
-     "Microsoft Copilot",
-     93
+     "Qwen (Alibaba)",
+     65
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 128135,
-   "mentions_usual_day": 129548,
+   "mentions_24h": 122357,
+   "mentions_usual_day": 129753,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 38654,
-     "usual": 38407
+     "h24": 37207,
+     "usual": 38612
     },
     {
      "name": "xAI / Grok",
-     "h24": 30070,
-     "usual": 29720
+     "h24": 29200,
+     "usual": 29799
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 28136,
-     "usual": 33313
+     "h24": 26386,
+     "usual": 33559
     },
     {
      "name": "Nvidia",
-     "h24": 21358,
-     "usual": 17345
+     "h24": 19998,
+     "usual": 17087
     },
     {
      "name": "DeepSeek",
-     "h24": 3597,
-     "usual": 4097
+     "h24": 3527,
+     "usual": 4064
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1721,
-     "usual": 1662
-    },
-    {
-     "name": "Hugging Face",
-     "h24": 1298,
-     "usual": 1137
+     "h24": 1619,
+     "usual": 1650
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1270,
-     "usual": 1425
+     "h24": 1256,
+     "usual": 1415
+    },
+    {
+     "name": "Hugging Face",
+     "h24": 1204,
+     "usual": 1138
     }
    ],
-   "as_of": "2026-12-24T16:48:40+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-24T20:48:35+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
@@ -322,7 +334,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3802,
+    "stars": 3805,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -336,7 +348,7 @@
    {
     "name": "web-casa/divemakeup",
     "url": "https://github.com/web-casa/divemakeup",
-    "stars": 1431,
+    "stars": 1432,
     "about": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-",
     "created": "2026-12-17"
    },
@@ -350,7 +362,7 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 753,
+    "stars": 760,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
@@ -364,16 +376,16 @@
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 639,
+    "stars": 648,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
-    "name": "zeeekh35k/deepseek-pojia",
-    "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 550,
-    "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-    "created": "2026-12-23"
+    "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "stars": 565,
+    "about": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group ",
+    "created": "2026-12-22"
    }
   ]
  },
