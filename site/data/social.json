@@ -1,27 +1,23 @@
 {
- "generated_at": "2026-12-25T03:48:31+00:00",
+ "generated_at": "2026-12-25T04:48:14+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 937,
-   "stories_7d": 7651,
+   "stories_24h": 925,
+   "stories_7d": 7639,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     25
-    ],
-    [
-     "Anthropic / Claude",
      23
     ],
     [
-     "Nvidia",
-     9
+     "Anthropic / Claude",
+     22
     ],
     [
-     "Qwen (Alibaba)",
-     2
+     "Nvidia",
+     8
     ],
     [
      "DeepSeek",
@@ -30,45 +26,53 @@
     [
      "Hugging Face",
      2
+    ],
+    [
+     "Qwen (Alibaba)",
+     1
     ]
    ],
-   "as_of": "2026-12-25T03:48:31+00:00"
+   "as_of": "2026-12-25T04:48:14+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2747,
-   "ai_posts_per_hour": 180,
+   "posts_sampled": 2470,
+   "ai_posts_per_hour": 420,
    "spikes": {},
    "most_mentioned": [
+    [
+     "Anthropic / Claude",
+     180
+    ],
+    [
+     "Nvidia",
+     90
+    ],
     [
      "OpenAI / ChatGPT",
      90
     ],
     [
-     "Anthropic / Claude",
-     60
+     "xAI / Grok",
+     30
     ],
     [
-     "Nvidia",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-25T03:48:31+00:00"
+   "as_of": "2026-12-25T04:48:14+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-18T01:00:00+00:00",
+    "start": "2026-12-18T05:00:00+00:00",
     "hourly": [
-     2,
-     0,
-     1,
-     0,
      1,
      5,
      2,
@@ -232,7 +236,11 @@
      1,
      0,
      2,
-     9
+     8,
+     1,
+     1,
+     2,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -240,76 +248,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1301
+     1077
     ],
     [
      "OpenAI / ChatGPT",
-     1027
+     1076
     ],
     [
      "Anthropic / Claude",
-     693
+     631
     ],
     [
      "Nvidia",
-     580
+     429
     ],
     [
      "DeepSeek",
-     84
+     131
     ],
     [
      "Microsoft Copilot",
-     52
+     46
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 117075,
-   "mentions_usual_day": 130396,
+   "mentions_24h": 113643,
+   "mentions_usual_day": 130858,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 35756,
-     "usual": 38772
+     "h24": 34328,
+     "usual": 38912
     },
     {
      "name": "xAI / Grok",
-     "h24": 28750,
-     "usual": 29948
+     "h24": 28211,
+     "usual": 29978
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 24416,
-     "usual": 33878
+     "h24": 22967,
+     "usual": 34145
     },
     {
      "name": "Nvidia",
-     "h24": 18847,
-     "usual": 17088
+     "h24": 19036,
+     "usual": 17099
     },
     {
      "name": "DeepSeek",
-     "h24": 3478,
-     "usual": 4058
+     "h24": 3441,
+     "usual": 4041
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1514,
-     "usual": 1658
+     "h24": 1435,
+     "usual": 1660
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1220,
-     "usual": 1420
+     "h24": 1215,
+     "usual": 1423
     },
     {
      "name": "Hugging Face",
-     "h24": 1190,
-     "usual": 1141
+     "h24": 1110,
+     "usual": 1156
     }
    ],
-   "as_of": "2026-12-25T00:48:25+00:00",
-   "requests_today": 25,
+   "as_of": "2026-12-25T04:48:14+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
@@ -322,7 +330,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3878,
+    "stars": 3890,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -334,23 +342,23 @@
     "created": "2026-12-19"
    },
    {
-    "name": "qybaihe/skyphone",
-    "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1098,
-    "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
-    "created": "2026-12-20"
-   },
-   {
     "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "stars": 1008,
+    "stars": 1131,
     "about": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell ",
     "created": "2026-12-22"
    },
    {
+    "name": "qybaihe/skyphone",
+    "url": "https://github.com/qybaihe/skyphone",
+    "stars": 1102,
+    "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
+    "created": "2026-12-20"
+   },
+   {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 790,
+    "stars": 794,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
@@ -364,14 +372,14 @@
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 703,
+    "stars": 712,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 550,
+    "stars": 551,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    }
