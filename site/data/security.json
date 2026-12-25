@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-25T08:46:08+00:00",
+ "generated_at": "2026-12-25T09:46:04+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-159653",
+   "keyword": "openai",
+   "published": "2026-12-25T09:18:01.807",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.2.2. The affected element is the function handle_itti_message of the file src/amf-app/amf_app.cpp of the component Namf_Communication SBI. This manipulation of the argument ueContextId causes missing authorization. Th",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159653"
+  },
   {
    "id": "CVE-2026-159540",
    "keyword": "openai",
