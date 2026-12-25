@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-25T06:46:05+00:00",
+ "generated_at": "2026-12-25T07:46:01+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-159365",
+   "keyword": "openai",
+   "published": "2026-12-25T07:18:34.283",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file src/api_server/udr-http2-server.cpp of the component UDR SBI Interface. Performing a manipulation results in interpretation conflict. The ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159365"
+  },
+  {
+   "id": "CVE-2026-159364",
+   "keyword": "openai",
+   "published": "2026-12-25T07:18:33.707",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp. Such manipulation of the argument bcEmptyAreaList leads to uncaught excepti",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159364"
+  },
+  {
+   "id": "CVE-2026-159363",
+   "keyword": "openai",
+   "published": "2026-12-25T07:18:33.180",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp of the component AMF SBI Interface. This manipulation causes uncaught exception. It is p",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363"
+  },
   {
    "id": "CVE-2026-157950",
    "keyword": "model context protocol",
