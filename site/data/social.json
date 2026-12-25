@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T18:48:13+00:00",
+ "generated_at": "2026-12-25T18:53:18+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 724,
-   "stories_7d": 7431,
+   "stories_24h": 726,
+   "stories_7d": 7425,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,35 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-25T18:48:13+00:00"
+   "as_of": "2026-12-25T18:53:18+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3672,
+   "posts_sampled": 3669,
    "ai_posts_per_hour": 240,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     150
+     90
+    ],
+    [
+     "Nvidia",
+     60
     ],
     [
      "DeepSeek",
      30
     ],
     [
-     "Google Gemini",
+     "xAI / Grok",
      30
     ],
     [
-     "Nvidia",
+     "Meta AI / Llama",
      30
     ]
    ],
-   "as_of": "2026-12-25T18:48:13+00:00"
+   "as_of": "2026-12-25T18:53:18+00:00"
   },
   "x": {
    "ok": true,
@@ -347,7 +351,7 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 870,
+    "stars": 872,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
