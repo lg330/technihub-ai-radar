@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-25T19:48:10+00:00",
+ "generated_at": "2026-12-25T20:48:18+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 726,
-   "stories_7d": 7407,
+   "stories_24h": 723,
+   "stories_7d": 7389,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     11
+     13
     ],
     [
      "OpenAI / ChatGPT",
-     7
-    ],
-    [
-     "Nvidia",
-     3
+     6
     ],
     [
      "Qwen (Alibaba)",
+     2
+    ],
+    [
+     "Nvidia",
      2
     ],
     [
@@ -32,39 +32,51 @@
      1
     ]
    ],
-   "as_of": "2026-12-25T19:48:10+00:00"
+   "as_of": "2026-12-25T20:48:18+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 3519,
-   "ai_posts_per_hour": 60,
+   "sample_seconds": 120,
+   "posts_sampled": 4542,
+   "ai_posts_per_hour": 540,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     30
+     210
     ],
     [
      "Anthropic / Claude",
+     150
+    ],
+    [
+     "Nvidia",
+     90
+    ],
+    [
+     "xAI / Grok",
+     30
+    ],
+    [
+     "Hugging Face",
+     30
+    ],
+    [
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-25T19:48:10+00:00"
+   "as_of": "2026-12-25T20:48:18+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-18T17:00:00+00:00",
+    "start": "2026-12-18T21:00:00+00:00",
     "hourly": [
-     0,
-     0,
-     3,
-     2,
      2,
      3,
      2,
@@ -228,7 +240,11 @@
      3,
      3,
      2,
-     2
+     2,
+     0,
+     2,
+     1,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -236,76 +252,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1594
+     1499
     ],
     [
      "xAI / Grok",
-     1388
+     1355
     ],
     [
      "Anthropic / Claude",
-     1143
+     936
     ],
     [
      "Nvidia",
-     1099
+     821
     ],
     [
      "DeepSeek",
-     174
+     147
     ],
     [
-     "Microsoft Copilot",
-     66
+     "Qwen (Alibaba)",
+     68
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 103556,
-   "mentions_usual_day": 130882,
+   "mentions_24h": 99740,
+   "mentions_usual_day": 130595,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 30532,
-     "usual": 38971
+     "h24": 29465,
+     "usual": 38711
     },
     {
      "name": "xAI / Grok",
-     "h24": 26689,
-     "usual": 30041
+     "h24": 26631,
+     "usual": 29956
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 20747,
-     "usual": 34316
+     "h24": 19579,
+     "usual": 34357
     },
     {
      "name": "Nvidia",
-     "h24": 17148,
-     "usual": 17019
+     "h24": 15796,
+     "usual": 17122
     },
     {
      "name": "DeepSeek",
-     "h24": 3224,
-     "usual": 3932
+     "h24": 3219,
+     "usual": 3905
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1346,
-     "usual": 1620
+     "h24": 1318,
+     "usual": 1610
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1188,
-     "usual": 1405
+     "h24": 1117,
+     "usual": 1414
     },
     {
      "name": "Meta AI / Llama",
-     "h24": 891,
-     "usual": 904
+     "h24": 846,
+     "usual": 906
     }
    ],
-   "as_of": "2026-12-25T16:48:17+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-25T20:48:18+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
@@ -318,14 +334,14 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 4049,
+    "stars": 4054,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1808,
+    "stars": 1809,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
@@ -339,14 +355,14 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 887,
+    "stars": 897,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 788,
+    "stars": 790,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -378,127 +394,127 @@
   "papers_sampled": 1500,
   "rising": [
    {
-    "term": "acceleration",
+    "term": "inversion",
     "count": 4,
-    "lift": 11.8,
+    "lift": 6.9,
     "examples": [
      {
-      "title": "Rethinking Inference Acceleration for Instruction-Based Image Editing: Disentangling Quality, Fidelity, and Computational Cost",
-      "url": "http://arxiv.org/abs/2612.39266v1"
+      "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+      "url": "http://arxiv.org/abs/2612.41307v1"
      },
      {
-      "title": "SERESA: Selective Recurrence Restriction for State Space Duality Acceleration",
-      "url": "http://arxiv.org/abs/2612.39043v1"
+      "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+      "url": "http://arxiv.org/abs/2612.41268v1"
      }
     ]
    },
    {
-    "term": "noise",
-    "count": 5,
-    "lift": 4.9,
-    "examples": [
-     {
-      "title": "Binary Imbalanced Classification under Random Classification Noise",
-      "url": "http://arxiv.org/abs/2612.39080v1"
-     },
-     {
-      "title": "When Independent Noise Outranks Correlated Signal: Max-Selection Bias in Random Forests",
-      "url": "http://arxiv.org/abs/2612.38959v1"
-     }
-    ]
-   },
-   {
-    "term": "operator",
-    "count": 6,
-    "lift": 4.4,
-    "examples": [
-     {
-      "title": "IFICON: Spike-driven in-context operator learning with graded spike-count neurons",
-      "url": "http://arxiv.org/abs/2612.39403v1"
-     },
-     {
-      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
-      "url": "http://arxiv.org/abs/2612.39322v1"
-     }
-    ]
-   },
-   {
-    "term": "perturbation",
+    "term": "importance",
     "count": 4,
-    "lift": 3.9,
+    "lift": 6.9,
     "examples": [
      {
-      "title": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
-      "url": "http://arxiv.org/abs/2612.38866v1"
+      "title": "CREMA: Stable RL in LLMs without importance ratios or router replay",
+      "url": "http://arxiv.org/abs/2612.40955v1"
      },
      {
-      "title": "Explanation Drift Under Adversarial Perturbation: Evaluating the Stability of Local Explainability in Ensemble Text Classifiers for Extremist Content Detection",
-      "url": "http://arxiv.org/abs/2612.38626v1"
+      "title": "Densely Annealed Importance Sampling: Asymptotic Normality, Adaptive Schedules and Parallel-in-Time Implementation",
+      "url": "http://arxiv.org/abs/2612.40430v1"
      }
     ]
    },
    {
-    "term": "fine-tuning",
+    "term": "predicting",
     "count": 4,
-    "lift": 3.9,
+    "lift": 4.6,
     "examples": [
      {
-      "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
-      "url": "http://arxiv.org/abs/2612.39602v1"
+      "title": "Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts",
+      "url": "http://arxiv.org/abs/2612.41197v1"
      },
      {
-      "title": "ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation",
-      "url": "http://arxiv.org/abs/2612.39196v1"
+      "title": "Predicting Chain-of-Thought Correctness from Trajectory Geometry",
+      "url": "http://arxiv.org/abs/2612.40886v1"
      }
     ]
    },
    {
-    "term": "document",
+    "term": "gpu",
     "count": 4,
-    "lift": 3.9,
+    "lift": 4.6,
     "examples": [
      {
-      "title": "Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model",
-      "url": "http://arxiv.org/abs/2612.39360v1"
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "http://arxiv.org/abs/2612.41334v1"
      },
      {
-      "title": "From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval",
-      "url": "http://arxiv.org/abs/2612.39255v1"
+      "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
+      "url": "http://arxiv.org/abs/2612.40932v1"
      }
     ]
    },
    {
-    "term": "that",
+    "term": "state",
     "count": 9,
-    "lift": 3.8,
+    "lift": 3.9,
     "examples": [
      {
-      "title": "The Harness: One Agent Harness for Anything that Acts",
-      "url": "http://arxiv.org/abs/2612.39739v1"
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+      "url": "http://arxiv.org/abs/2612.41317v1"
      },
      {
-      "title": "A harness for evaluating coding agents that build surrogate models",
-      "url": "http://arxiv.org/abs/2612.39727v1"
+      "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+      "url": "http://arxiv.org/abs/2612.41272v1"
      }
     ]
    },
    {
-    "term": "they",
-    "count": 5,
-    "lift": 3.7,
+    "term": "sampling",
+    "count": 7,
+    "lift": 3.5,
     "examples": [
      {
-      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
-      "url": "http://arxiv.org/abs/2612.39352v1"
+      "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+      "url": "http://arxiv.org/abs/2612.41065v1"
      },
      {
-      "title": "Coding Agents Can Write Code. Can They Delete It?",
-      "url": "http://arxiv.org/abs/2612.39207v1"
+      "title": "A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling",
+      "url": "http://arxiv.org/abs/2612.41046v1"
+     }
+    ]
+   },
+   {
+    "term": "conversational",
+    "count": 5,
+    "lift": 3.5,
+    "examples": [
+     {
+      "title": "Evolving Agent Expertise from Conversational Feedback",
+      "url": "http://arxiv.org/abs/2612.41207v1"
+     },
+     {
+      "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+      "url": "http://arxiv.org/abs/2612.40457v1"
+     }
+    ]
+   },
+   {
+    "term": "quantization",
+    "count": 4,
+    "lift": 3.5,
+    "examples": [
+     {
+      "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+      "url": "http://arxiv.org/abs/2612.41241v1"
+     },
+     {
+      "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
+      "url": "http://arxiv.org/abs/2612.40938v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-24T23:48:18+00:00"
+  "fetched_at": "2026-12-25T20:48:18+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
