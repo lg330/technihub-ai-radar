@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T10:53:28+00:00",
+ "generated_at": "2026-12-25T11:48:17+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 849,
-   "stories_7d": 7638,
+   "stories_24h": 839,
+   "stories_7d": 7643,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,11 +13,11 @@
     ],
     [
      "Anthropic / Claude",
-     14
+     13
     ],
     [
      "Nvidia",
-     7
+     5
     ],
     [
      "Qwen (Alibaba)",
@@ -32,31 +32,27 @@
      1
     ]
    ],
-   "as_of": "2026-12-25T10:53:28+00:00"
+   "as_of": "2026-12-25T11:48:17+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 1917,
-   "ai_posts_per_hour": 89,
+   "sample_seconds": 120,
+   "posts_sampled": 2077,
+   "ai_posts_per_hour": 120,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
+     "OpenAI / ChatGPT",
      60
     ],
     [
-     "xAI / Grok",
-     30
-    ],
-    [
      "Nvidia",
-     30
+     60
     ]
    ],
-   "as_of": "2026-12-25T10:53:28+00:00"
+   "as_of": "2026-12-25T11:48:17+00:00"
   },
   "x": {
    "ok": true,
@@ -322,42 +318,35 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3978,
+    "stars": 3986,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1802,
+    "stars": 1804,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
-    "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "stars": 1504,
-    "about": "Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approv",
-    "created": "2026-12-22"
-   },
-   {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1130,
+    "stars": 1132,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 819,
+    "stars": 825,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 753,
+    "stars": 755,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -371,9 +360,16 @@
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 553,
+    "stars": 556,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
+   },
+   {
+    "name": "khang99kl/orca",
+    "url": "https://github.com/khang99kl/orca",
+    "stars": 513,
+    "about": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile f",
+    "created": "2026-12-18"
    }
   ]
  },
