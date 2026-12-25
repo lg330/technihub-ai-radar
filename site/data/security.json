@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-25T11:46:04+00:00",
+ "generated_at": "2026-12-25T12:46:30+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-159662",
+   "keyword": "openai",
+   "published": "2026-12-25T12:19:40.300",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. This issue affects the function FiveGSTmsi::encode of the file src/common-src/ngap/ngap_ies/FiveGSTmsi.cpp of the component AMF NGAP Paging Path. Executing a manipulation can lead to uncaught exception. The",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159662"
+  },
   {
    "id": "CVE-2026-159657",
    "keyword": "openai",
@@ -398,17 +409,6 @@
    ],
    "summary": "llama.cpp b12658 through b13656 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920"
-  },
-  {
-   "id": "CVE-2026-155266",
-   "keyword": "llama",
-   "published": "2026-12-18T18:19:17.773",
-   "severity": [
-    "HIGH",
-    8.5
-   ],
-   "summary": "hiyouga/llamafactory deserializes pickle objects insecurely, which can invoke any arbitrary Python callables named in the serialized object's reduce method. Loading a crafted pickle payload could result in arbitrary code execution with the privileges of the LlamaFactory process.",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155266"
   }
  ]
 }

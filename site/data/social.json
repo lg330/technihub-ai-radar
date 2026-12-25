@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-25T11:48:17+00:00",
+ "generated_at": "2026-12-25T12:48:41+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 839,
-   "stories_7d": 7643,
+   "stories_24h": 821,
+   "stories_7d": 7628,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     15
+     12
     ],
     [
      "Anthropic / Claude",
-     13
+     12
     ],
     [
      "Nvidia",
-     5
+     4
     ],
     [
      "Qwen (Alibaba)",
@@ -32,39 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-25T11:48:17+00:00"
+   "as_of": "2026-12-25T12:48:41+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2077,
-   "ai_posts_per_hour": 120,
+   "posts_sampled": 2654,
+   "ai_posts_per_hour": 150,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     60
+     "Nvidia",
+     90
     ],
     [
-     "Nvidia",
-     60
+     "OpenAI / ChatGPT",
+     30
+    ],
+    [
+     "Anthropic / Claude",
+     30
     ]
    ],
-   "as_of": "2026-12-25T11:48:17+00:00"
+   "as_of": "2026-12-25T12:48:41+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-18T09:00:00+00:00",
+    "start": "2026-12-18T13:00:00+00:00",
     "hourly": [
-     0,
-     0,
-     2,
-     0,
      0,
      1,
      7,
@@ -228,6 +228,10 @@
      0,
      0,
      2,
+     2,
+     0,
+     0,
+     1,
      2
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -236,76 +240,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     1046
+     1179
     ],
     [
      "xAI / Grok",
-     735
+     773
     ],
     [
      "Anthropic / Claude",
-     662
+     706
     ],
     [
      "Nvidia",
-     343
+     389
     ],
     [
      "DeepSeek",
-     104
+     118
     ],
     [
-     "Meta AI / Llama",
-     44
+     "Microsoft Copilot",
+     48
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 110421,
-   "mentions_usual_day": 130850,
+   "mentions_24h": 108252,
+   "mentions_usual_day": 131091,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32909,
-     "usual": 39030
+     "h24": 31872,
+     "usual": 39091
     },
     {
      "name": "xAI / Grok",
-     "h24": 27880,
-     "usual": 29929
+     "h24": 27427,
+     "usual": 30011
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 22406,
-     "usual": 34202
+     "h24": 21805,
+     "usual": 34305
     },
     {
      "name": "Nvidia",
-     "h24": 18357,
-     "usual": 17016
+     "h24": 18382,
+     "usual": 17027
     },
     {
      "name": "DeepSeek",
-     "h24": 3372,
-     "usual": 4022
+     "h24": 3350,
+     "usual": 4000
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1404,
-     "usual": 1647
+     "h24": 1385,
+     "usual": 1638
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1205,
-     "usual": 1414
+     "h24": 1217,
+     "usual": 1410
     },
     {
      "name": "Hugging Face",
-     "h24": 1038,
-     "usual": 1156
+     "h24": 981,
+     "usual": 1176
     }
    ],
-   "as_of": "2026-12-25T08:48:23+00:00",
-   "requests_today": 75,
+   "as_of": "2026-12-25T12:48:41+00:00",
+   "requests_today": 100,
    "daily_cap": 150
   }
  },
@@ -318,7 +322,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3986,
+    "stars": 3993,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -332,35 +336,35 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1132,
+    "stars": 1135,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 825,
+    "stars": 832,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 755,
+    "stars": 762,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "JoasASantos/artex-arsenal-kit",
     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-    "stars": 739,
+    "stars": 740,
     "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
     "created": "2026-12-18"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 556,
+    "stars": 557,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
