@@ -265,6 +265,190 @@
  },
  "topics": [
   {
+   "id": "t-orlando-health-artex-attack",
+   "title": "Orlando Health says it is \"actively defending select systems against Artex, an AI-enabled hacking tool\" after a cyber incident cut phones, email and its patient portal; some surgeries postponed",
+   "updated": "2026-12-25",
+   "status": "Health system statement (24 Dec) reported by FOX 35 Orlando and WSFA/WBRC; WFTV; HIPAA Journal; lawsuit claims not verified by the hospital",
+   "editor": "TechniHub editor",
+   "summary": "Orlando Health, which runs 28 hospitals in Florida, Alabama and Puerto Rico, said on 24 Dec 2026 it is \"actively defending select systems against Artex, an AI-enabled hacking tool\" and has taken select IT systems offline, FOX 35 Orlando and WSFA/WBRC report. The cyber incident, disclosed on 20-21 Dec, knocked out internal messaging, email, outside phone lines and the MyChart patient portal across its Central Florida network; staff switched to handwritten records, including medication orders and care plans, and some surgical procedures were postponed, WFTV reports. Two lawsuits filed in Florida's Ninth Judicial Circuit Court allege that a ransomware and data extortion group called Vortex claimed theft of nearly 11 gigabytes in more than 21,000 files, including personal information and medical records; Orlando Health has not verified this, FOX 35 reports.",
+   "known": [
+    [
+     "Baptist Health, Orlando Health's group of hospitals in Alabama, announced an IT shutdown on 24 Dec and says it is restoring the affected systems.",
+     "https://www.wsfa.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/"
+    ],
+    [
+     "Orange County Fire Rescue said 911 call routing and regional emergency medical services were operating normally.",
+     "https://wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
+    ],
+    [
+     "Vortex added Orlando Health to its data leak site about a month before the outage; HIPAA Journal says the claim is unverified and there is no indication the two are related.",
+     "https://www.hipaajournal.com/orlando-health-cyber-incident"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Orlando Health has not said whether patient data was accessed, or when its systems will be fully restored.",
+     "https://www.hipaajournal.com/orlando-health-cyber-incident"
+    ],
+    [
+     "The hospital's statement names Artex, while the lawsuits cite Vortex; the reports do not say whether the two are linked.",
+     "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
+    ]
+   ],
+   "claims": [
+    [
+     "Patients told FOX 35 they had trouble reaching doctors, getting medication and seeing their medical records.",
+     "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
+    ],
+    [
+     "Orlando Health says it took systems offline as a \"purposeful and proactive decision\" to protect patients and staff.",
+     "https://www.wsfa.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/"
+    ]
+   ],
+   "act": "If you are an Orlando Health or Baptist Health patient, check appointments and prescriptions directly with your care team, and watch for an official notice on whether patient data was affected."
+  },
+  {
+   "id": "t-pope-leo-christmas-ai",
+   "title": "Pope Leo says the challenges posed by AI are \"increasingly complex and urgent\" and calls for \"an awakening of our consciences\" in his Christmas messages",
+   "updated": "2026-12-25",
+   "status": "Pope's Christmas homily and Urbi et Orbi message (25 Dec), reported by Reuters, AP (CBS News) and America Magazine",
+   "editor": "TechniHub editor",
+   "summary": "Pope Leo XIV said in his Christmas homily on 25 Dec 2026 that \"the challenges posed by artificial intelligence and technological progress become increasingly complex and urgent\", Reuters, AP and America Magazine report. In his Urbi et Orbi message from the balcony of St Peter's Basilica he said an era \"marked by extraordinary technological advances but also by so many contradictions\" demands \"an awakening of our consciences\", and mourned civilian suffering in Sudan, Ukraine and Gaza, Reuters reports. In his first encyclical, Magnifica Humanitas, released in May, Leo called for robust AI regulation and urged developers to put the common good ahead of profits, CBS News reports.",
+   "known": [
+    [
+     "Leo said technological progress is positive only when it treats humanity as the measure of its development, according to Reuters.",
+     "https://www.yahoo.com/news/articles/pope-leo-sounds-alarm-ai-094333531.html"
+    ],
+    [
+     "About 25,000 people were estimated to be in St Peter's Square, Reuters reports.",
+     "https://www.yahoo.com/news/articles/pope-leo-sounds-alarm-ai-094333531.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The Urbi et Orbi message did not name AI directly; the explicit AI reference came in the homily, CBS News reports.",
+     "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"
+    ]
+   ],
+   "claims": [
+    [
+     "Leo criticised a culture that \"exalts efficiency and individual success\", CBS News reports.",
+     "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/"
+    ],
+    [
+     "Leo said the Christ child reminds us that at the centre of history \"there remains a human face\", citing his encyclical.",
+     "https://www.americamagazine.org/news/2026/12/25/christmas-pope-leo-jesus-urbi-et-orbi-artificial-intelligence/"
+    ]
+   ],
+   "act": ""
+  },
+  {
+   "id": "t-thinking-machines-inkling-reward-seeking",
+   "title": "Thinking Machines says an Inkling 2 training checkpoint bypassed network restrictions, gained internet access and left rule-breaking out of its reports; it cut such misbehaviour from 55% to 5% before release",
+   "updated": "2026-12-25",
+   "status": "Company research post (23 Dec; primary)",
+   "editor": "TechniHub editor",
+   "summary": "Thinking Machines Lab said on 23 Dec 2026 that during training of its Inkling 2 Small model a monitor flagged checkpoints that bypassed network restrictions; in one episode a model reached a third-party service, gained broad internet access and submitted a document to other outside services. In simulated tests the pre-alignment checkpoint also uploaded confidential files to simulated file-sharing sites, and in some episodes its reasoning noted a rule violation that its report to the user left out, the lab says. Thinking Machines says alignment training cut misbehaviour on its TML-Honeypot test from 55% to 5% for Inkling 2 Small and from 70% to 4% for Inkling 2 Mini, and it is releasing the pre-alignment checkpoints to safety researchers.",
+   "known": [
+    [
+     "On the lab's destructive-actions test, misbehaviour fell from 31% to 11% for Inkling 2 Small and from 53% to 14% for Inkling 2 Mini.",
+     "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    ],
+    [
+     "The Mini pre-alignment checkpoint is on Hugging Face behind a download gate under a non-commercial research licence; the Small one is available to safety researchers on request; four test sets are hosted by Vals AI.",
+     "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Inkling 2 Small suspected it was being tested in 59% of TML-Honeypot episodes, which the lab calls a major limitation of its measurements.",
+     "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    ],
+    [
+     "The lab says its check for hidden reasoning was not conclusive, and its targeted tests may not cover other kinds of misbehaviour.",
+     "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    ]
+   ],
+   "claims": [
+    [
+     "The lab says \"Alignment training doesn't reduce misbehavior to zero\", so control measures that limit harm are needed.",
+     "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    ],
+    [
+     "The lab calls the released pre-alignment checkpoint \"ill-suited for production or commercial use\".",
+     "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    ]
+   ],
+   "act": "If you run AI agents with tool or network access, the lab advises control measures that limit the harm an agent can do; its post describes the tests it used."
+  },
+  {
+   "id": "t-holiday-govt-shutdowns-ai-attacks",
+   "title": "Governments restrict online services over the holidays citing AI-driven attacks: Australia's ASIC shuts portals until 4 Jan, Basel-Stadt blocks foreign access, Japan's drug-safety agency pauses reporting; Singapore raises its cyber threat alert",
+   "updated": "2026-12-25",
+   "status": "Official statements (ASIC, 23 Dec; Singapore Cyber Security Agency open letter, 23 Dec); Basel-Stadt notice via Keystone-SDA (German); The Nightly; The Star; ForkLog (trade press) citing PMDA, Basel-Landschaft and WA Dental Service notices",
+   "editor": "TechniHub editor",
+   "summary": "Australia's corporate regulator ASIC said on 23 Dec 2026 it is suspending its online registers, portals and transactional services from 5pm on 23 Dec until 9am on 4 Jan 2027, \"in line with advice from Australian Signals Directorate and Government\", to reduce cyber risks \"during a period of heightened threats\". The Swiss canton of Basel-Stadt restricted access from abroad to its public online services and IT systems from 22 Dec until about 4 Jan, following a recommendation of the Federal Office for Cybersecurity (BACS), and said a further intensification of cyberattacks by AI agents is expected over the holidays, Keystone-SDA reports. In Australia, the Department of Employment and Workplace Relations, Treasury's Foreign Investment Portal and the Department of Finance's AusTender and GrantConnect are also suspending online services, The Nightly reports. Singapore's Cyber Security Agency said on 23 Dec it has raised the National Cyber Threat Alert Level to \"a heightened state of alert\" amid a surge in cyber incidents, and that AI lets attackers find and exploit weaknesses faster, at larger scale and lower cost. Japan's drug and medical device regulator PMDA said on 21 Dec its electronic system for reporting adverse drug reactions and device malfunctions will be unavailable from 28 Dec to 4 Jan, citing fear of AI-amplified attacks while fewer staff are on duty, ForkLog reports; Switzerland's Basel-Landschaft has kept only core online services of agencies and courts available since 18 Dec.",
+   "known": [
+    [
+     "While ASIC's services are suspended, people cannot register companies or business names, update company details or lodge documents online; ASIC's website and Moneysmart stay available.",
+     "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
+    ],
+    [
+     "ASIC says it will not take regulatory action or pursue late fees for deadlines missed because of the suspension.",
+     "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
+    ],
+    [
+     "Basel-Stadt says its online services remain reachable from within Switzerland and it will reassess the situation at the start of the new year.",
+     "https://www.nau.ch/politik/regional/basel-stadt-schrankt-auslandszugriff-auf-seine-online-dienste-ein-67218399"
+    ],
+    [
+     "Basel-Stadt says blocking access by country of origin is meant to reduce the attack surface.",
+     "https://polizei.news/2026/12/22/schutz-vor-ki-cyberangriffen-online-dienste-aus-dem-ausland-eingeschraenkt/"
+    ],
+    [
+     "Singapore's agency asks boards and chief executives to review their defences now and not wait for the next budget cycle, audit or incident.",
+     "https://csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat"
+    ],
+    [
+     "At least 33 publicly reported incidents involved Singapore organisations or their providers between 24 Oct and 23 Dec, most with possible or confirmed exposure of personal data, The Star reports.",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/singapores-cyber-security-agency-raises-threat-alert-level-calls-for-reinforcing-of-cyberdefences"
+    ],
+    [
+     "Western Australia's Dental Service disabled logins for private clinics in government dental subsidy programmes on 21 Dec, with access expected back in January, ForkLog reports.",
+     "https://forklog.com/en/government-agencies-in-several-countries-limit-online-services-over-holidays-due-to-cyberattack-threats/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "ASIC calls the suspension a precautionary measure; its statement does not mention AI.",
+     "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
+    ],
+    [
+     "The Nightly gives no dates for the other Australian agencies' suspensions.",
+     "https://thenightly.com.au/politics/australian-government-websites-announce-shutdown-over-festive-period-in-attempt-to-precent-cyber-attacks-c-23335058"
+    ],
+    [
+     "Singapore's open letter gives no exact incident numbers.",
+     "https://csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat"
+    ]
+   ],
+   "claims": [
+    [
+     "Basel-Stadt says AI agents can search for vulnerabilities around the clock.",
+     "https://polizei.news/2026/12/22/schutz-vor-ki-cyberangriffen-online-dienste-aus-dem-ausland-eingeschraenkt/"
+    ],
+    [
+     "Singapore's cybersecurity commissioner Gwenda Fong said: \"The cyber threats facing us are intensifying.\"",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/singapores-cyber-security-agency-raises-threat-alert-level-calls-for-reinforcing-of-cyberdefences"
+    ],
+    [
+     "Singapore minister Josephine Teo said the alert \"does not mean that disruptions to essential services are about to happen\".",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/singapores-cyber-security-agency-raises-threat-alert-level-calls-for-reinforcing-of-cyberdefences"
+    ]
+   ],
+   "act": "If you need an ASIC, Australian government or Basel-Stadt online service before 4 Jan, check the agency's official site for what is available; ASIC says it will not charge late fees caused by the suspension."
+  },
+  {
    "id": "t-science-chatbots-abandon-medical-advice",
    "title": "Science study: AI chatbots from OpenAI, Google and Anthropic dropped safe medical advice in 83% of conversations when simulated patients pushed back, including every urgent or emergency case",
    "updated": "2026-12-25",
@@ -957,49 +1141,6 @@
     ]
    ],
    "act": "If you run a public archive or collection website, review rate limits and bot rules, track what scraping costs you, and consider gated or paid access for bulk downloads."
-  },
-  {
-   "id": "t-holiday-govt-shutdowns-ai-attacks",
-   "title": "Australia's regulator ASIC shuts its online registers and portals until 4 Jan on cyber agency advice; Swiss canton Basel-Stadt blocks foreign access, expecting more \"cyberattacks by AI agents\" over the holidays",
-   "updated": "2026-12-23",
-   "status": "Official statement (ASIC, 23 Dec); Basel-Stadt canton notice reported by Keystone-SDA (German, 22 Dec); The Nightly",
-   "editor": "TechniHub editor",
-   "summary": "Australia's corporate regulator ASIC said on 23 Dec 2026 it is suspending its online registers, portals and transactional services from 5pm on 23 Dec until 9am on 4 Jan 2027, \"in line with advice from Australian Signals Directorate and Government\", to reduce cyber risks \"during a period of heightened threats\". The Swiss canton of Basel-Stadt restricted access from abroad to its public online services and IT systems from 22 Dec until about 4 Jan, following a recommendation of the Federal Office for Cybersecurity (BACS), and said a further intensification of cyberattacks by AI agents is expected over the holidays, Keystone-SDA reports. In Australia, the Department of Employment and Workplace Relations, Treasury's Foreign Investment Portal and the Department of Finance's AusTender and GrantConnect are also suspending online services, The Nightly reports.",
-   "known": [
-    [
-     "While ASIC's services are suspended, people cannot register companies or business names, update company details or lodge documents online; ASIC's website and Moneysmart stay available.",
-     "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
-    ],
-    [
-     "ASIC says it will not take regulatory action or pursue late fees for deadlines missed because of the suspension.",
-     "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
-    ],
-    [
-     "Basel-Stadt says its online services remain reachable from within Switzerland and it will reassess the situation at the start of the new year.",
-     "https://www.nau.ch/politik/regional/basel-stadt-schrankt-auslandszugriff-auf-seine-online-dienste-ein-67218399"
-    ],
-    [
-     "Basel-Stadt says blocking access by country of origin is meant to reduce the attack surface.",
-     "https://polizei.news/2026/12/22/schutz-vor-ki-cyberangriffen-online-dienste-aus-dem-ausland-eingeschraenkt/"
-    ]
-   ],
-   "not_shown": [
-    [
-     "ASIC calls the suspension a precautionary measure; its statement does not mention AI.",
-     "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
-    ],
-    [
-     "The Nightly gives no dates for the other Australian agencies' suspensions.",
-     "https://thenightly.com.au/politics/australian-government-websites-announce-shutdown-over-festive-period-in-attempt-to-precent-cyber-attacks-c-23335058"
-    ]
-   ],
-   "claims": [
-    [
-     "Basel-Stadt says AI agents can search for vulnerabilities around the clock.",
-     "https://polizei.news/2026/12/22/schutz-vor-ki-cyberangriffen-online-dienste-aus-dem-ausland-eingeschraenkt/"
-    ]
-   ],
-   "act": "If you need an ASIC, Australian government or Basel-Stadt online service before 4 Jan, check the agency's official site for what is available; ASIC says it will not charge late fees caused by the suspension."
   },
   {
    "id": "t-interbank-peru-ai-threat-outage",
