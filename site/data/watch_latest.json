@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T04:46:00+00:00",
+ "generated_at": "2026-12-25T04:57:09+00:00",
  "vantage": "one US cloud data centre (GitHub Actions)",
  "services": [
   {
@@ -49,7 +49,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 611,
+    "latency_ms": 648,
     "ai_failed": null,
     "ai_note": null
    },
@@ -67,7 +67,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 187,
+    "latency_ms": 167,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 402: account needs a plan or credit (provider billing page)"
    },
@@ -85,7 +85,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 327,
+    "latency_ms": 358,
     "ai_failed": null,
     "ai_note": null
    },
@@ -103,7 +103,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 129,
+    "latency_ms": 105,
     "ai_failed": null,
     "ai_note": null
    },
@@ -139,7 +139,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 181,
+    "latency_ms": 131,
     "ai_failed": "probe_issue",
     "ai_note": "HTTP 429: rate limit or quota"
    },
@@ -157,7 +157,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 407,
+    "latency_ms": 350,
     "ai_failed": null,
     "ai_note": null
    },
@@ -175,7 +175,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 352,
+    "latency_ms": 179,
     "ai_failed": null,
     "ai_note": null
    },
@@ -193,7 +193,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 816,
+    "latency_ms": 1054,
     "ai_failed": null,
     "ai_note": null
    },
@@ -211,7 +211,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 595,
+    "latency_ms": 491,
     "ai_failed": null,
     "ai_note": null
    },
@@ -229,7 +229,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 279,
+    "latency_ms": 258,
     "ai_failed": null,
     "ai_note": null
    },
@@ -247,7 +247,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 524,
+    "latency_ms": 510,
     "ai_failed": null,
     "ai_note": null
    },
@@ -265,7 +265,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 173,
+    "latency_ms": 184,
     "ai_failed": null,
     "ai_note": null
    },
@@ -283,7 +283,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 131,
+    "latency_ms": 138,
     "ai_failed": null,
     "ai_note": null
    },
@@ -301,7 +301,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 130,
+    "latency_ms": 122,
     "ai_failed": null,
     "ai_note": null
    },
@@ -337,7 +337,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 202,
+    "latency_ms": 153,
     "ai_failed": null,
     "ai_note": null
    },
@@ -355,7 +355,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 159,
+    "latency_ms": 69,
     "ai_failed": null,
     "ai_note": null
    },
@@ -373,7 +373,7 @@
    "api": {
     "state": "ok",
     "http": 403,
-    "latency_ms": 93,
+    "latency_ms": 213,
     "ai_failed": null,
     "ai_note": null
    },
@@ -391,7 +391,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 416,
+    "latency_ms": 243,
     "ai_failed": null,
     "ai_note": null
    },
@@ -409,7 +409,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 288,
+    "latency_ms": 254,
     "ai_failed": null,
     "ai_note": null
    },
@@ -482,7 +482,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 294,
+    "latency_ms": 393,
     "ai_failed": null,
     "ai_note": null
    },
@@ -500,7 +500,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 357,
+    "latency_ms": 310,
     "ai_failed": null,
     "ai_note": null
    },
@@ -518,7 +518,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 293,
+    "latency_ms": 154,
     "ai_failed": null,
     "ai_note": null
    },
@@ -553,9 +553,9 @@
    "id": "ideogram",
    "name": "Ideogram",
    "cat": "app",
-   "status": "up",
+   "status": "degraded",
    "basis": "provider statement",
-   "company": "none",
+   "company": "minor",
    "incidents": [],
    "api": null,
    "check": null,
@@ -668,7 +668,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 225,
+    "latency_ms": 202,
     "ai_failed": null,
     "ai_note": null
    },
