@@ -1,8 +1,41 @@
 {
- "generated_at": "2026-12-25T07:46:01+00:00",
+ "generated_at": "2026-12-25T08:46:08+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-159540",
+   "keyword": "openai",
+   "published": "2026-12-25T08:19:05.270",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-nef up to 2.2.1. This affects the function send_event_exposure_subscribe/send_event_exposure_unsubscribe/send_event_exposure_notify/get_amf_event_exposure_url of the file src/nef_app/nef_client.hpp. Performing a manipulati",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159540"
+  },
+  {
+   "id": "CVE-2026-159539",
+   "keyword": "openai",
+   "published": "2026-12-25T08:19:05.013",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-nef up to 2.2.1. The impacted element is the function fetch_all_monitoring_event_subscriptions_handler of the file src/api-server/api/MonitoringEventSubscriptionsApi.cpp of the component 3gpp-monitoring-event",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159539"
+  },
+  {
+   "id": "CVE-2026-159538",
+   "keyword": "openai",
+   "published": "2026-12-25T08:19:04.750",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-nef up to 1.5.1/2.2.1. The affected element is an unknown function of the file src/api-server/impl/NFEventNotifyApiImpl.cpp of the component NFEventNotify. This manipulation causes interpretation conflict. The attack is ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159538"
+  },
   {
    "id": "CVE-2026-159365",
    "keyword": "openai",

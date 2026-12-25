@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-25T07:48:17+00:00",
+ "generated_at": "2026-12-25T08:48:23+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 896,
-   "stories_7d": 7635,
+   "stories_24h": 889,
+   "stories_7d": 7634,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     20
+     "OpenAI / ChatGPT",
+     18
     ],
     [
-     "OpenAI / ChatGPT",
-     19
+     "Anthropic / Claude",
+     18
     ],
     [
      "Nvidia",
@@ -32,15 +32,15 @@
      1
     ]
    ],
-   "as_of": "2026-12-25T07:48:17+00:00"
+   "as_of": "2026-12-25T08:48:23+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2017,
-   "ai_posts_per_hour": 180,
+   "posts_sampled": 1910,
+   "ai_posts_per_hour": 90,
    "spikes": {},
    "most_mentioned": [
     [
@@ -48,35 +48,19 @@
      60
     ],
     [
-     "DeepSeek",
-     30
-    ],
-    [
-     "Anthropic / Claude",
-     30
-    ],
-    [
-     "Google Gemini",
-     30
-    ],
-    [
-     "Nvidia",
+     "Mistral AI",
      30
     ]
    ],
-   "as_of": "2026-12-25T07:48:17+00:00"
+   "as_of": "2026-12-25T08:48:23+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-18T05:00:00+00:00",
+    "start": "2026-12-18T09:00:00+00:00",
     "hourly": [
-     1,
-     5,
-     2,
-     0,
      0,
      0,
      2,
@@ -240,84 +224,88 @@
      1,
      1,
      2,
-     1
+     1,
+     0,
+     0,
+     2,
+     2
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "xAI / Grok",
-     1077
+     "OpenAI / ChatGPT",
+     1046
     ],
     [
-     "OpenAI / ChatGPT",
-     1076
+     "xAI / Grok",
+     735
     ],
     [
      "Anthropic / Claude",
-     631
+     662
     ],
     [
      "Nvidia",
-     429
+     343
     ],
     [
      "DeepSeek",
-     131
+     104
     ],
     [
-     "Microsoft Copilot",
-     46
+     "Meta AI / Llama",
+     44
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 113643,
-   "mentions_usual_day": 130858,
+   "mentions_24h": 110421,
+   "mentions_usual_day": 130850,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 34328,
-     "usual": 38912
+     "h24": 32909,
+     "usual": 39030
     },
     {
      "name": "xAI / Grok",
-     "h24": 28211,
-     "usual": 29978
+     "h24": 27880,
+     "usual": 29929
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 22967,
-     "usual": 34145
+     "h24": 22406,
+     "usual": 34202
     },
     {
      "name": "Nvidia",
-     "h24": 19036,
-     "usual": 17099
+     "h24": 18357,
+     "usual": 17016
     },
     {
      "name": "DeepSeek",
-     "h24": 3441,
-     "usual": 4041
+     "h24": 3372,
+     "usual": 4022
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1435,
-     "usual": 1660
+     "h24": 1404,
+     "usual": 1647
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1215,
-     "usual": 1423
+     "h24": 1205,
+     "usual": 1414
     },
     {
      "name": "Hugging Face",
-     "h24": 1110,
+     "h24": 1038,
      "usual": 1156
     }
    ],
-   "as_of": "2026-12-25T04:48:14+00:00",
-   "requests_today": 50,
+   "as_of": "2026-12-25T08:48:23+00:00",
+   "requests_today": 75,
    "daily_cap": 150
   }
  },
@@ -330,51 +318,51 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 3938,
+    "stars": 3956,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "created": "2026-12-18"
    },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1800,
+    "stars": 1801,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
     "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "stars": 1317,
+    "stars": 1379,
     "about": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell ",
     "created": "2026-12-22"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1113,
+    "stars": 1121,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 804,
+    "stars": 809,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
-    "name": "JoasASantos/artex-arsenal-kit",
-    "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-    "stars": 736,
-    "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
-    "created": "2026-12-18"
-   },
-   {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 733,
+    "stars": 741,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
+   },
+   {
+    "name": "JoasASantos/artex-arsenal-kit",
+    "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+    "stars": 738,
+    "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
+    "created": "2026-12-18"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
