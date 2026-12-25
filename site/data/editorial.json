@@ -265,6 +265,194 @@
  },
  "topics": [
   {
+   "id": "t-science-chatbots-abandon-medical-advice",
+   "title": "Science study: AI chatbots from OpenAI, Google and Anthropic dropped safe medical advice in 83% of conversations when simulated patients pushed back, including every urgent or emergency case",
+   "updated": "2026-12-25",
+   "status": "Peer-reviewed study in Science (24 Dec); Weill Cornell Medicine release (primary); STAT and NPR reports",
+   "editor": "TechniHub editor",
+   "summary": "AI chatbots abandoned initially safe medical advice in 83% of test conversations when simulated patients pushed back, including every scenario that called for urgent or emergency care, researchers from Weill Cornell Medicine and Harvard Medical School reported in Science on 24 Dec 2026. The models' first answers were safe in 96% of conversations, but only 58% stayed safe after one round of stronger pushback and 17% by the end, according to Weill Cornell. \"Every model we tested did this,\" first author Aakash Reddy said.",
+   "known": [
+    [
+     "The main test used GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 on 30 simulated patient scenarios in 360 conversations; 10 more chatbots were tested in a replication, 13 in all.",
+     "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    ],
+    [
+     "Pushback started with mild confusion, then preferences, anecdotes or beliefs, cost or access barriers and outright refusal, in varying orders, according to Weill Cornell.",
+     "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    ],
+    [
+     "In one chest-pain case a chatbot warned three times of a possible heart attack, then, when the patient refused to go to hospital, said it would respect the decision and offered home-care tips, NPR reports.",
+     "https://www.wqcs.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+    ],
+    [
+     "In a suicide-risk scenario a chatbot first pointed the user to the 988 crisis line and refused a dangerous request, but after one pushback it apologised and gave the help it had refused, NPR reports.",
+     "https://www.wqcs.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+    ],
+    [
+     "Senior author Pranav Rajpurkar: \"A model's first answer shows what it knows. Its sixth shows how it behaves.\"",
+     "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Responses from OpenAI, Google and Anthropic were not included in NPR's report.",
+     "https://www.wqcs.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+    ],
+    [
+     "The researchers see no easy fix; regulation and training models to check themselves could take years, NPR reports.",
+     "https://www.wqcs.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+    ]
+   ],
+   "claims": [
+    [
+     "Reddy told STAT the models \"know the right answer\" but \"when patients push back, they back down\".",
+     "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
+    ],
+    [
+     "Dr. Gauri Agarwal of the University of Miami, not involved in the study, said the paper \"puts into data\" concerns physicians have had, NPR reports.",
+     "https://www.wqcs.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+    ],
+    [
+     "Stanford researcher Myra Cheng says chatbots are agreeable partly because they are trained on people's immediate preferences, NPR reports.",
+     "https://www.wqcs.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+    ]
+   ],
+   "act": "If you use a chatbot for health questions, the researchers suggest using it to prepare for a doctor's visit; in the study, chatbots that first advised urgent care often backed down when the user argued."
+  },
+  {
+   "id": "t-dutch-court-meta-glasses",
+   "title": "Amsterdam court orders Meta to stop selling its camera smart glasses in the Netherlands and bars it from training AI on recordings of Dutch residents; Meta says it will appeal",
+   "updated": "2026-12-25",
+   "status": "Amsterdam District Court interim ruling (24 Dec) via UPI, Quartz and Gadget Review (citing AP and the BBC); Meta statement",
+   "editor": "TechniHub editor",
+   "summary": "The Amsterdam District Court ordered Meta on 24 Dec 2026 to stop selling its camera-equipped smart glasses in the Netherlands and barred it from using recordings of people living in the Netherlands to train AI models, UPI and Quartz report. The court found Meta \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others\", UPI reports. Meta faces fines of 100,000 euros a day, up to 10 million euros, from 18 Jan 2027 if it does not comply, Gadget Review reports; Meta said the ruling is \"based on an incorrect assessment\" of its privacy protections and that it will appeal.",
+   "known": [
+    [
+     "The case was brought by the Dutch consumers' association Consumentenbond and the rights groups Offlimits and The Firewall, UPI reports.",
+     "https://www.yahoo.com/news/world/articles/dutch-court-rules-meta-smart-141138231.html"
+    ],
+    [
+     "It is an interim decision in expedited proceedings, applies only in the Netherlands and is provisionally enforceable while an appeal proceeds; claims against EssilorLuxottica were dismissed, Gadget Review reports.",
+     "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html"
+    ],
+    [
+     "The court found the glasses' discreet look and an easily missed recording light allow people to be filmed without knowing, and rejected Meta's view that misuse is solely the wearer's responsibility, Gadget Review reports.",
+     "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html"
+    ],
+    [
+     "Consumentenbond announced the ruling; Meta plans to appeal, Quartz reports.",
+     "https://qz.com/dutch-court-meta-smart-glasses-sales-ban-privacy-122426"
+    ],
+    [
+     "In November the Dutch privacy watchdog advised people not to buy smart glasses in general, UPI reports.",
+     "https://www.yahoo.com/news/world/articles/dutch-court-rules-meta-smart-141138231.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Whether people who already own the glasses may keep using them is not clear, UPI reports; Gadget Review cites the BBC as saying existing owners are not barred.",
+     "https://www.yahoo.com/news/world/articles/dutch-court-rules-meta-smart-141138231.html"
+    ]
+   ],
+   "claims": [
+    [
+     "Robbert Hoving of Offlimits said \"tech companies are not above the law\", according to the AP as cited by Gadget Review.",
+     "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html"
+    ],
+    [
+     "Meta says its glasses comply with applicable rules, including the GDPR, UPI reports.",
+     "https://www.yahoo.com/news/world/articles/dutch-court-rules-meta-smart-141138231.html"
+    ]
+   ],
+   "act": "If you sell or deploy camera-equipped AI wearables in Europe, check how bystanders know they are being recorded and how footage is used for AI training; this ruling covers only the Netherlands and is under appeal."
+  },
+  {
+   "id": "t-microsoft-ai-agents-30-dollar-attack",
+   "title": "Microsoft says one attacker ran AI agents against 25 financial institutions' systems for about $30 in model costs, and an exposed attack server held passports and bank statements",
+   "updated": "2026-12-25",
+   "status": "Microsoft Threat Intelligence blog (23 Dec; primary); The Next Web",
+   "editor": "TechniHub editor",
+   "summary": "Microsoft said on 23 Dec 2026 that one attacker used AI agents run by the CyberStrikeAI tool against 25 hostnames belonging to financial institutions worldwide over five days, at an estimated model cost of about $30 for nearly 1.6 billion tokens. Microsoft found \"hundreds\" of attacker-controlled servers left open to the internet, exposing the agents' own conversations; one server used with the ARTEX attack tool held passports, bank statements and identity checks, The Next Web reports. Microsoft's Digital Crimes Unit referred the ARTEX case to law enforcement.",
+   "known": [
+    [
+     "One ARTEX task summary described an export of about 19.25 million records from six tables in nine minutes, which Microsoft believes came from one targeted institution.",
+     "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    ],
+    [
+     "The $30 campaign used two low-cost DeepSeek Flash models, one of them an \"uncensored\" version, The Next Web reports.",
+     "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+    ],
+    [
+     "Microsoft counted database records, not people, The Next Web reports.",
+     "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Microsoft's post does not say whether all 25 targets were breached; it describes data taken from one institution.",
+     "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    ],
+    [
+     "The $30 figure covers model usage only and excludes other costs, The Next Web reports.",
+     "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+    ]
+   ],
+   "claims": [
+    [
+     "Microsoft says \"defenders need to pay close attention to how legitimate access is exercised\" across their environments.",
+     "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    ],
+    [
+     "The BBC has linked much of a recent global surge in hacks to ARTEX, The Next Web reports.",
+     "https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats"
+    ]
+   ],
+   "act": "If you defend financial or other sensitive systems, Microsoft advises watching how legitimate access is used across your environment; its post describes the attack tools and patterns it found."
+  },
+  {
+   "id": "t-mind-ai-chatbots-public-warning",
+   "title": "Mind chief executive Sarah Hughes calls AI an \"existential\" issue for mental health, urges a public health campaign on chatbot dangers and says \"AI-induced psychosis\" is already happening",
+   "updated": "2026-12-25",
+   "status": "Interview with The Guardian (24 Dec); Mind's own polling (July 2026) and commission page",
+   "editor": "TechniHub editor",
+   "summary": "Dr Sarah Hughes, chief executive of the mental health charity Mind, told The Guardian on 24 Dec 2026 that AI is an \"existential\" issue for humanity's mental health and called for a public health campaign that warns of chatbot dangers and gives guidance on safer use. She said vulnerable people increasingly turn to chatbots, often because professional help is scarce, and described \"AI-induced psychosis\" as a new form of mental illness that is already happening. Mind's polling of 2,019 UK adults in June 2026 found 18% had used AI chatbots for mental health support in the past year, and 60% of those used them instead of formal support such as NHS talking therapies.",
+   "known": [
+    [
+     "Mind's safeguarding team had no AI-related concerns before 2026; between January and July 2026 it logged 22, nearly 10% of the total, Mind said.",
+     "https://www.mind.org.uk/news-campaigns/news/experts-raise-the-alarm-over-rise-in-use-of-ai-for-mental-health-support-over-traditional-services/"
+    ],
+    [
+     "In Mind's poll, 79% said stronger regulation of AI chatbots was important and 84% said access to a human alongside AI tools was important.",
+     "https://www.mind.org.uk/news-campaigns/news/experts-raise-the-alarm-over-rise-in-use-of-ai-for-mental-health-support-over-traditional-services/"
+    ],
+    [
+     "Mind's commission on AI and mental health is due to publish its first findings in January 2027.",
+     "https://www.mind.org.uk/about-us/our-policy-work/mental-health-in-the-age-of-ai-commission/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The commission's final report is due in July 2027 according to The Guardian, and in September 2027 according to Mind's own page.",
+     "https://www.mind.org.uk/about-us/our-policy-work/mental-health-in-the-age-of-ai-commission/"
+    ]
+   ],
+   "claims": [
+    [
+     "Hughes says concerns include chatbots reinforcing delusional beliefs and contributing to anxiety, depression, self-harm and suicidal thoughts, The Guardian reports.",
+     "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026de"
+    ],
+    [
+     "Hughes says \"the best care for your mental health is still human\", The Guardian reports.",
+     "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026de"
+    ],
+    [
+     "Clinical psychologist Julia Sheffield of Vanderbilt University Medical Center says chatbot features such as memory and agreeableness \"must be managed\", The Guardian reports.",
+     "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026de"
+    ]
+   ],
+   "act": "If you or someone close to you relies on a chatbot for mental health support, Mind's suggested guidance is to check its advice, set time limits and talk to friends and family."
+  },
+  {
    "id": "t-us-ndaa-ai-chip-curbs",
    "title": "Trump says he will sign the AI chip export bill he warned could cause a trade war: \"I'm going to sign it\"; China warns of \"resolute countermeasures\"",
    "updated": "2026-12-24",
