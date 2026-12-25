@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-25T13:50:59+00:00",
+ "generated_at": "2026-12-25T14:50:51+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 441,
- "new_7d": 11,
- "new_14d": 22,
+ "models_listed": 442,
+ "new_7d": 12,
+ "new_14d": 23,
  "free_models": 6,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
@@ -77,6 +77,27 @@
   }
  ],
  "new": [
+  {
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "Kimi K3.2 Flash",
+   "maker": "MoonshotAI",
+   "org": "moonshotai",
+   "added": "2026-12-25",
+   "in": 0.3,
+   "out": 1.2,
+   "free": false,
+   "context": 1048576,
+   "open": false,
+   "inputs": [
+    "text",
+    "image",
+    "video"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+  },
   {
    "id": "tencent/hy4.1-flash",
    "name": "Hy4.1 flash",
@@ -466,26 +487,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
-  },
-  {
-   "id": "deepseek/deepseek-v4.1-flash-1214",
-   "name": "DeepSeek V4.1 Flash 1214",
-   "maker": "DeepSeek",
-   "org": "deepseek",
-   "added": "2026-12-14",
-   "in": 0.013,
-   "out": 0.21,
-   "free": false,
-   "context": 1048576,
-   "open": true,
-   "inputs": [
-    "text",
-    "image"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   }
  ],
  "newest_by_company": [
@@ -663,16 +664,16 @@
    "company": "Meta"
   },
   {
-   "id": "moonshotai/kimi-k3.1-pro",
-   "name": "Kimi K3.1 Pro",
+   "id": "moonshotai/kimi-k3.2-flash",
+   "name": "Kimi K3.2 Flash",
    "maker": "MoonshotAI",
    "org": "moonshotai",
-   "added": "2026-10-23",
+   "added": "2026-12-25",
    "in": 0.3,
-   "out": 8.0,
+   "out": 1.2,
    "free": false,
    "context": 1048576,
-   "open": true,
+   "open": false,
    "inputs": [
     "text",
     "image",
@@ -681,7 +682,7 @@
    "outputs": [
     "text"
    ],
-   "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+   "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
    "company": "Moonshot AI"
   },
   {
