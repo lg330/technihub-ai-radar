@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T20:48:18+00:00",
+ "generated_at": "2026-12-25T21:41:45+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 723,
-   "stories_7d": 7389,
+   "stories_24h": 708,
+   "stories_7d": 7390,
    "spikes": {},
    "most_mentioned": [
     [
@@ -14,10 +14,6 @@
     [
      "OpenAI / ChatGPT",
      6
-    ],
-    [
-     "Qwen (Alibaba)",
-     2
     ],
     [
      "Nvidia",
@@ -30,45 +26,41 @@
     [
      "DeepSeek",
      1
+    ],
+    [
+     "Mistral AI",
+     1
     ]
    ],
-   "as_of": "2026-12-25T20:48:18+00:00"
+   "as_of": "2026-12-25T21:41:45+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4542,
-   "ai_posts_per_hour": 540,
+   "posts_sampled": 3606,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     210
+     90
     ],
     [
      "Anthropic / Claude",
-     150
+     90
     ],
     [
-     "Nvidia",
+     "Google Gemini",
      90
     ],
     [
      "xAI / Grok",
      30
-    ],
-    [
-     "Hugging Face",
-     30
-    ],
-    [
-     "Google Gemini",
-     30
     ]
    ],
-   "as_of": "2026-12-25T20:48:18+00:00"
+   "as_of": "2026-12-25T21:41:45+00:00"
   },
   "x": {
    "ok": true,
@@ -334,7 +326,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 4054,
+    "stars": 4059,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -355,14 +347,14 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 897,
+    "stars": 905,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 790,
+    "stars": 792,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
