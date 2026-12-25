@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:44:38+00:00",
+ "generated_at": "2026-12-25T15:50:16+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -210,17 +210,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
   },
   {
-   "id": "CVE-2026-158483",
-   "keyword": "llama",
-   "published": "2026-12-23T03:18:21.883",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "llama.cpp through b13656 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests pla",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483"
-  },
-  {
    "id": "CVE-2026-157949",
    "keyword": "model context protocol",
    "published": "2026-12-23T00:19:02.760",
@@ -378,17 +367,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156786"
   },
   {
-   "id": "CVE-2026-156567",
-   "keyword": "langchain",
-   "published": "2026-12-21T15:38:38.070",
-   "severity": [
-    "MEDIUM",
-    6.0
-   ],
-   "summary": "langchain4j-aideepin before 3.34.0 contains an authorization bypass vulnerability that allows authenticated users to execute other users' private workflows via the POST /workflow/run/{wfUuid} endpoint. Attackers who know a workflow uuid can trigger the owner's HTTP, email, model ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156567"
-  },
-  {
    "id": "CVE-2026-156291",
    "keyword": "llm",
    "published": "2026-12-21T09:50:49.417",
@@ -398,17 +376,6 @@
    ],
    "summary": "Webclaw 0.4.0 before 0.7.4 contains a permissive cross-origin policy vulnerability in webclaw-server that allows any origin to access its local API in open mode without validating Origin or Host headers. Attackers can lure operators to malicious pages that call local /v1/* routes",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156291"
-  },
-  {
-   "id": "CVE-2026-155920",
-   "keyword": "llama",
-   "published": "2026-12-18T21:18:30.093",
-   "severity": [
-    "CRITICAL",
-    9.3
-   ],
-   "summary": "llama.cpp b12658 through b13656 contains an out-of-bounds read and write vulnerability in deserialize_tensor() that allows unauthenticated remote attackers to bypass bounds checks using zero-stride quantized tensors. Attackers can send a GRAPH_COMPUTE request to ggml-rpc-server w",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-155920"
   }
  ]
 }
