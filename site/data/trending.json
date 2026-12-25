@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T05:47:54+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-25T06:47:39+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 25,
- "headlines_7d_sample": 291,
+ "headlines_24h": 24,
+ "headlines_7d_sample": 292,
  "baseline_note": null,
  "rising": [
   {
    "term": "openai",
    "count": 4,
    "prev": 22,
-   "lift": 2.0,
+   "lift": 2.1,
    "examples": [
     {
      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
