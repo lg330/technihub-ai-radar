@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T22:48:09+00:00",
+ "generated_at": "2026-12-25T23:48:33+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 708,
-   "stories_7d": 7355,
+   "stories_24h": 699,
+   "stories_7d": 7346,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,35 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-25T22:48:09+00:00"
+   "as_of": "2026-12-25T23:48:33+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3370,
-   "ai_posts_per_hour": 270,
+   "posts_sampled": 3052,
+   "ai_posts_per_hour": 210,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     150
-    ],
-    [
-     "Anthropic / Claude",
      60
     ],
     [
-     "Nvidia",
-     30
+     "Qwen (Alibaba)",
+     60
     ],
     [
      "Google Gemini",
      30
+    ],
+    [
+     "Anthropic / Claude",
+     30
+    ],
+    [
+     "DeepSeek",
+     30
     ]
    ],
-   "as_of": "2026-12-25T22:48:09+00:00"
+   "as_of": "2026-12-25T23:48:33+00:00"
   },
   "x": {
    "ok": true,
@@ -326,7 +330,7 @@
    {
     "name": "Bndrwe/bob",
     "url": "https://github.com/Bndrwe/bob",
-    "stars": 4069,
+    "stars": 4073,
     "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
     "created": "2026-12-18"
    },
@@ -340,44 +344,44 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1153,
+    "stars": 1155,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 920,
+    "stars": 928,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 794,
+    "stars": 796,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "JoasASantos/artex-arsenal-kit",
     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-    "stars": 749,
+    "stars": 751,
     "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
     "created": "2026-12-18"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 663,
+    "stars": 665,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
-    "name": "khang99kl/orca",
-    "url": "https://github.com/khang99kl/orca",
-    "stars": 585,
-    "about": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile f",
-    "created": "2026-12-18"
+    "name": "pingdotgg/t3os",
+    "url": "https://github.com/pingdotgg/t3os",
+    "stars": 636,
+    "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "created": "2026-12-21"
    }
   ]
  },
