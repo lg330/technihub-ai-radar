@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T05:48:17+00:00",
+ "generated_at": "2026-12-26T06:48:08+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 713,
-   "stories_7d": 7267,
+   "stories_24h": 706,
+   "stories_7d": 7271,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     17
+     18
     ],
     [
      "OpenAI / ChatGPT",
-     5
+     4
     ],
     [
      "xAI / Grok",
@@ -32,15 +32,15 @@
      1
     ]
    ],
-   "as_of": "2026-12-26T05:48:17+00:00"
+   "as_of": "2026-12-26T06:48:08+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 1869,
-   "ai_posts_per_hour": 150,
+   "posts_sampled": 1578,
+   "ai_posts_per_hour": 60,
    "spikes": {},
    "most_mentioned": [
     [
@@ -48,23 +48,11 @@
      30
     ],
     [
-     "Mistral AI",
-     30
-    ],
-    [
-     "Perplexity",
-     30
-    ],
-    [
      "xAI / Grok",
-     30
-    ],
-    [
-     "OpenAI / ChatGPT",
      30
     ]
    ],
-   "as_of": "2026-12-26T05:48:17+00:00"
+   "as_of": "2026-12-26T06:48:08+00:00"
   },
   "x": {
    "ok": true,
@@ -330,37 +318,44 @@
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1809,
+    "stars": 1810,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1165,
+    "stars": 1166,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 961,
+    "stars": 969,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 860,
+    "stars": 898,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 803,
+    "stars": 806,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
+   },
+   {
+    "name": "context-dot-dev/blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "stars": 671,
+    "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "created": "2026-12-25"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
@@ -370,16 +365,9 @@
     "created": "2026-12-23"
    },
    {
-    "name": "context-dot-dev/blood-browser",
-    "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 615,
-    "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-    "created": "2026-12-25"
-   },
-   {
     "name": "danielwh2/dormer",
     "url": "https://github.com/danielwh2/dormer",
-    "stars": 419,
+    "stars": 420,
     "about": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
     "created": "2026-12-23"
    }
