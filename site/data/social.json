@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T16:41:20+00:00",
+ "generated_at": "2026-12-26T17:48:33+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 725,
-   "stories_7d": 7032,
+   "stories_24h": 738,
+   "stories_7d": 6973,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,11 @@
     ],
     [
      "OpenAI / ChatGPT",
-     7
+     8
+    ],
+    [
+     "Qwen (Alibaba)",
+     1
     ],
     [
      "Hugging Face",
@@ -26,49 +30,37 @@
     [
      "Google Gemini",
      1
-    ],
-    [
-     "xAI / Grok",
-     1
     ]
    ],
-   "as_of": "2026-12-26T16:41:20+00:00"
+   "as_of": "2026-12-26T17:48:33+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 124,
-   "posts_sampled": 3465,
-   "ai_posts_per_hour": 435,
+   "sample_seconds": 120,
+   "posts_sampled": 3577,
+   "ai_posts_per_hour": 270,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     174
+     90
     ],
     [
      "OpenAI / ChatGPT",
-     145
+     90
+    ],
+    [
+     "Hugging Face",
+     60
     ],
     [
      "Nvidia",
-     29
-    ],
-    [
-     "Google Gemini",
-     29
-    ],
-    [
-     "DeepSeek",
-     29
-    ],
-    [
-     "Qwen (Alibaba)",
-     29
+     30
     ]
    ],
-   "as_of": "2026-12-26T16:41:20+00:00"
+   "as_of": "2026-12-26T17:48:33+00:00"
   },
   "x": {
    "ok": true,
@@ -341,49 +333,49 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 1550,
+    "stars": 1657,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
-    "name": "qybaihe/skyphone",
-    "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1216,
-    "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
-    "created": "2026-12-20"
-   },
-   {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1211,
+    "stars": 1234,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
+    "name": "qybaihe/skyphone",
+    "url": "https://github.com/qybaihe/skyphone",
+    "stars": 1218,
+    "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
+    "created": "2026-12-20"
+   },
+   {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1033,
+    "stars": 1044,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 831,
+    "stars": 835,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 684,
+    "stars": 685,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 524,
+    "stars": 537,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
@@ -392,129 +384,8 @@
  "arxiv": {
   "ok": true,
   "papers_sampled": 1500,
-  "rising": [
-   {
-    "term": "inversion",
-    "count": 4,
-    "lift": 6.9,
-    "examples": [
-     {
-      "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
-      "url": "http://arxiv.org/abs/2612.41307v1"
-     },
-     {
-      "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
-      "url": "http://arxiv.org/abs/2612.41268v1"
-     }
-    ]
-   },
-   {
-    "term": "importance",
-    "count": 4,
-    "lift": 6.9,
-    "examples": [
-     {
-      "title": "CREMA: Stable RL in LLMs without importance ratios or router replay",
-      "url": "http://arxiv.org/abs/2612.40955v1"
-     },
-     {
-      "title": "Densely Annealed Importance Sampling: Asymptotic Normality, Adaptive Schedules and Parallel-in-Time Implementation",
-      "url": "http://arxiv.org/abs/2612.40430v1"
-     }
-    ]
-   },
-   {
-    "term": "predicting",
-    "count": 4,
-    "lift": 4.6,
-    "examples": [
-     {
-      "title": "Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts",
-      "url": "http://arxiv.org/abs/2612.41197v1"
-     },
-     {
-      "title": "Predicting Chain-of-Thought Correctness from Trajectory Geometry",
-      "url": "http://arxiv.org/abs/2612.40886v1"
-     }
-    ]
-   },
-   {
-    "term": "gpu",
-    "count": 4,
-    "lift": 4.6,
-    "examples": [
-     {
-      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-      "url": "http://arxiv.org/abs/2612.41334v1"
-     },
-     {
-      "title": "SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue",
-      "url": "http://arxiv.org/abs/2612.40932v1"
-     }
-    ]
-   },
-   {
-    "term": "state",
-    "count": 9,
-    "lift": 3.9,
-    "examples": [
-     {
-      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
-      "url": "http://arxiv.org/abs/2612.41317v1"
-     },
-     {
-      "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
-      "url": "http://arxiv.org/abs/2612.41272v1"
-     }
-    ]
-   },
-   {
-    "term": "sampling",
-    "count": 7,
-    "lift": 3.5,
-    "examples": [
-     {
-      "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
-      "url": "http://arxiv.org/abs/2612.41065v1"
-     },
-     {
-      "title": "A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling",
-      "url": "http://arxiv.org/abs/2612.41046v1"
-     }
-    ]
-   },
-   {
-    "term": "conversational",
-    "count": 5,
-    "lift": 3.5,
-    "examples": [
-     {
-      "title": "Evolving Agent Expertise from Conversational Feedback",
-      "url": "http://arxiv.org/abs/2612.41207v1"
-     },
-     {
-      "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
-      "url": "http://arxiv.org/abs/2612.40457v1"
-     }
-    ]
-   },
-   {
-    "term": "quantization",
-    "count": 4,
-    "lift": 3.5,
-    "examples": [
-     {
-      "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
-      "url": "http://arxiv.org/abs/2612.41241v1"
-     },
-     {
-      "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
-      "url": "http://arxiv.org/abs/2612.40938v1"
-     }
-    ]
-   }
-  ],
-  "fetched_at": "2026-12-25T20:48:18+00:00"
+  "rising": [],
+  "fetched_at": "2026-12-26T17:48:33+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
