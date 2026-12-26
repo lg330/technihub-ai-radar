@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T23:54:44+00:00",
+ "generated_at": "2026-12-26T00:48:38+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 697,
-   "stories_7d": 7346,
+   "stories_24h": 701,
+   "stories_7d": 7337,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     5
+     6
     ],
     [
      "xAI / Grok",
@@ -32,51 +32,47 @@
      1
     ]
    ],
-   "as_of": "2026-12-25T23:54:44+00:00"
+   "as_of": "2026-12-26T00:48:38+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3079,
-   "ai_posts_per_hour": 120,
+   "posts_sampled": 5082,
+   "ai_posts_per_hour": 240,
    "spikes": {},
    "most_mentioned": [
     [
-     "Microsoft Copilot",
-     60
+     "Google Gemini",
+     90
     ],
     [
      "OpenAI / ChatGPT",
-     30
+     60
     ],
     [
      "xAI / Grok",
      30
     ],
     [
-     "Anthropic / Claude",
+     "Meta AI / Llama",
      30
     ],
     [
-     "DeepSeek",
+     "Qwen (Alibaba)",
      30
     ]
    ],
-   "as_of": "2026-12-25T23:54:44+00:00"
+   "as_of": "2026-12-26T00:48:38+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-18T21:00:00+00:00",
+    "start": "2026-12-19T01:00:00+00:00",
     "hourly": [
-     2,
-     3,
-     2,
-     3,
      0,
      1,
      1,
@@ -240,84 +236,88 @@
      0,
      2,
      1,
-     1
+     1,
+     3,
+     0,
+     7,
+     2
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     1499
+     "xAI / Grok",
+     1137
     ],
     [
-     "xAI / Grok",
-     1355
+     "OpenAI / ChatGPT",
+     1032
     ],
     [
      "Anthropic / Claude",
-     936
+     711
     ],
     [
      "Nvidia",
-     821
+     596
     ],
     [
      "DeepSeek",
-     147
+     101
     ],
     [
-     "Qwen (Alibaba)",
-     68
+     "Microsoft Copilot",
+     34
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 99740,
-   "mentions_usual_day": 130595,
+   "mentions_24h": 98719,
+   "mentions_usual_day": 130131,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 29465,
-     "usual": 38711
+     "h24": 29104,
+     "usual": 38416
     },
     {
      "name": "xAI / Grok",
-     "h24": 26631,
-     "usual": 29956
+     "h24": 26160,
+     "usual": 30032
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 19579,
-     "usual": 34357
+     "h24": 19568,
+     "usual": 34181
     },
     {
      "name": "Nvidia",
-     "h24": 15796,
-     "usual": 17122
+     "h24": 15738,
+     "usual": 17136
     },
     {
      "name": "DeepSeek",
-     "h24": 3219,
-     "usual": 3905
+     "h24": 3191,
+     "usual": 3882
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1318,
-     "usual": 1610
+     "h24": 1265,
+     "usual": 1606
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1117,
-     "usual": 1414
+     "h24": 1067,
+     "usual": 1399
     },
     {
      "name": "Meta AI / Llama",
-     "h24": 846,
-     "usual": 906
+     "h24": 866,
+     "usual": 900
     }
    ],
-   "as_of": "2026-12-25T20:48:18+00:00",
-   "requests_today": 150,
+   "as_of": "2026-12-26T00:48:38+00:00",
+   "requests_today": 25,
    "daily_cap": 150
   }
  },
@@ -325,15 +325,8 @@
  "urgent": [],
  "github": {
   "ok": true,
-  "since": "2026-12-18",
+  "since": "2026-12-19",
   "repos": [
-   {
-    "name": "Bndrwe/bob",
-    "url": "https://github.com/Bndrwe/bob",
-    "stars": 4073,
-    "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-    "created": "2026-12-18"
-   },
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
@@ -344,30 +337,30 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1156,
+    "stars": 1157,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 928,
+    "stars": 934,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 796,
+    "stars": 798,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
-    "name": "JoasASantos/artex-arsenal-kit",
-    "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-    "stars": 753,
-    "about": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Wind",
-    "created": "2026-12-18"
+    "name": "pingdotgg/t3os",
+    "url": "https://github.com/pingdotgg/t3os",
+    "stars": 684,
+    "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "created": "2026-12-21"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
@@ -377,11 +370,18 @@
     "created": "2026-12-23"
    },
    {
-    "name": "pingdotgg/t3os",
-    "url": "https://github.com/pingdotgg/t3os",
-    "stars": 639,
-    "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-    "created": "2026-12-21"
+    "name": "danielwh2/dormer",
+    "url": "https://github.com/danielwh2/dormer",
+    "stars": 407,
+    "about": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+    "created": "2026-12-23"
+   },
+   {
+    "name": "OnlyTerp/TerpPilot",
+    "url": "https://github.com/OnlyTerp/TerpPilot",
+    "stars": 373,
+    "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+    "created": "2026-12-22"
    }
   ]
  },
