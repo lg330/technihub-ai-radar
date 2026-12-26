@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-26T12:46:28+00:00",
+ "generated_at": "2026-12-26T13:46:04+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-160205",
+   "keyword": "gradio",
+   "published": "2026-12-26T13:18:02.250",
+   "severity": [
+    "CRITICAL",
+    9.3
+   ],
+   "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
+  },
   {
    "id": "CVE-2026-160128",
    "keyword": "llm",
@@ -389,15 +400,15 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156786"
   },
   {
-   "id": "CVE-2026-156291",
-   "keyword": "llm",
-   "published": "2026-12-21T09:50:49.417",
+   "id": "CVE-2026-156567",
+   "keyword": "langchain",
+   "published": "2026-12-21T15:38:38.070",
    "severity": [
-    "HIGH",
-    7.1
+    "MEDIUM",
+    6.0
    ],
-   "summary": "Webclaw 0.4.0 before 0.7.4 contains a permissive cross-origin policy vulnerability in webclaw-server that allows any origin to access its local API in open mode without validating Origin or Host headers. Attackers can lure operators to malicious pages that call local /v1/* routes",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156291"
+   "summary": "langchain4j-aideepin before 3.34.0 contains an authorization bypass vulnerability that allows authenticated users to execute other users' private workflows via the POST /workflow/run/{wfUuid} endpoint. Attackers who know a workflow uuid can trigger the owner's HTTP, email, model ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156567"
   }
  ]
 }
