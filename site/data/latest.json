@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T04:01:01+00:00",
+ "generated_at": "2026-12-26T04:06:44+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -20,7 +20,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 136,
+    "latency_ms": 117,
     "error": null,
     "keyless": true
    }
@@ -42,7 +42,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 138,
+    "latency_ms": 57,
     "error": null,
     "keyless": true
    }
@@ -75,13 +75,13 @@
    "country": "FR",
    "lat": 48.86,
    "lng": 2.35,
-   "status": "degraded",
-   "basis": "our measurement, slow (> 3000 ms)",
+   "status": "up",
+   "basis": "our measurement",
    "status_page": null,
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 3651,
+    "latency_ms": 1058,
     "error": null
    }
   },
@@ -98,7 +98,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 276,
+    "latency_ms": 510,
     "error": null,
     "keyless": true
    }
