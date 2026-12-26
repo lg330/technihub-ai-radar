@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-25T03:01:02+00:00",
+ "generated_at": "2026-12-26T03:01:09+00:00",
  "label": "MCP servers published in the official registry (latest version of each)",
  "caveat": "Tools that AI agents can use, not a count of running agents, users or deployments.",
  "source": "Official MCP Registry (our own count of its public API)",
  "source_url": "https://registry.modelcontextprotocol.io/",
  "partial": false,
- "pages": 1053,
+ "pages": 1064,
  "totals": {
-  "servers": 105256,
-  "remote": 76264,
-  "local_only": 28992,
-  "updated_7d": 16237,
+  "servers": 106377,
+  "remote": 77144,
+  "local_only": 29233,
+  "updated_7d": 16310,
   "by_status": {
-   "active": 103639,
-   "deprecated": 1617
+   "active": 104747,
+   "deprecated": 1630
   }
  },
- "change_7d": 8312,
+ "change_7d": 8253,
  "change_30d": null,
  "history": [
   {
@@ -156,6 +156,12 @@
    "servers": 105256,
    "active": 103639,
    "remote": 76264
+  },
+  {
+   "d": "2026-12-26",
+   "servers": 106377,
+   "active": 104747,
+   "remote": 77144
   }
  ]
 }

@@ -3,13 +3,6 @@
   {
    "kind": "security",
    "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-143083 (llm)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143083",
-   "t": "2026-12-05T08:50:39+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "watch",
    "text": "New HIGH AI-software vulnerability CVE-2026-143068 (llm)",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143068",
    "t": "2026-12-05T08:50:39+00:00"
@@ -2799,7 +2792,14 @@
    "text": "Mistral AI: up → degraded (our measurement, slow (> 3000 ms)) - got worse",
    "link": null,
    "t": "2026-12-26T00:28:34+00:00"
+  },
+  {
+   "kind": "agents",
+   "level": "info",
+   "text": "Tools for AI agents: 106,377 (+1,121 since last count)",
+   "link": null,
+   "t": "2026-12-26T03:08:39+00:00"
   }
  ],
- "generated_at": "2026-12-26T02:50:46+00:00"
+ "generated_at": "2026-12-26T03:08:39+00:00"
 }
