@@ -1,19 +1,23 @@
 {
- "generated_at": "2026-12-26T06:48:08+00:00",
+ "generated_at": "2026-12-26T07:48:18+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 706,
-   "stories_7d": 7271,
+   "stories_24h": 716,
+   "stories_7d": 7267,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     18
+     20
     ],
     [
      "OpenAI / ChatGPT",
-     4
+     6
+    ],
+    [
+     "Google Gemini",
+     2
     ],
     [
      "xAI / Grok",
@@ -26,25 +30,33 @@
     [
      "Mistral AI",
      1
-    ],
-    [
-     "Google Gemini",
-     1
     ]
    ],
-   "as_of": "2026-12-26T06:48:08+00:00"
+   "as_of": "2026-12-26T07:48:18+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 1578,
-   "ai_posts_per_hour": 60,
+   "posts_sampled": 1607,
+   "ai_posts_per_hour": 240,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
+     90
+    ],
+    [
+     "OpenAI / ChatGPT",
+     60
+    ],
+    [
+     "Mistral AI",
+     30
+    ],
+    [
+     "Google Gemini",
      30
     ],
     [
@@ -52,7 +64,7 @@
      30
     ]
    ],
-   "as_of": "2026-12-26T06:48:08+00:00"
+   "as_of": "2026-12-26T07:48:18+00:00"
   },
   "x": {
    "ok": true,
@@ -325,21 +337,21 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1166,
+    "stars": 1170,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 969,
+    "stars": 975,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 898,
+    "stars": 932,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
@@ -353,14 +365,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 671,
+    "stars": 770,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 669,
+    "stars": 671,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
