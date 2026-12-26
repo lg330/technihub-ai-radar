@@ -1,74 +1,82 @@
 {
- "generated_at": "2026-12-26T15:48:51+00:00",
+ "generated_at": "2026-12-26T16:41:20+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 734,
-   "stories_7d": 7063,
+   "stories_24h": 725,
+   "stories_7d": 7032,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     22
+     21
     ],
     [
      "OpenAI / ChatGPT",
-     6
+     7
+    ],
+    [
+     "Hugging Face",
+     1
     ],
     [
      "DeepSeek",
-     2
-    ],
-    [
-     "xAI / Grok",
-     2
+     1
     ],
     [
      "Google Gemini",
      1
+    ],
+    [
+     "xAI / Grok",
+     1
     ]
    ],
-   "as_of": "2026-12-26T15:48:51+00:00"
+   "as_of": "2026-12-26T16:41:20+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 3469,
-   "ai_posts_per_hour": 210,
+   "sample_seconds": 124,
+   "posts_sampled": 3465,
+   "ai_posts_per_hour": 435,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     120
+     174
     ],
     [
      "OpenAI / ChatGPT",
-     30
+     145
     ],
     [
      "Nvidia",
-     30
+     29
     ],
     [
-     "Hugging Face",
-     30
+     "Google Gemini",
+     29
+    ],
+    [
+     "DeepSeek",
+     29
+    ],
+    [
+     "Qwen (Alibaba)",
+     29
     ]
    ],
-   "as_of": "2026-12-26T15:48:51+00:00"
+   "as_of": "2026-12-26T16:41:20+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-19T13:00:00+00:00",
+    "start": "2026-12-19T17:00:00+00:00",
     "hourly": [
-     2,
-     6,
-     7,
-     4,
      10,
      5,
      1,
@@ -232,6 +240,10 @@
      1,
      1,
      3,
+     0,
+     1,
+     3,
+     2,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -240,76 +252,76 @@
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     996
+     1721
     ],
     [
      "xAI / Grok",
-     933
-    ],
-    [
-     "Anthropic / Claude",
-     618
+     1660
     ],
     [
      "Nvidia",
-     274
+     1498
+    ],
+    [
+     "Anthropic / Claude",
+     1212
     ],
     [
      "DeepSeek",
-     141
+     171
     ],
     [
-     "Qwen (Alibaba)",
-     41
+     "Microsoft Copilot",
+     87
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 97511,
-   "mentions_usual_day": 128953,
+   "mentions_24h": 99045,
+   "mentions_usual_day": 128217,
    "talked_about": [
     {
-     "name": "OpenAI / ChatGPT",
-     "h24": 27785,
-     "usual": 37945
+     "name": "xAI / Grok",
+     "h24": 28668,
+     "usual": 29919
     },
     {
-     "name": "xAI / Grok",
-     "h24": 27705,
-     "usual": 30078
+     "name": "OpenAI / ChatGPT",
+     "h24": 27630,
+     "usual": 37794
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 19467,
-     "usual": 33433
+     "h24": 19617,
+     "usual": 32909
     },
     {
      "name": "Nvidia",
-     "h24": 14566,
-     "usual": 17371
+     "h24": 15016,
+     "usual": 17578
     },
     {
      "name": "DeepSeek",
-     "h24": 3190,
-     "usual": 3816
+     "h24": 3235,
+     "usual": 3777
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1204,
-     "usual": 1597
+     "h24": 1216,
+     "usual": 1591
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 980,
-     "usual": 1366
+     "h24": 986,
+     "usual": 1346
     },
     {
      "name": "Google Gemini",
-     "h24": 863,
-     "usual": 1180
+     "h24": 886,
+     "usual": 1147
     }
    ],
-   "as_of": "2026-12-26T12:49:12+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-26T16:41:20+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -322,56 +334,56 @@
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1816,
+    "stars": 1817,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 1469,
+    "stars": 1550,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1214,
+    "stars": 1216,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1189,
+    "stars": 1211,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1025,
+    "stars": 1033,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 829,
+    "stars": 831,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 682,
+    "stars": 684,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 510,
+    "stars": 524,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
