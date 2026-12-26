@@ -265,6 +265,140 @@
  },
  "topics": [
   {
+   "id": "t-yougov-western-distrust-ai",
+   "title": "Up to 80% in six Western countries have little or no confidence AI companies will develop AI responsibly, YouGov poll reported by The Guardian finds",
+   "updated": "2026-12-26",
+   "confidence": "unconfirmed",
+   "status": "The Guardian's report of a December YouGov poll (26 Dec), relayed by The Next Web; YouGov's own release not found",
+   "editor": "TechniHub editor",
+   "summary": "Between 62% and 80% of people in Denmark, France, Germany, Italy, the UK and the US have little or no confidence that AI companies will develop the technology responsibly, according to a December YouGov poll reported by The Guardian on 26 Dec 2026 and relayed by The Next Web. Between 20% and 32% rank AI among the three most likely causes of human extinction, about double last year's share, the reports say. In every country 54% to 61% backed slowing AI development without stopping it.",
+   "known": [
+    [
+     "Between 49% (France) and 71% (UK) said AI companies face too little regulation; only 3% to 11% said too much.",
+     "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation"
+    ],
+    [
+     "39% to 53% were pessimistic about AI's effect on society, against 17% to 24% who were optimistic.",
+     "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation"
+    ],
+    [
+     "YouGov's own September survey of Britons found 79% had little or no confidence in AI companies to develop AI responsibly.",
+     "https://yougov.com/en-gb/articles/55587-britons-are-increasingly-worried-about-the-impact-of-ai"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The reports do not give the poll's fieldwork dates or sample sizes, and YouGov's own release of the six-country results was not found.",
+     "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation"
+    ]
+   ],
+   "claims": [
+    [
+     "YouGov's Matthew Smith wrote of the British results: \"Public attitudes towards AI are typified by negativity.\"",
+     "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation"
+    ]
+   ],
+   "act": ""
+  },
+  {
+   "id": "t-anthropic-speed-limit-pilot",
+   "title": "Anthropic says unchecked AI self-improvement \"could yield ever more capable models faster than humans can verify that they are safe\"; its first 14-day pause on a new model cut capabilities-research use by about 98%",
+   "updated": "2026-12-26",
+   "status": "Company report (21 Dec); preliminary figures, not independently checked; via trade press",
+   "editor": "TechniHub editor",
+   "summary": "Anthropic said on 21 Dec 2026 that without oversight, recursive self-improvement \"could yield ever more capable models faster than humans can verify that they are safe\", as it reported preliminary results of its first 14-day waiting period on a new frontier model, Model 8. Anthropic says about 0.3% of Model 8's usage in that period went to the capabilities research the pause targeted, against roughly 12% for its previous model, Model 7, in its first 14 days, a cut of roughly 98%. It says violations it found were \"generally minor and unintentional\", and that it lifted a rule keeping Model 8's math and science results out of training because it \"can't yet enforce this rule reliably\".",
+   "known": [
+    [
+     "Anthropic says it finished training Model 8 on 3 Dec and applied the waiting period although it was unsure the model met the bar, having \"erred on the side of restraint\".",
+     "https://www.anthropic.com/news/piloting-a-speed-limit"
+    ],
+    [
+     "Anthropic says Model 8 was \"substantially better at writing kernels\" than its previous model.",
+     "https://www.anthropic.com/news/piloting-a-speed-limit"
+    ],
+    [
+     "Examples of violations Anthropic gives: a team briefly used Model 8 on a training-environment simulator, and a researcher started an automated search for compute multipliers before realising the policy applied.",
+     "https://www.anthropic.com/news/piloting-a-speed-limit"
+    ],
+    [
+     "Anthropic says it is sharing a redacted version of the internal policy and will have its own researchers red-team it for loopholes.",
+     "https://www.anthropic.com/news/piloting-a-speed-limit"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The figures are Anthropic's own preliminary estimates; no outside party has verified them.",
+     "https://www.anthropic.com/news/piloting-a-speed-limit"
+    ],
+    [
+     "Anthropic has not said which product, if any, Model 8 will become, or how its capabilities compare with other companies' models.",
+     "https://www.anthropic.com/news/piloting-a-speed-limit"
+    ]
+   ],
+   "claims": [
+    [
+     "Anthropic calls the pilot \"a proof of concept\" and says it has \"cautious optimism\" that laws requiring such delays could work.",
+     "https://www.anthropic.com/news/piloting-a-speed-limit"
+    ],
+    [
+     "Anthropic describes the waiting period as a small step toward a \"speed limit\" on using AI to build more advanced AI, Let's Data Science reports.",
+     "https://letsdatascience.com/news/anthropic-reports-first-results-from-14-day-ai-self-improvem-ec0565db"
+    ]
+   ],
+   "act": ""
+  },
+  {
+   "id": "t-papercut-ai-generated-attacks",
+   "title": "PaperCut warns \"complex AI generated multi-step attacks\" are being used against its NG/MF print servers; tells customers to consider taking internet-facing servers offline before fixes on 29 Dec",
+   "updated": "2026-12-26",
+   "status": "Company security notice (24 Dec); The Hacker News and eSentire (via trade press)",
+   "editor": "TechniHub editor",
+   "summary": "Print-management software maker PaperCut said on 24 Dec 2026 that \"complex AI generated multi-step attacks are currently being developed and used against PaperCut NG/MF\" and that it is aware of targeted exploitation of servers reachable from the internet. PaperCut calls it \"the second significant AI-assisted attack targeting PaperCut in the past few months\" and says the exploit chains link several still-undisclosed flaws. Fixes in versions 26.0.8 and 25.0.15 are scheduled for 23:00 UTC on 28 Dec (10:00 AEDT on 29 Dec); until then PaperCut advises customers to \"consider taking internet-facing servers off the internet now\" and check for signs of compromise.",
+   "known": [
+    [
+     "PaperCut says the fixes address exploit chains found by Anthropic's security research lab and outside experts; Anthropic's researchers used Claude to identify potential exploits and reproduce them in a lab, and reported them under coordinated disclosure.",
+     "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+    ],
+    [
+     "PaperCut says fixes cannot be backported to version 24 or earlier, and versions 26.0.7 and 25.0.14 do not contain the full fix.",
+     "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+    ],
+    [
+     "PaperCut Hive, PaperCut Pocket, Mobility Print and Print Deploy are not affected, the company says.",
+     "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+    ],
+    [
+     "Signs of compromise listed include unknown admin or user accounts, unexpected plugins in the server's lib-ext folder, missing or edited server.log files and unexpected outbound connections.",
+     "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "PaperCut has not published CVE numbers or technical details, said how many servers were compromised, or identified the attackers.",
+     "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    ],
+    [
+     "No technical evidence has been published showing how AI was used to build the attacks.",
+     "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    ],
+    [
+     "eSentire reports no confirmed exploitation among its own customers so far.",
+     "https://www.esentire.com/security-advisories/papercut-ng-mf-zero-day-vulnerabilities-exploited-in-ai-assisted-attacks"
+    ]
+   ],
+   "claims": [
+    [
+     "PaperCut says it received \"confidential briefings\" from security intelligence groups about the attacks.",
+     "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+    ],
+    [
+     "eSentire says the attackers appear to have timed the campaign for reduced holiday staffing, and advises treating any internet-reachable server as potentially compromised until reviewed.",
+     "https://www.esentire.com/security-advisories/papercut-ng-mf-zero-day-vulnerabilities-exploited-in-ai-assisted-attacks"
+    ]
+   ],
+   "act": "Organisations running PaperCut NG or MF can block inbound internet access to the servers now, check the listed signs of compromise and plan to upgrade to 26.0.8 or 25.0.15 as soon as it ships."
+  },
+  {
    "id": "t-king-christmas-ai-warning",
    "title": "King Charles warns in his Christmas address that AI's potential is \"almost limitless\", for \"tremendous good and also for great harm\"",
    "updated": "2026-12-26",
