@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26T03:51:02+00:00",
+ "generated_at": "2026-12-26T04:50:50+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 442,
- "new_7d": 9,
- "new_14d": 21,
+ "models_listed": 443,
+ "new_7d": 10,
+ "new_14d": 22,
  "free_models": 6,
  "open_weight_share_pct": 42,
  "median_price_in": 0.5,
@@ -97,6 +97,26 @@
     "text"
    ],
    "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+  },
+  {
+   "id": "tencent/hy4.1-flash:tee",
+   "name": "Hy4.1 flash (TEE)",
+   "maker": "Tencent",
+   "org": "tencent",
+   "added": "2026-12-24",
+   "in": 0.15,
+   "out": 0.6,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text",
+    "image"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/tencent/hy4.1-flash:tee"
   },
   {
    "id": "tencent/hy4.1-flash",
@@ -467,26 +487,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:tee"
-  },
-  {
-   "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-   "name": "DeepSeek V4.1 Flash 1214 (batch)",
-   "maker": "DeepSeek",
-   "org": "deepseek",
-   "added": "2026-12-14",
-   "in": 0.026,
-   "out": 0.151,
-   "free": false,
-   "context": 1048576,
-   "open": true,
-   "inputs": [
-    "text",
-    "image"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
   }
  ],
  "newest_by_company": [

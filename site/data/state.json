@@ -17,8 +17,8 @@
   ],
   "mistral": [
    "Mistral AI",
-   "degraded",
-   "our measurement, slow (> 3000 ms)"
+   "up",
+   "our measurement"
   ],
   "deepseek": [
    "DeepSeek",
@@ -42,6 +42,11 @@
   ]
  },
  "cves": {
+  "CVE-2026-160128": [
+   "llm",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-160128"
+  ],
   "CVE-2026-159657": [
    "openai",
    "HIGH",

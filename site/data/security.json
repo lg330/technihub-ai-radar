@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-26T03:46:17+00:00",
+ "generated_at": "2026-12-26T04:46:14+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-160128",
+   "keyword": "llm",
+   "published": "2026-12-26T04:18:13.837",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedRespon",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128"
+  },
   {
    "id": "CVE-2026-159662",
    "keyword": "openai",

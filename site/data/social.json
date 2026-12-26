@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-26T03:48:34+00:00",
+ "generated_at": "2026-12-26T04:48:21+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 706,
-   "stories_7d": 7297,
+   "stories_24h": 709,
+   "stories_7d": 7281,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     16
+     17
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,15 +32,15 @@
      1
     ]
    ],
-   "as_of": "2026-12-26T03:48:34+00:00"
+   "as_of": "2026-12-26T04:48:21+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3321,
-   "ai_posts_per_hour": 90,
+   "posts_sampled": 2215,
+   "ai_posts_per_hour": 120,
    "spikes": {},
    "most_mentioned": [
     [
@@ -50,21 +50,21 @@
     [
      "OpenAI / ChatGPT",
      30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-26T03:48:34+00:00"
+   "as_of": "2026-12-26T04:48:21+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-19T01:00:00+00:00",
+    "start": "2026-12-19T05:00:00+00:00",
     "hourly": [
-     0,
-     1,
-     1,
-     1,
      0,
      2,
      1,
@@ -228,7 +228,11 @@
      3,
      0,
      7,
-     2
+     3,
+     1,
+     1,
+     0,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -236,76 +240,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1137
+     1170
     ],
     [
      "OpenAI / ChatGPT",
-     1032
+     934
     ],
     [
      "Anthropic / Claude",
-     711
+     641
     ],
     [
      "Nvidia",
-     596
+     342
     ],
     [
      "DeepSeek",
-     101
+     124
     ],
     [
      "Microsoft Copilot",
-     34
+     44
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 98719,
-   "mentions_usual_day": 130131,
+   "mentions_24h": 98711,
+   "mentions_usual_day": 130053,
    "talked_about": [
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 29104,
-     "usual": 38416
+     "h24": 28664,
+     "usual": 38291
     },
     {
      "name": "xAI / Grok",
-     "h24": 26160,
-     "usual": 30032
+     "h24": 26742,
+     "usual": 30109
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 19568,
-     "usual": 34181
+     "h24": 19683,
+     "usual": 34006
     },
     {
      "name": "Nvidia",
-     "h24": 15738,
-     "usual": 17136
+     "h24": 15577,
+     "usual": 17322
     },
     {
      "name": "DeepSeek",
-     "h24": 3191,
-     "usual": 3882
+     "h24": 3161,
+     "usual": 3873
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1265,
-     "usual": 1606
+     "h24": 1254,
+     "usual": 1609
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1067,
-     "usual": 1399
+     "h24": 1010,
+     "usual": 1389
     },
     {
      "name": "Meta AI / Llama",
-     "h24": 866,
-     "usual": 900
+     "h24": 850,
+     "usual": 903
     }
    ],
-   "as_of": "2026-12-26T00:48:38+00:00",
-   "requests_today": 25,
+   "as_of": "2026-12-26T04:48:21+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
@@ -325,30 +329,30 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1161,
+    "stars": 1164,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 950,
+    "stars": 955,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
-    "name": "erfanzar/inferrax",
-    "url": "https://github.com/erfanzar/inferrax",
-    "stars": 802,
-    "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-    "created": "2026-12-22"
-   },
-   {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 795,
+    "stars": 833,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
+   },
+   {
+    "name": "erfanzar/inferrax",
+    "url": "https://github.com/erfanzar/inferrax",
+    "stars": 803,
+    "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
@@ -360,14 +364,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 464,
+    "stars": 541,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "danielwh2/dormer",
     "url": "https://github.com/danielwh2/dormer",
-    "stars": 417,
+    "stars": 418,
     "about": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
     "created": "2026-12-23"
    }
