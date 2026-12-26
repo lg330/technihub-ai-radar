@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-26T19:48:36+00:00",
+ "generated_at": "2026-12-26T20:48:08+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 731,
-   "stories_7d": 6896,
+   "stories_24h": 724,
+   "stories_7d": 6882,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     19
+     16
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,47 +32,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-26T19:48:36+00:00"
+   "as_of": "2026-12-26T20:48:08+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 3399,
-   "ai_posts_per_hour": 387,
+   "sample_seconds": 120,
+   "posts_sampled": 4399,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
-     "Nvidia",
-     149
-    ],
-    [
-     "OpenAI / ChatGPT",
-     119
-    ],
-    [
      "Anthropic / Claude",
-     60
+     150
     ],
     [
      "xAI / Grok",
+     120
+    ],
+    [
+     "OpenAI / ChatGPT",
      60
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-26T19:48:36+00:00"
+   "as_of": "2026-12-26T20:48:08+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-19T17:00:00+00:00",
+    "start": "2026-12-19T21:00:00+00:00",
     "hourly": [
-     10,
-     5,
-     1,
-     3,
      4,
      1,
      1,
@@ -236,84 +232,88 @@
      1,
      3,
      2,
-     0
+     1,
+     0,
+     1,
+     0,
+     3
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     1721
+     "xAI / Grok",
+     1565
     ],
     [
-     "xAI / Grok",
-     1660
+     "OpenAI / ChatGPT",
+     1347
     ],
     [
      "Nvidia",
-     1498
+     1100
     ],
     [
      "Anthropic / Claude",
-     1212
+     977
     ],
     [
      "DeepSeek",
-     171
+     137
     ],
     [
      "Microsoft Copilot",
-     87
+     65
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 99045,
-   "mentions_usual_day": 128217,
+   "mentions_24h": 100986,
+   "mentions_usual_day": 127613,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 28668,
-     "usual": 29919
+     "h24": 29932,
+     "usual": 29904
     },
     {
      "name": "OpenAI / ChatGPT",
      "h24": 27630,
-     "usual": 37794
+     "usual": 37702
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 19617,
-     "usual": 32909
+     "h24": 19810,
+     "usual": 32382
     },
     {
      "name": "Nvidia",
-     "h24": 15016,
-     "usual": 17578
+     "h24": 15270,
+     "usual": 17642
     },
     {
      "name": "DeepSeek",
-     "h24": 3235,
-     "usual": 3777
+     "h24": 3369,
+     "usual": 3765
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1216,
-     "usual": 1591
+     "h24": 1207,
+     "usual": 1596
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 986,
-     "usual": 1346
+     "h24": 1050,
+     "usual": 1328
     },
     {
      "name": "Google Gemini",
-     "h24": 886,
-     "usual": 1147
+     "h24": 912,
+     "usual": 1120
     }
    ],
-   "as_of": "2026-12-26T16:41:20+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-26T20:48:08+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
@@ -326,7 +326,7 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 1818,
+    "stars": 1887,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
@@ -340,7 +340,7 @@
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1274,
+    "stars": 1282,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
@@ -354,28 +354,28 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1060,
+    "stars": 1067,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 840,
+    "stars": 844,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 686,
+    "stars": 687,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 553,
+    "stars": 556,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
