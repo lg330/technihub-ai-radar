@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-26T18:48:44+00:00",
+ "generated_at": "2026-12-26T19:48:36+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 728,
-   "stories_7d": 6938,
+   "stories_24h": 731,
+   "stories_7d": 6896,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     20
+     19
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,31 +32,35 @@
      1
     ]
    ],
-   "as_of": "2026-12-26T18:48:44+00:00"
+   "as_of": "2026-12-26T19:48:36+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 121,
-   "posts_sampled": 3645,
-   "ai_posts_per_hour": 238,
+   "posts_sampled": 3399,
+   "ai_posts_per_hour": 387,
    "spikes": {},
    "most_mentioned": [
     [
+     "Nvidia",
+     149
+    ],
+    [
      "OpenAI / ChatGPT",
-     179
+     119
     ],
     [
      "Anthropic / Claude",
-     30
+     60
     ],
     [
-     "Nvidia",
-     30
+     "xAI / Grok",
+     60
     ]
    ],
-   "as_of": "2026-12-26T18:48:44+00:00"
+   "as_of": "2026-12-26T19:48:36+00:00"
   },
   "x": {
    "ok": true,
@@ -320,6 +324,13 @@
   "since": "2026-12-19",
   "repos": [
    {
+    "name": "context-dot-dev/blood-browser",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "stars": 1818,
+    "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "created": "2026-12-25"
+   },
+   {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
     "stars": 1817,
@@ -327,51 +338,44 @@
     "created": "2026-12-19"
    },
    {
-    "name": "context-dot-dev/blood-browser",
-    "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 1730,
-    "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-    "created": "2026-12-25"
-   },
-   {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1261,
+    "stars": 1274,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1219,
+    "stars": 1220,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1052,
+    "stars": 1060,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 839,
+    "stars": 840,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 685,
+    "stars": 686,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 543,
+    "stars": 553,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
