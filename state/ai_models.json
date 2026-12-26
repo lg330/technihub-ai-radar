@@ -1,46 +1,32 @@
 {
  "cohere": {
   "bad": [],
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "model": "north-mini-code-1.0"
  },
  "google": {
   "bad": [
-   "gemini-2.5-flash-lite",
-   "gemini-3.1-flash-lite"
+   "gemini-2.5-flash-lite"
   ],
-  "day": "2026-12-25",
-  "model": "gemini-3.5-flash-lite"
+  "day": "2026-12-26",
+  "model": "gemini-3.1-flash-lite"
  },
  "mistral": {
   "bad": [],
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "model": "ministral-3b-2512"
  },
  "nvidia": {
   "bad": [
    "minimaxai/minimax-m3.1-flash",
    "z-ai/glm-5.3-flash",
-   "nvidia/nemotron-3.5-decision-8b",
-   "qwen/qwen4-35b-a3b",
-   "fastino/gliner2-pii",
-   "google/gemma-3-4b-it",
-   "google/gemma-3-12b-it",
-   "bigcode/starcoder2-15b",
-   "poolside/laguna-xs-2.1",
-   "moonshotai/kimi-k3.1-pro",
-   "stepfun-ai/step-5-preview",
-   "nvidia/nemotron-3.5-bolt-e4b",
-   "perplexity-ai/pplx-decider-v1.3",
-   "nvidia/ising-calibration-1.5-31b",
-   "nvidia/nemotron-3-ultra-550b-a55b"
+   "nvidia/nemotron-3.5-decision-8b"
   ],
-  "day": "2026-12-25",
-  "model": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  "day": "2026-12-26"
  },
  "openrouter": {
   "bad": [],
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "model": "z-ai/glm-5.3:free"
  }
 }
