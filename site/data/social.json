@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T09:41:20+00:00",
+ "generated_at": "2026-12-26T10:48:10+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 722,
-   "stories_7d": 7249,
+   "stories_24h": 732,
+   "stories_7d": 7225,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     21
+     22
     ],
     [
      "OpenAI / ChatGPT",
-     6
+     8
     ],
     [
      "Google Gemini",
@@ -32,31 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-26T09:41:20+00:00"
+   "as_of": "2026-12-26T10:48:10+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3026,
-   "ai_posts_per_hour": 240,
+   "posts_sampled": 1628,
+   "ai_posts_per_hour": 150,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     180
-    ],
-    [
-     "Hugging Face",
+     "DeepSeek",
      30
     ],
     [
-     "Microsoft Copilot",
+     "OpenAI / ChatGPT",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
+    ],
+    [
+     "Qwen (Alibaba)",
+     30
+    ],
+    [
+     "Anthropic / Claude",
      30
     ]
    ],
-   "as_of": "2026-12-26T09:41:20+00:00"
+   "as_of": "2026-12-26T10:48:10+00:00"
   },
   "x": {
    "ok": true,
@@ -322,56 +330,56 @@
    {
     "name": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1810,
+    "stars": 1811,
     "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
     "created": "2026-12-19"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1182,
+    "stars": 1187,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1012,
+    "stars": 1038,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
-    "name": "thom-heinrich/piratecontextprotocol",
-    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 981,
-    "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
-    "created": "2026-12-20"
-   },
-   {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 908,
+    "stars": 1017,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
+    "name": "thom-heinrich/piratecontextprotocol",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "stars": 987,
+    "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
+    "created": "2026-12-20"
+   },
+   {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 812,
+    "stars": 816,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 672,
+    "stars": 673,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "danielwh2/dormer",
     "url": "https://github.com/danielwh2/dormer",
-    "stars": 422,
+    "stars": 423,
     "about": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
     "created": "2026-12-23"
    }
