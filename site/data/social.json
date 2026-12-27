@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T11:44:27+00:00",
+ "generated_at": "2026-12-27T11:49:49+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 661,
+   "stories_24h": 660,
    "stories_7d": 6866,
    "spikes": {},
    "most_mentioned": [
@@ -32,15 +32,15 @@
      1
     ]
    ],
-   "as_of": "2026-12-27T11:44:27+00:00"
+   "as_of": "2026-12-27T11:49:49+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2115,
-   "ai_posts_per_hour": 210,
+   "posts_sampled": 2486,
+   "ai_posts_per_hour": 150,
    "spikes": {},
    "most_mentioned": [
     [
@@ -49,10 +49,18 @@
     ],
     [
      "Anthropic / Claude",
-     90
+     60
+    ],
+    [
+     "OpenAI / ChatGPT",
+     60
+    ],
+    [
+     "Nvidia",
+     30
     ]
    ],
-   "as_of": "2026-12-27T11:44:27+00:00"
+   "as_of": "2026-12-27T11:49:49+00:00"
   },
   "x": {
    "ok": true,
@@ -345,14 +353,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 2667,
+    "stars": 2671,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1506,
+    "stars": 1507,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
@@ -373,7 +381,7 @@
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 884,
+    "stars": 886,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
