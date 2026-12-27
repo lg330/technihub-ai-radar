@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T17:53:24+00:00",
+ "generated_at": "2026-12-27T18:47:42+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -84,8 +84,32 @@
   }
  ],
  "headlines_24h": 10,
- "headlines_7d_sample": 208,
+ "headlines_7d_sample": 209,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "chatgpt",
+   "count": 3,
+   "prev": 5,
+   "lift": 10.4,
+   "examples": [
+    {
+     "title": "The important ChatGPT security settings you should be using",
+     "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
+     "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Claude Or ChatGPT? Here's why you should actually use both",
+     "url": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
+     "domain": "Engadget"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }

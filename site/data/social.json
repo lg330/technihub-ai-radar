@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T17:53:50+00:00",
+ "generated_at": "2026-12-27T18:48:21+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 700,
-   "stories_7d": 6810,
+   "stories_24h": 720,
+   "stories_7d": 6785,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,43 +32,31 @@
      1
     ]
    ],
-   "as_of": "2026-12-27T17:53:50+00:00"
+   "as_of": "2026-12-27T18:48:21+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 3529,
-   "ai_posts_per_hour": 536,
+   "sample_seconds": 120,
+   "posts_sampled": 3626,
+   "ai_posts_per_hour": 420,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     179
+     240
     ],
     [
      "OpenAI / ChatGPT",
-     149
+     120
     ],
     [
      "Nvidia",
      60
-    ],
-    [
-     "xAI / Grok",
-     60
-    ],
-    [
-     "Microsoft Copilot",
-     60
-    ],
-    [
-     "DeepSeek",
-     30
     ]
    ],
-   "as_of": "2026-12-27T17:53:50+00:00"
+   "as_of": "2026-12-27T18:48:21+00:00"
   },
   "x": {
    "ok": true,
@@ -334,42 +322,42 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 3033,
+    "stars": 3076,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "superdesk-one/superdesk",
     "url": "https://github.com/superdesk-one/superdesk",
-    "stars": 1799,
+    "stars": 1866,
     "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
     "created": "2026-12-20"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1572,
+    "stars": 1588,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1273,
+    "stars": 1274,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1159,
+    "stars": 1161,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 925,
+    "stars": 934,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -383,7 +371,7 @@
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 649,
+    "stars": 651,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
