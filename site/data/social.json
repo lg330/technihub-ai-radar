@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-26T23:48:22+00:00",
+ "generated_at": "2026-12-27T00:48:16+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 707,
-   "stories_7d": 6845,
+   "stories_24h": 698,
+   "stories_7d": 6839,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     15
+     14
     ],
     [
      "OpenAI / ChatGPT",
-     8
+     7
     ],
     [
      "Qwen (Alibaba)",
@@ -32,39 +32,51 @@
      1
     ]
    ],
-   "as_of": "2026-12-26T23:48:22+00:00"
+   "as_of": "2026-12-27T00:48:16+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 3185,
-   "ai_posts_per_hour": 90,
+   "sample_seconds": 121,
+   "posts_sampled": 3509,
+   "ai_posts_per_hour": 208,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
+     "OpenAI / ChatGPT",
      60
     ],
     [
-     "Perplexity",
+     "Nvidia",
+     30
+    ],
+    [
+     "Anthropic / Claude",
+     30
+    ],
+    [
+     "Hugging Face",
+     30
+    ],
+    [
+     "xAI / Grok",
+     30
+    ],
+    [
+     "Meta AI / Llama",
      30
     ]
    ],
-   "as_of": "2026-12-26T23:48:22+00:00"
+   "as_of": "2026-12-27T00:48:16+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-19T21:00:00+00:00",
+    "start": "2026-12-20T01:00:00+00:00",
     "hourly": [
-     4,
-     1,
-     1,
-     1,
      6,
      0,
      0,
@@ -228,7 +240,11 @@
      0,
      1,
      0,
-     3
+     3,
+     1,
+     2,
+     0,
+     2
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -236,76 +252,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1565
+     1586
     ],
     [
      "OpenAI / ChatGPT",
-     1347
-    ],
-    [
-     "Nvidia",
-     1100
+     1019
     ],
     [
      "Anthropic / Claude",
-     977
+     747
+    ],
+    [
+     "Nvidia",
+     565
     ],
     [
      "DeepSeek",
-     137
+     124
     ],
     [
      "Microsoft Copilot",
-     65
+     49
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 100986,
-   "mentions_usual_day": 127613,
+   "mentions_24h": 102665,
+   "mentions_usual_day": 127002,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 29932,
-     "usual": 29904
+     "h24": 31266,
+     "usual": 29642
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 27630,
-     "usual": 37702
+     "h24": 27691,
+     "usual": 37624
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 19810,
-     "usual": 32382
+     "h24": 19792,
+     "usual": 32052
     },
     {
      "name": "Nvidia",
-     "h24": 15270,
-     "usual": 17642
+     "h24": 15496,
+     "usual": 17777
     },
     {
      "name": "DeepSeek",
-     "h24": 3369,
-     "usual": 3765
+     "h24": 3421,
+     "usual": 3743
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1207,
-     "usual": 1596
+     "h24": 1204,
+     "usual": 1591
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1050,
-     "usual": 1328
+     "h24": 1084,
+     "usual": 1306
     },
     {
      "name": "Google Gemini",
-     "h24": 912,
-     "usual": 1120
+     "h24": 931,
+     "usual": 1101
     }
    ],
-   "as_of": "2026-12-26T20:48:08+00:00",
-   "requests_today": 150,
+   "as_of": "2026-12-27T00:48:16+00:00",
+   "requests_today": 25,
    "daily_cap": 150
   }
  },
@@ -313,47 +329,40 @@
  "urgent": [],
  "github": {
   "ok": true,
-  "since": "2026-12-19",
+  "since": "2026-12-20",
   "repos": [
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 2045,
+    "stars": 2095,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
-    "name": "Sudhendra/pretrain-index",
-    "url": "https://github.com/Sudhendra/pretrain-index",
-    "stars": 1817,
-    "about": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/S",
-    "created": "2026-12-19"
-   },
-   {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1324,
+    "stars": 1334,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1227,
+    "stars": 1229,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1088,
+    "stars": 1093,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 852,
+    "stars": 854,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -367,9 +376,16 @@
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 581,
+    "stars": 586,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
+   },
+   {
+    "name": "danielwh2/dormer",
+    "url": "https://github.com/danielwh2/dormer",
+    "stars": 447,
+    "about": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+    "created": "2026-12-23"
    }
   ]
  },

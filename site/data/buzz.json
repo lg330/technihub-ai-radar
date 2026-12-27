@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-26T23:50:49+00:00",
- "score": 62,
+ "generated_at": "2026-12-27T00:50:47+00:00",
+ "score": 63,
  "parts": {
   "news": {
    "ready": true,
-   "now": 15,
-   "usual": 37.2,
+   "now": 14,
+   "usual": 34.7,
    "ratio": 0.4
   },
   "hn": {
    "ready": true,
-   "now": 707,
-   "usual": 978,
-   "ratio": 0.72
+   "now": 698,
+   "usual": 977,
+   "ratio": 0.71
   },
   "bluesky": {
    "ready": true,
-   "now": 2.27,
-   "usual": 3.93,
+   "now": 2.33,
+   "usual": 3.9,
    "unit": "AI mentions per 1,000 posts",
-   "ratio": 0.58
+   "ratio": 0.6
   },
   "x": {
    "ready": true,
-   "now": 100986,
-   "usual": 127613,
+   "now": 102665,
+   "usual": 127002,
    "unit": "posts a day",
-   "ratio": 0.79
+   "ratio": 0.81
   }
  },
  "parts_ready": [
@@ -250,6 +250,16 @@
     "hn": 0.72,
     "bluesky": 0.58,
     "x": 0.79
+   }
+  },
+  {
+   "d": "2026-12-27",
+   "score": 63,
+   "parts": {
+    "news": 0.4,
+    "hn": 0.71,
+    "bluesky": 0.6,
+    "x": 0.81
    }
   }
  ],
