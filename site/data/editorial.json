@@ -265,6 +265,199 @@
  },
  "topics": [
   {
+   "id": "t-facestealer-us-chatbots",
+   "title": "North Korean FaceStealer hackers used ChatGPT, Gemini, Claude and Grok at \"nearly every stage\" of a scheme the FBI ties to over $400M in stolen crypto, WSJ reports",
+   "updated": "2026-12-27",
+   "confidence": "unconfirmed",
+   "status": "One outlet's investigation (The Wall Street Journal, 25 Dec) of the hackers' servers, relayed by The Next Web and Anadolu; FBI and Justice Department figures are official",
+   "editor": "TechniHub editor",
+   "summary": "North Korean operatives in the scheme the FBI calls FaceStealer used OpenAI's ChatGPT, Google's Gemini, Anthropic's Claude and xAI's Grok at nearly every stage of an operation that hit more than 1,400 victims, The Wall Street Journal reported on 25 Dec 2026 from data on the hackers' own servers. The FBI says the scheme stole more than $400 million in cryptocurrency, and the Justice Department said in November that the hackers used AI to make deepfake videos of well-known crypto figures. According to the Journal, the chatbots helped write password-stealing malware, set up fake meeting links and pick and lure victims.",
+   "known": [
+    [
+     "The Justice Department said the FaceStealer scheme stole more than $400 million in crypto over 18 months; the FBI seized the cloud infrastructure and more than 900 webcam videos of victims under a warrant.",
+     "https://justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency"
+    ],
+    [
+     "The hackers take over a victim's contact's account and send a fake video-call invite with no working audio; the \"fix\" the victim is told to install is malware that secretly records their webcam for use against the next target, The Next Web reports from the Journal.",
+     "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    ],
+    [
+     "By the Journal's count of the hackers' browsing history, they visited Gemini on 121 days, ChatGPT on 107, Claude on 49 and Grok on 39.",
+     "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    ],
+    [
+     "Symantec found the hackers also built an AI tool that wrote psychological profiles of victims to choose whom to impersonate, the report says.",
+     "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    ],
+    [
+     "Some models refused requests, including for malware-like code; the hackers tried workarounds such as posing as a company's technology chief, the report says.",
+     "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    ],
+    [
+     "The server the Journal examined stayed online until 12 Dec and gained more than 50 victims in its final week.",
+     "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    ],
+    [
+     "A separate North Korean group compromised at least five Binance workers, including two executives; Binance says it remediated the intrusions and found no evidence of loss of funds, and the Journal found nothing linking FaceStealer to October's $6 billion Binance theft.",
+     "https://letsdatascience.com/news/wsj-north-korean-facestealer-hackers-used-gemini-claude-chat-d51d8416"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The chatbot details come from the Journal's own analysis of server data, including conversation titles; The Next Web says it has not verified that data independently.",
+     "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    ],
+    [
+     "How much of the $400 million theft depended on the chatbots has not been reported.",
+     "https://tribune.com.pk/story/2647524/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report"
+    ]
+   ],
+   "claims": [
+    [
+     "OpenAI and Anthropic told the Journal they closed accounts linked to FaceStealer earlier this year; Google said it bans use of its AI for cyberattacks; xAI did not respond.",
+     "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+    ],
+    [
+     "Symantec's Vikram Thakur said what stood out was \"the sheer volume of data that the attackers have access to\".",
+     "https://letsdatascience.com/news/wsj-north-korean-facestealer-hackers-used-gemini-claude-chat-d51d8416"
+    ]
+   ],
+   "act": "If someone you know sends a video-call link and asks you to install a fix when the audio fails, do not install it; confirm with them by another channel first."
+  },
+  {
+   "id": "t-chainalysis-record-crypto-theft-ai",
+   "title": "Chainalysis: crypto theft hit a record $10 billion in 2026, North Korea-linked hackers took nearly $8 billion, and exploits rose after open-weight AI model releases",
+   "updated": "2026-12-27",
+   "status": "Company report (Chainalysis, 17 Dec), via trade press (Cointelegraph, e27); TRM Labs figures (14 Dec) via IBTimes",
+   "editor": "TechniHub editor",
+   "summary": "More than $10 billion in crypto was stolen from January to early December 2026, a record and more than double 2025's $4.34 billion, Chainalysis said on 17 Dec 2026, with suspected North Korean hackers behind nearly $8 billion, about 86% of the value, across 41 attacks. Chainalysis says \"open-weight AI model releases coincided with a rise in crypto exploits\" and that AI \"may be\" contributing to a higher baseline of attacks. Recorded compromises rose from about two a week in spring to more than four a week by autumn, it says.",
+   "known": [
+    [
+     "Chainalysis counted more than 350 hacks of crypto services as of early December, the most since its tracking began in 2021.",
+     "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+    ],
+    [
+     "The $6.4 billion Binance hack in October accounted for about 65% of 2026 losses, Chainalysis says; the FBI attributes it to North Korean state hackers it calls TraderTraitor, and North Korea denies responsibility.",
+     "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+    ],
+    [
+     "Chainalysis says code-related exploits \"spiked following major open-weight model releases\".",
+     "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+    ],
+    [
+     "Chainalysis cites the Coldcard firmware compromise, with more than $100 million in Bitcoin losses, whose first thefts began two days after Moonshot AI released Kimi K3 in July; the five-year-old flaw had reportedly survived at least 15 security reviews.",
+     "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+    ],
+    [
+     "TRM Labs separately estimated North Korea's 2026 haul at $7.4 billion through 7 Dec, 83% of global crypto theft by value, and named AI as a possible factor it could not measure.",
+     "https://www.ibtimes.co.uk/north-korea-crypto-theft-2026-trm-labs-report-1839393"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Chainalysis does not show that AI caused any specific hack; it reports that exploits rose after open-weight model releases.",
+     "https://e27.co/crypto-exploits-doubled-as-open-weight-ai-models-spread-chainalysis-finds-20261221/"
+    ],
+    [
+     "Coinkite, Coldcard's maker, calls AI-assisted discovery of the flaw \"plausible but unconfirmed\", Cointelegraph reports.",
+     "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+    ]
+   ],
+   "claims": [
+    [
+     "Chainalysis's Jardine said AI tools \"amplify the effectiveness of skilled cyber threat actors and lower the barriers to entry\".",
+     "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+    ],
+    [
+     "Chainalysis said there was \"significant evidence of the use of automation\" by North Korean hackers, which neither confirms nor rules out autonomous AI, Cointelegraph reports.",
+     "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+    ]
+   ],
+   "act": ""
+  },
+  {
+   "id": "t-bbva-ai-agent-passwords",
+   "title": "BBVA tells customers it \"will not be responsible for the decisions, actions, or errors\" of AI agents; anything an agent does with their password will bind them from February",
+   "updated": "2026-12-27",
+   "status": "BBVA's customer notice, as reported by Europa Press (21 Dec) via Demócrata and The Next Web; Spanish-language source",
+   "editor": "TechniHub editor",
+   "summary": "Spain's BBVA has told customers it \"will not be responsible for the decisions, actions, or errors\" of third-party AI agents they use, and that any transaction an AI tool makes with a shared password is binding on the customer, according to a contract notice reported by Europa Press on 21 Dec 2026. The clauses take effect on 24 February 2027. BBVA does not ban AI tools but says passwords are \"personal and non-transferable\", including towards AI agents and bots.",
+   "known": [
+    [
+     "BBVA says it cannot control or supervise how customers keep their passwords, how the AI systems operate or the quality of their outputs, and warns that AI tools may make mistakes or misread instructions.",
+     "https://www.democrata.es/en/economy/bbva-limits-in-its-contracts-liability-for-the-use-of-third-party-ai-agents/"
+    ],
+    [
+     "BBVA may limit, suspend or interrupt operations for security, fraud prevention or data protection, the notice says.",
+     "https://www.democrata.es/en/economy/bbva-limits-in-its-contracts-liability-for-the-use-of-third-party-ai-agents/"
+    ],
+    [
+     "Customers who disagree have two months to cancel; staying silent counts as acceptance, The Next Web reports.",
+     "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+    ],
+    [
+     "HSBC said on 16 Dec it does not permit outside AI agents to access customers' accounts; Wells Fargo and JPMorgan Chase added clauses holding customers liable for losses caused by agents they authorise, Reuters reported on 7 Dec.",
+     "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Courts have not yet ruled on liability for passwords given to AI agents; Spanish law generally caps losses for a lost or stolen payment tool at 50 euros, but not for fraud or gross negligence, The Next Web notes.",
+     "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+    ]
+   ],
+   "claims": [
+    [
+     "The clause says it does not change customers' legal rights, The Next Web reports.",
+     "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+    ]
+   ],
+   "act": "If you bank with BBVA in Spain and let an AI assistant log in or pay for you, read the new terms before 24 February 2027: from then, what the agent does with your password counts as your own instruction."
+  },
+  {
+   "id": "t-frontier-model-forum-accord",
+   "title": "Frontier Model Forum, funded by the AI labs, sets 31 Dec and 31 Jan deadlines for signatories of the White House AI safety accord; a researcher says it leaves companies \"to mark their own homework\"",
+   "updated": "2026-12-27",
+   "status": "Frontier Model Forum progress update (23 Dec), via trade press (The Next Web, 25 Dec)",
+   "editor": "TechniHub editor",
+   "summary": "The Frontier Model Forum, the industry group whose members include OpenAI, Anthropic, Google and Microsoft, said in a progress update published on 23 Dec 2026 that signatories of the White House AI safety accord will have internal assurance teams and independent outside assessors in place by 31 Dec 2026, and minimum internal standards by 31 Jan 2027. Nvidia and SpaceX's AI unit have joined, bringing the Forum to eight members, The Next Web reports; the White House said this month the companies would coordinate their accord work through the Forum. Oxford researcher Huw Roberts told Tech Policy Press the arrangement leaves the companies \"to mark their own homework\".",
+   "known": [
+    [
+     "The Forum describes four layers of oversight: internal controls, internal assurance, external assessments and independent board oversight; each signatory's board committee is to review progress by 31 Jan 2027.",
+     "https://www.frontiermodelforum.org/updates/"
+    ],
+    [
+     "The Forum plans to publish best practices on internal controls, internal assurance and external assessments in January 2027.",
+     "https://www.frontiermodelforum.org/updates/"
+    ],
+    [
+     "The accord Trump launched in September gives few details, and the Forum is writing them, The Next Web reports.",
+     "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The update sets no penalty for missed deadlines and does not say whether assessment results will be made public, The Next Web notes.",
+     "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"
+    ],
+    [
+     "Member companies pay the Forum's fees and their representatives sit on its operating board, The Next Web reports.",
+     "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"
+    ]
+   ],
+   "claims": [
+    [
+     "The Forum's executive director, Chris Meserole, said of the new members: \"Their participation will strengthen and enrich our work.\"",
+     "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"
+    ],
+    [
+     "Huw Roberts also said no other organisation is better placed to do this work today, The Next Web reports.",
+     "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules"
+    ]
+   ],
+   "act": ""
+  },
+  {
    "id": "t-yougov-western-distrust-ai",
    "title": "Up to 80% in six Western countries have little or no confidence AI companies will develop AI responsibly, YouGov poll reported by The Guardian finds",
    "updated": "2026-12-26",
