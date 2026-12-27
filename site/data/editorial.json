@@ -265,6 +265,55 @@
  },
  "topics": [
   {
+   "id": "t-singapore-breaches-ai-tools",
+   "title": "Singapore police and Cyber Security Agency say overseas hackers used AI attack tools, including ARTEX, in recent data breaches; NHG Health breach exposed data of about 1.1 million people",
+   "updated": "2026-12-27",
+   "status": "Joint police and CSA statement (27 Dec) reported by one outlet (AsiaOne, republished by Malay Mail); NHG Health breach figures from NHG Health and Synapxe statement via BleepingComputer",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "urgent": true,
+   "summary": "Singapore's police and Cyber Security Agency (CSA) said in a joint statement on 27 Dec 2026 that overseas threat actors used AI tools to carry out the recent spate of data breaches in Singapore, and that the AI attack framework ARTEX in particular was used to exploit security weaknesses, AsiaOne reports. The agencies named \"Agentic Offensive Frameworks\", which combine AI models with cybersecurity tools, such as ARTEX, CyberStrikeAI and Cairn, and said that with them \"cybercriminals can launch cyberattacks at greater speed and scale\". Breaches they cited include NHG Health's customer management system, where personal information of about 1.1 million people was accessed, and MoneyMax, Koufu and Aspial Lifestyle, among others. Police say they have identified some individuals linked to specific attacks, all based overseas, and have asked foreign law enforcement for help; no arrests have been reported.",
+   "known": [
+    [
+     "NHG Health and Synapxe said on 24 Dec that names, contact details, NRIC numbers, ages and administrative codes for chronic diseases of about 1.1 million people were exposed; they say medical records and financial information were not.",
+     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    ],
+    [
+     "NHG Health says attackers entered its customer relationship system three times in August and September 2026 through a feedback survey application, using an application weakness and a misused session key.",
+     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    ],
+    [
+     "The agencies urge organisations to use multi-factor authentication, take systems off the internet if they do not need it, keep critical backups offline and patch quickly.",
+     "https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The statement does not give the number, names or nationality of the suspects, and police say no further details can be disclosed while investigations continue.",
+     "https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa"
+    ],
+    [
+     "The statement as reported does not say which tool was used in each breach.",
+     "https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa"
+    ]
+   ],
+   "claims": [
+    [
+     "Health Minister Ong Ye Kung said the NHG attack \"may have been yet another opportunistic attack using AI tools\".",
+     "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    ],
+    [
+     "Police and CSA warn that stolen personal information \"may continue to be misused long after a data breach\".",
+     "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657"
+    ],
+    [
+     "Police say they will \"spare no effort\" in pursuing those responsible.",
+     "https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa"
+    ]
+   ],
+   "act": "If your data may be in one of these breaches, do not trust a caller or message just because it knows your personal details; police warn of travel and hotel booking, government-official impersonation and jewellery scams."
+  },
+  {
    "id": "t-china-payment-firms-ai-attack",
    "title": "Caixin: hackers using AI breached settlement accounts linked to more than 50 Chinese payment firms; one lost \"several million yuan\"",
    "updated": "2026-12-27",
