@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T18:48:21+00:00",
+ "generated_at": "2026-12-27T19:48:18+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 720,
-   "stories_7d": 6785,
+   "stories_24h": 722,
+   "stories_7d": 6769,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,31 +32,35 @@
      1
     ]
    ],
-   "as_of": "2026-12-27T18:48:21+00:00"
+   "as_of": "2026-12-27T19:48:18+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3626,
-   "ai_posts_per_hour": 420,
+   "posts_sampled": 3741,
+   "ai_posts_per_hour": 210,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     240
+     90
     ],
     [
      "OpenAI / ChatGPT",
-     120
+     60
     ],
     [
-     "Nvidia",
-     60
+     "DeepSeek",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-27T18:48:21+00:00"
+   "as_of": "2026-12-27T19:48:18+00:00"
   },
   "x": {
    "ok": true,
@@ -322,21 +326,21 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 3076,
+    "stars": 3113,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "superdesk-one/superdesk",
     "url": "https://github.com/superdesk-one/superdesk",
-    "stars": 1866,
+    "stars": 1950,
     "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
     "created": "2026-12-20"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1588,
+    "stars": 1595,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
@@ -350,28 +354,28 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1161,
+    "stars": 1164,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 934,
+    "stars": 940,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 690,
+    "stars": 692,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 651,
+    "stars": 652,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }

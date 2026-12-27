@@ -1,28 +1,218 @@
 {
- "generated_at": "2026-12-27T18:47:42+00:00",
+ "generated_at": "2026-12-27T19:47:46+00:00",
  "window_days": 30,
- "feed_from": "2026-12-15",
+ "feed_from": "2026-12-17",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 35,
-  "incidents": 66,
+  "located": 42,
+  "incidents": 76,
   "death_reported": 3,
   "confirmed": 0,
   "by_category": {
-   "Security and outages": 14,
+   "Other": 13,
+   "Deepfakes, scams and fraud": 8,
+   "Security and outages": 19,
+   "Jobs, copyright and economy": 1,
    "Autonomous vehicles and robots": 8,
    "Courts and legal": 3,
-   "Other": 10,
    "Privacy and surveillance": 10,
    "Mental health and chatbots": 6,
-   "Deepfakes, scams and fraud": 7,
    "Misinformation and errors": 6,
    "Bias and discrimination": 2
   }
  },
  "items": [
+  {
+   "id": 1920,
+   "headline": "El TSJ de Canarias multa a un abogado por citar hasta 48 sentencias falsas sugeridas por IA",
+   "url": "https://incidentdatabase.ai/cite/1920",
+   "report_url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Oficina-de-Comunicacion/Notas-de-prensa/El-TSJ-de-Canarias-multa-a-un-abogado-por-citar-hasta-48-sentencias-falsas-sugeridas-por-IA",
+   "reports": 6,
+   "date": "2026-12-27",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1919,
+   "headline": "Kampf um Entsch\u00e4digung nach Fehler der Gesichtserkennung",
+   "url": "https://incidentdatabase.ai/cite/1919",
+   "report_url": "https://www.derstandard.at/story/3000000215580/kampf-um-entschaedigung-nach-fehler-der-gesichtserkennung",
+   "reports": 8,
+   "date": "2026-12-27",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1918,
+   "headline": "Bescheid 2026-0.396.500",
+   "url": "https://incidentdatabase.ai/cite/1918",
+   "report_url": "https://ris.bka.gv.at/Dokumente/Dsk/DSBT_20260722_2026_0_396_500_00/DSBT_20260722_2026_0_396_500_00.html",
+   "reports": 6,
+   "date": "2026-12-27",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Austria",
+    "ll": [
+     47.5,
+     14.6
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1917,
+   "headline": "KI-Stimme-Betrug: Schwyzer Unternehmer verliert Millionen",
+   "url": "https://incidentdatabase.ai/cite/1917",
+   "report_url": "https://www.srf.ch/news/schweiz/mittels-ki-zu-millionenbetrug-ki-stimme-betrug-schwyzer-unternehmer-verliert-millionen",
+   "reports": 5,
+   "date": "2026-12-27",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Switzerland",
+    "ll": [
+     46.8,
+     8.2
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1916,
+   "headline": "Kinatico response to cyber incident",
+   "url": "https://incidentdatabase.ai/cite/1916",
+   "report_url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
+   "reports": 5,
+   "date": "2026-12-27",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Australia",
+    "ll": [
+     -25.3,
+     133.8
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1915,
+   "headline": "Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported",
+   "url": "https://incidentdatabase.ai/cite/1915",
+   "report_url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+   "reports": 5,
+   "date": "2026-12-26",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Australia",
+    "ll": [
+     -25.3,
+     133.8
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1914,
+   "headline": "Cyber Event",
+   "url": "https://incidentdatabase.ai/cite/1914",
+   "report_url": "https://www.orlandohealth.com/updates",
+   "reports": 10,
+   "date": "2026-12-26",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Florida, US",
+    "ll": [
+     27.8,
+     -81.7
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1913,
+   "headline": "Behind the prompts: What agentic attackers\u2019 own conversations reveal",
+   "url": "https://incidentdatabase.ai/cite/1913",
+   "report_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "reports": 6,
+   "date": "2026-12-26",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1912,
+   "headline": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "url": "https://incidentdatabase.ai/cite/1912",
+   "report_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "reports": 9,
+   "date": "2026-12-26",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United Kingdom",
+    "ll": [
+     54.0,
+     -2.5
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1911,
+   "headline": "Medicare WISeR prior authorizations needed Congress\u2019 prior authorization, lawmakers say",
+   "url": "https://incidentdatabase.ai/cite/1911",
+   "report_url": "https://www.medicaleconomics.com/view/medicare-wiser-prior-authorizations-needed-congress-prior-authorization-lawmakers-say",
+   "reports": 6,
+   "date": "2026-12-26",
+   "category": "Jobs, copyright and economy",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
   {
    "id": 1910,
    "headline": "Pretraining data can play a large role in misalignment",

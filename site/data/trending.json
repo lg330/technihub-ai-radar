@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T18:47:42+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-27T19:47:47+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "outlet": "ZDNET",
@@ -83,7 +82,7 @@
    "items": 2
   }
  ],
- "headlines_24h": 10,
+ "headlines_24h": 11,
  "headlines_7d_sample": 209,
  "baseline_note": null,
  "rising": [
@@ -91,7 +90,7 @@
    "term": "chatgpt",
    "count": 3,
    "prev": 5,
-   "lift": 10.4,
+   "lift": 9.5,
    "examples": [
     {
      "title": "The important ChatGPT security settings you should be using",

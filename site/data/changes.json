@@ -1,76 +1,6 @@
 {
  "events": [
   {
-   "kind": "health",
-   "level": "watch",
-   "text": "OpenAI: up → degraded (provider statement) - got worse",
-   "link": null,
-   "t": "2026-12-05T22:15:57+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "Provider reports incident - OpenAI: Elevated errors in ChatGPT conversations",
-   "link": null,
-   "t": "2026-12-05T22:15:57+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "info",
-   "text": "OpenAI: degraded → up (our measurement (API answered; no key used))",
-   "link": null,
-   "t": "2026-12-06T01:35:37+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "info",
-   "text": "Incident closed - OpenAI: Elevated errors in ChatGPT conversations",
-   "link": null,
-   "t": "2026-12-06T01:35:37+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "OpenAI: up → degraded (provider statement) - got worse",
-   "link": null,
-   "t": "2026-12-06T01:45:56+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "Provider reports incident - OpenAI: Delayed sign-in verification in ChatGPT",
-   "link": null,
-   "t": "2026-12-06T01:45:56+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "alert",
-   "text": "New CRITICAL AI-software vulnerability CVE-2026-145672 (llm)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
-   "t": "2026-12-06T02:35:57+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "info",
-   "text": "OpenAI: degraded → up (our measurement (API answered; no key used))",
-   "link": null,
-   "t": "2026-12-06T03:06:42+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "info",
-   "text": "Incident closed - OpenAI: Delayed sign-in verification in ChatGPT",
-   "link": null,
-   "t": "2026-12-06T03:06:42+00:00"
-  },
-  {
-   "kind": "agents",
-   "level": "info",
-   "text": "Tools for AI agents: 83,758 (+275 since last count)",
-   "link": null,
-   "t": "2026-12-06T03:06:42+00:00"
-  },
-  {
    "kind": "breakthrough",
    "level": "info",
    "text": "Trending open model: ibm-granite/granite-docling-v2-2b",
@@ -2799,7 +2729,77 @@
    "text": "Incident closed - Anthropic: Some Claude Code on the web and Claude Cowork sessions unresponsive",
    "link": null,
    "t": "2026-12-27T13:16:27+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: El TSJ de Canarias multa a un abogado por citar hasta 48 sentencias falsas sugeridas por IA [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1920",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Kampf um Entschädigung nach Fehler der Gesichtserkennung [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1919",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Bescheid 2026-0.396.500 [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1918",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: KI-Stimme-Betrug: Schwyzer Unternehmer verliert Millionen [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1917",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Kinatico response to cyber incident [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1916",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1915",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Cyber Event [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1914",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Behind the prompts: What agentic attackers’ own conversations reveal [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1913",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1912",
+   "t": "2026-12-27T19:50:46+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Medicare WISeR prior authorizations needed Congress’ prior authorization, lawmakers say [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1911",
+   "t": "2026-12-27T19:50:46+00:00"
   }
  ],
- "generated_at": "2026-12-27T19:31:01+00:00"
+ "generated_at": "2026-12-27T19:50:46+00:00"
 }
