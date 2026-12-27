@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T03:50:41+00:00",
+ "generated_at": "2026-12-27T04:50:50+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
@@ -10,7 +10,7 @@
  "free_models": 6,
  "open_weight_share_pct": 43,
  "median_price_in": 0.5,
- "median_price_out": 1.935,
+ "median_price_out": 2.0,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -104,8 +104,8 @@
    "maker": "Tencent",
    "org": "tencent",
    "added": "2026-12-24",
-   "in": 0.15,
-   "out": 0.6,
+   "in": 0.6,
+   "out": 2.4,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -474,8 +474,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.2,
-   "out": 1.05,
+   "in": 0.21,
+   "out": 1.1,
    "free": false,
    "context": 1048576,
    "open": true,
