@@ -265,6 +265,186 @@
  },
  "topics": [
   {
+   "id": "t-paribu-ai-hot-wallet-theft",
+   "title": "Turkish crypto exchange Paribu says its findings show hackers used advanced AI to steal $13.6 million from its hot wallet in 12 minutes",
+   "updated": "2026-12-27",
+   "status": "Company's preliminary findings report (26 Dec, Turkish), via Turkish tech press (LOG) and crypto trade press; amount and timeline also reported by Dünya",
+   "editor": "TechniHub editor",
+   "summary": "Paribu, a Turkish crypto exchange, said in a preliminary findings report on 26 Dec 2026 that the attack that took about $13.6 million from its hot wallet on 22 Dec was carried out with advanced AI, which its chief executive says reduced months of testing and analysis to minutes. The attackers made 39 unauthorised withdrawals in about 12 minutes, the company says. Paribu says customer accounts and custody keys were not compromised and that it will cover the loss from its own funds.",
+   "known": [
+    [
+     "Paribu says the attackers got in through an SQL injection flaw in a third-party security product, then used an employee's GitHub session cookie taken from that product's logs to reach code repositories, deployment keys and the live environment.",
+     "https://blockonomi.com/paribu-hack-report-reveals-how-ai-helped-attackers-steal-13-6m/"
+    ],
+    [
+     "Paribu says it took about 37 minutes from detecting the anomaly to full containment.",
+     "https://cryptonews.net/news/security/33952180/"
+    ],
+    [
+     "About $9.9 million of the stolen funds was traced to 17 Ethereum wallets; on 24 Dec Paribu offered to waive its claim to 20% if 80% was returned within 48 hours.",
+     "https://www.dunya.com/finans/kripto-para/paribuya-yonelik-milyon-dolarlik-saldirida-pazarlik-basladi-haberi-852190"
+    ],
+    [
+     "Paribu says it will take legal action against the third parties found responsible; a prosecutor's investigation is under way.",
+     "https://www.log.com.tr/paribu-136-milyon-dolarlik-kripto-varlik-hirsizligina-iliskin-on-bulgu-raporunu-paylasti/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Paribu has not named the third-party security product and has withheld some technical details while investigations continue.",
+     "https://blockonomi.com/paribu-hack-report-reveals-how-ai-helped-attackers-steal-13-6m/"
+    ],
+    [
+     "The AI finding is Paribu's own assessment; no independent forensic report has been published.",
+     "https://cryptonews.net/news/security/33952180/"
+    ]
+   ],
+   "claims": [
+    [
+     "Paribu's report says AI sped up reconnaissance, code analysis and the discovery of the vulnerability.",
+     "https://blockonomi.com/paribu-hack-report-reveals-how-ai-helped-attackers-steal-13-6m/"
+    ]
+   ],
+   "act": ""
+  },
+  {
+   "id": "t-doj-drops-colorado-ai-suit",
+   "title": "US Justice Department drops its suit against Colorado's AI \"algorithmic discrimination\" law after the state repealed it, and says it will \"closely watch\" state AI rules; xAI also dropped its case",
+   "updated": "2026-12-27",
+   "status": "Official DOJ press release (23 Dec); Courthouse News; Bloomberg Government",
+   "editor": "TechniHub editor",
+   "summary": "The US Justice Department said on 23 Dec 2026 that it had voluntarily dismissed its claims against Colorado's 2024 \"algorithmic discrimination\" law (SB24-205), after Colorado repealed the law and replaced it with legislation that leaves out the provisions the department challenged. Elon Musk's xAI, which first sued over the law on 9 April 2026, has also dropped its suit, ending what Bloomberg Government describes as the Trump administration's first court challenge to a state AI law. The department said it \"will continue to closely watch state efforts to regulate Super Intelligence\".",
+   "known": [
+    [
+     "The Justice Department joined xAI's suit on 24 April 2026, arguing the law violated the Equal Protection Clause.",
+     "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law"
+    ],
+    [
+     "Colorado had suspended the law before its 30 June 2026 effective date, the department says.",
+     "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law"
+    ],
+    [
+     "The dismissal is without prejudice, so the department could bring the claims again.",
+     "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law"
+    ],
+    [
+     "Courthouse News reports the department dismissed its claims against Colorado Attorney General Philip Weiser because the repeal and replacement made the case moot.",
+     "https://www.courthousenews.com/doj-drops-suit-over-colorados-algorithmic-discrimination-law"
+    ]
+   ],
+   "not_shown": [
+    [
+     "xAI has not given a public reason for dropping its suit, and Courthouse News reports no statement from Colorado officials.",
+     "https://www.courthousenews.com/doj-drops-suit-over-colorados-algorithmic-discrimination-law"
+    ]
+   ],
+   "claims": [
+    [
+     "Associate Attorney General Woodward said the department \"applauds Colorado's decision to repeal\" the law.",
+     "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law"
+    ],
+    [
+     "Acting Assistant Attorney General for Civil Rights Trainor said: \"This is America, not the Politburo.\"",
+     "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law"
+    ]
+   ],
+   "act": ""
+  },
+  {
+   "id": "t-ai-scribes-surprise-bills",
+   "title": "Doctors' AI note-takers can generate surprise bills for patients, turning free checkups into charged visits, KFF Health News reports in The Washington Post",
+   "updated": "2026-12-27",
+   "status": "Investigative report (KFF Health News, published by The Washington Post, 26 Dec); health systems' responses included",
+   "editor": "TechniHub editor",
+   "summary": "AI scribes that record patient visits and draft doctors' notes can generate surprise bills for patients, including for visits that were supposed to be free annual exams, KFF Health News reported in The Washington Post on 26 Dec 2026. One patient was billed more than $700 after a visit coded as a free annual exam that also listed a prenatal blood test she says she never had; Mass General Brigham later waived the charge. Another was billed $324 for a sick-visit code after mentioning sneezing during a physical at a practice owned by UnitedHealth Group's Optum.",
+   "known": [
+    [
+     "About one-third of US doctors use AI scribes, and more than 60 AI scribe products were on the market by 2025, the report says.",
+     "https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/"
+    ],
+    [
+     "Investment in the AI scribe industry more than doubled to $800 million from 2023 to 2024, according to the report.",
+     "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+    ],
+    [
+     "A small University of California San Francisco study found AI scribes added about $3,044 a year in billing per doctor.",
+     "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+    ],
+    [
+     "One vendor claims hospitals recover 1% to 3% of net patient revenue through automatic charge capture.",
+     "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The $3,044 figure comes from a small single-system study, not a national measure.",
+     "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+    ]
+   ],
+   "claims": [
+    [
+     "A Mass General Brigham spokesperson said \"This would not be overbilling\", said the scribes produce more complete documentation, and said patients are warned about possible extra charges through paperwork and clinic signs.",
+     "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+    ],
+    [
+     "Optum said AI helps clinicians draft notes, while clinicians, coders and auditors make the billing decisions.",
+     "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+    ],
+    [
+     "Columbia University researcher Maxim Topaz said \"The AI scribes' job is to capture everything\" and called it concerning that clinicians are asked to be the validator.",
+     "https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html"
+    ]
+   ],
+   "act": "Check the visit codes on any bill after an annual exam and ask the clinic to correct services you did not receive."
+  },
+  {
+   "id": "t-nature-hallucinated-citations",
+   "title": "Nature study: large language model use \"distorts the scientific record\", with an estimated 128,000 hallucinated citations in 2025 research papers",
+   "updated": "2026-12-27",
+   "status": "Peer-reviewed study (Nature, 23 Dec); via The Next Web and Anadolu",
+   "editor": "TechniHub editor",
+   "summary": "Large language model use distorts the scientific record with hallucinated citations, researchers from Cornell University and UC Berkeley report in a study published in Nature on 23 Dec 2026, estimating that 128,193 citations to non-existent work appeared in 2025 papers on arXiv, bioRxiv, SSRN and PubMed Central. References to non-existent articles rose sharply after LLMs were widely adopted, with the steepest rise in mid-2024, the study finds. The authors say preprint moderation, peer review and journal editing catch only a fraction of these errors.",
+   "known": [
+    [
+     "The study covered 5.5 million papers posted from 2020 to 2025 on arXiv, bioRxiv, SSRN and PubMed Central.",
+     "https://www.nature.com/articles/s41586-026-11457-9"
+    ],
+    [
+     "Hallucinated citations were most common in fields with fast AI uptake, in papers with signs of AI-assisted writing, in smaller teams and among less-published authors.",
+     "https://www.nature.com/articles/s41586-026-11457-9"
+    ],
+    [
+     "Fake references are often attributed to real scholars and disproportionately credit prominent and male researchers, the authors find.",
+     "https://www.nature.com/articles/s41586-026-11457-9"
+    ],
+    [
+     "In a hand-checked sample of 134 confirmed hallucinated citations in bioRxiv preprints later published in journals, about 46% made it into the published papers.",
+     "https://www.digitalinformationworld.com/2026/12/fake-ai-generated-citations-are-contaminating-scientific-literature.html"
+    ],
+    [
+     "In a check of arXiv papers from the third quarter of 2025, 57% of papers with an untraceable citation had at least one substantive technical mistake, against 36% of those without.",
+     "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study"
+    ],
+    [
+     "The ICLR conference rejected 648 submissions for 2026 after screening them for made-up citations, The Next Web reports.",
+     "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The 128,193 figure is a statistical estimate, not a list of confirmed fake references; an earlier draft in May estimated 146,932.",
+     "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study"
+    ]
+   ],
+   "claims": [
+    [
+     "The authors call their estimate conservative and say the true number may be higher.",
+     "https://aa.com.tr/en/artificial-intelligence/ai-generated-fake-citations-increasingly-finding-their-way-into-scientific-journals-study-finds/4170013"
+    ]
+   ],
+   "act": ""
+  },
+  {
    "id": "t-singapore-breaches-ai-tools",
    "title": "Singapore police and Cyber Security Agency say overseas hackers used AI attack tools, including ARTEX, in recent data breaches; NHG Health breach exposed data of about 1.1 million people",
    "updated": "2026-12-27",
