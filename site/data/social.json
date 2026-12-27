@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T07:48:55+00:00",
+ "generated_at": "2026-12-27T08:48:15+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 686,
-   "stories_7d": 6853,
+   "stories_24h": 675,
+   "stories_7d": 6860,
    "spikes": {},
    "most_mentioned": [
     [
@@ -16,59 +16,55 @@
      8
     ],
     [
+     "DeepSeek",
+     2
+    ],
+    [
+     "Mistral AI",
+     1
+    ],
+    [
      "Nvidia",
      1
     ],
     [
      "Qwen (Alibaba)",
      1
-    ],
-    [
-     "Hugging Face",
-     1
-    ],
-    [
-     "DeepSeek",
-     1
     ]
    ],
-   "as_of": "2026-12-27T07:48:55+00:00"
+   "as_of": "2026-12-27T08:48:15+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 1519,
-   "ai_posts_per_hour": 90,
+   "posts_sampled": 1510,
+   "ai_posts_per_hour": 60,
    "spikes": {},
    "most_mentioned": [
     [
-     "xAI / Grok",
-     30
-    ],
-    [
-     "Google Gemini",
-     30
-    ],
-    [
-     "Anthropic / Claude",
-     30
+     "OpenAI / ChatGPT",
+     60
     ]
    ],
-   "as_of": "2026-12-27T07:48:55+00:00"
+   "as_of": "2026-12-27T08:48:15+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {},
+   "spikes": {
+    "xai+trouble": {
+     "now": 31,
+     "usual": 9,
+     "lift": 3.1,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
    "down_chatter": {
-    "start": "2026-12-20T05:00:00+00:00",
+    "start": "2026-12-20T09:00:00+00:00",
     "hourly": [
-     0,
-     1,
-     3,
-     0,
      2,
      1,
      1,
@@ -232,6 +228,10 @@
      0,
      0,
      1,
+     1,
+     2,
+     3,
+     1,
      1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -240,23 +240,23 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1152
+     1035
     ],
     [
      "OpenAI / ChatGPT",
-     925
+     884
     ],
     [
      "Anthropic / Claude",
-     685
+     716
     ],
     [
      "Nvidia",
-     338
+     293
     ],
     [
      "DeepSeek",
-     105
+     118
     ],
     [
      "Qwen (Alibaba)",
@@ -264,56 +264,75 @@
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 102923,
-   "mentions_usual_day": 126767,
+   "mentions_24h": 103873,
+   "mentions_usual_day": 126198,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 31416,
-     "usual": 29563
+     "h24": 32230,
+     "usual": 29523
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 27945,
-     "usual": 37473
+     "h24": 27757,
+     "usual": 37352
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 20094,
-     "usual": 31814
+     "h24": 20277,
+     "usual": 31490
     },
     {
      "name": "Nvidia",
-     "h24": 15062,
-     "usual": 18016
+     "h24": 15188,
+     "usual": 17974
     },
     {
      "name": "DeepSeek",
-     "h24": 3447,
-     "usual": 3730
-    },
-    {
-     "name": "Microsoft Copilot",
-     "h24": 1180,
-     "usual": 1597
+     "h24": 3453,
+     "usual": 3714
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1131,
-     "usual": 1297
+     "h24": 1174,
+     "usual": 1281
+    },
+    {
+     "name": "Microsoft Copilot",
+     "h24": 1147,
+     "usual": 1602
     },
     {
      "name": "Google Gemini",
-     "h24": 891,
-     "usual": 1096
+     "h24": 869,
+     "usual": 1088
     }
    ],
-   "as_of": "2026-12-27T04:48:18+00:00",
-   "requests_today": 50,
+   "as_of": "2026-12-27T08:48:15+00:00",
+   "requests_today": 75,
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "xai+trouble",
+   "label": "xAI / Grok · problem reports (outage, leak, breach or legal)",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 31,
+     "usual": 9,
+     "lift": 3.1,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 3.1,
+   "serious": true,
+   "urgent": false,
+   "score": 4.0
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -322,35 +341,35 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 2442,
+    "stars": 2488,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1457,
+    "stars": 1473,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1249,
+    "stars": 1250,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1110,
+    "stars": 1112,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 869,
+    "stars": 871,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -364,7 +383,7 @@
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 626,
+    "stars": 628,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    },
