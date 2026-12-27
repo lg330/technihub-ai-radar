@@ -265,6 +265,51 @@
  },
  "topics": [
   {
+   "id": "t-china-payment-firms-ai-attack",
+   "title": "Caixin: hackers using AI breached settlement accounts linked to more than 50 Chinese payment firms; one lost \"several million yuan\"",
+   "updated": "2026-12-27",
+   "status": "One outlet's report (Caixin, 26 Dec, citing payment industry sources), relayed by Bloomberg and The Pioneer",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "urgent": true,
+   "summary": "Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China, with the latest wave on the night of 24 Dec 2026, Caixin reported on 26 Dec, citing payment industry sources; Bloomberg relayed the report. At least one company lost \"several million yuan\". The attackers exploited flaws in companies' enterprise resource planning (ERP) and office automation systems, altered code and sent unauthorised payment instructions to banks, according to the report.",
+   "known": [
+    [
+     "Most targeted companies used ERP systems from Kingdee and Yonyou; both sent urgent warnings to customers on 25 Dec, and Kingdee advised suspending direct bank-connected payments until more verification was in place, Bloomberg reports, citing Caixin.",
+     "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    ],
+    [
+     "Chinese banks told corporate clients to add approval steps for online transfers after a cybersecurity warning attributed to the People's Bank of China, Bloomberg reports.",
+     "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    ],
+    [
+     "The unauthorised transfer instructions went to banks through \"bank-enterprise direct connection\" ports, The Pioneer reports, citing Caixin.",
+     "https://dailypioneer.com/business/over-50-chinese-payment-firms-hit-with-ai-powered-cyberattack-caixin-reports"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The names of the affected payment firms and the total amount lost have not been reported.",
+     "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    ],
+    [
+     "The reports do not say who carried out the attacks or how AI tools were used in them.",
+     "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    ]
+   ],
+   "claims": [
+    [
+     "Caixin describes these as the first reported mainland China cases in a wave of AI-assisted attacks on financial systems worldwide since late September, including in Europe, the US, Japan, South Korea, Australia and Hong Kong.",
+     "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    ],
+    [
+     "An industry source said an internal team expected another attack over the weekend, The Pioneer reports.",
+     "https://dailypioneer.com/business/over-50-chinese-payment-firms-hit-with-ai-powered-cyberattack-caixin-reports"
+    ]
+   ],
+   "act": "Companies that use ERP or office systems connected directly to bank payment ports can check vendor security notices and add a second approval step for outgoing transfers."
+  },
+  {
    "id": "t-facestealer-us-chatbots",
    "title": "North Korean FaceStealer hackers used ChatGPT, Gemini, Claude and Grok at \"nearly every stage\" of a scheme the FBI ties to over $400M in stolen crypto, WSJ reports",
    "updated": "2026-12-27",
