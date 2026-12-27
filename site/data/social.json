@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T13:48:13+00:00",
+ "generated_at": "2026-12-27T14:48:15+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 680,
-   "stories_7d": 6866,
+   "stories_24h": 679,
+   "stories_7d": 6862,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,7 +13,7 @@
     ],
     [
      "Anthropic / Claude",
-     6
+     5
     ],
     [
      "Nvidia",
@@ -32,15 +32,15 @@
      1
     ]
    ],
-   "as_of": "2026-12-27T13:48:13+00:00"
+   "as_of": "2026-12-27T14:48:15+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2631,
-   "ai_posts_per_hour": 330,
+   "posts_sampled": 2966,
+   "ai_posts_per_hour": 210,
    "spikes": {},
    "most_mentioned": [
     [
@@ -48,27 +48,15 @@
      90
     ],
     [
-     "Nvidia",
-     60
-    ],
-    [
      "Anthropic / Claude",
-     60
+     90
     ],
     [
-     "Mistral AI",
-     30
-    ],
-    [
-     "xAI / Grok",
-     30
-    ],
-    [
-     "Hugging Face",
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-27T13:48:13+00:00"
+   "as_of": "2026-12-27T14:48:15+00:00"
   },
   "x": {
    "ok": true,
@@ -334,16 +322,23 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 2777,
+    "stars": 2827,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1528,
+    "stars": 1540,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
+   },
+   {
+    "name": "superdesk-one/superdesk",
+    "url": "https://github.com/superdesk-one/superdesk",
+    "stars": 1340,
+    "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+    "created": "2026-12-20"
    },
    {
     "name": "qybaihe/skyphone",
@@ -355,21 +350,14 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1136,
+    "stars": 1139,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
-    "created": "2026-12-20"
-   },
-   {
-    "name": "superdesk-one/superdesk",
-    "url": "https://github.com/superdesk-one/superdesk",
-    "stars": 1133,
-    "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 899,
+    "stars": 908,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -383,7 +371,7 @@
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 642,
+    "stars": 643,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
@@ -393,7 +381,7 @@
   "ok": true,
   "papers_sampled": 1500,
   "rising": [],
-  "fetched_at": "2026-12-26T17:53:52+00:00"
+  "fetched_at": "2026-12-27T14:48:15+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
