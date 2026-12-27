@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-27T15:46:19+00:00",
+ "generated_at": "2026-12-27T16:39:05+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-160187",
+   "keyword": "openai",
+   "published": "2026-12-27T16:19:03.510",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credential",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160187"
+  },
   {
    "id": "CVE-2026-160148",
    "keyword": "llama",
@@ -398,17 +409,6 @@
    ],
    "summary": "The Nordic Bluetooth LE controller serialises use of the single NRF_ECB AES peripheral in do_ecb() (subsys/bluetooth/controller/ll_sw/nordic/hal/nrf5/ecb.c) with an implicit protocol: a nested call zeroes ECBDATAPTR on return, and the preempted call detects the zero and starts ov",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-115855"
-  },
-  {
-   "id": "CVE-2026-156786",
-   "keyword": "llm",
-   "published": "2026-12-21T18:20:27.170",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "Octelium before 0.43.0 contains an IP-based policy bypass vulnerability that allows authenticated users to spoof their client IP address by supplying the X-Octelium-Client-Address header. Connected users sending requests over WireGuard tunnels can set this header to an allowed ad",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156786"
   }
  ]
 }

@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-27T15:48:32+00:00",
+ "generated_at": "2026-12-27T16:41:21+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 692,
-   "stories_7d": 6851,
+   "stories_24h": 696,
+   "stories_7d": 6826,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      6
     ],
     [
-     "Anthropic / Claude",
+     "OpenAI / ChatGPT",
      5
     ],
     [
@@ -32,43 +32,47 @@
      1
     ]
    ],
-   "as_of": "2026-12-27T15:48:32+00:00"
+   "as_of": "2026-12-27T16:41:21+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 3338,
-   "ai_posts_per_hour": 238,
+   "sample_seconds": 120,
+   "posts_sampled": 3463,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
+     "Google Gemini",
+     90
+    ],
+    [
      "Anthropic / Claude",
-     119
+     90
     ],
     [
      "OpenAI / ChatGPT",
-     89
+     60
     ],
     [
      "xAI / Grok",
      30
+    ],
+    [
+     "Qwen (Alibaba)",
+     30
     ]
    ],
-   "as_of": "2026-12-27T15:48:32+00:00"
+   "as_of": "2026-12-27T16:41:21+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-20T13:00:00+00:00",
+    "start": "2026-12-20T17:00:00+00:00",
     "hourly": [
-     3,
-     1,
-     1,
-     1,
      0,
      3,
      0,
@@ -232,84 +236,88 @@
      1,
      0,
      1,
-     1
+     1,
+     0,
+     0,
+     4,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     1046
+     "xAI / Grok",
+     1722
     ],
     [
-     "xAI / Grok",
-     993
+     "OpenAI / ChatGPT",
+     1545
     ],
     [
      "Anthropic / Claude",
-     792
+     1210
     ],
     [
      "Nvidia",
-     479
+     680
     ],
     [
      "DeepSeek",
-     121
+     173
     ],
     [
-     "Qwen (Alibaba)",
-     45
+     "Google Gemini",
+     99
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 104348,
-   "mentions_usual_day": 125450,
+   "mentions_24h": 103626,
+   "mentions_usual_day": 125081,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 32248,
-     "usual": 29497
+     "h24": 32636,
+     "usual": 29445
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 27769,
-     "usual": 37152
+     "h24": 27651,
+     "usual": 37002
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 20422,
-     "usual": 31114
+     "h24": 20584,
+     "usual": 30747
     },
     {
      "name": "Nvidia",
-     "h24": 15620,
-     "usual": 17877
+     "h24": 14378,
+     "usual": 18090
     },
     {
      "name": "DeepSeek",
-     "h24": 3366,
-     "usual": 3701
+     "h24": 3472,
+     "usual": 3681
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1159,
-     "usual": 1273
+     "h24": 1224,
+     "usual": 1263
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1143,
-     "usual": 1596
+     "h24": 1104,
+     "usual": 1597
     },
     {
-     "name": "Meta AI / Llama",
-     "h24": 872,
-     "usual": 880
+     "name": "Google Gemini",
+     "h24": 894,
+     "usual": 1067
     }
    ],
-   "as_of": "2026-12-27T12:48:57+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-27T16:41:21+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -322,42 +330,42 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 2905,
+    "stars": 2967,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
-    "name": "pingdotgg/t3os",
-    "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1549,
-    "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-    "created": "2026-12-21"
-   },
-   {
     "name": "superdesk-one/superdesk",
     "url": "https://github.com/superdesk-one/superdesk",
-    "stars": 1536,
+    "stars": 1677,
     "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
     "created": "2026-12-20"
    },
    {
+    "name": "pingdotgg/t3os",
+    "url": "https://github.com/pingdotgg/t3os",
+    "stars": 1557,
+    "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "created": "2026-12-21"
+   },
+   {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1267,
+    "stars": 1271,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1147,
+    "stars": 1152,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 913,
+    "stars": 918,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -371,7 +379,7 @@
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 643,
+    "stars": 647,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
