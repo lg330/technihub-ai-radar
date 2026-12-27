@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:41:52+00:00",
+ "generated_at": "2026-12-27T09:47:40+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -15,15 +15,15 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160148"
   },
   {
-   "id": "CVE-2026-160205",
-   "keyword": "gradio",
-   "published": "2026-12-26T13:18:02.250",
+   "id": "CVE-2026-160128",
+   "keyword": "llm",
+   "published": "2026-12-26T04:18:13.837",
    "severity": [
-    "CRITICAL",
-    9.3
+    "HIGH",
+    8.7
    ],
-   "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
+   "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedRespon",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128"
   },
   {
    "id": "CVE-2026-159662",
@@ -180,15 +180,26 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204"
   },
   {
-   "id": "CVE-2026-146708",
-   "keyword": "tensorflow",
-   "published": "2026-12-23T21:18:40.160",
+   "id": "CVE-2026-158945",
+   "keyword": "llm",
+   "published": "2026-12-23T17:18:23.013",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wildcard target origin. Attackers can open a provider authorization popup using 9router's public client_id and localhost c",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945"
+  },
+  {
+   "id": "CVE-2026-158877",
+   "keyword": "llm",
+   "published": "2026-12-23T15:18:54.140",
    "severity": [
     "MEDIUM",
-    6.9
+    6.8
    ],
-   "summary": "Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in cc/core/impl/aggregation/core/ in Google TensorFlow Federated (google-parfait/tensorflow-federated) from commit 3d8fa0d before commit 24ac024 allows an observer",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146708"
+   "summary": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining file",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158877"
   },
   {
    "id": "CVE-2026-158833",
@@ -261,8 +272,30 @@
     "MEDIUM",
     6.0
    ],
+   "summary": "Octelium before 0.43.0 contains an IP-based policy bypass vulnerability that allows authenticated users to spoof their client IP address by supplying the X-Octelium-Client-Address header. Connected users sending requests over WireGuard tunnels can set this header to an allowed ad",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156786"
+  },
+  {
+   "id": "CVE-2026-156567",
+   "keyword": "langchain",
+   "published": "2026-12-21T15:38:38.070",
+   "severity": [
+    "MEDIUM",
+    6.0
+   ],
    "summary": "langchain4j-aideepin before 3.34.0 contains an authorization bypass vulnerability that allows authenticated users to execute other users' private workflows via the POST /workflow/run/{wfUuid} endpoint. Attackers who know a workflow uuid can trigger the owner's HTTP, email, model ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156567"
+  },
+  {
+   "id": "CVE-2026-156291",
+   "keyword": "llm",
+   "published": "2026-12-21T09:50:49.417",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "Webclaw 0.4.0 before 0.7.4 contains a permissive cross-origin policy vulnerability in webclaw-server that allows any origin to access its local API in open mode without validating Origin or Host headers. Attackers can lure operators to malicious pages that call local /v1/* routes",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156291"
   }
  ]
 }

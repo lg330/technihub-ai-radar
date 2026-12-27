@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T09:44:38+00:00",
+ "generated_at": "2026-12-27T09:50:42+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 672,
+   "stories_24h": 670,
    "stories_7d": 6867,
    "spikes": {},
    "most_mentioned": [
@@ -32,35 +32,31 @@
      1
     ]
    ],
-   "as_of": "2026-12-27T09:44:38+00:00"
+   "as_of": "2026-12-27T09:50:42+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2962,
-   "ai_posts_per_hour": 210,
+   "posts_sampled": 1538,
+   "ai_posts_per_hour": 150,
    "spikes": {},
    "most_mentioned": [
-    [
-     "Nvidia",
-     90
-    ],
     [
      "Anthropic / Claude",
      60
     ],
     [
-     "xAI / Grok",
-     30
+     "OpenAI / ChatGPT",
+     60
     ],
     [
-     "Hugging Face",
+     "Nvidia",
      30
     ]
    ],
-   "as_of": "2026-12-27T09:44:38+00:00"
+   "as_of": "2026-12-27T09:50:42+00:00"
   },
   "x": {
    "ok": true,
@@ -353,7 +349,7 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 2544,
+    "stars": 2553,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
@@ -374,14 +370,14 @@
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1121,
+    "stars": 1123,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 876,
+    "stars": 878,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -395,7 +391,7 @@
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 630,
+    "stars": 631,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    },
