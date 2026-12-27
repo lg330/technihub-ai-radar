@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T20:40:43+00:00",
+ "generated_at": "2026-12-27T21:33:15+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 734,
-   "stories_7d": 6753,
+   "stories_24h": 746,
+   "stories_7d": 6754,
    "spikes": {},
    "most_mentioned": [
     [
@@ -14,6 +14,10 @@
     [
      "OpenAI / ChatGPT",
      4
+    ],
+    [
+     "Mistral AI",
+     2
     ],
     [
      "Nvidia",
@@ -26,49 +30,37 @@
     [
      "Google Gemini",
      1
-    ],
-    [
-     "Mistral AI",
-     1
     ]
    ],
-   "as_of": "2026-12-27T20:40:43+00:00"
+   "as_of": "2026-12-27T21:33:15+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3776,
-   "ai_posts_per_hour": 330,
+   "posts_sampled": 3801,
+   "ai_posts_per_hour": 360,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
+     "Nvidia",
+     180
+    ],
+    [
+     "OpenAI / ChatGPT",
      120
     ],
     [
      "xAI / Grok",
-     60
-    ],
-    [
-     "OpenAI / ChatGPT",
-     60
-    ],
-    [
-     "Microsoft Copilot",
      30
     ],
     [
      "DeepSeek",
      30
-    ],
-    [
-     "Nvidia",
-     30
     ]
    ],
-   "as_of": "2026-12-27T20:40:43+00:00"
+   "as_of": "2026-12-27T21:33:15+00:00"
   },
   "x": {
    "ok": true,
@@ -334,14 +326,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 3141,
+    "stars": 3181,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "superdesk-one/superdesk",
     "url": "https://github.com/superdesk-one/superdesk",
-    "stars": 1993,
+    "stars": 2036,
     "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
     "created": "2026-12-20"
    },
@@ -355,35 +347,35 @@
    {
     "name": "qybaihe/skyphone",
     "url": "https://github.com/qybaihe/skyphone",
-    "stars": 1274,
+    "stars": 1276,
     "about": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over W",
     "created": "2026-12-20"
    },
    {
     "name": "thom-heinrich/piratecontextprotocol",
     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "stars": 1168,
+    "stars": 1169,
     "about": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK,",
     "created": "2026-12-20"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 940,
+    "stars": 943,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 694,
+    "stars": 698,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 654,
+    "stars": 656,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
