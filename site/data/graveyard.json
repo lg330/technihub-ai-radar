@@ -1,6 +1,6 @@
 {
  "_note": "Model graveyard: retired and retiring AI models, copied from each provider's official deprecation page (provider statements). Dates are the provider's own; partner clouds (Bedrock, Vertex, Azure) can differ. Re-check every week in the improvement session; Mistral, Google, xAI and Cohere added 7 Dec 2026 ('history' = already retired, kept for notice statistics; Google and Cohere publish no announcement dates). DeepSeek added 21 Dec 2026. 'retires' null = date not yet announced.",
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "sources": {
   "Anthropic": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
   "OpenAI": "https://developers.openai.com/api/docs/deprecations",
@@ -9,7 +9,8 @@
   "xAI": "https://docs.x.ai/developers/migration/may-15-retirement",
   "xAI (image)": "https://docs.x.ai/developers/migration/imagine-image-quality-nov-2",
   "Cohere": "https://docs.cohere.com/docs/deprecations",
-  "DeepSeek": "https://api-docs.deepseek.com/updates/"
+  "DeepSeek": "https://api-docs.deepseek.com/updates/",
+  "xAI (release notes)": "https://docs.grok.com/developers/release-notes"
  },
  "models": [
   {
@@ -31,7 +32,7 @@
    "model": "claude-sonnet-4-5-20250929",
    "announced": "2026-09-30",
    "retires": "2026-11-30",
-   "replacement": "claude-sonnet-5-5"
+   "replacement": "claude-sonnet-5-6"
   },
   {
    "provider": "OpenAI",
@@ -108,7 +109,7 @@
    "model": "claude-opus-4-5-20251101",
    "announced": "2026-11-23",
    "retires": "2027-01-22",
-   "replacement": "claude-opus-5-5"
+   "replacement": "claude-opus-5-6 or claude-opus-5-5"
   },
   {
    "provider": "OpenAI",
@@ -372,6 +373,14 @@
    "replacement": "Mistral Moderation 2"
   },
   {
+   "provider": "DeepSeek",
+   "model": "deepseek-chat and deepseek-reasoner (API names)",
+   "announced": "2026-04-24",
+   "retires": "2026-07-24",
+   "replacement": null,
+   "note": "discontinuation date given in DeepSeek's change log"
+  },
+  {
    "provider": "Mistral AI",
    "model": "Mistral NeMo",
    "announced": "2026-05-22",
@@ -429,6 +438,14 @@
    "replacement": "Mistral Medium 3.5"
   },
   {
+   "provider": "DeepSeek",
+   "model": "DeepSeek-V4-Flash and V4-Flash-Vision-Exp",
+   "announced": null,
+   "retires": "2026-09-10",
+   "replacement": "DeepSeek-V4.1-Flash",
+   "note": "DeepSeek gives only the retirement date; old names temporarily routed to V4.1 Flash"
+  },
+  {
    "provider": "Mistral AI",
    "model": "OCR 4.0",
    "announced": "2026-09-29",
@@ -459,10 +476,10 @@
   },
   {
    "provider": "xAI",
-   "model": "grok-imagine-image-quality",
+   "model": "grok-imagine-image-quality and grok-imagine-image-pro",
    "announced": "2026-09-02",
    "retires": "2026-11-02",
-   "replacement": "newer Grok Imagine models",
+   "replacement": "grok-imagine-image-2.0-low (old names redirect)",
    "note": "60-day notice stated by xAI"
   },
   {
@@ -474,20 +491,12 @@
    "note": "earliest shutdown date; Google's page gives no announcement date"
   },
   {
-   "provider": "DeepSeek",
-   "model": "deepseek-chat and deepseek-reasoner (API names)",
-   "announced": "2026-04-24",
-   "retires": "2026-07-24",
-   "replacement": null,
-   "note": "discontinuation date given in DeepSeek's change log"
-  },
-  {
-   "provider": "DeepSeek",
-   "model": "DeepSeek-V4-Flash and V4-Flash-Vision-Exp",
+   "provider": "xAI",
+   "model": "grok-build-0.1",
    "announced": null,
-   "retires": "2026-09-10",
-   "replacement": "DeepSeek-V4.1-Flash",
-   "note": "DeepSeek gives only the retirement date; old names temporarily routed to V4.1 Flash"
+   "retires": "2026-11-19",
+   "replacement": null,
+   "note": "end of life stated in xAI's release notes; no announcement date given"
   }
  ]
 }
