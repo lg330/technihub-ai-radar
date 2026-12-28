@@ -1,86 +1,86 @@
 {
- "generated_at": "2026-12-28T19:33:30+00:00",
+ "generated_at": "2026-12-28T20:34:24+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 974,
-   "stories_7d": 6677,
+   "stories_24h": 992,
+   "stories_7d": 6679,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     21
+     22
     ],
     [
      "OpenAI / ChatGPT",
-     9
+     10
     ],
     [
      "Nvidia",
-     5
+     6
+    ],
+    [
+     "DeepSeek",
+     3
     ],
     [
      "Mistral AI",
      3
     ],
     [
-     "DeepSeek",
-     2
-    ],
-    [
      "Google Gemini",
      2
     ]
    ],
-   "as_of": "2026-12-28T19:33:30+00:00"
+   "as_of": "2026-12-28T20:34:24+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4499,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 4075,
+   "ai_posts_per_hour": 630,
    "spikes": {},
    "most_mentioned": [
+    [
+     "Anthropic / Claude",
+     180
+    ],
+    [
+     "Nvidia",
+     180
+    ],
     [
      "OpenAI / ChatGPT",
      120
     ],
     [
-     "Anthropic / Claude",
-     120
-    ],
-    [
-     "Nvidia",
+     "xAI / Grok",
      90
     ],
     [
-     "xAI / Grok",
+     "Google Gemini",
      60
     ]
    ],
-   "as_of": "2026-12-28T19:33:30+00:00"
+   "as_of": "2026-12-28T20:34:24+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {
     "xai+trouble": {
-     "now": 31,
+     "now": 35,
      "usual": 9,
-     "lift": 3.1,
+     "lift": 3.5,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
    "down_chatter": {
-    "start": "2026-12-21T17:00:00+00:00",
+    "start": "2026-12-21T21:00:00+00:00",
     "hourly": [
-     2,
-     2,
-     0,
-     2,
      1,
      1,
      5,
@@ -244,7 +244,11 @@
      1,
      4,
      7,
-     3
+     5,
+     2,
+     4,
+     1,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -252,76 +256,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     2133
+     2122
     ],
     [
      "OpenAI / ChatGPT",
-     1719
+     1649
     ],
     [
      "Anthropic / Claude",
-     1562
+     1226
     ],
     [
      "Nvidia",
-     1160
+     911
     ],
     [
      "DeepSeek",
-     229
+     163
     ],
     [
-     "Google Gemini",
-     108
+     "Microsoft Copilot",
+     72
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 122264,
-   "mentions_usual_day": 120109,
+   "mentions_24h": 126477,
+   "mentions_usual_day": 118000,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 42683,
-     "usual": 29807
+     "h24": 43665,
+     "usual": 30148
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 29415,
-     "usual": 34209
+     "h24": 30530,
+     "usual": 33241
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 25018,
-     "usual": 28623
+     "h24": 25551,
+     "usual": 27454
     },
     {
      "name": "Nvidia",
-     "h24": 14287,
-     "usual": 18042
+     "h24": 15629,
+     "usual": 17762
     },
     {
      "name": "DeepSeek",
-     "h24": 4359,
-     "usual": 3597
+     "h24": 4484,
+     "usual": 3598
     },
     {
      "name": "Google Gemini",
-     "h24": 1911,
-     "usual": 1021
+     "h24": 1790,
+     "usual": 1048
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1331,
-     "usual": 1524
+     "h24": 1474,
+     "usual": 1482
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1319,
-     "usual": 1223
+     "h24": 1339,
+     "usual": 1231
     }
    ],
-   "as_of": "2026-12-28T16:34:05+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-28T20:34:24+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
@@ -332,17 +336,17 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "x": {
-     "now": 31,
+     "now": 35,
      "usual": 9,
-     "lift": 3.1,
+     "lift": 3.5,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
-   "lift": 3.1,
+   "lift": 3.5,
    "serious": true,
    "urgent": false,
-   "score": 4.0
+   "score": 4.5
   }
  ],
  "urgent": [],
@@ -353,37 +357,44 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4138,
+    "stars": 4170,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1746,
+    "stars": 1751,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1036,
+    "stars": 1039,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 953,
+    "stars": 955,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 687,
+    "stars": 698,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
+   },
+   {
+    "name": "sherwinvishesh/bungee",
+    "url": "https://github.com/sherwinvishesh/bungee",
+    "stars": 680,
+    "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+    "created": "2026-12-23"
    },
    {
     "name": "OnlyTerp/TerpPilot",
@@ -391,13 +402,6 @@
     "stars": 676,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
-   },
-   {
-    "name": "sherwinvishesh/bungee",
-    "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 669,
-    "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-    "created": "2026-12-23"
    },
    {
     "name": "farrashaykar/not-just-x",
