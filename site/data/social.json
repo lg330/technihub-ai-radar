@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T10:36:22+00:00",
+ "generated_at": "2026-12-28T11:33:24+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 832,
-   "stories_7d": 6681,
+   "stories_24h": 849,
+   "stories_7d": 6666,
    "spikes": {},
    "most_mentioned": [
     [
@@ -13,15 +13,15 @@
     ],
     [
      "OpenAI / ChatGPT",
-     6
+     7
+    ],
+    [
+     "Nvidia",
+     4
     ],
     [
      "Google Gemini",
      3
-    ],
-    [
-     "Nvidia",
-     2
     ],
     [
      "Mistral AI",
@@ -32,39 +32,39 @@
      1
     ]
    ],
-   "as_of": "2026-12-28T10:36:22+00:00"
+   "as_of": "2026-12-28T11:33:24+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 2178,
-   "ai_posts_per_hour": 300,
+   "sample_seconds": 121,
+   "posts_sampled": 2419,
+   "ai_posts_per_hour": 298,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     150
+     "Nvidia",
+     119
     ],
     [
      "OpenAI / ChatGPT",
-     90
+     60
     ],
     [
-     "Hugging Face",
-     90
+     "Anthropic / Claude",
+     60
     ],
     [
-     "DeepSeek",
+     "Mistral AI",
      30
     ],
     [
-     "Google Gemini",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-28T10:36:22+00:00"
+   "as_of": "2026-12-28T11:33:24+00:00"
   },
   "x": {
    "ok": true,
@@ -330,28 +330,28 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 3737,
+    "stars": 3779,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1700,
+    "stars": 1704,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1010,
+    "stars": 1014,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 937,
+    "stars": 938,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
@@ -363,18 +363,18 @@
     "created": "2026-12-22"
    },
    {
+    "name": "cscsearching/ai-api-price-calculator",
+    "url": "https://github.com/cscsearching/ai-api-price-calculator",
+    "stars": 585,
+    "about": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比",
+    "created": "2026-12-22"
+   },
+   {
     "name": "hawerjamon/gpt-pojia",
     "url": "https://github.com/hawerjamon/gpt-pojia",
     "stars": 584,
     "about": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "created": "2026-12-23"
-   },
-   {
-    "name": "cscsearching/ai-api-price-calculator",
-    "url": "https://github.com/cscsearching/ai-api-price-calculator",
-    "stars": 584,
-    "about": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比",
-    "created": "2026-12-22"
    },
    {
     "name": "realMatthewhsu/folkbench-mcp",
@@ -389,7 +389,7 @@
   "ok": true,
   "papers_sampled": 1500,
   "rising": [],
-  "fetched_at": "2026-12-27T14:48:15+00:00"
+  "fetched_at": "2026-12-28T11:33:24+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
