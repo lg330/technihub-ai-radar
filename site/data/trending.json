@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:32:52+00:00",
+ "generated_at": "2026-12-28T15:33:14+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,20 +83,43 @@
    "items": 0
   }
  ],
- "headlines_24h": 24,
- "headlines_7d_sample": 201,
+ "headlines_24h": 27,
+ "headlines_7d_sample": 200,
  "baseline_note": null,
  "rising": [
   {
-   "term": "chip",
+   "term": "singapore",
    "count": 3,
-   "prev": 15,
-   "lift": 1.6,
+   "prev": 1,
+   "lift": 11.1,
    "examples": [
+    {
+     "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+     "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
      "domain": "BBC News"
+    }
+   ]
+  },
+  {
+   "term": "bill",
+   "count": 3,
+   "prev": 8,
+   "lift": 2.5,
+   "examples": [
+    {
+     "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "domain": "The Verge"
     },
     {
      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
