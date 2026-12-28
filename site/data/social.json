@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T10:30:26+00:00",
+ "generated_at": "2026-12-28T10:36:22+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 830,
-   "stories_7d": 6683,
+   "stories_24h": 832,
+   "stories_7d": 6681,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,31 +32,23 @@
      1
     ]
    ],
-   "as_of": "2026-12-28T10:30:26+00:00"
+   "as_of": "2026-12-28T10:36:22+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2165,
-   "ai_posts_per_hour": 720,
+   "posts_sampled": 2178,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     270
-    ],
-    [
      "Anthropic / Claude",
-     120
+     150
     ],
     [
-     "Nvidia",
-     90
-    ],
-    [
-     "Google Gemini",
+     "OpenAI / ChatGPT",
      90
     ],
     [
@@ -66,9 +58,13 @@
     [
      "DeepSeek",
      30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-28T10:30:26+00:00"
+   "as_of": "2026-12-28T10:36:22+00:00"
   },
   "x": {
    "ok": true,
@@ -334,7 +330,7 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 3735,
+    "stars": 3737,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
