@@ -2,13 +2,6 @@
  "events": [
   {
    "kind": "health",
-   "level": "watch",
-   "text": "Mistral AI: up → degraded (our measurement, slow (> 3000 ms)) - got worse",
-   "link": null,
-   "t": "2026-12-06T16:46:00+00:00"
-  },
-  {
-   "kind": "health",
    "level": "info",
    "text": "Mistral AI: degraded → up (our measurement (API answered; no key used))",
    "link": null,
@@ -2799,7 +2792,14 @@
    "text": "Trending open model: FermionResearch/Neutrino-2",
    "link": "https://huggingface.co/FermionResearch/Neutrino-2",
    "t": "2026-12-28T06:36:32+00:00"
+  },
+  {
+   "kind": "breakthrough",
+   "level": "info",
+   "text": "Trending open model: TelegramMessenger/TinyASR",
+   "link": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "t": "2026-12-28T07:36:20+00:00"
   }
  ],
- "generated_at": "2026-12-28T07:16:07+00:00"
+ "generated_at": "2026-12-28T07:36:20+00:00"
 }
