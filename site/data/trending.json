@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T17:32:54+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-28T18:32:53+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,15 +83,15 @@
    "items": 0
   }
  ],
- "headlines_24h": 24,
- "headlines_7d_sample": 202,
+ "headlines_24h": 23,
+ "headlines_7d_sample": 203,
  "baseline_note": null,
  "rising": [
   {
    "term": "singapore",
    "count": 3,
    "prev": 1,
-   "lift": 12.6,
+   "lift": 13.2,
    "examples": [
     {
      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -113,7 +114,7 @@
    "term": "bill",
    "count": 3,
    "prev": 8,
-   "lift": 2.8,
+   "lift": 2.9,
    "examples": [
     {
      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
