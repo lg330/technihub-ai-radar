@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "kind": "health",
-   "level": "info",
-   "text": "Mistral AI: degraded → up (our measurement (API answered; no key used))",
-   "link": null,
-   "t": "2026-12-06T19:45:55+00:00"
-  },
-  {
    "kind": "security",
    "level": "watch",
    "text": "New HIGH AI-software vulnerability CVE-2026-145808 (transformers)",
@@ -2799,7 +2792,14 @@
    "text": "AI rules update - India: MeitY consultation paper \"Regulatory Framework for Artificial Intelligence in India\": 26 questions, including mandatory pre-release safety and security evaluations for frontier models and accountability for AI agents",
    "link": null,
    "t": "2026-12-28T16:01:18+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-158483 (llama)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483",
+   "t": "2026-12-28T17:35:57+00:00"
   }
  ],
- "generated_at": "2026-12-28T17:23:46+00:00"
+ "generated_at": "2026-12-28T17:35:57+00:00"
 }
