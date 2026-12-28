@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T18:33:28+00:00",
+ "generated_at": "2026-12-28T19:33:30+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 951,
-   "stories_7d": 6676,
+   "stories_24h": 974,
+   "stories_7d": 6677,
    "spikes": {},
    "most_mentioned": [
     [
@@ -17,58 +17,50 @@
     ],
     [
      "Nvidia",
-     4
+     5
     ],
     [
      "Mistral AI",
      3
     ],
     [
-     "Google Gemini",
+     "DeepSeek",
      2
     ],
     [
-     "DeepSeek",
-     1
+     "Google Gemini",
+     2
     ]
    ],
-   "as_of": "2026-12-28T18:33:28+00:00"
+   "as_of": "2026-12-28T19:33:30+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4465,
-   "ai_posts_per_hour": 600,
+   "posts_sampled": 4499,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
-    [
-     "Anthropic / Claude",
-     150
-    ],
-    [
-     "Nvidia",
-     150
-    ],
     [
      "OpenAI / ChatGPT",
      120
     ],
     [
-     "xAI / Grok",
+     "Anthropic / Claude",
+     120
+    ],
+    [
+     "Nvidia",
      90
     ],
     [
-     "Mistral AI",
+     "xAI / Grok",
      60
-    ],
-    [
-     "Hugging Face",
-     30
     ]
    ],
-   "as_of": "2026-12-28T18:33:28+00:00"
+   "as_of": "2026-12-28T19:33:30+00:00"
   },
   "x": {
    "ok": true,
@@ -361,30 +353,37 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4102,
+    "stars": 4138,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1741,
+    "stars": 1746,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1031,
+    "stars": 1036,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 951,
+    "stars": 953,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
+   },
+   {
+    "name": "oy-ai/konyok",
+    "url": "https://github.com/oy-ai/konyok",
+    "stars": 687,
+    "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
+    "created": "2026-12-22"
    },
    {
     "name": "OnlyTerp/TerpPilot",
@@ -394,23 +393,16 @@
     "created": "2026-12-22"
    },
    {
-    "name": "oy-ai/konyok",
-    "url": "https://github.com/oy-ai/konyok",
-    "stars": 670,
-    "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
-    "created": "2026-12-22"
-   },
-   {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 653,
+    "stars": 669,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 632,
+    "stars": 633,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
     "created": "2026-12-28"
    }
