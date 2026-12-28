@@ -2,13 +2,6 @@
  "events": [
   {
    "kind": "health",
-   "level": "info",
-   "text": "Mistral AI: degraded → up (our measurement (API answered; no key used))",
-   "link": null,
-   "t": "2026-12-06T17:00:56+00:00"
-  },
-  {
-   "kind": "health",
    "level": "watch",
    "text": "Mistral AI: up → degraded (our measurement, unconfirmed (one failed check)) - got worse",
    "link": null,
@@ -2799,7 +2792,14 @@
    "text": "Trending open model: TelegramMessenger/TinyASR",
    "link": "https://huggingface.co/TelegramMessenger/TinyASR",
    "t": "2026-12-28T07:36:20+00:00"
+  },
+  {
+   "kind": "rules",
+   "level": "info",
+   "text": "AI rules update - South Korea: PIPC guide on personal data processing by agentic AI: companies stay responsible for data their AI agents handle; human approval before payments and other irreversible actions; minimum data access",
+   "link": null,
+   "t": "2026-12-28T08:14:43+00:00"
   }
  ],
- "generated_at": "2026-12-28T08:01:23+00:00"
+ "generated_at": "2026-12-28T08:14:43+00:00"
 }
