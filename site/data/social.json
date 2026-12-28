@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-28T09:37:01+00:00",
+ "generated_at": "2026-12-28T10:30:26+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 831,
-   "stories_7d": 6685,
+   "stories_24h": 830,
+   "stories_7d": 6683,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     15
+     16
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,39 +32,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-28T09:37:01+00:00"
+   "as_of": "2026-12-28T10:30:26+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2064,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 2165,
+   "ai_posts_per_hour": 720,
    "spikes": {},
    "most_mentioned": [
     [
-     "Nvidia",
-     150
+     "OpenAI / ChatGPT",
+     270
     ],
     [
      "Anthropic / Claude",
+     120
+    ],
+    [
+     "Nvidia",
      90
     ],
     [
-     "OpenAI / ChatGPT",
-     60
-    ],
-    [
      "Google Gemini",
-     60
+     90
     ],
     [
-     "Meta AI / Llama",
+     "Hugging Face",
+     90
+    ],
+    [
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-28T09:37:01+00:00"
+   "as_of": "2026-12-28T10:30:26+00:00"
   },
   "x": {
    "ok": true,
@@ -330,21 +334,21 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 3680,
+    "stars": 3735,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1687,
+    "stars": 1700,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1006,
+    "stars": 1010,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -358,15 +362,8 @@
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 674,
+    "stars": 675,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-    "created": "2026-12-22"
-   },
-   {
-    "name": "cscsearching/ai-api-price-calculator",
-    "url": "https://github.com/cscsearching/ai-api-price-calculator",
-    "stars": 584,
-    "about": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比",
     "created": "2026-12-22"
    },
    {
@@ -375,6 +372,13 @@
     "stars": 584,
     "about": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "created": "2026-12-23"
+   },
+   {
+    "name": "cscsearching/ai-api-price-calculator",
+    "url": "https://github.com/cscsearching/ai-api-price-calculator",
+    "stars": 584,
+    "about": "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比",
+    "created": "2026-12-22"
    },
    {
     "name": "realMatthewhsu/folkbench-mcp",
