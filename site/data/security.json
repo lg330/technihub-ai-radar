@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:37:12+00:00",
+ "generated_at": "2026-12-28T16:31:03+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -24,17 +24,6 @@
    ],
    "summary": "A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credential",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160187"
-  },
-  {
-   "id": "CVE-2026-160148",
-   "keyword": "llama",
-   "published": "2026-12-27T05:19:28.980",
-   "severity": [
-    "LOW",
-    1.9
-   ],
-   "summary": "A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160148"
   },
   {
    "id": "CVE-2026-160205",
@@ -265,17 +254,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
   },
   {
-   "id": "CVE-2026-158483",
-   "keyword": "llama",
-   "published": "2026-12-23T03:18:21.883",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "llama.cpp through b13656 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests pla",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483"
-  },
-  {
    "id": "CVE-2026-157949",
    "keyword": "model context protocol",
    "published": "2026-12-23T00:19:02.760",
@@ -409,6 +387,28 @@
    ],
    "summary": "A flaw has been found in sgl-project SGLang up to 1.0.1. This vulnerability affects the function decode_reasoning_state of the file python/sglang/srt/entrypoints/openai/responses_adapters.py of the component OpenAI Responses API. This manipulation of the argument encrypted_conten",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156593"
+  },
+  {
+   "id": "CVE-2026-115855",
+   "keyword": "model context protocol",
+   "published": "2026-12-21T22:19:15.920",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "The Nordic Bluetooth LE controller serialises use of the single NRF_ECB AES peripheral in do_ecb() (subsys/bluetooth/controller/ll_sw/nordic/hal/nrf5/ecb.c) with an implicit protocol: a nested call zeroes ECBDATAPTR on return, and the preempted call detects the zero and starts ov",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-115855"
+  },
+  {
+   "id": "CVE-2026-156786",
+   "keyword": "llm",
+   "published": "2026-12-21T18:20:27.170",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "Octelium before 0.43.0 contains an IP-based policy bypass vulnerability that allows authenticated users to spoof their client IP address by supplying the X-Octelium-Client-Address header. Connected users sending requests over WireGuard tunnels can set this header to an allowed ad",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-156786"
   }
  ]
 }

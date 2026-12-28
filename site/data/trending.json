@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T15:38:46+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-28T16:33:32+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -69,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 8
+   "items": 7
   },
   {
    "outlet": "CNBC",
@@ -82,15 +83,15 @@
    "items": 0
   }
  ],
- "headlines_24h": 27,
- "headlines_7d_sample": 200,
+ "headlines_24h": 24,
+ "headlines_7d_sample": 202,
  "baseline_note": null,
  "rising": [
   {
    "term": "singapore",
    "count": 3,
    "prev": 1,
-   "lift": 11.1,
+   "lift": 12.6,
    "examples": [
     {
      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
@@ -113,7 +114,7 @@
    "term": "bill",
    "count": 3,
    "prev": 8,
-   "lift": 2.5,
+   "lift": 2.8,
    "examples": [
     {
      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
