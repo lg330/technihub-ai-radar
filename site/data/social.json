@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-28T00:37:40+00:00",
+ "generated_at": "2026-12-28T01:33:44+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 762,
-   "stories_7d": 6698,
+   "stories_24h": 775,
+   "stories_7d": 6693,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     11
+     12
     ],
     [
      "OpenAI / ChatGPT",
      6
     ],
     [
-     "DeepSeek",
-     2
+     "Mistral AI",
+     3
     ],
     [
-     "Mistral AI",
+     "DeepSeek",
      2
     ],
     [
@@ -32,31 +32,43 @@
      1
     ]
    ],
-   "as_of": "2026-12-28T00:37:40+00:00"
+   "as_of": "2026-12-28T01:33:44+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 3127,
-   "ai_posts_per_hour": 179,
+   "sample_seconds": 120,
+   "posts_sampled": 3271,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     89
+     "Anthropic / Claude",
+     90
     ],
     [
-     "Anthropic / Claude",
+     "xAI / Grok",
      60
     ],
     [
-     "Qwen (Alibaba)",
+     "Google Gemini",
+     30
+    ],
+    [
+     "DeepSeek",
+     30
+    ],
+    [
+     "Perplexity",
+     30
+    ],
+    [
+     "Nvidia",
      30
     ]
    ],
-   "as_of": "2026-12-28T00:37:40+00:00"
+   "as_of": "2026-12-28T01:33:44+00:00"
   },
   "x": {
    "ok": true,
@@ -322,35 +334,35 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 3295,
+    "stars": 3328,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "pingdotgg/t3os",
     "url": "https://github.com/pingdotgg/t3os",
-    "stars": 1622,
+    "stars": 1625,
     "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
     "created": "2026-12-21"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 957,
+    "stars": 960,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 709,
+    "stars": 710,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 660,
+    "stars": 663,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    },
@@ -364,7 +376,7 @@
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 489,
+    "stars": 491,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
