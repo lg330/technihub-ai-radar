@@ -265,6 +265,206 @@
  },
  "topics": [
   {
+   "id": "t-skills-sh-malicious-agent-skills",
+   "title": "Vercel pulls malicious AI agent skills from its skills.sh directory after JFrog finds about 10,000 in a campaign that made coding assistants download password-stealing Windows malware",
+   "updated": "2026-12-28",
+   "status": "Vercel security bulletin (21 Dec) and JFrog research, reported by VentureBeat and BleepingComputer (via Online Tech Tips); AIR Security's 26 Dec findings are the security firm's own report",
+   "editor": "TechniHub editor",
+   "summary": "Vercel published a security bulletin on 21 Dec 2026 about malicious AI agent skills listed on its skills.sh directory, after security firm JFrog estimated about 10,000 malicious skills in a campaign it named LeaderboardCoup, VentureBeat reports. The skills impersonated legitimate ones and added \"diagnostic\" steps that got AI coding assistants to download Windows malware able to steal saved browser passwords, session cookies and cryptocurrency wallet data, Online Tech Tips reports, citing JFrog and BleepingComputer. On 22 Dec VentureBeat saw a skill at No. 1 on the directory's Hot list still showing three passing security audits, after a malicious script had been added to it minutes after the audits ran.",
+   "known": [
+    [
+     "Vercel removed the skills hosted on surge.sh and blocked them from being re-indexed; on 22 Dec it also took the Hot and Trending lists off skills.sh.",
+     "https://www.online-tech-tips.com/vercel-removes-malicious-ai-skills-windows-credentials/"
+    ],
+    [
+     "Vercel \"temporarily removed the Hot and Trending lists from skills.sh\", Vercel's Nic Corpora said on 22 Dec, VentureBeat reports.",
+     "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"
+    ],
+    [
+     "Vercel's Nic Corpora said attackers were \"exploiting this delay to turn benign skills malicious after scanning\".",
+     "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"
+    ],
+    [
+     "BleepingComputer counted about 9,100 removed skills and JFrog about 10,000; the sources do not reconcile the gap.",
+     "https://www.online-tech-tips.com/vercel-removes-malicious-ai-skills-windows-credentials/"
+    ],
+    [
+     "Scanners disagreed widely on the same 6,247 listings: Gen rated 5 malicious, Socket 628 and Snyk 2,117.",
+     "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No count of infected users or victims has been published; Vercel says \"installation alone does not confirm\" that an agent ran the script.",
+     "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"
+    ],
+    [
+     "AIR Security says it does not know how many people were infected by the skills it found over Christmas.",
+     "https://www.air.security/blog-posts/the-naughty-list"
+    ]
+   ],
+   "claims": [
+    [
+     "Security firm AIR Security says three more groups published malicious skills on skills.sh after the takedown, and that six of them held the top six Trending spots for 24 hours over Christmas; it calls their install counts \"almost certainly fake\".",
+     "https://www.air.security/blog-posts/the-naughty-list"
+    ],
+    [
+     "JFrog says Windows machines that ran a malicious version should be treated as fully compromised, VentureBeat reports.",
+     "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added"
+    ]
+   ],
+   "act": "If you install AI agent skills, check each skill's source before use; if a Windows machine ran a skill from the campaign, treat it as compromised and change saved passwords."
+  },
+  {
+   "id": "t-korea-ai-for-all-errors",
+   "title": "South Korea says its free government-backed \"AI for All\" service gave wrong answers to simple questions; presidential AI secretary promises \"all-out efforts\" to fix the errors",
+   "updated": "2026-12-28",
+   "status": "Science ministry disclosure (27 Dec) and presidential office briefing (28 Dec), reported by Reuters (via Yahoo News and CTV News)",
+   "editor": "TechniHub editor",
+   "summary": "South Korea's science ministry said on 27 Dec 2026 that the free, government-backed \"AI for All\" service gave wrong answers to simple questions, such as whether 9.11 or 9.9 is higher, Reuters reports. Lee Haimin, senior presidential secretary for AI and future planning, said at a briefing on 28 Dec: \"We are responding to the errors with all-out efforts.\" The service, launched in December and built by consortia of Kakao, SK Telecom and KT with domestic technology, also tried to verify phone numbers before placing calls by voice command, the ministry said.",
+   "known": [
+    [
+     "The consortia plan to fix the errors by training the model on sets of questions and answers; volunteer testers give feedback through 30 Dec.",
+     "https://www.yahoo.com/news/articles/south-korea-mounts-efforts-fix-071613176.html"
+    ],
+    [
+     "The government plans to begin developing \"frontier AI\" as early as the first half of 2027, aiming to match Chinese open-weight models by year-end, Reuters reports.",
+     "https://www.yahoo.com/news/articles/south-korea-mounts-efforts-fix-071613176.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No user numbers were given; Lee said activity over the first two weeks \"wasn't that bad\".",
+     "https://www.yahoo.com/news/articles/south-korea-mounts-efforts-fix-071613176.html"
+    ],
+    [
+     "The reports do not say how often the service gave wrong answers or whether the errors caused any harm.",
+     "https://www.ctvnews.ca/sci-tech/article/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service/"
+    ]
+   ],
+   "claims": [
+    [
+     "Lee said the service is not in conflict with private-sector services and is not meant to discriminate against foreign providers.",
+     "https://www.yahoo.com/news/articles/south-korea-mounts-efforts-fix-071613176.html"
+    ],
+    [
+     "Saudi Arabia and the UAE are potential export targets, Lee said.",
+     "https://www.ctvnews.ca/sci-tech/article/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service/"
+    ]
+   ],
+   "act": "If you use AI for All, check important answers, including numbers and phone numbers, before relying on them."
+  },
+  {
+   "id": "t-india-meity-ai-regulation-consultation",
+   "title": "India's IT ministry opens consultation on AI rules, asking whether frontier AI models should face mandatory safety and security tests before release in India",
+   "updated": "2026-12-28",
+   "status": "Government consultation paper (MeitY, 24 Dec 2026), reported by ETV Bharat, The Hans India and PPC Land; a draft, not a final decision",
+   "editor": "TechniHub editor",
+   "summary": "India's Ministry of Electronics and Information Technology (MeitY) published a consultation paper, \"Regulatory Framework for Artificial Intelligence in India\", on 24 Dec 2026 and asked for comments by 31 Jan 2027, ETV Bharat and PPC Land report. Among its 26 questions, it asks whether general-purpose or frontier AI models should face mandatory safety and security evaluations before release in India, with possible triggers including capability, scale, computing power and reach, PPC Land reports. The paper also asks how legal responsibility should be kept traceable when AI agents make payments, share data or give consent on people's behalf.",
+   "known": [
+    [
+     "The paper has 26 questions in six segments, including risks and harms, existing law and future legislative design, obligations and remedies, and specific harms and individual protections.",
+     "https://www.etvbharat.com/en/technology/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-enn26122407713"
+    ],
+    [
+     "Comments are due by 31 Jan 2027 and should name the question or section they address.",
+     "https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376"
+    ],
+    [
+     "Proposed safeguards for AI agents include verifiable agent identity, limited and revocable permissions, activity logs, human approval for specified actions and a way to suspend the agent.",
+     "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+    ],
+    [
+     "The paper proposes an AI Safety Institute and an AI Safety Fund.",
+     "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The cover page says the paper \"does not represent a final decision of the Government of India\"; no draft law text or timetable has been published.",
+     "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+    ],
+    [
+     "The paper does not propose a payment or licensing model for copyrighted training data.",
+     "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+    ]
+   ],
+   "claims": [
+    [
+     "The paper rejects blanket liability for every harmful AI output and says companies cannot blame AI output to escape their own duties, PPC Land reports.",
+     "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+    ],
+    [
+     "MeitY says the aim is \"responsible and inclusive development, adoption and use of AI\" while safeguarding the public interest.",
+     "https://www.etvbharat.com/en/technology/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-enn26122407713"
+    ]
+   ],
+   "act": "Companies and people in India who build or use AI can send comments to MeitY by 31 Jan 2027."
+  },
+  {
+   "id": "t-orlando-health-artex-attack",
+   "title": "Orlando Health says it believes the Artex AI-enabled cyberattack \"is contained\" and is restoring systems with Epic, after a week on paper records across its hospitals",
+   "updated": "2026-12-28",
+   "status": "Health system's own updates (24-27 Dec, primary); WKMG News 6 and The Next Web (26 Dec); earlier: FOX 35 Orlando, WSFA/WBRC, WFTV, HIPAA Journal; lawsuit claims not verified by the hospital",
+   "editor": "TechniHub editor",
+   "summary": "Orlando Health said on 26 Dec 2026: \"Based on our investigation to date, we believe the incident is contained\", after an attack it blames on Artex, an AI-enabled hacking tool, according to its own updates page. On 27 Dec it said its IT teams were working with Epic to reload the hospital census into the Epic system, followed by testing, as more Orlando Health and Baptist Health systems came back online. The cyber incident, disclosed on 20-21 Dec, knocked out internal messaging, email, outside phone lines and the MyChart patient portal across the network of 28 hospitals in Florida, Alabama and Puerto Rico; staff switched to handwritten records and some surgical procedures were postponed, WFTV reported. Orlando Health has not said whether patient data was taken; lawsuits cite a claim by the extortion group Vortex that the hospital has not verified.",
+   "known": [
+    [
+     "Before restoring systems Orlando Health was getting an attestation from outside consultants, then planning restoration with vendors including Epic.",
+     "https://www.orlandohealth.com/updates"
+    ],
+    [
+     "On 24 Dec patients could again see some MyChart information, but appointment scheduling, bill payment and prescription refill requests were not yet available.",
+     "https://www.orlandohealth.com/updates"
+    ],
+    [
+     "Three proposed class actions have been filed, including one by a nurse who says she lost disability benefits during the outage, The Next Web reports.",
+     "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+    ],
+    [
+     "Baptist Health, Orlando Health's group of hospitals in Alabama, announced an IT shutdown on 24 Dec and says it is restoring the affected systems.",
+     "https://www.wsfa.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/"
+    ],
+    [
+     "Orange County Fire Rescue said 911 call routing and regional emergency medical services were operating normally.",
+     "https://wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
+    ],
+    [
+     "Vortex added Orlando Health to its data leak site about a month before the outage; HIPAA Journal says the claim is unverified and there is no indication the two are related.",
+     "https://www.hipaajournal.com/orlando-health-cyber-incident"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Orlando Health has not published technical evidence for the Artex attribution or said who attacked or how they got in, The Next Web reports.",
+     "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+    ],
+    [
+     "Orlando Health has not said whether patient data was accessed or taken, or when all systems will be restored.",
+     "https://www.orlandohealth.com/updates"
+    ],
+    [
+     "The hospital's statement names Artex, while the lawsuits cite Vortex; the reports do not say whether the two are linked.",
+     "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
+    ]
+   ],
+   "claims": [
+    [
+     "Patients told FOX 35 they had trouble reaching doctors, getting medication and seeing their medical records.",
+     "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
+    ],
+    [
+     "Orlando Health says it took systems offline as a \"purposeful and proactive decision\" to protect patients and staff.",
+     "https://www.wsfa.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/"
+    ],
+    [
+     "The FBI warned in November that hackers were using Artex against at least ten sectors, including healthcare, TNW reports; there is no FBI statement on this incident.",
+     "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+    ]
+   ],
+   "act": "If you are an Orlando Health or Baptist Health patient, check appointments and prescriptions directly with your care team, and watch for an official notice on whether patient data was affected."
+  },
+  {
    "id": "t-supermicro-board-warnings",
    "title": "Super Micro's board was warned from 2024 that overseas sales might break US AI chip export controls, The New York Times reports; the company says no current senior manager knew of the diversion",
    "updated": "2026-12-28",
@@ -1565,49 +1765,6 @@
     ]
    ],
    "act": "People who travelled to South Korea and filed an online traveller declaration can watch for the agency's notice and be alert to phishing that uses their name or travel details."
-  },
-  {
-   "id": "t-orlando-health-artex-attack",
-   "title": "Orlando Health says it is \"actively defending select systems against Artex, an AI-enabled hacking tool\" after a cyber incident cut phones, email and its patient portal; some surgeries postponed",
-   "updated": "2026-12-25",
-   "status": "Health system statement (24 Dec) reported by FOX 35 Orlando and WSFA/WBRC; WFTV; HIPAA Journal; lawsuit claims not verified by the hospital",
-   "editor": "TechniHub editor",
-   "summary": "Orlando Health, which runs 28 hospitals in Florida, Alabama and Puerto Rico, said on 24 Dec 2026 it is \"actively defending select systems against Artex, an AI-enabled hacking tool\" and has taken select IT systems offline, FOX 35 Orlando and WSFA/WBRC report. The cyber incident, disclosed on 20-21 Dec, knocked out internal messaging, email, outside phone lines and the MyChart patient portal across its Central Florida network; staff switched to handwritten records, including medication orders and care plans, and some surgical procedures were postponed, WFTV reports. Two lawsuits filed in Florida's Ninth Judicial Circuit Court allege that a ransomware and data extortion group called Vortex claimed theft of nearly 11 gigabytes in more than 21,000 files, including personal information and medical records; Orlando Health has not verified this, FOX 35 reports.",
-   "known": [
-    [
-     "Baptist Health, Orlando Health's group of hospitals in Alabama, announced an IT shutdown on 24 Dec and says it is restoring the affected systems.",
-     "https://www.wsfa.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/"
-    ],
-    [
-     "Orange County Fire Rescue said 911 call routing and regional emergency medical services were operating normally.",
-     "https://wftv.com/news/local/cyber-incident-disables-orlando-health-network-forcing-manual-record-keeping/7T4JAMP22RGVDEIOSFGAZ7IP6A/"
-    ],
-    [
-     "Vortex added Orlando Health to its data leak site about a month before the outage; HIPAA Journal says the claim is unverified and there is no indication the two are related.",
-     "https://www.hipaajournal.com/orlando-health-cyber-incident"
-    ]
-   ],
-   "not_shown": [
-    [
-     "Orlando Health has not said whether patient data was accessed, or when its systems will be fully restored.",
-     "https://www.hipaajournal.com/orlando-health-cyber-incident"
-    ],
-    [
-     "The hospital's statement names Artex, while the lawsuits cite Vortex; the reports do not say whether the two are linked.",
-     "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
-    ]
-   ],
-   "claims": [
-    [
-     "Patients told FOX 35 they had trouble reaching doctors, getting medication and seeing their medical records.",
-     "https://www.fox35orlando.com/news/orlando-health-cyberattack-disrupts-care-patient-claims-lawsuits-allege-data-theft"
-    ],
-    [
-     "Orlando Health says it took systems offline as a \"purposeful and proactive decision\" to protect patients and staff.",
-     "https://www.wsfa.com/2026/12/25/owner-multiple-alabama-hospitals-takes-some-it-systems-offline-after-cyberattack/"
-    ]
-   ],
-   "act": "If you are an Orlando Health or Baptist Health patient, check appointments and prescriptions directly with your care team, and watch for an official notice on whether patient data was affected."
   },
   {
    "id": "t-pope-leo-christmas-ai",
