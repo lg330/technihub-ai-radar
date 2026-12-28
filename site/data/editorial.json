@@ -265,6 +265,57 @@
  },
  "topics": [
   {
+   "id": "t-mistral-vibe-sandbox-breach",
+   "title": "Mistral AI says attackers accessed some Vibe coding sandboxes in November and tells customers to rotate all credentials and secrets",
+   "updated": "2026-12-28",
+   "status": "Company statements to customers (from 24 Dec) and to AFP, reported by Bloomberg (AFP), TechRadar and Resultsense (citing Reuters and The Hacker News)",
+   "editor": "TechniHub editor",
+   "summary": "Mistral AI has told customers that an unidentified third party accessed some sandboxes of its Vibe coding service that were created on 3 and 4 Nov 2026, and that it cannot confirm precisely what data was in each sandbox or what was copied, TechRadar reports (28 Dec). Data that may have been exposed includes GitHub project source code, files uploaded to Vibe, AI session content and history, and API keys, tokens and other secrets. Mistral began notifying customers on 24 Dec, about 50 days after the affected sandboxes were created, and asked them to revoke and rotate all credentials and secrets and review their logs. Mistral told AFP the attack was contained within a few hours.",
+   "known": [
+    [
+     "Only sandboxes created on 3 and 4 Nov 2026 were affected; material given to Vibe from 5 Nov onward is reported as not affected.",
+     "https://www.resultsense.com/news/2026-12-28-mistral-vibe-sandboxes-security-incident/"
+    ],
+    [
+     "Mistral began emailing affected customers on 24 Dec 2026.",
+     "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes"
+    ],
+    [
+     "France's Mistral AI suffered a cyberattack in November, AFP reported on 27 Dec.",
+     "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+    ],
+    [
+     "Mistral says an independent investigation was carried out with the relevant authorities; the authorities are not named.",
+     "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Mistral has not said how many customers or sandboxes were affected.",
+     "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes"
+    ],
+    [
+     "Mistral has not explained how the intruder got in.",
+     "https://www.resultsense.com/news/2026-12-28-mistral-vibe-sandboxes-security-incident/"
+    ],
+    [
+     "Mistral's security advisories page had no notice of the incident as of 28 Dec, Resultsense reports.",
+     "https://www.resultsense.com/news/2026-12-28-mistral-vibe-sandboxes-security-incident/"
+    ]
+   ],
+   "claims": [
+    [
+     "Mistral told AFP the attack was contained \"within a few hours\".",
+     "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes"
+    ],
+    [
+     "Mistral says it cannot confirm precisely what data was present in each sandbox or what was copied.",
+     "https://www.resultsense.com/news/2026-12-28-mistral-vibe-sandboxes-security-incident/"
+    ]
+   ],
+   "act": "If your team used Mistral Vibe on 3 or 4 Nov 2026, revoke and reissue every credential those tasks could reach, check which repositories the Mistral GitHub App can still access, and review logs for unusual activity."
+  },
+  {
    "id": "t-skills-sh-malicious-agent-skills",
    "title": "Vercel pulls malicious AI agent skills from its skills.sh directory after JFrog finds about 10,000 in a campaign that made coding assistants download password-stealing Windows malware",
    "updated": "2026-12-28",
