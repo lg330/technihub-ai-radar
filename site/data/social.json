@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T06:29:35+00:00",
+ "generated_at": "2026-12-29T06:34:47+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1060,
+   "stories_24h": 1062,
    "stories_7d": 6655,
    "spikes": {},
    "most_mentioned": [
@@ -28,24 +28,24 @@
      1
     ],
     [
-     "Google Gemini",
+     "Mistral AI",
      1
     ]
    ],
-   "as_of": "2026-12-29T06:29:35+00:00"
+   "as_of": "2026-12-29T06:34:47+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2893,
-   "ai_posts_per_hour": 480,
+   "posts_sampled": 2120,
+   "ai_posts_per_hour": 240,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     180
+     "OpenAI / ChatGPT",
+     90
     ],
     [
      "Nvidia",
@@ -60,7 +60,15 @@
      60
     ],
     [
-     "Google Gemini",
+     "DeepSeek",
+     30
+    ],
+    [
+     "xAI / Grok",
+     30
+    ],
+    [
+     "Anthropic / Claude",
      30
     ],
     [
@@ -68,7 +76,7 @@
      30
     ]
    ],
-   "as_of": "2026-12-29T06:29:35+00:00"
+   "as_of": "2026-12-29T06:34:47+00:00"
   },
   "x": {
    "ok": true,
@@ -334,14 +342,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4431,
+    "stars": 4433,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1067,
+    "stars": 1069,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -369,7 +377,7 @@
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 685,
+    "stars": 686,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
