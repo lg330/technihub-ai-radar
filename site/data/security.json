@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-29T16:32:20+00:00",
+ "generated_at": "2026-12-29T17:31:27+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-162006",
+   "keyword": "llm",
+   "published": "2026-12-29T17:19:46.283",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "llm-d-router 0.4.0 through 1.1.0 contains a missing resource release vulnerability in the pd-sidecar proxy that allows unauthenticated attackers to pin KV cache blocks on prefill pods. Attackers can send long prompts with min_tokens greater than max_tokens, or stream_options with",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162006"
+  },
   {
    "id": "CVE-2026-161749",
    "keyword": "llm",
@@ -119,6 +130,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353"
   },
   {
+   "id": "CVE-2026-160468",
+   "keyword": "llm",
+   "published": "2026-12-28T01:18:34.857",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression comple",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160468"
+  },
+  {
    "id": "CVE-2026-160187",
    "keyword": "openai",
    "published": "2026-12-27T16:19:03.510",
@@ -150,6 +172,17 @@
    ],
    "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
+  },
+  {
+   "id": "CVE-2026-160128",
+   "keyword": "llm",
+   "published": "2026-12-26T04:18:13.837",
+   "severity": [
+    "HIGH",
+    8.7
+   ],
+   "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedRespon",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128"
   },
   {
    "id": "CVE-2026-159662",
@@ -317,6 +350,28 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146708"
   },
   {
+   "id": "CVE-2026-158945",
+   "keyword": "llm",
+   "published": "2026-12-23T17:18:23.013",
+   "severity": [
+    "HIGH",
+    7.1
+   ],
+   "summary": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wildcard target origin. Attackers can open a provider authorization popup using 9router's public client_id and localhost c",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945"
+  },
+  {
+   "id": "CVE-2026-158877",
+   "keyword": "llm",
+   "published": "2026-12-23T15:18:54.140",
+   "severity": [
+    "MEDIUM",
+    6.8
+   ],
+   "summary": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining file",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158877"
+  },
+  {
    "id": "CVE-2026-158833",
    "keyword": "openai",
    "published": "2026-12-23T15:18:53.610",
@@ -328,6 +383,14 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158833"
   },
   {
+   "id": "CVE-2026-157695",
+   "keyword": "llm",
+   "published": "2026-12-23T06:18:19.543",
+   "severity": null,
+   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/mremap: fix moving PUD leaves\n\npud_none_or_clear_bad() only really works on page tables. PUD leaves\nconfuse the check and make us clear the page table entry and print a\nwarning.\n\nSince commit aed877c2b4257 (\"",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
+  },
+  {
    "id": "CVE-2026-158483",
    "keyword": "llama",
    "published": "2026-12-23T03:18:21.883",
@@ -337,17 +400,6 @@
    ],
    "summary": "llama.cpp through b13656 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests pla",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483"
-  },
-  {
-   "id": "CVE-2026-157949",
-   "keyword": "model context protocol",
-   "published": "2026-12-23T00:19:02.760",
-   "severity": [
-    "MEDIUM",
-    6.5
-   ],
-   "summary": "The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients. A flaw in how the server tracks these requests allows one client to answer a request intended for another client. By sending a specially crafted message with a predicted ID, ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157949"
   }
  ]
 }

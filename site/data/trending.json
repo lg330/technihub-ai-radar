@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:33:55+00:00",
+ "generated_at": "2026-12-29T17:33:01+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 2
+   "items": 3
   }
  ],
- "headlines_24h": 28,
- "headlines_7d_sample": 191,
+ "headlines_24h": 29,
+ "headlines_7d_sample": 188,
  "baseline_note": null,
  "rising": [
   {
    "term": "stole code",
    "count": 3,
    "prev": 0,
-   "lift": 20.5,
+   "lift": 19.4,
    "examples": [
     {
      "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
@@ -111,47 +111,24 @@
    ]
   },
   {
-   "term": "claude",
+   "term": "backlash",
    "count": 3,
-   "prev": 4,
-   "lift": 4.1,
+   "prev": 1,
+   "lift": 9.7,
    "examples": [
+    {
+     "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+     "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Big tech backlash, and even more datacenters: predictions for 2027",
+     "url": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+     "domain": "The Guardian"
+    },
     {
      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Claude’s office suite is a logical step toward workplace slopification",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Anthropic removes Claude feature that silently scanned your devices",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-     "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "nvidia",
-   "count": 3,
-   "prev": 13,
-   "lift": 1.5,
-   "examples": [
-    {
-     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-     "domain": "TechCrunch"
-    },
-    {
-     "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-     "domain": "The New York Times"
-    },
-    {
-     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
      "domain": "CNBC"
     }
    ]

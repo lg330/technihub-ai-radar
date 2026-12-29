@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-29T16:35:34+00:00",
+ "generated_at": "2026-12-29T17:33:35+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1098,
+   "stories_24h": 1076,
    "stories_7d": 6564,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     18
+     21
     ],
     [
      "OpenAI / ChatGPT",
-     12
+     13
     ],
     [
      "Nvidia",
@@ -32,43 +32,65 @@
      2
     ]
    ],
-   "as_of": "2026-12-29T16:35:34+00:00"
+   "as_of": "2026-12-29T17:33:35+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4215,
-   "ai_posts_per_hour": 540,
-   "spikes": {},
+   "posts_sampled": 4481,
+   "ai_posts_per_hour": 810,
+   "spikes": {
+    "anthropic": {
+     "now": 360,
+     "usual": 90,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    },
+    "google": {
+     "now": 180,
+     "usual": 0,
+     "lift": 6.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    },
+    "google+security": {
+     "now": 90,
+     "usual": 0,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     180
+     360
     ],
     [
      "Google Gemini",
-     120
-    ],
-    [
-     "OpenAI / ChatGPT",
-     270
-    ],
-    [
-     "DeepSeek",
-     60
+     180
     ],
     [
      "Nvidia",
+     120
+    ],
+    [
+     "Hugging Face",
      60
     ],
     [
-     "Microsoft Copilot",
+     "OpenAI / ChatGPT",
+     60
+    ],
+    [
+     "Perplexity",
      30
     ]
    ],
-   "as_of": "2026-12-29T16:35:34+00:00"
+   "as_of": "2026-12-29T17:33:35+00:00"
   },
   "x": {
    "ok": true,
@@ -351,6 +373,42 @@
    "serious": true,
    "urgent": true,
    "score": 11.1
+  },
+  {
+   "key": "google+security",
+   "label": "Google Gemini · security problem",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 90,
+     "usual": 0,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 3.0,
+   "serious": true,
+   "urgent": false,
+   "score": 3.9
+  },
+  {
+   "key": "anthropic",
+   "label": "Anthropic / Claude",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 360,
+     "usual": 90,
+     "lift": 3.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 3.0,
+   "serious": false,
+   "urgent": false,
+   "score": 3.0
   }
  ],
  "urgent": [
@@ -380,21 +438,21 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4734,
+    "stars": 4776,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2052,
+    "stars": 2057,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1093,
+    "stars": 1096,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -408,21 +466,21 @@
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 799,
+    "stars": 801,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
    },
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 752,
+    "stars": 754,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 703,
+    "stars": 705,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
