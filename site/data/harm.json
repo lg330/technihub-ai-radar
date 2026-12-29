@@ -1,29 +1,78 @@
 {
- "generated_at": "2026-12-29T18:32:53+00:00",
+ "generated_at": "2026-12-29T19:32:44+00:00",
  "window_days": 30,
- "feed_from": "2026-12-17",
+ "feed_from": "2026-12-19",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 38,
-  "incidents": 66,
+  "located": 39,
+  "incidents": 69,
   "death_reported": 3,
   "confirmed": 0,
   "by_category": {
-   "Other": 12,
+   "Other": 13,
+   "Privacy and surveillance": 8,
+   "Security and outages": 18,
    "Deepfakes, scams and fraud": 7,
-   "Security and outages": 17,
    "Jobs, copyright and economy": 1,
    "Autonomous vehicles and robots": 6,
    "Courts and legal": 3,
-   "Privacy and surveillance": 7,
    "Mental health and chatbots": 6,
    "Misinformation and errors": 5,
    "Bias and discrimination": 2
   }
  },
  "items": [
+  {
+   "id": 1923,
+   "headline": "Sentencia 2408/2026 de 26 de mayo de 2026, recurso de suplicaci\u00f3n 5472/2025",
+   "url": "https://incidentdatabase.ai/cite/1923",
+   "report_url": "https://websitedc.s3.amazonaws.com/documents/RSU_5472-25_anonimizada.pdf",
+   "reports": 5,
+   "date": "2026-12-28",
+   "category": "Other",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1922,
+   "headline": "E-handelsplattform drabbad av dataintr\u00e5ng \u2013 vd:n bekr\u00e4ftar",
+   "url": "https://incidentdatabase.ai/cite/1922",
+   "report_url": "https://www.ehandel.se/dataintrang-hos-norce-ett-30-tal-e-handlare-berors",
+   "reports": 5,
+   "date": "2026-12-28",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1921,
+   "headline": "Sneed, Adams Urge Allstate to Protect Policyholders Amid Outage",
+   "url": "https://incidentdatabase.ai/cite/1921",
+   "report_url": "https://www.okhouse.gov/posts/news-20261125_1",
+   "reports": 10,
+   "date": "2026-12-28",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
   {
    "id": 1920,
    "headline": "Canary Islands High Court fines a lawyer for citing up to 48 fake rulings suggested by AI",
