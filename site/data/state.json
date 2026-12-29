@@ -42,6 +42,11 @@
   ]
  },
  "cves": {
+  "CVE-2026-161353": [
+   "langchain",
+   "HIGH",
+   "https://nvd.nist.gov/vuln/detail/CVE-2026-161353"
+  ],
   "CVE-2026-160205": [
    "gradio",
    "CRITICAL",
@@ -583,7 +588,7 @@
   "TelegramMessenger/TinyASR",
   "meta-models/Muse-Glimmer-1.5-30B",
   "Qwen/Qwen4-35B-A3B",
-  "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+  "FermionResearch/Neutrino-2"
  ],
  "agents": [
   "2026-12-29",
