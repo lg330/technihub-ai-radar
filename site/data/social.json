@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-29T13:33:29+00:00",
+ "generated_at": "2026-12-29T14:33:39+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1096,
-   "stories_7d": 6640,
+   "stories_24h": 1087,
+   "stories_7d": 6615,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     20
+     21
     ],
     [
      "OpenAI / ChatGPT",
@@ -28,23 +28,35 @@
      2
     ],
     [
-     "xAI / Grok",
-     1
+     "Google Gemini",
+     2
     ]
    ],
-   "as_of": "2026-12-29T13:33:29+00:00"
+   "as_of": "2026-12-29T14:33:39+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3043,
-   "ai_posts_per_hour": 330,
-   "spikes": {},
+   "posts_sampled": 3549,
+   "ai_posts_per_hour": 420,
+   "spikes": {
+    "google+security": {
+     "now": 120,
+     "usual": 0,
+     "lift": 4.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
+     180
+    ],
+    [
+     "Google Gemini",
      120
     ],
     [
@@ -52,19 +64,11 @@
      90
     ],
     [
-     "Nvidia",
-     60
-    ],
-    [
-     "Microsoft Copilot",
-     30
-    ],
-    [
-     "Google Gemini",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-29T13:33:29+00:00"
+   "as_of": "2026-12-29T14:33:39+00:00"
   },
   "x": {
    "ok": true,
@@ -321,7 +325,26 @@
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "google+security",
+   "label": "Google Gemini · security problem",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 120,
+     "usual": 0,
+     "lift": 4.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 4.0,
+   "serious": true,
+   "urgent": false,
+   "score": 5.2
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -330,21 +353,21 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4651,
+    "stars": 4677,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 1475,
+    "stars": 1669,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1084,
+    "stars": 1086,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -358,14 +381,14 @@
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 795,
+    "stars": 797,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
    },
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 723,
+    "stars": 729,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
