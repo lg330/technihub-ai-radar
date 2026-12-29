@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T12:38:20+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-29T13:32:52+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,15 +83,15 @@
    "items": 1
   }
  ],
- "headlines_24h": 22,
- "headlines_7d_sample": 194,
+ "headlines_24h": 23,
+ "headlines_7d_sample": 195,
  "baseline_note": null,
  "rising": [
   {
    "term": "megaspeed",
    "count": 3,
    "prev": 1,
-   "lift": 13.2,
+   "lift": 12.7,
    "examples": [
     {
      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
