@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:27:59+00:00",
+ "generated_at": "2026-12-29T16:34:23+00:00",
  "window": "22 Dec to 28 Dec 2026",
  "previous_window": "15 Dec to 21 Dec",
  "blocks": {
@@ -131,32 +131,32 @@
    [
     "Mixed Purpose",
     46.86,
-    45.0,
-    1.86
+    null,
+    null
    ],
    [
     "Training",
     42.12,
-    42.67,
-    -0.55
+    null,
+    null
    ],
    [
     "Search",
     9.8,
-    11.39,
-    -1.59
+    null,
+    null
    ],
    [
     "User Action",
     0.88,
-    0.61,
-    0.27
+    null,
+    null
    ],
    [
     "Undeclared",
     0.33,
-    0.33,
-    0.0
+    null,
+    null
    ]
   ],
   "industry": [
@@ -266,8 +266,32 @@
    ]
   ]
  },
- "flags": [],
- "missing": [],
+ "flags": [
+  {
+   "block": "purpose",
+   "name": "Mixed Purpose",
+   "now": 46.86,
+   "before": null,
+   "text": "Mixed Purpose appears with 46.86% of AI bot traffic by purpose this week, not listed the week before"
+  },
+  {
+   "block": "purpose",
+   "name": "Training",
+   "now": 42.12,
+   "before": null,
+   "text": "Training appears with 42.12% of AI bot traffic by purpose this week, not listed the week before"
+  },
+  {
+   "block": "purpose",
+   "name": "Search",
+   "now": 9.8,
+   "before": null,
+   "text": "Search appears with 9.8% of AI bot traffic by purpose this week, not listed the week before"
+  }
+ ],
+ "missing": [
+  "purpose_prev: TimeoutError"
+ ],
  "caveat": "Shares of sampled requests on Cloudflare's network, not counts of agents. Week on week = the last 7 full days against the 7 before.",
  "credit": "Cloudflare Radar (third-party data), radar.cloudflare.com/ai-insights"
 }

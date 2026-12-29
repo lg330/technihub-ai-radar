@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T16:28:36+00:00",
+ "generated_at": "2026-12-29T16:35:34+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1104,
-   "stories_7d": 6569,
+   "stories_24h": 1098,
+   "stories_7d": 6564,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,71 +32,35 @@
      2
     ]
    ],
-   "as_of": "2026-12-29T16:28:36+00:00"
+   "as_of": "2026-12-29T16:35:34+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4794,
-   "ai_posts_per_hour": 1050,
-   "spikes": {
-    "anthropic": {
-     "now": 390,
-     "usual": 90,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "anthropic+launch": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "google+security": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "google": {
-     "now": 210,
-     "usual": 0,
-     "lift": 7.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "openai+launch": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 4215,
+   "ai_posts_per_hour": 540,
+   "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     390
+     180
+    ],
+    [
+     "Google Gemini",
+     120
     ],
     [
      "OpenAI / ChatGPT",
      270
     ],
     [
-     "Google Gemini",
-     210
-    ],
-    [
-     "Nvidia",
+     "DeepSeek",
      60
     ],
     [
-     "xAI / Grok",
+     "Nvidia",
      60
     ],
     [
@@ -104,19 +68,23 @@
      30
     ]
    ],
-   "as_of": "2026-12-29T16:28:36+00:00"
+   "as_of": "2026-12-29T16:35:34+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {},
+   "spikes": {
+    "google+trouble": {
+     "now": 17,
+     "usual": 1,
+     "lift": 8.5,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
    "down_chatter": {
-    "start": "2026-12-22T13:00:00+00:00",
+    "start": "2026-12-22T17:00:00+00:00",
     "hourly": [
-     0,
-     0,
-     0,
-     3,
      0,
      3,
      4,
@@ -280,144 +248,131 @@
      4,
      0,
      0,
-     6
+     6,
+     2,
+     3,
+     0,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
+     "xAI / Grok",
+     1944
+    ],
+    [
      "OpenAI / ChatGPT",
-     1233
+     1759
     ],
     [
      "Anthropic / Claude",
-     1114
-    ],
-    [
-     "xAI / Grok",
-     1076
+     1688
     ],
     [
      "Nvidia",
-     458
+     1184
     ],
     [
      "DeepSeek",
-     158
+     224
     ],
     [
-     "Microsoft Copilot",
-     62
+     "Qwen (Alibaba)",
+     103
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 125607,
-   "mentions_usual_day": 115831,
+   "mentions_24h": 124134,
+   "mentions_usual_day": 115560,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 39943,
-     "usual": 31662
+     "h24": 38798,
+     "usual": 32043
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32422,
-     "usual": 31842
+     "h24": 32408,
+     "usual": 31553
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 26282,
-     "usual": 25620
+     "h24": 26594,
+     "usual": 25308
     },
     {
      "name": "Nvidia",
-     "h24": 16255,
-     "usual": 17447
+     "h24": 16217,
+     "usual": 17312
     },
     {
      "name": "DeepSeek",
-     "h24": 4374,
-     "usual": 3542
+     "h24": 4023,
+     "usual": 3625
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1623,
-     "usual": 1428
+     "h24": 1612,
+     "usual": 1406
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1412,
-     "usual": 1213
+     "h24": 1409,
+     "usual": 1214
     },
     {
      "name": "Google Gemini",
-     "h24": 1342,
-     "usual": 1126
+     "h24": 1200,
+     "usual": 1141
     }
    ],
-   "as_of": "2026-12-29T12:38:47+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-29T16:35:34+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
  "rising": [
   {
-   "key": "anthropic+launch",
-   "label": "Anthropic / Claude · launch or release",
+   "key": "google+trouble",
+   "label": "Google Gemini · problem reports (outage, leak, breach or legal)",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "bluesky": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
+    "x": {
+     "now": 17,
+     "usual": 1,
+     "lift": 8.5,
+     "unit": "posts in the last hour",
      "examples": []
     }
    },
-   "lift": 4.0,
-   "serious": false,
-   "urgent": false,
-   "score": 4.0
-  },
-  {
-   "key": "google+security",
-   "label": "Google Gemini · security problem",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
+   "lift": 8.5,
    "serious": true,
-   "urgent": false,
-   "score": 3.9
-  },
-  {
-   "key": "openai+launch",
-   "label": "OpenAI / ChatGPT · launch or release",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": false,
-   "urgent": false,
-   "score": 3.0
+   "urgent": true,
+   "score": 11.1
   }
  ],
- "urgent": [],
+ "urgent": [
+  {
+   "key": "google+trouble",
+   "label": "Google Gemini · problem reports (outage, leak, breach or legal)",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 17,
+     "usual": 1,
+     "lift": 8.5,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 8.5,
+   "serious": true,
+   "urgent": true,
+   "score": 11.1
+  }
+ ],
  "github": {
   "ok": true,
   "since": "2026-12-22",
@@ -425,14 +380,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4729,
+    "stars": 4734,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2025,
+    "stars": 2052,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -460,7 +415,7 @@
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 751,
+    "stars": 752,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
