@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-29T20:33:26+00:00",
+ "generated_at": "2026-12-29T21:33:45+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1073,
-   "stories_7d": 6534,
+   "stories_24h": 1082,
+   "stories_7d": 6527,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     21
+     24
     ],
     [
      "OpenAI / ChatGPT",
-     12
+     11
     ],
     [
      "Nvidia",
@@ -32,35 +32,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-29T20:33:26+00:00"
+   "as_of": "2026-12-29T21:33:45+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4021,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 4234,
+   "ai_posts_per_hour": 600,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     210
-    ],
-    [
      "Anthropic / Claude",
-     120
+     180
     ],
     [
-     "xAI / Grok",
-     30
+     "OpenAI / ChatGPT",
+     180
+    ],
+    [
+     "Meta AI / Llama",
+     90
+    ],
+    [
+     "Google Gemini",
+     90
     ],
     [
      "Nvidia",
-     30
+     60
     ]
    ],
-   "as_of": "2026-12-29T20:33:26+00:00"
+   "as_of": "2026-12-29T21:33:45+00:00"
   },
   "x": {
    "ok": true,
@@ -372,21 +376,21 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4873,
+    "stars": 4901,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2062,
+    "stars": 2063,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1099,
+    "stars": 1101,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -407,7 +411,7 @@
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 767,
+    "stars": 773,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
@@ -421,7 +425,7 @@
    {
     "name": "OnlyTerp/TerpPilot",
     "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 683,
+    "stars": 684,
     "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
     "created": "2026-12-22"
    }
