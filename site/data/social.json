@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-29T19:33:25+00:00",
+ "generated_at": "2026-12-29T20:33:26+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1075,
-   "stories_7d": 6545,
+   "stories_24h": 1073,
+   "stories_7d": 6534,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     23
+     21
     ],
     [
      "OpenAI / ChatGPT",
-     13
+     12
     ],
     [
      "Nvidia",
@@ -21,7 +21,7 @@
     ],
     [
      "DeepSeek",
-     5
+     4
     ],
     [
      "Google Gemini",
@@ -32,63 +32,51 @@
      2
     ]
    ],
-   "as_of": "2026-12-29T19:33:25+00:00"
+   "as_of": "2026-12-29T20:33:26+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4439,
-   "ai_posts_per_hour": 510,
+   "posts_sampled": 4021,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     150
-    ],
-    [
-     "Nvidia",
-     150
-    ],
-    [
      "OpenAI / ChatGPT",
-     90
+     210
+    ],
+    [
+     "Anthropic / Claude",
+     120
     ],
     [
      "xAI / Grok",
-     60
-    ],
-    [
-     "Google Gemini",
      30
     ],
     [
-     "Perplexity",
+     "Nvidia",
      30
     ]
    ],
-   "as_of": "2026-12-29T19:33:25+00:00"
+   "as_of": "2026-12-29T20:33:26+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {
     "google+trouble": {
-     "now": 17,
+     "now": 18,
      "usual": 1,
-     "lift": 8.5,
+     "lift": 9.0,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
    "down_chatter": {
-    "start": "2026-12-22T17:00:00+00:00",
+    "start": "2026-12-22T21:00:00+00:00",
     "hourly": [
-     0,
-     3,
-     4,
-     1,
      1,
      1,
      0,
@@ -252,7 +240,11 @@
      2,
      3,
      0,
-     0
+     2,
+     0,
+     2,
+     2,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -260,76 +252,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1944
+     1851
     ],
     [
      "OpenAI / ChatGPT",
-     1759
+     1839
     ],
     [
      "Anthropic / Claude",
-     1688
+     1473
     ],
     [
      "Nvidia",
-     1184
+     824
     ],
     [
      "DeepSeek",
-     224
+     196
     ],
     [
-     "Qwen (Alibaba)",
-     103
+     "Google Gemini",
+     88
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 124134,
-   "mentions_usual_day": 115560,
+   "mentions_24h": 124119,
+   "mentions_usual_day": 115026,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 38798,
-     "usual": 32043
+     "h24": 37509,
+     "usual": 32271
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32408,
-     "usual": 31553
+     "h24": 32582,
+     "usual": 31411
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 26594,
-     "usual": 25308
+     "h24": 27836,
+     "usual": 24878
     },
     {
      "name": "Nvidia",
-     "h24": 16217,
-     "usual": 17312
+     "h24": 15935,
+     "usual": 17108
     },
     {
      "name": "DeepSeek",
-     "h24": 4023,
-     "usual": 3625
+     "h24": 4123,
+     "usual": 3642
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1612,
+     "h24": 1591,
      "usual": 1406
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1409,
-     "usual": 1214
+     "h24": 1404,
+     "usual": 1216
     },
     {
      "name": "Google Gemini",
-     "h24": 1200,
-     "usual": 1141
+     "h24": 1264,
+     "usual": 1146
     }
    ],
-   "as_of": "2026-12-29T16:35:34+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-29T20:33:26+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
@@ -340,17 +332,17 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "x": {
-     "now": 17,
+     "now": 18,
      "usual": 1,
-     "lift": 8.5,
+     "lift": 9.0,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
-   "lift": 8.5,
+   "lift": 9.0,
    "serious": true,
    "urgent": true,
-   "score": 11.1
+   "score": 11.7
   }
  ],
  "urgent": [
@@ -360,17 +352,17 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "x": {
-     "now": 17,
+     "now": 18,
      "usual": 1,
-     "lift": 8.5,
+     "lift": 9.0,
      "unit": "posts in the last hour",
      "examples": []
     }
    },
-   "lift": 8.5,
+   "lift": 9.0,
    "serious": true,
    "urgent": true,
-   "score": 11.1
+   "score": 11.7
   }
  ],
  "github": {
@@ -380,7 +372,7 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4846,
+    "stars": 4873,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
@@ -394,7 +386,7 @@
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1098,
+    "stars": 1099,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -408,7 +400,7 @@
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 803,
+    "stars": 804,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
    },
@@ -422,7 +414,7 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 706,
+    "stars": 707,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
