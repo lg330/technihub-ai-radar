@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:36:44+00:00",
+ "generated_at": "2026-12-29T15:31:03+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -92,6 +92,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157706"
   },
   {
+   "id": "CVE-2026-161353",
+   "keyword": "langchain",
+   "published": "2026-12-29T02:25:33.770",
+   "severity": [
+    "HIGH",
+    8.4
+   ],
+   "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353"
+  },
+  {
    "id": "CVE-2026-160468",
    "keyword": "llm",
    "published": "2026-12-28T01:18:34.857",
@@ -112,6 +123,28 @@
    ],
    "summary": "A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credential",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160187"
+  },
+  {
+   "id": "CVE-2026-160148",
+   "keyword": "llama",
+   "published": "2026-12-27T05:19:28.980",
+   "severity": [
+    "LOW",
+    1.9
+   ],
+   "summary": "A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160148"
+  },
+  {
+   "id": "CVE-2026-160205",
+   "keyword": "gradio",
+   "published": "2026-12-26T13:18:02.250",
+   "severity": [
+    "CRITICAL",
+    9.3
+   ],
+   "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
   },
   {
    "id": "CVE-2026-160128",
@@ -257,6 +290,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363"
   },
   {
+   "id": "CVE-2026-157950",
+   "keyword": "model context protocol",
+   "published": "2026-12-24T15:18:06.620",
+   "severity": [
+    "HIGH",
+    8.8
+   ],
+   "summary": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can expl",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950"
+  },
+  {
    "id": "CVE-2026-159204",
    "keyword": "openai",
    "published": "2026-12-24T02:18:35.407",
@@ -266,6 +310,17 @@
    ],
    "summary": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authentic",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204"
+  },
+  {
+   "id": "CVE-2026-146708",
+   "keyword": "tensorflow",
+   "published": "2026-12-23T21:18:40.160",
+   "severity": [
+    "MEDIUM",
+    6.9
+   ],
+   "summary": "Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in cc/core/impl/aggregation/core/ in Google TensorFlow Federated (google-parfait/tensorflow-federated) from commit 3d8fa0d before commit 24ac024 allows an observer",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146708"
   },
   {
    "id": "CVE-2026-158945",
@@ -307,6 +362,28 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/mremap: fix moving PUD leaves\n\npud_none_or_clear_bad() only really works on page tables. PUD leaves\nconfuse the check and make us clear the page table entry and print a\nwarning.\n\nSince commit aed877c2b4257 (\"",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
+  },
+  {
+   "id": "CVE-2026-158483",
+   "keyword": "llama",
+   "published": "2026-12-23T03:18:21.883",
+   "severity": [
+    "HIGH",
+    8.8
+   ],
+   "summary": "llama.cpp through b13656 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests pla",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483"
+  },
+  {
+   "id": "CVE-2026-157949",
+   "keyword": "model context protocol",
+   "published": "2026-12-23T00:19:02.760",
+   "severity": [
+    "MEDIUM",
+    6.5
+   ],
+   "summary": "The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients. A flaw in how the server tracks these requests allows one client to answer a request intended for another client. By sending a specially crafted message with a predicted ID, ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157949"
   }
  ]
 }

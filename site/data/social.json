@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-29T14:39:01+00:00",
+ "generated_at": "2026-12-29T15:33:23+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1088,
-   "stories_7d": 6614,
+   "stories_24h": 1108,
+   "stories_7d": 6580,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     21
+     20
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,47 +32,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-29T14:39:01+00:00"
+   "as_of": "2026-12-29T15:33:23+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3953,
-   "ai_posts_per_hour": 900,
-   "spikes": {
-    "anthropic": {
-     "now": 390,
-     "usual": 90,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 3914,
+   "ai_posts_per_hour": 480,
+   "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     390
-    ],
-    [
      "Nvidia",
-     210
-    ],
-    [
-     "OpenAI / ChatGPT",
-     210
+     120
     ],
     [
      "Google Gemini",
+     120
+    ],
+    [
+     "OpenAI / ChatGPT",
+     90
+    ],
+    [
+     "Anthropic / Claude",
      60
     ],
     [
-     "Microsoft Copilot",
+     "Meta AI / Llama",
+     30
+    ],
+    [
+     "Mistral AI",
      30
     ]
    ],
-   "as_of": "2026-12-29T14:39:01+00:00"
+   "as_of": "2026-12-29T15:33:23+00:00"
   },
   "x": {
    "ok": true,
@@ -329,26 +325,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "anthropic",
-   "label": "Anthropic / Claude",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 390,
-     "usual": 90,
-     "lift": 3.2,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.2,
-   "serious": false,
-   "urgent": false,
-   "score": 3.2
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -357,21 +334,21 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4679,
+    "stars": 4708,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 1685,
+    "stars": 1845,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1086,
+    "stars": 1089,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -385,21 +362,21 @@
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 797,
+    "stars": 800,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
    },
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 729,
+    "stars": 730,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 700,
+    "stars": 702,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
