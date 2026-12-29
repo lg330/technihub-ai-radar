@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-29T17:33:35+00:00",
+ "generated_at": "2026-12-29T18:33:31+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1076,
-   "stories_7d": 6564,
+   "stories_24h": 1067,
+   "stories_7d": 6557,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     21
+     20
     ],
     [
      "OpenAI / ChatGPT",
@@ -24,73 +24,39 @@
      5
     ],
     [
-     "Mistral AI",
-     3
+     "Google Gemini",
+     2
     ],
     [
-     "Google Gemini",
+     "Mistral AI",
      2
     ]
    ],
-   "as_of": "2026-12-29T17:33:35+00:00"
+   "as_of": "2026-12-29T18:33:31+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 4481,
-   "ai_posts_per_hour": 810,
-   "spikes": {
-    "anthropic": {
-     "now": 360,
-     "usual": 90,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "google": {
-     "now": 180,
-     "usual": 0,
-     "lift": 6.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "google+security": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "sample_seconds": 121,
+   "posts_sampled": 4372,
+   "ai_posts_per_hour": 89,
+   "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     360
+     30
     ],
     [
-     "Google Gemini",
-     180
+     "xAI / Grok",
+     30
     ],
     [
      "Nvidia",
-     120
-    ],
-    [
-     "Hugging Face",
-     60
-    ],
-    [
-     "OpenAI / ChatGPT",
-     60
-    ],
-    [
-     "Perplexity",
      30
     ]
    ],
-   "as_of": "2026-12-29T17:33:35+00:00"
+   "as_of": "2026-12-29T18:33:31+00:00"
   },
   "x": {
    "ok": true,
@@ -373,42 +339,6 @@
    "serious": true,
    "urgent": true,
    "score": 11.1
-  },
-  {
-   "key": "google+security",
-   "label": "Google Gemini · security problem",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": true,
-   "urgent": false,
-   "score": 3.9
-  },
-  {
-   "key": "anthropic",
-   "label": "Anthropic / Claude",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 360,
-     "usual": 90,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 3.0,
-   "serious": false,
-   "urgent": false,
-   "score": 3.0
   }
  ],
  "urgent": [
@@ -438,35 +368,35 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4776,
+    "stars": 4811,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2057,
+    "stars": 2061,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1096,
+    "stars": 1098,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 960,
+    "stars": 961,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 801,
+    "stars": 803,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
    },
