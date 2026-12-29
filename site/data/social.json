@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T06:34:47+00:00",
+ "generated_at": "2026-12-29T07:33:38+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1062,
-   "stories_7d": 6655,
+   "stories_24h": 1063,
+   "stories_7d": 6650,
    "spikes": {},
    "most_mentioned": [
     [
@@ -24,22 +24,22 @@
      3
     ],
     [
-     "Mistral AI",
-     1
+     "Google Gemini",
+     2
     ],
     [
      "Mistral AI",
      1
     ]
    ],
-   "as_of": "2026-12-29T06:34:47+00:00"
+   "as_of": "2026-12-29T07:33:38+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2120,
+   "posts_sampled": 1877,
    "ai_posts_per_hour": 240,
    "spikes": {},
    "most_mentioned": [
@@ -48,35 +48,19 @@
      90
     ],
     [
-     "Nvidia",
-     120
-    ],
-    [
-     "OpenAI / ChatGPT",
-     60
-    ],
-    [
-     "DeepSeek",
-     60
-    ],
-    [
-     "DeepSeek",
-     30
-    ],
-    [
-     "xAI / Grok",
-     30
-    ],
-    [
      "Anthropic / Claude",
-     30
+     60
+    ],
+    [
+     "Perplexity",
+     60
     ],
     [
      "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-29T06:34:47+00:00"
+   "as_of": "2026-12-29T07:33:38+00:00"
   },
   "x": {
    "ok": true,
@@ -342,14 +326,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4433,
+    "stars": 4470,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1069,
+    "stars": 1073,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -363,7 +347,7 @@
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 780,
+    "stars": 781,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
    },
@@ -377,7 +361,7 @@
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 686,
+    "stars": 690,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
@@ -400,8 +384,129 @@
  "arxiv": {
   "ok": true,
   "papers_sampled": 1500,
-  "rising": [],
-  "fetched_at": "2026-12-28T11:33:24+00:00"
+  "rising": [
+   {
+    "term": "interventions",
+    "count": 4,
+    "lift": 8.3,
+    "examples": [
+     {
+      "title": "When Do World Models Get \"What If\" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE",
+      "url": "http://arxiv.org/abs/2612.44547v1"
+     },
+     {
+      "title": "Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions",
+      "url": "http://arxiv.org/abs/2612.44462v1"
+     }
+    ]
+   },
+   {
+    "term": "dialogue",
+    "count": 4,
+    "lift": 5.5,
+    "examples": [
+     {
+      "title": "HoldFire: Beyond Per-Frame Reweighting for Proactive Streaming Video Dialogue",
+      "url": "http://arxiv.org/abs/2612.44318v1"
+     },
+     {
+      "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+      "url": "http://arxiv.org/abs/2612.44300v1"
+     }
+    ]
+   },
+   {
+    "term": "anomaly",
+    "count": 5,
+    "lift": 4.2,
+    "examples": [
+     {
+      "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
+      "url": "http://arxiv.org/abs/2612.44287v1"
+     },
+     {
+      "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
+      "url": "http://arxiv.org/abs/2612.43697v1"
+     }
+    ]
+   },
+   {
+    "term": "synthetic",
+    "count": 4,
+    "lift": 4.2,
+    "examples": [
+     {
+      "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+      "url": "http://arxiv.org/abs/2612.44534v1"
+     },
+     {
+      "title": "TabJEPA: Learning Whom to Match for Synthetic Tabular Generation",
+      "url": "http://arxiv.org/abs/2612.44082v1"
+     }
+    ]
+   },
+   {
+    "term": "make",
+    "count": 4,
+    "lift": 4.2,
+    "examples": [
+     {
+      "title": "A Few Advantage Signs Can Make or Break On-Policy Distillation",
+      "url": "http://arxiv.org/abs/2612.44503v1"
+     },
+     {
+      "title": "Past Success Can Make Language Agents Overlook Relevant Memories",
+      "url": "http://arxiv.org/abs/2612.44139v1"
+     }
+    ]
+   },
+   {
+    "term": "guidance",
+    "count": 4,
+    "lift": 4.2,
+    "examples": [
+     {
+      "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+      "url": "http://arxiv.org/abs/2612.44590v1"
+     },
+     {
+      "title": "Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer",
+      "url": "http://arxiv.org/abs/2612.44509v1"
+     }
+    ]
+   },
+   {
+    "term": "recurrent",
+    "count": 5,
+    "lift": 3.5,
+    "examples": [
+     {
+      "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+      "url": "http://arxiv.org/abs/2612.44595v1"
+     },
+     {
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "url": "http://arxiv.org/abs/2612.44397v1"
+     }
+    ]
+   },
+   {
+    "term": "work",
+    "count": 4,
+    "lift": 2.8,
+    "examples": [
+     {
+      "title": "What Must an Agent Remember to Revise Unfinished Work? Separating Information Access from Execution Defaults",
+      "url": "http://arxiv.org/abs/2612.44239v1"
+     },
+     {
+      "title": "Reconfiguring Scientific Work with AI Agents: A Team Case Study",
+      "url": "http://arxiv.org/abs/2612.43932v1"
+     }
+    ]
+   }
+  ],
+  "fetched_at": "2026-12-29T07:33:38+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
