@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:35:44+00:00",
+ "generated_at": "2026-12-29T06:32:08+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
@@ -55,25 +55,24 @@
    "url": "https://openrouter.ai/scaledown/extract"
   },
   {
-   "id": "z-ai/glm-5.3-flash:batch",
-   "name": "GLM 5.3 Flash (batch)",
-   "maker": "Z.ai",
-   "org": "z-ai",
-   "added": "2026-08-26",
-   "in": 0.023,
-   "out": 0.068,
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "name": "DeepSeek V4.1 Flash 1214",
+   "maker": "DeepSeek",
+   "org": "deepseek",
+   "added": "2026-12-14",
+   "in": 0.015,
+   "out": 0.06,
    "free": false,
    "context": 1048576,
    "open": true,
    "inputs": [
     "text",
-    "image",
-    "video"
+    "image"
    ],
    "outputs": [
     "text"
    ],
-   "url": "https://openrouter.ai/z-ai/glm-5.3-flash:batch"
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   }
  ],
  "new": [
@@ -585,8 +584,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.02,
-   "out": 0.1,
+   "in": 0.015,
+   "out": 0.06,
    "free": false,
    "context": 1048576,
    "open": true,
