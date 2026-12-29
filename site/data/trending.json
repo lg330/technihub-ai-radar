@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T21:33:11+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-29T22:32:48+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -82,15 +83,15 @@
    "items": 4
   }
  ],
- "headlines_24h": 32,
- "headlines_7d_sample": 173,
+ "headlines_24h": 33,
+ "headlines_7d_sample": 169,
  "baseline_note": null,
  "rising": [
   {
-   "term": "stole code",
-   "count": 3,
+   "term": "code",
+   "count": 5,
    "prev": 0,
-   "lift": 16.2,
+   "lift": 25.6,
    "examples": [
     {
      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -103,9 +104,9 @@
      "domain": "The New York Times"
     },
     {
-     "title": "Google says a hacker stole code from two of its Gemini AI models",
-     "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
-     "domain": "Engadget"
+     "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+     "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+     "domain": "The Guardian"
     }
    ]
   },
@@ -113,8 +114,13 @@
    "term": "backlash",
    "count": 3,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 7.7,
    "examples": [
+    {
+     "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+     "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+     "domain": "CNBC"
+    },
     {
      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
@@ -124,11 +130,6 @@
      "title": "Big tech backlash, and even more datacenters: predictions for 2027",
      "url": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
      "domain": "The Guardian"
-    },
-    {
-     "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-     "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-     "domain": "CNBC"
     }
    ]
   }
