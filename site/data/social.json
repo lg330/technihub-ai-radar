@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-29T09:34:03+00:00",
+ "generated_at": "2026-12-29T10:34:15+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1044,
-   "stories_7d": 6658,
+   "stories_24h": 1051,
+   "stories_7d": 6652,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     20
+     19
     ],
     [
      "OpenAI / ChatGPT",
@@ -25,50 +25,42 @@
     ],
     [
      "Mistral AI",
-     1
+     2
     ],
     [
-     "Google Gemini",
+     "xAI / Grok",
      1
     ]
    ],
-   "as_of": "2026-12-29T09:34:03+00:00"
+   "as_of": "2026-12-29T10:34:15+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 1944,
-   "ai_posts_per_hour": 327,
+   "sample_seconds": 120,
+   "posts_sampled": 1858,
+   "ai_posts_per_hour": 240,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     119
-    ],
-    [
      "Anthropic / Claude",
-     60
+     90
     ],
     [
-     "Nvidia",
-     60
+     "OpenAI / ChatGPT",
+     90
+    ],
+    [
+     "Mistral AI",
+     30
     ],
     [
      "Google Gemini",
      30
-    ],
-    [
-     "xAI / Grok",
-     30
-    ],
-    [
-     "Meta AI / Llama",
-     30
     ]
    ],
-   "as_of": "2026-12-29T09:34:03+00:00"
+   "as_of": "2026-12-29T10:34:15+00:00"
   },
   "x": {
    "ok": true,
@@ -334,14 +326,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4531,
+    "stars": 4563,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1077,
+    "stars": 1080,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -355,14 +347,14 @@
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 786,
+    "stars": 788,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
    },
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 704,
+    "stars": 708,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
@@ -383,7 +375,7 @@
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 640,
+    "stars": 641,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
     "created": "2026-12-28"
    }

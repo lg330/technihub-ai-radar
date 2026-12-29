@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T09:33:28+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-29T10:33:39+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -70,7 +69,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 7
+   "items": 6
   },
   {
    "outlet": "CNBC",
@@ -80,12 +79,36 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 0
+   "items": 1
   }
  ],
- "headlines_24h": 20,
+ "headlines_24h": 23,
  "headlines_7d_sample": 199,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "megaspeed",
+   "count": 3,
+   "prev": 1,
+   "lift": 13.0,
+   "examples": [
+    {
+     "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+     "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+     "domain": "The Guardian"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }
