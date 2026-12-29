@@ -1,13 +1,6 @@
 {
  "events": [
   {
-   "kind": "health",
-   "level": "info",
-   "text": "OpenAI: degraded → up (our measurement (API answered; no key used))",
-   "link": null,
-   "t": "2026-12-07T03:20:33+00:00"
-  },
-  {
    "kind": "harm",
    "level": "info",
    "text": "Harm report: Spain's National Police uncover a complex identity-theft scheme and identify an international cybercriminal [Reported]",
@@ -2799,7 +2792,14 @@
    "text": "AI rules update - China: Draft Artificial Intelligence Law (six chapters, 81 articles): first reading at the NPC Standing Committee on 28 Dec 2026, with tiered regulation and special rules for \"key\" AI",
    "link": null,
    "t": "2026-12-29T08:16:25+00:00"
+  },
+  {
+   "kind": "breakthrough",
+   "level": "good",
+   "text": "Science: OpenAI says its AI model proved the strong form of the Birch and Swinnerton-Dyer conjecture; an independent computer check of its Lean proof files is under way [company announcement]",
+   "link": "https://github.com/mrubinst/openai-bsd-lean-check",
+   "t": "2026-12-29T08:36:02+00:00"
   }
  ],
- "generated_at": "2026-12-29T08:16:25+00:00"
+ "generated_at": "2026-12-29T08:36:02+00:00"
 }

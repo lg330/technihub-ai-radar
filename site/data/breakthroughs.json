@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-29T07:32:58+00:00",
+ "generated_at": "2026-12-29T08:32:47+00:00",
  "checked": "2026-12-03",
  "curated": [
+  {
+   "date": "2026-12-27",
+   "area": "Science",
+   "title": "OpenAI says its AI model proved the strong form of the Birch and Swinnerton-Dyer conjecture; an independent computer check of its Lean proof files is under way",
+   "basis": "company announcement",
+   "src": "https://github.com/mrubinst/openai-bsd-lean-check",
+   "src2": "https://www.dawan.africa/news/openai-maths-proof-passes-checks-but-awaits-review",
+   "place": "San Francisco, USA (OpenAI HQ)",
+   "ll": [
+    37.76,
+    -122.41
+   ],
+   "where_basis": "company headquarters",
+   "why": "On 27 Dec 2026 OpenAI added eight model-written manuscripts and a Lean 4 formalization to its public openai/math repository (family 387) claiming a proof of the strong form of the Birch and Swinnerton-Dyer conjecture, which predicts the exact leading term of an elliptic curve's L-function, not only its rank; it extends OpenAI's 19 Dec claim on the rank form and credits an unnamed internal OpenAI model (via trade press). University of Waterloo mathematician Michael Rubinstein is checking the Lean files on university servers: all 18,108 modules compiled with zero errors, but when last reported only 2 of 11 official Comparator checks and 3 of 6 combined-export kernels had passed, and he lists the status as work in progress. MIT mathematician Andrew Sutherland ran 48 checks on the Lean proof of the 19 Dec rank claim on 20 Dec, and all passed.",
+   "also": "No mathematician has published a full assessment and the proof is not peer-reviewed; reviewers still need to confirm that the formal statements match the conjecture as mathematicians define it. The Clay Mathematics Institute requires peer-reviewed publication and two years of scrutiny before awarding a Millennium Prize.",
+   "editor": "TechniHub editor"
+  },
   {
    "date": "2026-12-19",
    "area": "Science",
@@ -16,7 +33,7 @@
    ],
    "where_basis": "company headquarters",
    "why": "On 19 Dec 2026 OpenAI's public mathematics repository added a model-generated preprint claiming that, for every elliptic curve over the rational numbers, the rank of its group of rational points equals the order of vanishing of its L-function at 1; the repository says this \"resolves the Birch and Swinnerton-Dyer conjecture in its Millennium Prize formulation\". The same entry also claims the Riemann hypothesis for these curves and all their symmetric powers, and finite Tate-Shafarevich groups for every abelian variety over a number field. OfficeChai (via trade press) reports the rank paper runs to 896 pages, credits no human author and was produced by an unnamed internal OpenAI model; before it, the rank equality was proven only when the order of vanishing is zero or one.",
-   "also": "No outside mathematicians had checked the proof and it is not peer-reviewed, OfficeChai reports; its Lean formal-proof files had not been shown to compile, and the Clay Mathematics Institute recognises a solution only after publication and broad acceptance. OfficeChai notes that an earlier OpenAI paper on the conjecture, in October, was conditional, and number theorist Pierre Colmez called it \"pure PR\".",
+   "also": "No outside mathematicians had checked the proof and it is not peer-reviewed, OfficeChai reports; MIT mathematician Andrew Sutherland reported on 20 Dec that its Lean formal proof passed all 48 of his checks, but human review is still needed, and the Clay Mathematics Institute recognises a solution only after publication and broad acceptance. OfficeChai notes that an earlier OpenAI paper on the conjecture, in October, was conditional, and number theorist Pierre Colmez called it \"pure PR\".",
    "editor": "TechniHub editor"
   },
   {
@@ -258,7 +275,7 @@
    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
    "task": "automatic-speech-recognition",
    "created": "2026-12-17",
-   "likes": 1251,
+   "likes": 1285,
    "downloads": 0
   },
   {
@@ -266,7 +283,7 @@
    "url": "https://huggingface.co/zai-org/GLM-5.4",
    "task": "text-generation",
    "created": "2026-12-01",
-   "likes": 1252,
+   "likes": 1254,
    "downloads": 16497
   },
   {
@@ -274,7 +291,7 @@
    "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
    "task": "image-text-to-text",
    "created": "2026-12-10",
-   "likes": 2318,
+   "likes": 2324,
    "downloads": 90848
   },
   {
@@ -282,7 +299,7 @@
    "url": "https://huggingface.co/FermionResearch/Neutrino-2",
    "task": "text-generation",
    "created": "2026-12-23",
-   "likes": 749,
+   "likes": 755,
    "downloads": 14797
   },
   {
@@ -290,7 +307,7 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
    "created": "2026-12-03",
-   "likes": 12194,
+   "likes": 12200,
    "downloads": 582664
   }
  ],

@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-29T07:33:38+00:00",
+ "generated_at": "2026-12-29T08:33:28+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1063,
-   "stories_7d": 6650,
+   "stories_24h": 1055,
+   "stories_7d": 6654,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     18
+     19
     ],
     [
      "OpenAI / ChatGPT",
-     14
+     13
     ],
     [
      "Nvidia",
@@ -24,55 +24,55 @@
      3
     ],
     [
-     "Google Gemini",
-     2
+     "Mistral AI",
+     1
     ],
     [
-     "Mistral AI",
+     "Google Gemini",
      1
     ]
    ],
-   "as_of": "2026-12-29T07:33:38+00:00"
+   "as_of": "2026-12-29T08:33:28+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 1877,
-   "ai_posts_per_hour": 240,
+   "sample_seconds": 121,
+   "posts_sampled": 1795,
+   "ai_posts_per_hour": 208,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     90
-    ],
-    [
-     "Anthropic / Claude",
-     60
-    ],
-    [
-     "Perplexity",
-     60
+     89
     ],
     [
      "xAI / Grok",
      30
+    ],
+    [
+     "Microsoft Copilot",
+     30
+    ],
+    [
+     "Nvidia",
+     30
+    ],
+    [
+     "Anthropic / Claude",
+     30
     ]
    ],
-   "as_of": "2026-12-29T07:33:38+00:00"
+   "as_of": "2026-12-29T08:33:28+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-22T05:00:00+00:00",
+    "start": "2026-12-22T09:00:00+00:00",
     "hourly": [
-     0,
-     1,
-     0,
-     1,
      1,
      0,
      0,
@@ -236,6 +236,10 @@
      1,
      3,
      3,
+     0,
+     0,
+     6,
+     4,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -243,77 +247,77 @@
    },
    "most_mentioned": [
     [
-     "xAI / Grok",
-     1594
+     "OpenAI / ChatGPT",
+     1144
     ],
     [
-     "OpenAI / ChatGPT",
-     1161
+     "xAI / Grok",
+     1107
     ],
     [
      "Anthropic / Claude",
-     928
+     963
     ],
     [
      "Nvidia",
-     360
+     348
     ],
     [
      "DeepSeek",
-     147
+     132
     ],
     [
-     "Qwen (Alibaba)",
-     53
+     "Microsoft Copilot",
+     59
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 132753,
-   "mentions_usual_day": 115606,
+   "mentions_24h": 128164,
+   "mentions_usual_day": 116203,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 46007,
-     "usual": 30347
+     "h24": 41720,
+     "usual": 31338
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31986,
-     "usual": 32372
+     "h24": 32148,
+     "usual": 32153
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 26291,
-     "usual": 26139
+     "h24": 26351,
+     "usual": 25913
     },
     {
      "name": "Nvidia",
-     "h24": 17425,
-     "usual": 17446
+     "h24": 17048,
+     "usual": 17473
     },
     {
      "name": "DeepSeek",
-     "h24": 4472,
-     "usual": 3563
-    },
-    {
-     "name": "Google Gemini",
-     "h24": 1610,
-     "usual": 1090
+     "h24": 4450,
+     "usual": 3558
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1564,
-     "usual": 1446
+     "h24": 1615,
+     "usual": 1439
+    },
+    {
+     "name": "Google Gemini",
+     "h24": 1431,
+     "usual": 1118
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1419,
-     "usual": 1228
+     "h24": 1418,
+     "usual": 1233
     }
    ],
-   "as_of": "2026-12-29T04:34:15+00:00",
-   "requests_today": 50,
+   "as_of": "2026-12-29T08:33:28+00:00",
+   "requests_today": 75,
    "daily_cap": 150
   }
  },
@@ -326,14 +330,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4470,
+    "stars": 4506,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "erfanzar/inferrax",
     "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1073,
+    "stars": 1076,
     "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
     "created": "2026-12-22"
    },
@@ -347,21 +351,21 @@
    {
     "name": "oy-ai/konyok",
     "url": "https://github.com/oy-ai/konyok",
-    "stars": 781,
+    "stars": 783,
     "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
     "created": "2026-12-22"
    },
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 695,
+    "stars": 697,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
    {
     "name": "realMatthewhsu/folkbench-mcp",
     "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 690,
+    "stars": 696,
     "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
     "created": "2026-12-22"
    },
