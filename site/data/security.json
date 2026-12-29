@@ -1,96 +1,8 @@
 {
- "generated_at": "2026-12-29T15:31:03+00:00",
+ "generated_at": "2026-12-29T16:25:27+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
-  {
-   "id": "CVE-2026-157842",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:22.883",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\niomap: don't read iocb->ki_pos after queueing a simple direct read\n\n__iomap_dio_read_simple() should not access iocb after calling submit_bio()\non an asynchronous direct read because the simple direct I/O path h",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157842"
-  },
-  {
-   "id": "CVE-2026-157840",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:22.647",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840"
-  },
-  {
-   "id": "CVE-2026-157833",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:21.813",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/sched: fix rate estimator use-after-free when clearing NOLOCK\n\nqdisc_create() sets up the TCA_RATE estimator before qdisc_graft() runs.\nWhen a lockless qdisc with per-CPU stats (such as pfifo_fast) is\nattach",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157833"
-  },
-  {
-   "id": "CVE-2026-157805",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:18.597",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvdpa/mlx5: Bound the KLM count of the user MR\n\ncreate_user_mr() builds one indirect MKey that covers the whole vhost\nIOTLB. It fills each gap between two mappings with null KLMs, one per\nGiB, and never checks th",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157805"
-  },
-  {
-   "id": "CVE-2026-157802",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:18.173",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: arm the rtx timer if a push leaves data behind\n\nIn a memory shortage, send() on an idle MPTCP socket can succeed but\nleave its data unsent, and the connection stays stalled after the\nshortage has ended.\n\n",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157802"
-  },
-  {
-   "id": "CVE-2026-157800",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:17.927",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: close a subflow reset for a bad mapping\n\nAn MPTCP socket can stay in the ESTABLISHED state after MPTCP has reset\nits only subflow because of data with no valid mapping, and recv() and\nsend() then block wi",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157800"
-  },
-  {
-   "id": "CVE-2026-157799",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:17.807",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: drop non-MP_JOIN cookie ACKs on PM listeners\n\nWith SYN cookies enabled, a port-based MPTCP signal endpoint can stop\naccepting new subflows until it is deleted.\n\nNobody calls accept() on the listener that ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157799"
-  },
-  {
-   "id": "CVE-2026-157797",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:17.547",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: do not fallback while old data is in flight\n\nIf an established MPTCP connection falls back to TCP while a zero window\nprobe or reinjected data is queued or in flight, recv() can return data\ntwice with no ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157797"
-  },
-  {
-   "id": "CVE-2026-157796",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:17.393",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: stop resending data to a peer that fell back\n\nrecv() on an established MPTCP connection can silently return data that\nit has returned before, again and again, if the receiver falls back to\nTCP and the sen",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157796"
-  },
-  {
-   "id": "CVE-2026-157726",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:08.727",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntls: fix length underflow in tls_enc_record()\n\nThe software fallback for TLS offload can panic the host if a record is\ntoo short for its IV and tag.\n\ntls_enc_record() subtracts their sizes from the record length",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157726"
-  },
-  {
-   "id": "CVE-2026-157706",
-   "keyword": "llm",
-   "published": "2026-12-29T12:19:06.360",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fall back to a copy at the folio refcount limit\n\nnvme-tcp corrupts data on disk when writing a page that has reached the\nfolio refcount limit.\n\nTCP can't take a reference on such a page, so sendmsg(MSG_SPLI",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157706"
-  },
   {
    "id": "CVE-2026-161353",
    "keyword": "langchain",
@@ -101,17 +13,6 @@
    ],
    "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353"
-  },
-  {
-   "id": "CVE-2026-160468",
-   "keyword": "llm",
-   "published": "2026-12-28T01:18:34.857",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression comple",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160468"
   },
   {
    "id": "CVE-2026-160187",
@@ -145,17 +46,6 @@
    ],
    "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
-  },
-  {
-   "id": "CVE-2026-160128",
-   "keyword": "llm",
-   "published": "2026-12-26T04:18:13.837",
-   "severity": [
-    "HIGH",
-    8.7
-   ],
-   "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedRespon",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128"
   },
   {
    "id": "CVE-2026-159662",
@@ -323,28 +213,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146708"
   },
   {
-   "id": "CVE-2026-158945",
-   "keyword": "llm",
-   "published": "2026-12-23T17:18:23.013",
-   "severity": [
-    "HIGH",
-    7.1
-   ],
-   "summary": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wildcard target origin. Attackers can open a provider authorization popup using 9router's public client_id and localhost c",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945"
-  },
-  {
-   "id": "CVE-2026-158877",
-   "keyword": "llm",
-   "published": "2026-12-23T15:18:54.140",
-   "severity": [
-    "MEDIUM",
-    6.8
-   ],
-   "summary": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining file",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158877"
-  },
-  {
    "id": "CVE-2026-158833",
    "keyword": "openai",
    "published": "2026-12-23T15:18:53.610",
@@ -354,14 +222,6 @@
    ],
    "summary": "Blackboard LMS from commit e5caf2c through commit 9fe7d64 contains a missing authentication vulnerability in the Chatwoot webhook endpoint that skips authentication, CSRF, and signature checks. Remote attackers can guess the numeric account id and POST forged payloads to /webhook",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158833"
-  },
-  {
-   "id": "CVE-2026-157695",
-   "keyword": "llm",
-   "published": "2026-12-23T06:18:19.543",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/mremap: fix moving PUD leaves\n\npud_none_or_clear_bad() only really works on page tables. PUD leaves\nconfuse the check and make us clear the page table entry and print a\nwarning.\n\nSince commit aed877c2b4257 (\"",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
   },
   {
    "id": "CVE-2026-158483",

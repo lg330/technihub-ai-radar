@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:32:48+00:00",
+ "generated_at": "2026-12-29T16:27:31+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,41 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 1
+   "items": 2
   }
  ],
- "headlines_24h": 21,
- "headlines_7d_sample": 194,
+ "headlines_24h": 27,
+ "headlines_7d_sample": 191,
  "baseline_note": null,
  "rising": [
+  {
+   "term": "stole code",
+   "count": 3,
+   "prev": 0,
+   "lift": 21.2,
+   "examples": [
+    {
+     "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+     "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Google says a hacker stole code from two of its Gemini AI models",
+     "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+     "domain": "Engadget"
+    }
+   ]
+  },
   {
    "term": "claude",
    "count": 3,
    "prev": 4,
-   "lift": 5.5,
+   "lift": 4.2,
    "examples": [
     {
      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
@@ -107,6 +130,29 @@
      "title": "Anthropic removes Claude feature that silently scanned your devices",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 3,
+   "prev": 13,
+   "lift": 1.5,
+   "examples": [
+    {
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+     "domain": "CNBC"
     }
    ]
   }
