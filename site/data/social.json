@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T14:33:39+00:00",
+ "generated_at": "2026-12-29T14:39:01+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1087,
-   "stories_7d": 6615,
+   "stories_24h": 1088,
+   "stories_7d": 6614,
    "spikes": {},
    "most_mentioned": [
     [
@@ -32,43 +32,47 @@
      2
     ]
    ],
-   "as_of": "2026-12-29T14:33:39+00:00"
+   "as_of": "2026-12-29T14:39:01+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3549,
-   "ai_posts_per_hour": 420,
+   "posts_sampled": 3953,
+   "ai_posts_per_hour": 900,
    "spikes": {
-    "google+security": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
+    "anthropic": {
+     "now": 390,
+     "usual": 90,
+     "lift": 3.2,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
    "most_mentioned": [
     [
+     "Anthropic / Claude",
+     390
+    ],
+    [
+     "Nvidia",
+     210
+    ],
+    [
      "OpenAI / ChatGPT",
-     180
+     210
     ],
     [
      "Google Gemini",
-     120
+     60
     ],
     [
-     "Anthropic / Claude",
-     90
-    ],
-    [
-     "xAI / Grok",
+     "Microsoft Copilot",
      30
     ]
    ],
-   "as_of": "2026-12-29T14:33:39+00:00"
+   "as_of": "2026-12-29T14:39:01+00:00"
   },
   "x": {
    "ok": true,
@@ -327,22 +331,22 @@
  },
  "rising": [
   {
-   "key": "google+security",
-   "label": "Google Gemini · security problem",
+   "key": "anthropic",
+   "label": "Anthropic / Claude",
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "bluesky": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
+     "now": 390,
+     "usual": 90,
+     "lift": 3.2,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 4.0,
-   "serious": true,
+   "lift": 3.2,
+   "serious": false,
    "urgent": false,
-   "score": 5.2
+   "score": 3.2
   }
  ],
  "urgent": [],
@@ -353,14 +357,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4677,
+    "stars": 4679,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 1669,
+    "stars": 1685,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -395,7 +399,7 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 699,
+    "stars": 700,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
