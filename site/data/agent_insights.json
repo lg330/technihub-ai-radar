@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:33:33+00:00",
+ "generated_at": "2026-12-30T16:33:26+00:00",
  "window": "23 Dec to 29 Dec 2026",
  "previous_window": "16 Dec to 22 Dec",
  "blocks": {
@@ -201,6 +201,28 @@
     30.4
    ]
   ],
+  "response": [
+   [
+    "2xx",
+    76.95
+   ],
+   [
+    "4xx",
+    13.41
+   ],
+   [
+    "3xx",
+    8.97
+   ],
+   [
+    "5xx",
+    0.62
+   ],
+   [
+    "1xx",
+    0.04
+   ]
+  ],
   "crawl_refer": [
    [
     "Mistral",
@@ -245,9 +267,7 @@
   ]
  },
  "flags": [],
- "missing": [
-  "response: TimeoutError"
- ],
+ "missing": [],
  "caveat": "Shares of sampled requests on Cloudflare's network, not counts of agents. Week on week = the last 7 full days against the 7 before.",
  "credit": "Cloudflare Radar (third-party data), radar.cloudflare.com/ai-insights"
 }

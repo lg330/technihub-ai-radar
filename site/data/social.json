@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T15:34:29+00:00",
+ "generated_at": "2026-12-30T16:34:24+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1074,
-   "stories_7d": 6467,
+   "stories_24h": 1078,
+   "stories_7d": 6432,
    "spikes": {
     "google": {
      "now": 8,
@@ -23,8 +23,8 @@
        "points": 6
       },
       {
-       "title": "Google says hacker stole code of two Gemini AI models in data breach",
-       "url": "https://news.ycombinator.com/item?id=51112706",
+       "title": "Cyber-attackers steal code linked to Google's Gemini AI models",
+       "url": "https://news.ycombinator.com/item?id=51113761",
        "points": 4
       }
      ]
@@ -56,7 +56,7 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     40
+     41
     ],
     [
      "OpenAI / ChatGPT",
@@ -68,62 +68,77 @@
     ],
     [
      "Nvidia",
-     6
+     5
     ],
     [
      "Meta AI / Llama",
      3
     ],
     [
-     "DeepSeek",
+     "Microsoft Copilot",
      2
     ]
    ],
-   "as_of": "2026-12-30T15:34:29+00:00"
+   "as_of": "2026-12-30T16:34:24+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4151,
-   "ai_posts_per_hour": 540,
+   "posts_sampled": 4259,
+   "ai_posts_per_hour": 690,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     270
+     "OpenAI / ChatGPT",
+     180
     ],
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      120
     ],
     [
+     "Nvidia",
+     90
+    ],
+    [
      "xAI / Grok",
-     60
+     90
     ],
     [
      "Google Gemini",
      60
     ],
     [
-     "Qwen (Alibaba)",
-     30
+     "Meta AI / Llama",
+     60
     ]
    ],
-   "as_of": "2026-12-30T15:34:29+00:00"
+   "as_of": "2026-12-30T16:34:24+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {},
+   "spikes": {
+    "meta+trouble": {
+     "now": 15,
+     "usual": 1,
+     "lift": 7.5,
+     "unit": "posts in the last hour",
+     "examples": []
+    },
+    "qwen": {
+     "now": 167,
+     "usual": 50,
+     "lift": 3.2,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
    "down_chatter": {
-    "start": "2026-12-23T13:00:00+00:00",
+    "start": "2026-12-23T17:00:00+00:00",
     "hourly": [
-     1,
-     0,
-     3,
-     1,
      1,
      2,
      2,
@@ -286,89 +301,111 @@
      2,
      1,
      3,
+     0,
      1,
-     0
+     1,
+     0,
+     1,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     1288
-    ],
-    [
      "xAI / Grok",
-     1187
+     2303
     ],
     [
      "Anthropic / Claude",
-     857
+     1855
+    ],
+    [
+     "OpenAI / ChatGPT",
+     1824
     ],
     [
      "Nvidia",
-     396
+     910
     ],
     [
      "DeepSeek",
-     159
+     218
     ],
     [
      "Qwen (Alibaba)",
-     138
+     167
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 122661,
-   "mentions_usual_day": 112920,
+   "mentions_24h": 123158,
+   "mentions_usual_day": 112251,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 36314,
-     "usual": 32876
+     "h24": 36800,
+     "usual": 32982
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32155,
-     "usual": 30909
+     "h24": 32579,
+     "usual": 30721
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 27300,
-     "usual": 23450
+     "h24": 27167,
+     "usual": 23106
     },
     {
      "name": "Nvidia",
-     "h24": 15094,
-     "usual": 16430
+     "h24": 14261,
+     "usual": 16240
     },
     {
      "name": "DeepSeek",
-     "h24": 4202,
-     "usual": 3617
+     "h24": 4159,
+     "usual": 3619
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1835,
-     "usual": 1220
+     "h24": 2186,
+     "usual": 1217
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1676,
-     "usual": 1394
+     "h24": 1722,
+     "usual": 1371
     },
     {
      "name": "Google Gemini",
-     "h24": 1576,
-     "usual": 1120
+     "h24": 1621,
+     "usual": 1112
     }
    ],
-   "as_of": "2026-12-30T12:33:53+00:00",
-   "requests_today": 100,
+   "as_of": "2026-12-30T16:34:24+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
  "rising": [
+  {
+   "key": "meta+trouble",
+   "label": "Meta AI / Llama · problem reports (outage, leak, breach or legal)",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 15,
+     "usual": 1,
+     "lift": 7.5,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 7.5,
+   "serious": true,
+   "urgent": true,
+   "score": 9.8
+  },
   {
    "key": "google+security",
    "label": "Google Gemini · security problem",
@@ -402,9 +439,45 @@
    "serious": true,
    "urgent": true,
    "score": 6.5
+  },
+  {
+   "key": "qwen",
+   "label": "Qwen (Alibaba)",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 167,
+     "usual": 50,
+     "lift": 3.2,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 3.2,
+   "serious": false,
+   "urgent": false,
+   "score": 3.2
   }
  ],
  "urgent": [
+  {
+   "key": "meta+trouble",
+   "label": "Meta AI / Llama · problem reports (outage, leak, breach or legal)",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 15,
+     "usual": 1,
+     "lift": 7.5,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 7.5,
+   "serious": true,
+   "urgent": true,
+   "score": 9.8
+  },
   {
    "key": "google+security",
    "label": "Google Gemini · security problem",
@@ -447,14 +520,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5325,
+    "stars": 5356,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2118,
+    "stars": 2120,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -468,14 +541,14 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 855,
+    "stars": 856,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 662,
+    "stars": 663,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
     "created": "2026-12-28"
    },
@@ -489,14 +562,14 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 574,
+    "stars": 581,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
    {
     "name": "lukaizj/prompt-gallery",
     "url": "https://github.com/lukaizj/prompt-gallery",
-    "stars": 553,
+    "stars": 563,
     "about": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI ",
     "created": "2026-12-24"
    }
