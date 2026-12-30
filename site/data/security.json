@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-30T11:31:08+00:00",
+ "generated_at": "2026-12-30T12:31:25+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-162457",
+   "keyword": "llm",
+   "published": "2026-12-30T12:19:36.157",
+   "severity": [
+    "MEDIUM",
+    6.0
+   ],
+   "summary": "RedAmon 2.1.0 before 8.2.1 contains an improper link resolution vulnerability in the CodeFix navigation tools github_find_references, github_find_definition and github_repo_map that allows attackers to read files outside the repository. Attackers controlling a processed repositor",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162457"
+  },
   {
    "id": "CVE-2026-162302",
    "keyword": "llm",

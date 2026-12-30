@@ -1,11 +1,58 @@
 {
- "generated_at": "2026-12-30T11:33:44+00:00",
+ "generated_at": "2026-12-30T12:33:53+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1091,
-   "stories_7d": 6500,
-   "spikes": {},
+   "stories_24h": 1083,
+   "stories_7d": 6508,
+   "spikes": {
+    "google": {
+     "now": 6,
+     "usual": 1.3,
+     "lift": 2.6,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
+       "url": "https://news.ycombinator.com/item?id=51108929",
+       "points": 9
+      },
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51110943",
+       "points": 6
+      },
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51112706",
+       "points": 4
+      }
+     ]
+    },
+    "google+security": {
+     "now": 3,
+     "usual": 0.0,
+     "lift": 3.0,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51110943",
+       "points": 6
+      },
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51112706",
+       "points": 4
+      },
+      {
+       "title": "Google Says Hackers Stole Code from Two Gemini Model",
+       "url": "https://news.ycombinator.com/item?id=51117801",
+       "points": 1
+      }
+     ]
+    }
+   },
    "most_mentioned": [
     [
      "Anthropic / Claude",
@@ -16,12 +63,12 @@
      11
     ],
     [
-     "Nvidia",
+     "Google Gemini",
      6
     ],
     [
-     "Google Gemini",
-     5
+     "Nvidia",
+     6
     ],
     [
      "DeepSeek",
@@ -32,20 +79,28 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T11:33:44+00:00"
+   "as_of": "2026-12-30T12:33:53+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 2228,
-   "ai_posts_per_hour": 238,
+   "sample_seconds": 120,
+   "posts_sampled": 2597,
+   "ai_posts_per_hour": 270,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     119
+     "Anthropic / Claude",
+     90
+    ],
+    [
+     "Google Gemini",
+     60
+    ],
+    [
+     "Qwen (Alibaba)",
+     60
     ],
     [
      "Meta AI / Llama",
@@ -54,29 +109,17 @@
     [
      "Nvidia",
      30
-    ],
-    [
-     "xAI / Grok",
-     30
-    ],
-    [
-     "Anthropic / Claude",
-     30
     ]
    ],
-   "as_of": "2026-12-30T11:33:44+00:00"
+   "as_of": "2026-12-30T12:33:53+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-23T09:00:00+00:00",
+    "start": "2026-12-23T13:00:00+00:00",
     "hourly": [
-     1,
-     4,
-     0,
-     1,
      1,
      0,
      3,
@@ -240,88 +283,127 @@
      1,
      1,
      1,
-     1
+     2,
+     1,
+     3,
+     1,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
    },
    "most_mentioned": [
     [
-     "xAI / Grok",
-     1181
+     "OpenAI / ChatGPT",
+     1288
     ],
     [
-     "OpenAI / ChatGPT",
-     1038
+     "xAI / Grok",
+     1187
     ],
     [
      "Anthropic / Claude",
-     847
+     857
     ],
     [
      "Nvidia",
-     424
+     396
     ],
     [
      "DeepSeek",
-     129
+     159
     ],
     [
-     "Google Gemini",
-     58
+     "Qwen (Alibaba)",
+     138
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 122500,
-   "mentions_usual_day": 113607,
+   "mentions_24h": 122661,
+   "mentions_usual_day": 112920,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 35964,
-     "usual": 32850
+     "h24": 36314,
+     "usual": 32876
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32157,
-     "usual": 31050
+     "h24": 32155,
+     "usual": 30909
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 27957,
-     "usual": 23717
+     "h24": 27300,
+     "usual": 23450
     },
     {
      "name": "Nvidia",
-     "h24": 15358,
-     "usual": 16664
+     "h24": 15094,
+     "usual": 16430
     },
     {
      "name": "DeepSeek",
-     "h24": 4176,
-     "usual": 3642
-    },
-    {
-     "name": "Microsoft Copilot",
-     "h24": 1614,
-     "usual": 1398
-    },
-    {
-     "name": "Google Gemini",
-     "h24": 1488,
-     "usual": 1137
+     "h24": 4202,
+     "usual": 3617
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1429,
-     "usual": 1232
+     "h24": 1835,
+     "usual": 1220
+    },
+    {
+     "name": "Microsoft Copilot",
+     "h24": 1676,
+     "usual": 1394
+    },
+    {
+     "name": "Google Gemini",
+     "h24": 1576,
+     "usual": 1120
     }
    ],
-   "as_of": "2026-12-30T08:33:38+00:00",
-   "requests_today": 75,
+   "as_of": "2026-12-30T12:33:53+00:00",
+   "requests_today": 100,
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "google+security",
+   "label": "Google Gemini · security problem",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "hacker_news": {
+     "now": 3,
+     "usual": 0.0,
+     "lift": 3.0,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51110943",
+       "points": 6
+      },
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51112706",
+       "points": 4
+      },
+      {
+       "title": "Google Says Hackers Stole Code from Two Gemini Model",
+       "url": "https://news.ycombinator.com/item?id=51117801",
+       "points": 1
+      }
+     ]
+    }
+   },
+   "lift": 3.0,
+   "serious": true,
+   "urgent": false,
+   "score": 3.9
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -330,14 +412,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5203,
+    "stars": 5230,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2128,
+    "stars": 2131,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -351,14 +433,14 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 840,
+    "stars": 849,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 662,
+    "stars": 663,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
     "created": "2026-12-28"
    },
@@ -372,14 +454,14 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 557,
+    "stars": 559,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
    {
     "name": "lukaizj/prompt-gallery",
     "url": "https://github.com/lukaizj/prompt-gallery",
-    "stars": 497,
+    "stars": 526,
     "about": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI ",
     "created": "2026-12-24"
    }
