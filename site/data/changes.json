@@ -2,13 +2,6 @@
  "events": [
   {
    "kind": "health",
-   "level": "watch",
-   "text": "Provider reports incident - Anthropic: Elevated errors for multiple models",
-   "link": null,
-   "t": "2026-12-07T07:30:56+00:00"
-  },
-  {
-   "kind": "health",
    "level": "info",
    "text": "Anthropic: down → up (our measurement (API answered; no key used))",
    "link": null,
@@ -2799,7 +2792,14 @@
    "text": "Harm report: Sneed, Adams Urge Allstate to Protect Policyholders Amid Outage [Reported]",
    "link": "https://incidentdatabase.ai/cite/1921",
    "t": "2026-12-29T19:35:53+00:00"
+  },
+  {
+   "kind": "agents",
+   "level": "info",
+   "text": "Tools for AI agents: 111,339 (+1,373 since last count)",
+   "link": null,
+   "t": "2026-12-30T03:10:29+00:00"
   }
  ],
- "generated_at": "2026-12-30T02:46:51+00:00"
+ "generated_at": "2026-12-30T03:10:29+00:00"
 }
