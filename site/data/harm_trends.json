@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T04:01:06+00:00",
+ "generated_at": "2026-12-30T04:01:23+00:00",
  "v": 2,
- "export": "20261221",
- "file_url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261221.xlsx",
+ "export": "20261228",
+ "file_url": "https://pub-72b2b2fc36ec423189843747af98f80e.r2.dev/AIID_Excel_Export-20261228.xlsx",
  "source_url": "https://incidentdatabase.ai/research/snapshots/",
  "source": "AI Incident Database (Responsible AI Collaborative), weekly export of all numbered incidents",
- "incidents_in_export": 1897,
+ "incidents_in_export": 1907,
  "months": [
   {
    "m": "2025-01",
@@ -165,16 +165,16 @@
   },
   {
    "m": "2026-01",
-   "Deepfakes, scams and fraud": 17,
+   "Deepfakes, scams and fraud": 18,
    "Autonomous vehicles and robots": 4,
    "Mental health and chatbots": 2,
    "Privacy and surveillance": 4,
    "Bias and discrimination": 0,
-   "Misinformation and errors": 4,
+   "Misinformation and errors": 5,
    "Security and outages": 0,
    "Jobs, copyright and economy": 2,
    "Courts and legal": 2,
-   "Other": 6
+   "Other": 7
   },
   {
    "m": "2026-02",
@@ -298,13 +298,13 @@
    "Deepfakes, scams and fraud": 3,
    "Autonomous vehicles and robots": 4,
    "Mental health and chatbots": 0,
-   "Privacy and surveillance": 2,
+   "Privacy and surveillance": 3,
    "Bias and discrimination": 0,
    "Misinformation and errors": 0,
    "Security and outages": 6,
    "Jobs, copyright and economy": 1,
    "Courts and legal": 2,
-   "Other": 7
+   "Other": 8
   },
   {
    "m": "2026-12",
@@ -314,7 +314,7 @@
    "Privacy and surveillance": 2,
    "Bias and discrimination": 0,
    "Misinformation and errors": 0,
-   "Security and outages": 5,
+   "Security and outages": 8,
    "Jobs, copyright and economy": 0,
    "Courts and legal": 0,
    "Other": 1
@@ -344,6 +344,12 @@
    "recent": 20,
    "year_ago": 4,
    "ratio": 5.0
+  },
+  {
+   "cat": "Privacy and surveillance",
+   "recent": 8,
+   "year_ago": 5,
+   "ratio": 1.6
   }
  ],
  "rising_window": {
@@ -359,17 +365,17 @@
   ]
  },
  "last12": {
-  "incidents": 379,
+  "incidents": 387,
   "by_category": {
-   "Deepfakes, scams and fraud": 109,
-   "Other": 68,
-   "Security and outages": 52,
-   "Misinformation and errors": 39,
+   "Deepfakes, scams and fraud": 110,
+   "Other": 70,
+   "Security and outages": 55,
+   "Misinformation and errors": 40,
    "Autonomous vehicles and robots": 28,
    "Jobs, copyright and economy": 28,
    "Mental health and chatbots": 19,
    "Courts and legal": 18,
-   "Privacy and surveillance": 16,
+   "Privacy and surveillance": 17,
    "Bias and discrimination": 2
   },
   "developers": [
@@ -398,11 +404,11 @@
     "n": 8
    },
    {
-    "name": "Google DeepMind",
-    "n": 5
+    "name": "Autumn 27",
+    "n": 8
    },
    {
-    "name": "Autumn 27",
+    "name": "Google DeepMind",
     "n": 5
    },
    {
@@ -448,34 +454,34 @@
     "n": 6
    },
    {
-    "name": "Irregular",
+    "name": "Lawyers",
     "n": 6
    },
    {
-    "name": "Men and boys",
-    "n": 5
+    "name": "Irregular",
+    "n": 6
    }
   ],
   "actor_types": [
    {
     "name": "Synthetic media creators",
-    "n": 82
+    "n": 83
    },
    {
     "name": "AI agent system deployers",
-    "n": 71
+    "n": 74
    },
    {
     "name": "Deepfake creators",
-    "n": 67
+    "n": 68
    },
    {
     "name": "Scammers",
-    "n": 60
+    "n": 61
    },
    {
     "name": "Cybercriminals",
-    "n": 53
+    "n": 57
    },
    {
     "name": "Information manipulation actors",
@@ -483,11 +489,11 @@
    },
    {
     "name": "Threat actors",
-    "n": 33
+    "n": 38
    },
    {
     "name": "Agentic threat actors",
-    "n": 25
+    "n": 29
    }
   ],
   "sectors": [],
@@ -495,15 +501,15 @@
   "risk_domains": [
    {
     "name": "Malicious Actors & Misuse",
-    "n": 171
+    "n": 176
    },
    {
     "name": "AI system safety, failures, and limitations",
-    "n": 87
+    "n": 89
    },
    {
     "name": "Privacy & Security",
-    "n": 37
+    "n": 38
    },
    {
     "name": "Misinformation",
