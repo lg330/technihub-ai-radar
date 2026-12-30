@@ -1,11 +1,35 @@
 {
- "generated_at": "2026-12-30T02:33:36+00:00",
+ "generated_at": "2026-12-30T03:28:32+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1080,
-   "stories_7d": 6540,
-   "spikes": {},
+   "stories_24h": 1099,
+   "stories_7d": 6528,
+   "spikes": {
+    "google": {
+     "now": 6,
+     "usual": 1.1,
+     "lift": 2.8,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
+       "url": "https://news.ycombinator.com/item?id=51108929",
+       "points": 9
+      },
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51110943",
+       "points": 6
+      },
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51112706",
+       "points": 4
+      }
+     ]
+    }
+   },
    "most_mentioned": [
     [
      "Anthropic / Claude",
@@ -21,7 +45,7 @@
     ],
     [
      "Google Gemini",
-     5
+     6
     ],
     [
      "DeepSeek",
@@ -32,47 +56,35 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T02:33:36+00:00"
+   "as_of": "2026-12-30T03:28:32+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 121,
-   "posts_sampled": 3592,
-   "ai_posts_per_hour": 446,
-   "spikes": {
-    "google": {
-     "now": 149,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 3599,
+   "ai_posts_per_hour": 327,
+   "spikes": {},
    "most_mentioned": [
     [
-     "Google Gemini",
+     "Anthropic / Claude",
      149
     ],
     [
-     "Nvidia",
+     "OpenAI / ChatGPT",
      119
     ],
     [
-     "Anthropic / Claude",
-     89
+     "Meta AI / Llama",
+     30
     ],
     [
-     "OpenAI / ChatGPT",
-     60
-    ],
-    [
-     "xAI / Grok",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-30T02:33:36+00:00"
+   "as_of": "2026-12-30T03:28:32+00:00"
   },
   "x": {
    "ok": true,
@@ -335,18 +347,34 @@
    "label": "Google Gemini",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "bluesky": {
-     "now": 149,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
+    "hacker_news": {
+     "now": 6,
+     "usual": 1.1,
+     "lift": 2.8,
+     "unit": "stories today",
+     "examples": [
+      {
+       "title": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
+       "url": "https://news.ycombinator.com/item?id=51108929",
+       "points": 9
+      },
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51110943",
+       "points": 6
+      },
+      {
+       "title": "Google says hacker stole code of two Gemini AI models in data breach",
+       "url": "https://news.ycombinator.com/item?id=51112706",
+       "points": 4
+      }
+     ]
     }
    },
-   "lift": 5.0,
+   "lift": 2.8,
    "serious": false,
    "urgent": false,
-   "score": 5.0
+   "score": 2.8
   }
  ],
  "urgent": [],
@@ -357,14 +385,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4991,
+    "stars": 5007,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2083,
+    "stars": 2088,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -378,7 +406,7 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 708,
+    "stars": 710,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
@@ -399,7 +427,7 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 504,
+    "stars": 512,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
