@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T18:33:32+00:00",
+ "generated_at": "2026-12-30T19:33:24+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1103,
-   "stories_7d": 6372,
+   "stories_24h": 1098,
+   "stories_7d": 6377,
    "spikes": {
     "google": {
      "now": 9,
@@ -68,7 +68,7 @@
     ],
     [
      "Nvidia",
-     6
+     5
     ],
     [
      "Meta AI / Llama",
@@ -76,21 +76,21 @@
     ],
     [
      "xAI / Grok",
-     2
+     3
     ]
    ],
-   "as_of": "2026-12-30T18:33:32+00:00"
+   "as_of": "2026-12-30T19:33:24+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 121,
-   "posts_sampled": 4241,
-   "ai_posts_per_hour": 833,
+   "sample_seconds": 120,
+   "posts_sampled": 4183,
+   "ai_posts_per_hour": 540,
    "spikes": {
     "xai": {
-     "now": 179,
+     "now": 180,
      "usual": 0,
      "lift": 6.0,
      "unit": "posts per hour (estimate)",
@@ -100,30 +100,22 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     298
-    ],
-    [
-     "OpenAI / ChatGPT",
-     238
+     240
     ],
     [
      "xAI / Grok",
-     179
+     180
     ],
     [
-     "DeepSeek",
-     30
+     "OpenAI / ChatGPT",
+     60
     ],
     [
      "Google Gemini",
-     30
-    ],
-    [
-     "Nvidia",
-     30
+     60
     ]
    ],
-   "as_of": "2026-12-30T18:33:32+00:00"
+   "as_of": "2026-12-30T19:33:24+00:00"
   },
   "x": {
    "ok": true,
@@ -454,7 +446,7 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "bluesky": {
-     "now": 179,
+     "now": 180,
      "usual": 0,
      "lift": 6.0,
      "unit": "posts per hour (estimate)",
@@ -546,16 +538,23 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5418,
+    "stars": 5435,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2122,
+    "stars": 2128,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
+   },
+   {
+    "name": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "stars": 1263,
+    "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
+    "created": "2026-12-30"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
@@ -565,16 +564,9 @@
     "created": "2026-12-23"
    },
    {
-    "name": "DeadInternetStudios/wet-pixels",
-    "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 944,
-    "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
-    "created": "2026-12-30"
-   },
-   {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 856,
+    "stars": 857,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
@@ -588,7 +580,7 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 596,
+    "stars": 606,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
