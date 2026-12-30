@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-30T01:39:14+00:00",
+ "generated_at": "2026-12-30T02:33:36+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1086,
-   "stories_7d": 6536,
+   "stories_24h": 1080,
+   "stories_7d": 6540,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     28
+     29
     ],
     [
      "OpenAI / ChatGPT",
-     12
+     11
     ],
     [
      "Nvidia",
@@ -32,43 +32,47 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T01:39:14+00:00"
+   "as_of": "2026-12-30T02:33:36+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 3716,
-   "ai_posts_per_hour": 450,
-   "spikes": {},
+   "sample_seconds": 121,
+   "posts_sampled": 3592,
+   "ai_posts_per_hour": 446,
+   "spikes": {
+    "google": {
+     "now": 149,
+     "usual": 0,
+     "lift": 5.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     180
-    ],
-    [
-     "Anthropic / Claude",
-     90
+     "Google Gemini",
+     149
     ],
     [
      "Nvidia",
+     119
+    ],
+    [
+     "Anthropic / Claude",
+     89
+    ],
+    [
+     "OpenAI / ChatGPT",
      60
     ],
     [
-     "Google Gemini",
-     30
-    ],
-    [
-     "Mistral AI",
-     30
-    ],
-    [
-     "DeepSeek",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-30T01:39:14+00:00"
+   "as_of": "2026-12-30T02:33:36+00:00"
   },
   "x": {
    "ok": true,
@@ -325,7 +329,26 @@
    "daily_cap": 150
   }
  },
- "rising": [],
+ "rising": [
+  {
+   "key": "google",
+   "label": "Google Gemini",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "bluesky": {
+     "now": 149,
+     "usual": 0,
+     "lift": 5.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
+   "lift": 5.0,
+   "serious": false,
+   "urgent": false,
+   "score": 5.0
+  }
+ ],
  "urgent": [],
  "github": {
   "ok": true,
@@ -334,14 +357,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4969,
+    "stars": 4991,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2071,
+    "stars": 2083,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -355,14 +378,14 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 707,
+    "stars": 708,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 660,
+    "stars": 662,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
     "created": "2026-12-28"
    },
@@ -376,7 +399,7 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 499,
+    "stars": 504,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
