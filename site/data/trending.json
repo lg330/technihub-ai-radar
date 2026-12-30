@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:33:07+00:00",
+ "generated_at": "2026-12-30T13:33:00+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,10 +80,10 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 4
+   "items": 3
   }
  ],
- "headlines_24h": 46,
+ "headlines_24h": 44,
  "headlines_7d_sample": 159,
  "baseline_note": null,
  "rising": [
@@ -91,7 +91,7 @@
    "term": "code",
    "count": 6,
    "prev": 0,
-   "lift": 20.7,
+   "lift": 21.7,
    "examples": [
     {
      "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -114,7 +114,7 @@
    "term": "backlash",
    "count": 4,
    "prev": 1,
-   "lift": 6.9,
+   "lift": 7.2,
    "examples": [
     {
      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -137,7 +137,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 5.2,
+   "lift": 5.4,
    "examples": [
     {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -158,10 +158,15 @@
   },
   {
    "term": "nvidia",
-   "count": 3,
+   "count": 4,
    "prev": 9,
-   "lift": 1.0,
+   "lift": 1.4,
    "examples": [
+    {
+     "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "domain": "The Verge"
+    },
     {
      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
      "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
@@ -171,11 +176,6 @@
      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-     "domain": "TechCrunch"
     }
    ]
   }
