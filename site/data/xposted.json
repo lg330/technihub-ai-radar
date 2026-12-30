@@ -344,7 +344,6 @@
 "at": "2026-12-29T10:01:17.251633+00:00"
 },
 "log": {
-"2130487777145827557": "fixed",
 "2130490432920674584": "outage",
 "2130490433918914679": "fixed",
 "2130494248172630336": "outage",
@@ -743,7 +742,8 @@
 "2138088126903877743": "news",
 "2138088127788994699": "news",
 "2138187361745822188": "news",
-"2138187362681147893": "news"
+"2138187362681147893": "news",
+"2138237738709385272": "outage"
 },
 "out_days": {
 "2026-12-07": 4,
@@ -766,7 +766,8 @@
 "2026-12-25": 1,
 "2026-12-26": 1,
 "2026-12-27": 1,
-"2026-12-28": 1
+"2026-12-28": 1,
+"2026-12-30": 1
 },
 "out": {
 "watch:deepgram|Voice Agent third-party provider instability (Google)": {
@@ -780,6 +781,18 @@ null,
 ],
 "at": "2026-12-26T18:21:17.387442+00:00",
 "id": "2136890106929664410"
+},
+"watch:assemblyai|Increase in error rates for Universal-3.6 Pro real-time sessions in the EU region": {
+"v": [
+"assemblyai",
+"AssemblyAI",
+"AssemblyAI",
+"Increase in error rates for Universal-3.6 Pro real-time sessions in the EU region",
+null,
+"critical"
+],
+"at": "2026-12-30T11:36:17.767141+00:00",
+"id": "2138237738709385272"
 }
 },
 "link_days": {
