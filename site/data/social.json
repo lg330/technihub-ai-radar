@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T16:34:24+00:00",
+ "generated_at": "2026-12-30T16:40:16+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1078,
-   "stories_7d": 6432,
+   "stories_24h": 1076,
+   "stories_7d": 6430,
    "spikes": {
     "google": {
      "now": 8,
@@ -60,7 +60,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     13
+     12
     ],
     [
      "Google Gemini",
@@ -79,43 +79,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T16:34:24+00:00"
+   "as_of": "2026-12-30T16:40:16+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4259,
-   "ai_posts_per_hour": 690,
+   "posts_sampled": 4036,
+   "ai_posts_per_hour": 510,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     180
-    ],
-    [
-     "Anthropic / Claude",
-     120
-    ],
-    [
-     "Nvidia",
-     90
-    ],
-    [
-     "xAI / Grok",
-     90
+     240
     ],
     [
      "Google Gemini",
-     60
+     90
+    ],
+    [
+     "Anthropic / Claude",
+     90
     ],
     [
      "Meta AI / Llama",
-     60
+     30
+    ],
+    [
+     "xAI / Grok",
+     30
+    ],
+    [
+     "Perplexity",
+     30
     ]
    ],
-   "as_of": "2026-12-30T16:34:24+00:00"
+   "as_of": "2026-12-30T16:40:16+00:00"
   },
   "x": {
    "ok": true,
@@ -129,8 +129,8 @@
      "examples": []
     },
     "qwen": {
-     "now": 167,
-     "usual": 50,
+     "now": 164,
+     "usual": 51,
      "lift": 3.2,
      "unit": "posts in the last hour",
      "examples": []
@@ -306,7 +306,7 @@
      1,
      0,
      1,
-     1
+     2
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -314,19 +314,19 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     2303
+     2310
     ],
     [
      "Anthropic / Claude",
-     1855
+     1860
     ],
     [
      "OpenAI / ChatGPT",
-     1824
+     1829
     ],
     [
      "Nvidia",
-     910
+     915
     ],
     [
      "DeepSeek",
@@ -334,55 +334,55 @@
     ],
     [
      "Qwen (Alibaba)",
-     167
+     164
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 123158,
-   "mentions_usual_day": 112251,
+   "mentions_24h": 123426,
+   "mentions_usual_day": 112419,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 36800,
-     "usual": 32982
+     "h24": 36875,
+     "usual": 33038
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32579,
-     "usual": 30721
+     "h24": 32631,
+     "usual": 30744
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 27167,
-     "usual": 23106
+     "h24": 27230,
+     "usual": 23147
     },
     {
      "name": "Nvidia",
-     "h24": 14261,
-     "usual": 16240
+     "h24": 14293,
+     "usual": 16259
     },
     {
      "name": "DeepSeek",
-     "h24": 4159,
-     "usual": 3619
+     "h24": 4179,
+     "usual": 3630
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 2186,
-     "usual": 1217
+     "h24": 2188,
+     "usual": 1224
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1722,
-     "usual": 1371
+     "h24": 1730,
+     "usual": 1373
     },
     {
      "name": "Google Gemini",
-     "h24": 1621,
-     "usual": 1112
+     "h24": 1623,
+     "usual": 1111
     }
    ],
-   "as_of": "2026-12-30T16:34:24+00:00",
+   "as_of": "2026-12-30T16:40:16+00:00",
    "requests_today": 125,
    "daily_cap": 150
   }
@@ -446,8 +446,8 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "x": {
-     "now": 167,
-     "usual": 50,
+     "now": 164,
+     "usual": 51,
      "lift": 3.2,
      "unit": "posts in the last hour",
      "examples": []
@@ -520,7 +520,7 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5356,
+    "stars": 5361,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
@@ -569,7 +569,7 @@
    {
     "name": "lukaizj/prompt-gallery",
     "url": "https://github.com/lukaizj/prompt-gallery",
-    "stars": 563,
+    "stars": 566,
     "about": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI ",
     "created": "2026-12-24"
    }
