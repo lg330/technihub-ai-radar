@@ -266,20 +266,28 @@
  "topics": [
   {
    "id": "t-spacex-claude-grok-distillation",
-   "title": "Elon Musk's SpaceX covertly used Anthropic's AI models to train Grok for more than a year, The New York Times reports; access was cut after Anthropic complained in November",
+   "title": "Elon Musk's SpaceX covertly used Anthropic's AI models to train Grok for more than a year, The New York Times reports; Musk calls the report \"half-truths and outright lies\"",
    "updated": "2026-12-30",
-   "status": "One outlet's report (The New York Times, 30 Dec, citing current and former SpaceX employees), read via relays; no response from SpaceX, Tesla or Anthropic in the reports read",
+   "status": "One outlet's investigation (The New York Times, 30 Dec, citing current and former SpaceX employees); Musk disputes it on X; Anthropic declined to comment",
    "editor": "TechniHub editor",
    "confidence": "unconfirmed",
-   "summary": "SpaceX engineers covertly used Anthropic's AI models to improve Elon Musk's Grok chatbot for more than a year, working around each access cutoff, The New York Times reported on 30 Dec 2026, citing more than a dozen current and former SpaceX employees. According to the Times, senior Anthropic leaders complained to SpaceX leadership in November 2026; SpaceX then shut down projects involving hundreds of workers, and SpaceX and Tesla engineers were told their access was \"disabled effective immediately\". Two people told the Times the engineers used \"distillation\", training one model on another model's answers, which Anthropic's terms prohibit. The report comes as Anthropic leases computing capacity from SpaceX, a deal reported at up to about $3 billion a month.",
+   "summary": "SpaceX engineers covertly used Anthropic's AI models to improve Elon Musk's Grok chatbot for more than a year, working around each access cutoff, The New York Times reported on 30 Dec 2026, citing more than a dozen current and former SpaceX employees. According to the Times, senior Anthropic leaders complained to SpaceX leadership in November 2026; SpaceX then shut down projects involving hundreds of workers, SpaceX and Tesla engineers were told their access was \"disabled effective immediately\", and Anthropic gained the right to audit SpaceX's use of its models. Two people told the Times the engineers used \"distillation\", training one model on another model's answers, which Anthropic's terms prohibit. Musk replied on X on 30 Dec, calling the report \"half-truths and outright lies\" and saying \"some microscopic number of Anthropic coding examples is irrelevant\" to Grok, which he said is trained on about 130 trillion tokens; he said he himself briefly cut off Anthropic at SpaceX and Tesla over \"tainted data\", that access was restored within days, and that Tesla signed a long-term deal to use Anthropic's AI last week, Yahoo Finance and IBTimes report. Anthropic declined to comment. The report comes as Anthropic leases computing capacity from SpaceX, a deal reported at up to about $3 billion a month.",
    "known": [
     [
      "The New York Times published the report on 30 Dec 2026, based on interviews with more than a dozen current and former SpaceX employees and three people with knowledge of the Anthropic-SpaceX conversations.",
-     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+     "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
     ],
     [
-     "Engineers at SpaceX and Tesla were notified in November that their access to Anthropic's models would be disabled immediately.",
-     "https://www.tokenpost.com/news/business/84220"
+     "Engineers at SpaceX and Tesla were notified in November that their access to Anthropic's models would be disabled immediately; Tesla engineers regained access within days, while those working on Grok training were cut off permanently, according to the Times.",
+     "https://sg.finance.yahoo.com/news/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"
+    ],
+    [
+     "Musk responded on X on 30 Dec, calling the report \"half-truths and outright lies\" and the Anthropic coding examples \"irrelevant\" to Grok's training.",
+     "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
+    ],
+    [
+     "Anthropic and OpenAI declined to comment; SpaceX and Tesla did not respond to the Times' requests for comment.",
+     "https://www.ibtimes.com/spacex-used-anthropic-claude-train-grok-3811442"
     ],
     [
      "Distillation means using one AI model's answers to train another; the Times notes most companies' terms of service prohibit it.",
@@ -288,18 +296,18 @@
    ],
    "not_shown": [
     [
-     "The reports read for this item quote no statement from SpaceX, Tesla, Elon Musk or Anthropic.",
-     "https://panews.io/articles/01a2c798-90c2-7473-ad2a-7ed4f977853f"
+     "Musk did not explicitly deny that SpaceX used Anthropic's models to train Grok, Yahoo Finance notes; he disputes how much was used and why access was cut.",
+     "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html"
     ],
     [
      "How much Claude output was used, and how far it shaped any released Grok model, is not given in the reports read.",
-     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+     "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
     ]
    ],
    "claims": [
     [
      "SpaceX engineers used Anthropic's models to improve Grok for more than a year, working around each access cutoff, according to the Times.",
-     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+     "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
     ],
     [
      "Senior Anthropic leaders complained to SpaceX leadership in November 2026 after learning the extent of the activity, three people told the Times.",
@@ -307,7 +315,15 @@
     ],
     [
      "SpaceX shut down projects involving hundreds of workers who were training Grok on Anthropic's AI, the Times reports.",
-     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+     "https://sg.finance.yahoo.com/news/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"
+    ],
+    [
+     "Musk says he briefly cut off Anthropic at SpaceX and Tesla himself over \"tainted data\", and that Tesla signed a long-term deal to use Anthropic's AI last week.",
+     "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html"
+    ],
+    [
+     "Tesla engineers lost access to Claude for a few days in November, Electrek reports citing the Times.",
+     "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"
     ],
     [
      "The tensions complicated Anthropic's plan to lease data-centre capacity from SpaceX for up to $3 billion a month, PANews reports citing the Times.",
