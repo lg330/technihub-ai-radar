@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:33:13+00:00",
+ "generated_at": "2026-12-30T04:32:16+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 4
   }
  ],
- "headlines_24h": 39,
- "headlines_7d_sample": 163,
+ "headlines_24h": 40,
+ "headlines_7d_sample": 161,
  "baseline_note": null,
  "rising": [
   {
    "term": "code",
    "count": 6,
    "prev": 0,
-   "lift": 25.1,
+   "lift": 24.2,
    "examples": [
     {
      "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "backlash",
+   "count": 4,
+   "prev": 1,
+   "lift": 8.1,
+   "examples": [
+    {
+     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+     "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+     "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+     "domain": "CNBC"
+    },
+    {
+     "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+     "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+     "domain": "Engadget"
+    }
+   ]
+  },
+  {
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 6.3,
+   "lift": 6.0,
    "examples": [
     {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -130,29 +153,6 @@
      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
      "domain": "The Verge"
-    }
-   ]
-  },
-  {
-   "term": "backlash",
-   "count": 3,
-   "prev": 1,
-   "lift": 6.3,
-   "examples": [
-    {
-     "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-     "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
-     "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
-     "domain": "Engadget"
-    },
-    {
-     "title": "Big tech backlash, and even more datacenters: predictions for 2027",
-     "url": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
-     "domain": "The Guardian"
     }
    ]
   }
