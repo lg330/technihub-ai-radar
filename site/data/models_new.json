@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-29T23:36:04+00:00",
+ "generated_at": "2026-12-30T00:35:50+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
  "models_listed": 444,
  "new_7d": 3,
- "new_14d": 20,
+ "new_14d": 17,
  "free_models": 6,
  "open_weight_share_pct": 43,
  "median_price_in": 0.4945,
- "median_price_out": 1.935,
+ "median_price_out": 1.91,
  "cheapest_1m_context": [
   {
    "id": "scaledown/summarize",
@@ -55,24 +55,25 @@
    "url": "https://openrouter.ai/scaledown/extract"
   },
   {
-   "id": "deepseek/deepseek-v4.1-flash-1214",
-   "name": "DeepSeek V4.1 Flash 1214",
-   "maker": "DeepSeek",
-   "org": "deepseek",
-   "added": "2026-12-14",
-   "in": 0.015,
-   "out": 0.06,
+   "id": "z-ai/glm-5.3-flash:batch",
+   "name": "GLM 5.3 Flash (batch)",
+   "maker": "Z.ai",
+   "org": "z-ai",
+   "added": "2026-08-26",
+   "in": 0.023,
+   "out": 0.068,
    "free": false,
    "context": 1048576,
    "open": true,
    "inputs": [
     "text",
-    "image"
+    "image",
+    "video"
    ],
    "outputs": [
     "text"
    ],
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash:batch"
   }
  ],
  "new": [
@@ -427,66 +428,6 @@
     "text"
    ],
    "url": "https://openrouter.ai/mistralai/mistral-5-flash"
-  },
-  {
-   "id": "scaledown/toolcall-fast",
-   "name": "Toolcall Fast",
-   "maker": "ScaleDown",
-   "org": "scaledown",
-   "added": "2026-12-15",
-   "in": 0.04,
-   "out": 0.0,
-   "free": false,
-   "context": 100000,
-   "open": false,
-   "inputs": [
-    "text"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/scaledown/toolcall-fast"
-  },
-  {
-   "id": "juice/juice-1",
-   "name": "Juice 1",
-   "maker": "MagicPath",
-   "org": "juice",
-   "added": "2026-12-15",
-   "in": 4.0,
-   "out": 22.0,
-   "free": false,
-   "context": 32000,
-   "open": false,
-   "inputs": [
-    "text",
-    "image"
-   ],
-   "outputs": [
-    "text"
-   ],
-   "url": "https://openrouter.ai/juice/juice-1"
-  },
-  {
-   "id": "google/lyria-4",
-   "name": "Lyria 4",
-   "maker": "Google",
-   "org": "google",
-   "added": "2026-12-15",
-   "in": 0.0,
-   "out": 0.0,
-   "free": true,
-   "context": 1048576,
-   "open": false,
-   "inputs": [
-    "text",
-    "audio"
-   ],
-   "outputs": [
-    "text",
-    "audio"
-   ],
-   "url": "https://openrouter.ai/google/lyria-4"
   }
  ],
  "newest_by_company": [
@@ -584,8 +525,8 @@
    "maker": "DeepSeek",
    "org": "deepseek",
    "added": "2026-12-14",
-   "in": 0.015,
-   "out": 0.06,
+   "in": 0.15,
+   "out": 0.6,
    "free": false,
    "context": 1048576,
    "open": true,
@@ -626,8 +567,8 @@
    "maker": "Qwen",
    "org": "qwen",
    "added": "2026-12-04",
-   "in": 0.02,
-   "out": 0.15,
+   "in": 0.06,
+   "out": 0.36,
    "free": false,
    "context": 1048576,
    "open": true,

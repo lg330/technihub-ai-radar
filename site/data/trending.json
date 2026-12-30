@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:32:54+00:00",
+ "generated_at": "2026-12-30T00:32:42+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -83,15 +83,15 @@
    "items": 4
   }
  ],
- "headlines_24h": 37,
- "headlines_7d_sample": 165,
+ "headlines_24h": 38,
+ "headlines_7d_sample": 162,
  "baseline_note": null,
  "rising": [
   {
    "term": "code",
    "count": 5,
    "prev": 0,
-   "lift": 22.3,
+   "lift": 21.3,
    "examples": [
     {
      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -111,10 +111,33 @@
    ]
   },
   {
+   "term": "chief",
+   "count": 3,
+   "prev": 1,
+   "lift": 6.4,
+   "examples": [
+    {
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "domain": "TechCrunch"
+    },
+    {
+     "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+     "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "domain": "The Verge"
+    }
+   ]
+  },
+  {
    "term": "backlash",
    "count": 3,
    "prev": 1,
-   "lift": 6.7,
+   "lift": 6.4,
    "examples": [
     {
      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",

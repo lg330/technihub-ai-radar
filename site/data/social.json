@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-29T23:33:33+00:00",
+ "generated_at": "2026-12-30T00:33:14+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1085,
-   "stories_7d": 6518,
+   "stories_24h": 1077,
+   "stories_7d": 6534,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     29
+     28
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,23 +32,42 @@
      2
     ]
    ],
-   "as_of": "2026-12-29T23:33:33+00:00"
+   "as_of": "2026-12-30T00:33:14+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3935,
-   "ai_posts_per_hour": 330,
-   "spikes": {},
+   "posts_sampled": 3815,
+   "ai_posts_per_hour": 630,
+   "spikes": {
+    "google": {
+     "now": 270,
+     "usual": 0,
+     "lift": 9.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    },
+    "google+security": {
+     "now": 150,
+     "usual": 0,
+     "lift": 5.0,
+     "unit": "posts per hour (estimate)",
+     "examples": []
+    }
+   },
    "most_mentioned": [
     [
-     "Nvidia",
-     120
+     "Google Gemini",
+     270
     ],
     [
-     "Google Gemini",
+     "OpenAI / ChatGPT",
+     150
+    ],
+    [
+     "Nvidia",
      90
     ],
     [
@@ -56,7 +75,7 @@
      60
     ],
     [
-     "xAI / Grok",
+     "DeepSeek",
      30
     ],
     [
@@ -64,27 +83,15 @@
      30
     ]
    ],
-   "as_of": "2026-12-29T23:33:33+00:00"
+   "as_of": "2026-12-30T00:33:14+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {
-    "google+trouble": {
-     "now": 18,
-     "usual": 1,
-     "lift": 9.0,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
+   "spikes": {},
    "down_chatter": {
-    "start": "2026-12-22T21:00:00+00:00",
+    "start": "2026-12-23T01:00:00+00:00",
     "hourly": [
-     1,
-     1,
-     0,
-     2,
      2,
      0,
      1,
@@ -248,6 +255,10 @@
      0,
      2,
      2,
+     1,
+     3,
+     0,
+     1,
      1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -256,178 +267,178 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1851
+     1556
     ],
     [
      "OpenAI / ChatGPT",
-     1839
+     1229
     ],
     [
      "Anthropic / Claude",
-     1473
+     956
     ],
     [
      "Nvidia",
-     824
+     524
     ],
     [
      "DeepSeek",
-     196
+     148
     ],
     [
-     "Google Gemini",
-     88
+     "Meta AI / Llama",
+     100
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 124119,
-   "mentions_usual_day": 115026,
+   "mentions_24h": 122919,
+   "mentions_usual_day": 114020,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 37509,
-     "usual": 32271
+     "h24": 36662,
+     "usual": 32302
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32582,
-     "usual": 31411
+     "h24": 32364,
+     "usual": 31210
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 27836,
-     "usual": 24878
+     "h24": 28128,
+     "usual": 24242
     },
     {
      "name": "Nvidia",
-     "h24": 15935,
-     "usual": 17108
+     "h24": 15192,
+     "usual": 16947
     },
     {
      "name": "DeepSeek",
-     "h24": 4123,
-     "usual": 3642
+     "h24": 4143,
+     "usual": 3636
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1591,
-     "usual": 1406
+     "h24": 1609,
+     "usual": 1400
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1404,
-     "usual": 1216
+     "h24": 1397,
+     "usual": 1212
     },
     {
      "name": "Google Gemini",
-     "h24": 1264,
-     "usual": 1146
+     "h24": 1345,
+     "usual": 1149
     }
    ],
-   "as_of": "2026-12-29T20:33:26+00:00",
-   "requests_today": 150,
+   "as_of": "2026-12-30T00:33:14+00:00",
+   "requests_today": 25,
    "daily_cap": 150
   }
  },
  "rising": [
   {
-   "key": "google+trouble",
-   "label": "Google Gemini · problem reports (outage, leak, breach or legal)",
+   "key": "google+security",
+   "label": "Google Gemini · security problem",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "x": {
-     "now": 18,
-     "usual": 1,
-     "lift": 9.0,
-     "unit": "posts in the last hour",
+    "bluesky": {
+     "now": 150,
+     "usual": 0,
+     "lift": 5.0,
+     "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 9.0,
+   "lift": 5.0,
    "serious": true,
    "urgent": true,
-   "score": 11.7
+   "score": 6.5
   }
  ],
  "urgent": [
   {
-   "key": "google+trouble",
-   "label": "Google Gemini · problem reports (outage, leak, breach or legal)",
+   "key": "google+security",
+   "label": "Google Gemini · security problem",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "x": {
-     "now": 18,
-     "usual": 1,
-     "lift": 9.0,
-     "unit": "posts in the last hour",
+    "bluesky": {
+     "now": 150,
+     "usual": 0,
+     "lift": 5.0,
+     "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 9.0,
+   "lift": 5.0,
    "serious": true,
    "urgent": true,
-   "score": 11.7
+   "score": 6.5
   }
  ],
  "github": {
   "ok": true,
-  "since": "2026-12-22",
+  "since": "2026-12-23",
   "repos": [
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4937,
+    "stars": 4948,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2063,
+    "stars": 2067,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
-    "name": "erfanzar/inferrax",
-    "url": "https://github.com/erfanzar/inferrax",
-    "stars": 1102,
-    "about": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-    "created": "2026-12-22"
-   },
-   {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 962,
+    "stars": 963,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
-    "name": "oy-ai/konyok",
-    "url": "https://github.com/oy-ai/konyok",
-    "stars": 803,
-    "about": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GG",
-    "created": "2026-12-22"
-   },
-   {
-    "name": "realMatthewhsu/folkbench-mcp",
-    "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-    "stars": 786,
-    "about": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检",
-    "created": "2026-12-22"
-   },
-   {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 706,
+    "stars": 705,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
    {
-    "name": "OnlyTerp/TerpPilot",
-    "url": "https://github.com/OnlyTerp/TerpPilot",
-    "stars": 683,
-    "about": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-    "created": "2026-12-22"
+    "name": "farrashaykar/not-just-x",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "stars": 660,
+    "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
+    "created": "2026-12-28"
+   },
+   {
+    "name": "hawerjamon/gpt-pojia",
+    "url": "https://github.com/hawerjamon/gpt-pojia",
+    "stars": 582,
+    "about": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+    "created": "2026-12-23"
+   },
+   {
+    "name": "danielwh2/dormer",
+    "url": "https://github.com/danielwh2/dormer",
+    "stars": 491,
+    "about": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+    "created": "2026-12-23"
+   },
+   {
+    "name": "every-app/openhawk",
+    "url": "https://github.com/every-app/openhawk",
+    "stars": 487,
+    "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+    "created": "2026-12-28"
    }
   ]
  },
