@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T05:37:01+00:00",
- "source": "AI headlines from 12 news outlets (RSS feeds)",
+ "generated_at": "2026-12-30T06:33:01+00:00",
+ "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,6 +10,7 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
+  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -58,8 +59,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 50
   },
   {
    "outlet": "ZDNET",
@@ -74,7 +75,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 17
+   "items": 16
   },
   {
    "outlet": "Engadget",
@@ -82,7 +83,7 @@
    "items": 4
   }
  ],
- "headlines_24h": 40,
+ "headlines_24h": 41,
  "headlines_7d_sample": 161,
  "baseline_note": null,
  "rising": [
@@ -90,7 +91,7 @@
    "term": "code",
    "count": 6,
    "prev": 0,
-   "lift": 24.2,
+   "lift": 23.6,
    "examples": [
     {
      "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -113,7 +114,7 @@
    "term": "backlash",
    "count": 4,
    "prev": 1,
-   "lift": 8.1,
+   "lift": 7.9,
    "examples": [
     {
      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -136,7 +137,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 6.0,
+   "lift": 5.9,
    "examples": [
     {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",

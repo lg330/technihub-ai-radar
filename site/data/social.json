@@ -1,51 +1,27 @@
 {
- "generated_at": "2026-12-30T05:37:24+00:00",
+ "generated_at": "2026-12-30T06:33:38+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1100,
-   "stories_7d": 6525,
-   "spikes": {
-    "google": {
-     "now": 6,
-     "usual": 1.1,
-     "lift": 2.8,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
-       "url": "https://news.ycombinator.com/item?id=51108929",
-       "points": 9
-      },
-      {
-       "title": "Google says hacker stole code of two Gemini AI models in data breach",
-       "url": "https://news.ycombinator.com/item?id=51110943",
-       "points": 6
-      },
-      {
-       "title": "Google says hacker stole code of two Gemini AI models in data breach",
-       "url": "https://news.ycombinator.com/item?id=51112706",
-       "points": 4
-      }
-     ]
-    }
-   },
+   "stories_24h": 1088,
+   "stories_7d": 6527,
+   "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     32
+     35
     ],
     [
      "OpenAI / ChatGPT",
-     12
+     11
     ],
     [
      "Nvidia",
-     7
+     6
     ],
     [
      "Google Gemini",
-     6
+     5
     ],
     [
      "DeepSeek",
@@ -56,15 +32,15 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T05:37:24+00:00"
+   "as_of": "2026-12-30T06:33:38+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2207,
-   "ai_posts_per_hour": 300,
+   "posts_sampled": 1990,
+   "ai_posts_per_hour": 210,
    "spikes": {},
    "most_mentioned": [
     [
@@ -72,15 +48,11 @@
      150
     ],
     [
-     "Anthropic / Claude",
-     90
-    ],
-    [
-     "Google Gemini",
+     "Nvidia",
      60
     ]
    ],
-   "as_of": "2026-12-30T05:37:24+00:00"
+   "as_of": "2026-12-30T06:33:38+00:00"
   },
   "x": {
    "ok": true,
@@ -363,40 +335,6 @@
    "serious": true,
    "urgent": true,
    "score": 9.8
-  },
-  {
-   "key": "google",
-   "label": "Google Gemini",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "hacker_news": {
-     "now": 6,
-     "usual": 1.1,
-     "lift": 2.8,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Google: Attacker copied Gemini 4 Hydrogen and Carbon code over Christmas",
-       "url": "https://news.ycombinator.com/item?id=51108929",
-       "points": 9
-      },
-      {
-       "title": "Google says hacker stole code of two Gemini AI models in data breach",
-       "url": "https://news.ycombinator.com/item?id=51110943",
-       "points": 6
-      },
-      {
-       "title": "Google says hacker stole code of two Gemini AI models in data breach",
-       "url": "https://news.ycombinator.com/item?id=51112706",
-       "points": 4
-      }
-     ]
-    }
-   },
-   "lift": 2.8,
-   "serious": false,
-   "urgent": false,
-   "score": 2.8
   }
  ],
  "urgent": [
@@ -426,14 +364,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5071,
+    "stars": 5091,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2081,
+    "stars": 2091,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -447,7 +385,7 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 752,
+    "stars": 763,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
@@ -468,7 +406,7 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 525,
+    "stars": 530,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },

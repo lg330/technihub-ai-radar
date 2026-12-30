@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T05:35:26+00:00",
+ "generated_at": "2026-12-30T06:31:27+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -392,14 +392,6 @@
    ],
    "summary": "Blackboard LMS from commit e5caf2c through commit 9fe7d64 contains a missing authentication vulnerability in the Chatwoot webhook endpoint that skips authentication, CSRF, and signature checks. Remote attackers can guess the numeric account id and POST forged payloads to /webhook",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158833"
-  },
-  {
-   "id": "CVE-2026-157695",
-   "keyword": "llm",
-   "published": "2026-12-23T06:18:19.543",
-   "severity": null,
-   "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/mremap: fix moving PUD leaves\n\npud_none_or_clear_bad() only really works on page tables. PUD leaves\nconfuse the check and make us clear the page table entry and print a\nwarning.\n\nSince commit aed877c2b4257 (\"",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
   }
  ]
 }
