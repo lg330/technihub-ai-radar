@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:37:50+00:00",
+ "generated_at": "2026-12-30T17:31:26+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -385,17 +385,6 @@
    ],
    "summary": "Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in cc/core/impl/aggregation/core/ in Google TensorFlow Federated (google-parfait/tensorflow-federated) from commit 3d8fa0d before commit 24ac024 allows an observer",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-146708"
-  },
-  {
-   "id": "CVE-2026-158945",
-   "keyword": "llm",
-   "published": "2026-12-23T17:18:23.013",
-   "severity": [
-    "HIGH",
-    7.1
-   ],
-   "summary": "9router before 0.4.30 contains an origin validation error in src/app/callback/page.js that sends OAuth code and state to window.opener via postMessage with a wildcard target origin. Attackers can open a provider authorization popup using 9router's public client_id and localhost c",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158945"
   }
  ]
 }

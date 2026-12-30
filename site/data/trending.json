@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T16:39:25+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-30T17:33:11+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "outlet": "ZDNET",
@@ -75,7 +74,7 @@
   {
    "outlet": "CNBC",
    "ok": true,
-   "items": 16
+   "items": 15
   },
   {
    "outlet": "Engadget",
@@ -83,38 +82,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 47,
+ "headlines_24h": 44,
  "headlines_7d_sample": 156,
  "baseline_note": null,
  "rising": [
   {
-   "term": "code",
-   "count": 6,
-   "prev": 1,
-   "lift": 10.0,
-   "examples": [
-    {
-     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-     "domain": "The Verge"
-    },
-    {
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "domain": "BBC News"
-    },
-    {
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "musk",
    "count": 3,
    "prev": 0,
-   "lift": 10.0,
+   "lift": 10.6,
    "examples": [
     {
      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
@@ -134,25 +110,25 @@
    ]
   },
   {
-   "term": "best",
-   "count": 4,
-   "prev": 1,
-   "lift": 6.6,
+   "term": "code",
+   "count": 5,
+   "prev": 2,
+   "lift": 5.9,
    "examples": [
     {
-     "title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
-     "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
-     "domain": "ZDNET"
+     "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "domain": "The Verge"
     },
     {
-     "title": "New Oura Ring? Enable these 7 settings for the best tracking results",
-     "url": "https://www.zdnet.com/tech/oura-ring-setup-settings-enable-features/",
-     "domain": "ZDNET"
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
     },
     {
-     "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
-     "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
-     "domain": "The Guardian"
+     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "domain": "CNBC"
     }
    ]
   },
@@ -160,7 +136,7 @@
    "term": "privacy",
    "count": 3,
    "prev": 1,
-   "lift": 5.0,
+   "lift": 5.3,
    "examples": [
     {
      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
@@ -183,7 +159,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 5.0,
+   "lift": 5.3,
    "examples": [
     {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -203,10 +179,33 @@
    ]
   },
   {
+   "term": "best",
+   "count": 3,
+   "prev": 1,
+   "lift": 5.3,
+   "examples": [
+    {
+     "title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
+     "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
+     "domain": "ZDNET"
+    },
+    {
+     "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+     "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
+     "domain": "The Guardian"
+    },
+    {
+     "title": "ZDNET is judging the official Best of CES 2027 awards – here’s how to enter",
+     "url": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+     "domain": "ZDNET"
+    }
+   ]
+  },
+  {
    "term": "nvidia",
    "count": 3,
-   "prev": 10,
-   "lift": 0.9,
+   "prev": 9,
+   "lift": 1.1,
    "examples": [
     {
      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
