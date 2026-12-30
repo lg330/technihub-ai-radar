@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-30T07:33:20+00:00",
+ "generated_at": "2026-12-30T08:33:38+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1101,
-   "stories_7d": 6519,
+   "stories_24h": 1103,
+   "stories_7d": 6503,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     35
+     34
     ],
     [
      "OpenAI / ChatGPT",
@@ -32,55 +32,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T07:33:20+00:00"
+   "as_of": "2026-12-30T08:33:38+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 1824,
-   "ai_posts_per_hour": 240,
+   "posts_sampled": 1764,
+   "ai_posts_per_hour": 180,
    "spikes": {},
    "most_mentioned": [
-    [
-     "Anthropic / Claude",
-     60
-    ],
-    [
-     "OpenAI / ChatGPT",
-     60
-    ],
     [
      "Google Gemini",
      60
     ],
     [
-     "xAI / Grok",
+     "Nvidia",
      60
+    ],
+    [
+     "OpenAI / ChatGPT",
+     30
+    ],
+    [
+     "Anthropic / Claude",
+     30
     ]
    ],
-   "as_of": "2026-12-30T07:33:20+00:00"
+   "as_of": "2026-12-30T08:33:38+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {
-    "meta+trouble": {
-     "now": 15,
-     "usual": 1,
-     "lift": 7.5,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
+   "spikes": {},
    "down_chatter": {
-    "start": "2026-12-23T05:00:00+00:00",
+    "start": "2026-12-23T09:00:00+00:00",
     "hourly": [
-     0,
-     0,
-     1,
-     3,
      1,
      4,
      0,
@@ -244,7 +232,11 @@
      1,
      0,
      1,
-     0
+     0,
+     1,
+     1,
+     1,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -252,119 +244,81 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1450
+     1181
     ],
     [
      "OpenAI / ChatGPT",
-     1190
+     1038
     ],
     [
      "Anthropic / Claude",
-     869
+     847
     ],
     [
      "Nvidia",
-     395
+     424
     ],
     [
      "DeepSeek",
-     143
+     129
     ],
     [
-     "Meta AI / Llama",
-     64
+     "Google Gemini",
+     58
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 122502,
-   "mentions_usual_day": 113899,
+   "mentions_24h": 122500,
+   "mentions_usual_day": 113607,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 35617,
-     "usual": 32666
+     "h24": 35964,
+     "usual": 32850
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32502,
-     "usual": 31130
+     "h24": 32157,
+     "usual": 31050
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 28253,
-     "usual": 23969
+     "h24": 27957,
+     "usual": 23717
     },
     {
      "name": "Nvidia",
-     "h24": 15317,
-     "usual": 16787
+     "h24": 15358,
+     "usual": 16664
     },
     {
      "name": "DeepSeek",
-     "h24": 4157,
-     "usual": 3650
+     "h24": 4176,
+     "usual": 3642
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1645,
-     "usual": 1396
+     "h24": 1614,
+     "usual": 1398
     },
     {
      "name": "Google Gemini",
-     "h24": 1389,
-     "usual": 1149
+     "h24": 1488,
+     "usual": 1137
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1372,
-     "usual": 1229
+     "h24": 1429,
+     "usual": 1232
     }
    ],
-   "as_of": "2026-12-30T04:38:23+00:00",
-   "requests_today": 50,
+   "as_of": "2026-12-30T08:33:38+00:00",
+   "requests_today": 75,
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "meta+trouble",
-   "label": "Meta AI / Llama · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 15,
-     "usual": 1,
-     "lift": 7.5,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 7.5,
-   "serious": true,
-   "urgent": true,
-   "score": 9.8
-  }
- ],
- "urgent": [
-  {
-   "key": "meta+trouble",
-   "label": "Meta AI / Llama · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 15,
-     "usual": 1,
-     "lift": 7.5,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 7.5,
-   "serious": true,
-   "urgent": true,
-   "score": 9.8
-  }
- ],
+ "rising": [],
+ "urgent": [],
  "github": {
   "ok": true,
   "since": "2026-12-23",
@@ -372,35 +326,35 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5118,
+    "stars": 5144,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2095,
+    "stars": 2108,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 965,
+    "stars": 966,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 780,
+    "stars": 791,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 659,
+    "stars": 660,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
     "created": "2026-12-28"
    },
@@ -414,7 +368,7 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 536,
+    "stars": 542,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
