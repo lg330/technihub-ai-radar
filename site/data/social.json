@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T05:31:53+00:00",
+ "generated_at": "2026-12-30T05:37:24+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1099,
-   "stories_7d": 6524,
+   "stories_24h": 1100,
+   "stories_7d": 6525,
    "spikes": {
     "google": {
      "now": 6,
@@ -56,39 +56,31 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T05:31:53+00:00"
+   "as_of": "2026-12-30T05:37:24+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 2326,
+   "posts_sampled": 2207,
    "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     180
+     150
     ],
     [
-     "Hugging Face",
-     30
+     "Anthropic / Claude",
+     90
     ],
     [
-     "DeepSeek",
-     30
-    ],
-    [
-     "Nvidia",
-     30
-    ],
-    [
-     "Meta AI / Llama",
-     30
+     "Google Gemini",
+     60
     ]
    ],
-   "as_of": "2026-12-30T05:31:53+00:00"
+   "as_of": "2026-12-30T05:37:24+00:00"
   },
   "x": {
    "ok": true,
@@ -434,14 +426,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5067,
+    "stars": 5071,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2080,
+    "stars": 2081,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -455,7 +447,7 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 750,
+    "stars": 752,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
@@ -476,7 +468,7 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 523,
+    "stars": 525,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
