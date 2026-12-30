@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T04:33:10+00:00",
+ "generated_at": "2026-12-30T04:38:23+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1101,
-   "stories_7d": 6508,
+   "stories_24h": 1102,
+   "stories_7d": 6510,
    "spikes": {
     "google": {
      "now": 6,
@@ -56,23 +56,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T04:33:10+00:00"
+   "as_of": "2026-12-30T04:38:23+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 124,
-   "posts_sampled": 2791,
-   "ai_posts_per_hour": 29,
+   "sample_seconds": 120,
+   "posts_sampled": 2731,
+   "ai_posts_per_hour": 150,
    "spikes": {},
    "most_mentioned": [
     [
+     "Nvidia",
+     30
+    ],
+    [
+     "Anthropic / Claude",
+     30
+    ],
+    [
      "OpenAI / ChatGPT",
-     29
+     30
+    ],
+    [
+     "DeepSeek",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
     ]
    ],
-   "as_of": "2026-12-30T04:33:10+00:00"
+   "as_of": "2026-12-30T04:38:23+00:00"
   },
   "x": {
    "ok": true,
@@ -288,22 +304,22 @@
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 122508,
+   "mentions_24h": 122502,
    "mentions_usual_day": 113899,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 35619,
+     "h24": 35617,
      "usual": 32666
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32503,
-     "usual": 31131
+     "h24": 32502,
+     "usual": 31130
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 28254,
+     "h24": 28253,
      "usual": 23969
     },
     {
@@ -313,7 +329,7 @@
     },
     {
      "name": "DeepSeek",
-     "h24": 4158,
+     "h24": 4157,
      "usual": 3650
     },
     {
@@ -323,7 +339,7 @@
     },
     {
      "name": "Google Gemini",
-     "h24": 1390,
+     "h24": 1389,
      "usual": 1149
     },
     {
@@ -332,7 +348,7 @@
      "usual": 1229
     }
    ],
-   "as_of": "2026-12-30T04:33:10+00:00",
+   "as_of": "2026-12-30T04:38:23+00:00",
    "requests_today": 50,
    "daily_cap": 150
   }
@@ -418,7 +434,7 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5040,
+    "stars": 5041,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
@@ -439,7 +455,7 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 728,
+    "stars": 729,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
