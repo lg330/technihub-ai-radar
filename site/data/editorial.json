@@ -265,6 +265,177 @@
  },
  "topics": [
   {
+   "id": "t-spacex-claude-grok-distillation",
+   "title": "Elon Musk's SpaceX covertly used Anthropic's AI models to train Grok for more than a year, The New York Times reports; access was cut after Anthropic complained in November",
+   "updated": "2026-12-30",
+   "status": "One outlet's report (The New York Times, 30 Dec, citing current and former SpaceX employees), read via relays; no response from SpaceX, Tesla or Anthropic in the reports read",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "SpaceX engineers covertly used Anthropic's AI models to improve Elon Musk's Grok chatbot for more than a year, working around each access cutoff, The New York Times reported on 30 Dec 2026, citing more than a dozen current and former SpaceX employees. According to the Times, senior Anthropic leaders complained to SpaceX leadership in November 2026; SpaceX then shut down projects involving hundreds of workers, and SpaceX and Tesla engineers were told their access was \"disabled effective immediately\". Two people told the Times the engineers used \"distillation\", training one model on another model's answers, which Anthropic's terms prohibit. The report comes as Anthropic leases computing capacity from SpaceX, a deal reported at up to about $3 billion a month.",
+   "known": [
+    [
+     "The New York Times published the report on 30 Dec 2026, based on interviews with more than a dozen current and former SpaceX employees and three people with knowledge of the Anthropic-SpaceX conversations.",
+     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+    ],
+    [
+     "Engineers at SpaceX and Tesla were notified in November that their access to Anthropic's models would be disabled immediately.",
+     "https://www.tokenpost.com/news/business/84220"
+    ],
+    [
+     "Distillation means using one AI model's answers to train another; the Times notes most companies' terms of service prohibit it.",
+     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The reports read for this item quote no statement from SpaceX, Tesla, Elon Musk or Anthropic.",
+     "https://panews.io/articles/01a2c798-90c2-7473-ad2a-7ed4f977853f"
+    ],
+    [
+     "How much Claude output was used, and how far it shaped any released Grok model, is not given in the reports read.",
+     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+    ]
+   ],
+   "claims": [
+    [
+     "SpaceX engineers used Anthropic's models to improve Grok for more than a year, working around each access cutoff, according to the Times.",
+     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+    ],
+    [
+     "Senior Anthropic leaders complained to SpaceX leadership in November 2026 after learning the extent of the activity, three people told the Times.",
+     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+    ],
+    [
+     "SpaceX shut down projects involving hundreds of workers who were training Grok on Anthropic's AI, the Times reports.",
+     "https://zubiqo.com/news/spacex-covertly-used-anthropic-s-ai-to-train-grok-for-more-than-a-year-nyt-reports-tlevez"
+    ],
+    [
+     "The tensions complicated Anthropic's plan to lease data-centre capacity from SpaceX for up to $3 billion a month, PANews reports citing the Times.",
+     "https://panews.io/articles/01a2c798-90c2-7473-ad2a-7ed4f977853f"
+    ]
+   ],
+   "act": "Developers using one AI model's outputs to train another should check the provider's terms of service, which commonly prohibit it. Musk and Amodei are among the chiefs due to testify to the House Energy and Commerce Committee on AI on 9 Feb 2027."
+  },
+  {
+   "id": "t-australia-ai-copyright-arts-alarm",
+   "title": "Australia's arts sector sounds alarm on government AI copyright plans after an invite-only briefing, The Guardian reports; screen composers call a \"do not train\" list flawed",
+   "updated": "2026-12-30",
+   "status": "One outlet's report (The Guardian Australia, 31 Dec local time), with a statement from the attorney general's spokesperson; read via a republication",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "Australia's arts sector has raised alarm over the government's planned copyright changes for AI, The Guardian reported on 31 Dec 2026 (Australian time), after Attorney General Michelle Rowland held an invite-only virtual briefing for creatives in mid-December that she called \"AI the Australian way\". According to the Guardian, the plan would make enforcement easier for rights holders, bar AI companies from training on pirated content and create a government regulator that could reportedly impose penalties of tens of millions of dollars or a share of revenue; details are not settled and the changes are due in the new year. The Australian Guild of Screen Composers urged the government not to rush and called a \"do not train\" list flawed, saying \"music is not confined to one location or website\".",
+   "known": [
+    [
+     "Attorney General Michelle Rowland held an invite-only virtual briefing for creatives in mid-December and described the approach as \"AI the Australian way\".",
+     "https://www.inkl.com/news/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+    ],
+    [
+     "The government plans copyright changes ahead of a wider set of AI reforms in the new year, the Guardian reports.",
+     "https://www.inkl.com/news/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+    ],
+    [
+     "The arts and creative sector is described as worth about $70bn and employing almost 600,000 people.",
+     "https://letsdatascience.com/news/australian-creatives-push-back-on-government-ai-copyright-pl-0e4e09b9"
+    ]
+   ],
+   "not_shown": [
+    [
+     "No government document setting out the plan has been published; the details come from the briefing as reported.",
+     "https://letsdatascience.com/news/australian-creatives-push-back-on-government-ai-copyright-pl-0e4e09b9"
+    ],
+    [
+     "How a \"do not train\" opt-out list would work has not been set out.",
+     "https://letsdatascience.com/news/australian-creatives-push-back-on-government-ai-copyright-pl-0e4e09b9"
+    ]
+   ],
+   "claims": [
+    [
+     "The plan would bar AI companies from training on pirated content and create a regulator to take the enforcement burden off rights holders, the Guardian reports.",
+     "https://letsdatascience.com/news/australian-creatives-push-back-on-government-ai-copyright-pl-0e4e09b9"
+    ],
+    [
+     "The Australian Guild of Screen Composers wrote to Rowland saying AI training crawls the entire internet, so an opt-out list cannot protect music.",
+     "https://letsdatascience.com/news/australian-creatives-push-back-on-government-ai-copyright-pl-0e4e09b9"
+    ],
+    [
+     "A spokesperson for the attorney general said \"the work of Australian creatives is being used without their consent or payment\".",
+     "https://letsdatascience.com/news/australian-creatives-push-back-on-government-ai-copyright-pl-0e4e09b9"
+    ],
+    [
+     "The government says it is consulting creators, media organisations and AI companies on options for \"meaningful control and fair compensation\".",
+     "https://letsdatascience.com/news/australian-creatives-push-back-on-government-ai-copyright-pl-0e4e09b9"
+    ]
+   ],
+   "act": "Australian creators and AI developers can follow the attorney general's consultation; the copyright changes are expected to be introduced in the new year."
+  },
+  {
+   "id": "t-google-gemini-code-stolen",
+   "title": "Google says an attacker stole copies of code from two Gemini AI models in a breach of a cloud testing environment on 24-25 Dec",
+   "updated": "2026-12-30",
+   "status": "Company disclosure (Alphabet SEC Form 8-K and Google blog post, 29 Dec), reported by BleepingComputer, Yahoo Finance, CNBC and others; Financial Times reports an FBI investigation (29 Dec), also reported by The Verge",
+   "editor": "TechniHub editor",
+   "summary": "Google said on 29 Dec 2026 that an attacker stole copies of code from two of its Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, after breaching a standalone cloud testing environment on 24 and 25 Dec, according to an Alphabet filing with the US Securities and Exchange Commission and a Google blog post. Google says the attacker exploited a vulnerability involving an employee credential, and that its security teams blocked the access. Google says it sees no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, and no sign that its other models, including unreleased next-generation ones, were reached. It is working with law enforcement to identify the attacker. The Financial Times reported on 29 Dec that the FBI is investigating the theft; the FBI would neither confirm nor deny an investigation, The Next Web reports.",
+   "known": [
+    [
+     "Alphabet disclosed the incident in a Form 8-K filed with the SEC on 29 Dec 2026.",
+     "http://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    ],
+    [
+     "The attack took place on 24 and 25 Dec in a standalone cloud testing environment hosting the two models, BleepingComputer reports.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "The attacker used a vulnerability involving an employee credential; Google blocked the attacker's access to the testing environment.",
+     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
+    ],
+    [
+     "Google says its products and operations continue to operate normally.",
+     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
+    ],
+    [
+     "Google says it has seen repeated attempts to access, distill or steal AI model code from Google and other AI companies.",
+     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Google has not said how much model code was taken.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "Google has not disclosed the details of the vulnerability or named any attacker.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "Google has not said whether AI tools were used in the attack.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "Google's blog post and SEC filing do not say whether model weights were taken.",
+     "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+    ]
+   ],
+   "claims": [
+    [
+     "Google says there are \"no signs of model tampering, insider involvement\" or access to customer, user or training data.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "Google says it has no indication the attacker reached its other models, including \"unreleased, next-generation offerings\".",
+     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
+    ],
+    [
+     "Google says it is working with law enforcement to investigate and identify the attacker.",
+     "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+    ],
+    [
+     "The FBI is investigating the theft of code from the two Gemini models, the Financial Times reports; the FBI would neither confirm nor deny it.",
+     "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+    ]
+   ],
+   "act": "Google has not asked customers or users to take any action. Teams building on Gemini 4 Hydrogen or Carbon can follow Google's security blog and Alphabet's SEC filings for updates."
+  },
+  {
    "id": "t-claude-opus-protein-data-removed",
    "title": "Stanford researcher says Claude Opus \"silently removed\" protein sequences from his team's AI training data over biosafety; an Anthropic researcher calls it \"bad generalisation\"",
    "updated": "2026-12-30",
@@ -587,65 +758,6 @@
     ]
    ],
    "act": "The hearing is set for 9 Feb 2027; the committee's website is where its time, livestream and written testimony are normally posted."
-  },
-  {
-   "id": "t-google-gemini-code-stolen",
-   "title": "Google says an attacker stole copies of code from two Gemini AI models in a breach of a cloud testing environment on 24-25 Dec",
-   "updated": "2026-12-29",
-   "status": "Company disclosure (Alphabet SEC Form 8-K and Google blog post, 29 Dec), reported by BleepingComputer, Yahoo Finance, CNBC and others",
-   "editor": "TechniHub editor",
-   "summary": "Google said on 29 Dec 2026 that an attacker stole copies of code from two of its Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, after breaching a standalone cloud testing environment on 24 and 25 Dec, according to an Alphabet filing with the US Securities and Exchange Commission and a Google blog post. Google says the attacker exploited a vulnerability involving an employee credential, and that its security teams blocked the access. Google says it sees no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, and no sign that its other models, including unreleased next-generation ones, were reached. It is working with law enforcement to identify the attacker.",
-   "known": [
-    [
-     "Alphabet disclosed the incident in a Form 8-K filed with the SEC on 29 Dec 2026.",
-     "http://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
-    ],
-    [
-     "The attack took place on 24 and 25 Dec in a standalone cloud testing environment hosting the two models, BleepingComputer reports.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "The attacker used a vulnerability involving an employee credential; Google blocked the attacker's access to the testing environment.",
-     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
-    ],
-    [
-     "Google says its products and operations continue to operate normally.",
-     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
-    ],
-    [
-     "Google says it has seen repeated attempts to access, distill or steal AI model code from Google and other AI companies.",
-     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-    ]
-   ],
-   "not_shown": [
-    [
-     "Google has not said how much model code was taken.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "Google has not disclosed the details of the vulnerability or named any attacker.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "Google has not said whether AI tools were used in the attack.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ]
-   ],
-   "claims": [
-    [
-     "Google says there are \"no signs of model tampering, insider involvement\" or access to customer, user or training data.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "Google says it has no indication the attacker reached its other models, including \"unreleased, next-generation offerings\".",
-     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
-    ],
-    [
-     "Google says it is working with law enforcement to investigate and identify the attacker.",
-     "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
-    ]
-   ],
-   "act": "Google has not asked customers or users to take any action. Teams building on Gemini 4 Hydrogen or Carbon can follow Google's security blog and Alphabet's SEC filings for updates."
   },
   {
    "id": "t-playstation-ai-training-data",
