@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T13:33:38+00:00",
+ "generated_at": "2026-12-30T14:33:40+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1062,
-   "stories_7d": 6528,
+   "stories_24h": 1070,
+   "stories_7d": 6507,
    "spikes": {
     "google": {
      "now": 8,
@@ -56,11 +56,11 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     36
+     37
     ],
     [
      "OpenAI / ChatGPT",
-     12
+     13
     ],
     [
      "Google Gemini",
@@ -71,59 +71,47 @@
      5
     ],
     [
-     "DeepSeek",
-     2
+     "Meta AI / Llama",
+     3
     ],
     [
-     "Meta AI / Llama",
+     "DeepSeek",
      2
     ]
    ],
-   "as_of": "2026-12-30T13:33:38+00:00"
+   "as_of": "2026-12-30T14:33:40+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3650,
-   "ai_posts_per_hour": 540,
-   "spikes": {
-    "google+security": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 3588,
+   "ai_posts_per_hour": 390,
+   "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     150
-    ],
-    [
      "OpenAI / ChatGPT",
-     120
+     180
     ],
     [
-     "Google Gemini",
-     120
-    ],
-    [
-     "Nvidia",
-     60
-    ],
-    [
-     "Qwen (Alibaba)",
-     60
+     "Anthropic / Claude",
+     90
     ],
     [
      "Meta AI / Llama",
+     60
+    ],
+    [
+     "Nvidia",
+     30
+    ],
+    [
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2026-12-30T13:33:38+00:00"
+   "as_of": "2026-12-30T14:33:40+00:00"
   },
   "x": {
    "ok": true,
@@ -408,19 +396,12 @@
        "points": 2
       }
      ]
-    },
-    "bluesky": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
     }
    },
    "lift": 5.0,
    "serious": true,
    "urgent": true,
-   "score": 9.8
+   "score": 6.5
   }
  ],
  "urgent": [
@@ -451,19 +432,12 @@
        "points": 2
       }
      ]
-    },
-    "bluesky": {
-     "now": 120,
-     "usual": 0,
-     "lift": 4.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
     }
    },
    "lift": 5.0,
    "serious": true,
    "urgent": true,
-   "score": 9.8
+   "score": 6.5
   }
  ],
  "github": {
@@ -473,14 +447,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5260,
+    "stars": 5293,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2134,
+    "stars": 2119,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -494,14 +468,14 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 851,
+    "stars": 853,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 663,
+    "stars": 662,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
     "created": "2026-12-28"
    },
@@ -515,14 +489,14 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 566,
+    "stars": 572,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
    {
     "name": "lukaizj/prompt-gallery",
     "url": "https://github.com/lukaizj/prompt-gallery",
-    "stars": 540,
+    "stars": 545,
     "about": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI ",
     "created": "2026-12-24"
    }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:31:27+00:00",
+ "generated_at": "2026-12-30T14:31:07+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -64,7 +64,10 @@
    "id": "CVE-2026-157840",
    "keyword": "llm",
    "published": "2026-12-29T12:19:22.647",
-   "severity": null,
+   "severity": [
+    "CRITICAL",
+    9.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv4: ignore ICMP errors for IPv6 sockets that never send IPv4\n\ntcp_v4_err() and udp_err() look up the socket that sent the quoted\npacket by its IPv4 address fields, and can find an IPv6 socket that\nnever sends ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840"
   },
@@ -80,7 +83,10 @@
    "id": "CVE-2026-157805",
    "keyword": "llm",
    "published": "2026-12-29T12:19:18.597",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    8.8
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nvdpa/mlx5: Bound the KLM count of the user MR\n\ncreate_user_mr() builds one indirect MKey that covers the whole vhost\nIOTLB. It fills each gap between two mappings with null KLMs, one per\nGiB, and never checks th",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157805"
   },
@@ -96,7 +102,10 @@
    "id": "CVE-2026-157800",
    "keyword": "llm",
    "published": "2026-12-29T12:19:17.927",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.5
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: close a subflow reset for a bad mapping\n\nAn MPTCP socket can stay in the ESTABLISHED state after MPTCP has reset\nits only subflow because of data with no valid mapping, and recv() and\nsend() then block wi",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157800"
   },
@@ -104,7 +113,10 @@
    "id": "CVE-2026-157799",
    "keyword": "llm",
    "published": "2026-12-29T12:19:17.807",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.5
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: drop non-MP_JOIN cookie ACKs on PM listeners\n\nWith SYN cookies enabled, a port-based MPTCP signal endpoint can stop\naccepting new subflows until it is deleted.\n\nNobody calls accept() on the listener that ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157799"
   },
@@ -120,7 +132,10 @@
    "id": "CVE-2026-157796",
    "keyword": "llm",
    "published": "2026-12-29T12:19:17.393",
-   "severity": null,
+   "severity": [
+    "HIGH",
+    7.5
+   ],
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmptcp: stop resending data to a peer that fell back\n\nrecv() on an established MPTCP connection can silently return data that\nit has returned before, again and again, if the receiver falls back to\nTCP and the sen",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157796"
   },
