@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:37:57+00:00",
+ "generated_at": "2026-12-30T10:33:07+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -70,7 +70,7 @@
   {
    "outlet": "The New York Times",
    "ok": true,
-   "items": 5
+   "items": 6
   },
   {
    "outlet": "CNBC",
@@ -83,15 +83,15 @@
    "items": 4
   }
  ],
- "headlines_24h": 46,
- "headlines_7d_sample": 159,
+ "headlines_24h": 44,
+ "headlines_7d_sample": 161,
  "baseline_note": null,
  "rising": [
   {
    "term": "code",
    "count": 6,
    "prev": 0,
-   "lift": 20.7,
+   "lift": 22.0,
    "examples": [
     {
      "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -114,7 +114,7 @@
    "term": "backlash",
    "count": 4,
    "prev": 1,
-   "lift": 6.9,
+   "lift": 7.3,
    "examples": [
     {
      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -137,7 +137,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 5.2,
+   "lift": 5.5,
    "examples": [
     {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -153,6 +153,29 @@
      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
      "domain": "The Verge"
+    }
+   ]
+  },
+  {
+   "term": "nvidia",
+   "count": 3,
+   "prev": 9,
+   "lift": 1.1,
+   "examples": [
+    {
+     "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+     "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+     "domain": "The New York Times"
+    },
+    {
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "domain": "TechCrunch"
     }
    ]
   }

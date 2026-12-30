@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:36:24+00:00",
+ "generated_at": "2026-12-30T10:31:02+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -152,17 +152,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160468"
   },
   {
-   "id": "CVE-2026-160187",
-   "keyword": "openai",
-   "published": "2026-12-27T16:19:03.510",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credential",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160187"
-  },
-  {
    "id": "CVE-2026-160148",
    "keyword": "llama",
    "published": "2026-12-27T05:19:28.980",
@@ -196,138 +185,6 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128"
   },
   {
-   "id": "CVE-2026-159662",
-   "keyword": "openai",
-   "published": "2026-12-25T12:19:40.300",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. This issue affects the function FiveGSTmsi::encode of the file src/common-src/ngap/ngap_ies/FiveGSTmsi.cpp of the component AMF NGAP Paging Path. Executing a manipulation can lead to uncaught exception. The",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159662"
-  },
-  {
-   "id": "CVE-2026-159657",
-   "keyword": "openai",
-   "published": "2026-12-25T10:18:03.357",
-   "severity": [
-    "HIGH",
-    7.7
-   ],
-   "summary": "A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an unknown function of the file src/api-server/smf-http2-server.cpp of the component Nsmf_EventExposure Subscriptions API. The manipulation of the argument Event leads to uncaught exception. ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159657"
-  },
-  {
-   "id": "CVE-2026-159656",
-   "keyword": "openai",
-   "published": "2026-12-25T10:18:03.097",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A vulnerability was determined in OpenAirInterface oai-cn5g-nef and oai-cn5g-pcf up to 20260820. This impacts an unknown function of the component Npcf_PolicyAuthorization AppSession API/Nnef_EventExposure Subscription API. Executing a manipulation can lead to handling of excepti",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159656"
-  },
-  {
-   "id": "CVE-2026-159655",
-   "keyword": "openai",
-   "published": "2026-12-25T10:18:02.833",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A vulnerability was found in OpenAirInterface oai-cn5g-udm up to 2.2.1. This affects the function Authentication_5gaka::annex_a_4_33501 of the file src/5gaka/authentication_algorithms_with_5gaka.cpp of the component Nudm_UEAU GenerateAuthData. Performing a manipulation of the arg",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159655"
-  },
-  {
-   "id": "CVE-2026-159654",
-   "keyword": "openai",
-   "published": "2026-12-25T10:18:02.577",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A vulnerability has been found in OpenAirInterface oai-cn5g-udr 2.2.0/2.2.1/2.2.2. The impacted element is the function update_authentication_subscription of the file src/udr_app/database/mysql_db.cpp of the component Nudr_DR. Such manipulation leads to improper neutralization. T",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159654"
-  },
-  {
-   "id": "CVE-2026-159653",
-   "keyword": "openai",
-   "published": "2026-12-25T09:18:01.807",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.2.2. The affected element is the function handle_itti_message of the file src/amf-app/amf_app.cpp of the component Namf_Communication SBI. This manipulation of the argument ueContextId causes missing authorization. Th",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159653"
-  },
-  {
-   "id": "CVE-2026-159540",
-   "keyword": "openai",
-   "published": "2026-12-25T08:19:05.270",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-nef up to 2.2.1. This affects the function send_event_exposure_subscribe/send_event_exposure_unsubscribe/send_event_exposure_notify/get_amf_event_exposure_url of the file src/nef_app/nef_client.hpp. Performing a manipulati",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159540"
-  },
-  {
-   "id": "CVE-2026-159539",
-   "keyword": "openai",
-   "published": "2026-12-25T08:19:05.013",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-nef up to 2.2.1. The impacted element is the function fetch_all_monitoring_event_subscriptions_handler of the file src/api-server/api/MonitoringEventSubscriptionsApi.cpp of the component 3gpp-monitoring-event",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159539"
-  },
-  {
-   "id": "CVE-2026-159538",
-   "keyword": "openai",
-   "published": "2026-12-25T08:19:04.750",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-nef up to 1.5.1/2.2.1. The affected element is an unknown function of the file src/api-server/impl/NFEventNotifyApiImpl.cpp of the component NFEventNotify. This manipulation causes interpretation conflict. The attack is ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159538"
-  },
-  {
-   "id": "CVE-2026-159365",
-   "keyword": "openai",
-   "published": "2026-12-25T07:18:34.283",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_server::start of the file src/api_server/udr-http2-server.cpp of the component UDR SBI Interface. Performing a manipulation results in interpretation conflict. The ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159365"
-  },
-  {
-   "id": "CVE-2026-159364",
-   "keyword": "openai",
-   "published": "2026-12-25T07:18:33.707",
-   "severity": [
-    "HIGH",
-    8.7
-   ],
-   "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp. Such manipulation of the argument bcEmptyAreaList leads to uncaught excepti",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159364"
-  },
-  {
-   "id": "CVE-2026-159363",
-   "keyword": "openai",
-   "published": "2026-12-25T07:18:33.180",
-   "severity": [
-    "HIGH",
-    8.7
-   ],
-   "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp of the component AMF SBI Interface. This manipulation causes uncaught exception. It is p",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363"
-  },
-  {
    "id": "CVE-2026-157950",
    "keyword": "model context protocol",
    "published": "2026-12-24T15:18:06.620",
@@ -337,17 +194,6 @@
    ],
    "summary": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can expl",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950"
-  },
-  {
-   "id": "CVE-2026-159204",
-   "keyword": "openai",
-   "published": "2026-12-24T02:18:35.407",
-   "severity": [
-    "HIGH",
-    7.1
-   ],
-   "summary": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authentic",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204"
   },
   {
    "id": "CVE-2026-146708",
@@ -381,17 +227,6 @@
    ],
    "summary": "Graphify before 0.9.70 contains a local file read vulnerability in _cpp_preprocess() that allows attackers to read victim files via crafted Fortran #include directives. Attackers can supply a repository with capital-F Fortran sources including absolute or ../ paths, inlining file",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158877"
-  },
-  {
-   "id": "CVE-2026-158833",
-   "keyword": "openai",
-   "published": "2026-12-23T15:18:53.610",
-   "severity": [
-    "MEDIUM",
-    6.9
-   ],
-   "summary": "Blackboard LMS from commit e5caf2c through commit 9fe7d64 contains a missing authentication vulnerability in the Chatwoot webhook endpoint that skips authentication, CSRF, and signature checks. Remote attackers can guess the numeric account id and POST forged payloads to /webhook",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158833"
   }
  ]
 }
