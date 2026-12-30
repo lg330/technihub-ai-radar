@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T21:27:08+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-30T22:32:58+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -83,15 +82,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 41,
- "headlines_7d_sample": 155,
+ "headlines_24h": 39,
+ "headlines_7d_sample": 157,
  "baseline_note": null,
  "rising": [
   {
    "term": "meta chief",
    "count": 3,
    "prev": 0,
-   "lift": 11.3,
+   "lift": 12.1,
    "examples": [
     {
      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
@@ -111,33 +110,10 @@
    ]
   },
   {
-   "term": "privacy",
-   "count": 3,
-   "prev": 1,
-   "lift": 5.7,
-   "examples": [
-    {
-     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-     "domain": "Wired"
-    },
-    {
-     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-     "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-     "domain": "CNBC"
-    },
-    {
-     "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-     "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-     "domain": "CNBC"
-    }
-   ]
-  },
-  {
    "term": "google",
    "count": 6,
-   "prev": 8,
-   "lift": 2.5,
+   "prev": 7,
+   "lift": 3.0,
    "examples": [
     {
      "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -160,7 +136,7 @@
    "term": "nvidia",
    "count": 3,
    "prev": 9,
-   "lift": 1.1,
+   "lift": 1.2,
    "examples": [
     {
      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
