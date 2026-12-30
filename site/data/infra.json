@@ -1,11 +1,17 @@
 {
- "generated_at": "2026-12-30T01:31:02+00:00",
+ "generated_at": "2026-12-30T01:36:35+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Errors on some R2 custom domains",
+     "impact": "minor",
+     "status": "identified",
+     "updated": "2026-12-30T01:35:32.232Z"
+    },
     {
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",

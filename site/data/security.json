@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-30T01:31:02+00:00",
+ "generated_at": "2026-12-30T01:36:35+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-162302",
+   "keyword": "llm",
+   "published": "2026-12-30T01:18:14.510",
+   "severity": [
+    "MEDIUM",
+    6.0
+   ],
+   "summary": "Yunion Cloudpods through 4.1.0-rc.4 contains an authorization bypass vulnerability in the llm service MCP agent feature because aiproxy_virtual_key_id ownership is never verified. Authenticated project users can bind another user's gateway key ID to an agent with an attacker-cont",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162302"
+  },
   {
    "id": "CVE-2026-162006",
    "keyword": "llm",
@@ -389,17 +400,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\nmm/mremap: fix moving PUD leaves\n\npud_none_or_clear_bad() only really works on page tables. PUD leaves\nconfuse the check and make us clear the page table entry and print a\nwarning.\n\nSince commit aed877c2b4257 (\"",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695"
-  },
-  {
-   "id": "CVE-2026-158483",
-   "keyword": "llama",
-   "published": "2026-12-23T03:18:21.883",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "llama.cpp through b13656 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that allows unauthenticated attackers to bypass buffer bounds checks by supplying undersized nb[0] tensor strides. Attackers can send GRAPH_COMPUTE requests pla",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-158483"
   }
  ]
 }
