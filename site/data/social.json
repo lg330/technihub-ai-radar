@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T17:33:44+00:00",
+ "generated_at": "2026-12-30T18:33:32+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1090,
-   "stories_7d": 6394,
+   "stories_24h": 1103,
+   "stories_7d": 6372,
    "spikes": {
     "google": {
      "now": 9,
@@ -56,7 +56,7 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     40
+     42
     ],
     [
      "OpenAI / ChatGPT",
@@ -68,69 +68,62 @@
     ],
     [
      "Nvidia",
-     5
+     6
     ],
     [
      "Meta AI / Llama",
      4
     ],
     [
-     "Microsoft Copilot",
+     "xAI / Grok",
      2
     ]
    ],
-   "as_of": "2026-12-30T17:33:44+00:00"
+   "as_of": "2026-12-30T18:33:32+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 4363,
-   "ai_posts_per_hour": 750,
+   "sample_seconds": 121,
+   "posts_sampled": 4241,
+   "ai_posts_per_hour": 833,
    "spikes": {
-    "google": {
-     "now": 210,
+    "xai": {
+     "now": 179,
      "usual": 0,
-     "lift": 7.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "google+security": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
+     "lift": 6.0,
      "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
    "most_mentioned": [
     [
-     "Google Gemini",
-     210
-    ],
-    [
      "Anthropic / Claude",
-     210
+     298
     ],
     [
      "OpenAI / ChatGPT",
-     120
+     238
     ],
     [
      "xAI / Grok",
-     90
+     179
+    ],
+    [
+     "DeepSeek",
+     30
+    ],
+    [
+     "Google Gemini",
+     30
     ],
     [
      "Nvidia",
-     60
-    ],
-    [
-     "Perplexity",
      30
     ]
    ],
-   "as_of": "2026-12-30T17:33:44+00:00"
+   "as_of": "2026-12-30T18:33:32+00:00"
   },
   "x": {
    "ok": true,
@@ -404,6 +397,24 @@
  },
  "rising": [
   {
+   "key": "meta+trouble",
+   "label": "Meta AI / Llama · problem reports (outage, leak, breach or legal)",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 15,
+     "usual": 1,
+     "lift": 7.5,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 7.5,
+   "serious": true,
+   "urgent": true,
+   "score": 9.8
+  },
+  {
    "key": "google+security",
    "label": "Google Gemini · security problem",
    "status": "Rising chatter, not confirmed",
@@ -430,37 +441,30 @@
        "points": 3
       }
      ]
-    },
-    "bluesky": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
     }
    },
    "lift": 5.0,
    "serious": true,
    "urgent": true,
-   "score": 9.8
+   "score": 6.5
   },
   {
-   "key": "meta+trouble",
-   "label": "Meta AI / Llama · problem reports (outage, leak, breach or legal)",
+   "key": "xai",
+   "label": "xAI / Grok",
    "status": "Rising chatter, not confirmed",
    "platforms": {
-    "x": {
-     "now": 15,
-     "usual": 1,
-     "lift": 7.5,
-     "unit": "posts in the last hour",
+    "bluesky": {
+     "now": 179,
+     "usual": 0,
+     "lift": 6.0,
+     "unit": "posts per hour (estimate)",
      "examples": []
     }
    },
-   "lift": 7.5,
-   "serious": true,
-   "urgent": true,
-   "score": 9.8
+   "lift": 6.0,
+   "serious": false,
+   "urgent": false,
+   "score": 6.0
   },
   {
    "key": "qwen",
@@ -483,6 +487,24 @@
  ],
  "urgent": [
   {
+   "key": "meta+trouble",
+   "label": "Meta AI / Llama · problem reports (outage, leak, breach or legal)",
+   "status": "Rising chatter, not confirmed",
+   "platforms": {
+    "x": {
+     "now": 15,
+     "usual": 1,
+     "lift": 7.5,
+     "unit": "posts in the last hour",
+     "examples": []
+    }
+   },
+   "lift": 7.5,
+   "serious": true,
+   "urgent": true,
+   "score": 9.8
+  },
+  {
    "key": "google+security",
    "label": "Google Gemini · security problem",
    "status": "Rising chatter, not confirmed",
@@ -509,37 +531,12 @@
        "points": 3
       }
      ]
-    },
-    "bluesky": {
-     "now": 90,
-     "usual": 0,
-     "lift": 3.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
     }
    },
    "lift": 5.0,
    "serious": true,
    "urgent": true,
-   "score": 9.8
-  },
-  {
-   "key": "meta+trouble",
-   "label": "Meta AI / Llama · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 15,
-     "usual": 1,
-     "lift": 7.5,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 7.5,
-   "serious": true,
-   "urgent": true,
-   "score": 9.8
+   "score": 6.5
   }
  ],
  "github": {
@@ -549,7 +546,7 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5382,
+    "stars": 5418,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
@@ -568,6 +565,13 @@
     "created": "2026-12-23"
    },
    {
+    "name": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "stars": 944,
+    "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
+    "created": "2026-12-30"
+   },
+   {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
     "stars": 856,
@@ -584,7 +588,7 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 588,
+    "stars": 596,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
@@ -594,13 +598,6 @@
     "stars": 582,
     "about": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "created": "2026-12-23"
-   },
-   {
-    "name": "lukaizj/prompt-gallery",
-    "url": "https://github.com/lukaizj/prompt-gallery",
-    "stars": 566,
-    "about": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI ",
-    "created": "2026-12-24"
    }
   ]
  },
