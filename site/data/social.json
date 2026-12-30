@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T03:28:32+00:00",
+ "generated_at": "2026-12-30T03:33:43+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1099,
-   "stories_7d": 6528,
+   "stories_24h": 1096,
+   "stories_7d": 6524,
    "spikes": {
     "google": {
      "now": 6,
@@ -56,35 +56,43 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T03:28:32+00:00"
+   "as_of": "2026-12-30T03:33:43+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 121,
-   "posts_sampled": 3599,
-   "ai_posts_per_hour": 327,
+   "posts_sampled": 3186,
+   "ai_posts_per_hour": 446,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
+     "OpenAI / ChatGPT",
      149
     ],
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      119
     ],
     [
-     "Meta AI / Llama",
+     "Mistral AI",
      30
     ],
     [
-     "Google Gemini",
+     "Nvidia",
+     30
+    ],
+    [
+     "Hugging Face",
+     30
+    ],
+    [
+     "Perplexity",
      30
     ]
    ],
-   "as_of": "2026-12-30T03:28:32+00:00"
+   "as_of": "2026-12-30T03:33:43+00:00"
   },
   "x": {
    "ok": true,
@@ -385,14 +393,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5007,
+    "stars": 5008,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2088,
+    "stars": 2089,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -406,7 +414,7 @@
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 710,
+    "stars": 711,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
@@ -445,127 +453,127 @@
   "papers_sampled": 1500,
   "rising": [
    {
+    "term": "operator",
+    "count": 7,
+    "lift": 12.4,
+    "examples": [
+     {
+      "title": "Derivative-Informed Operator Learning without Derivative Data",
+      "url": "http://arxiv.org/abs/2612.46102v1"
+     },
+     {
+      "title": "Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting",
+      "url": "http://arxiv.org/abs/2612.45944v1"
+     }
+    ]
+   },
+   {
     "term": "interventions",
-    "count": 4,
-    "lift": 8.3,
-    "examples": [
-     {
-      "title": "When Do World Models Get \"What If\" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE",
-      "url": "http://arxiv.org/abs/2612.44547v1"
-     },
-     {
-      "title": "Diagnosing and Mitigating Cross-Entity Binding Errors through Attention Head Interventions",
-      "url": "http://arxiv.org/abs/2612.44462v1"
-     }
-    ]
-   },
-   {
-    "term": "dialogue",
-    "count": 4,
-    "lift": 5.5,
-    "examples": [
-     {
-      "title": "HoldFire: Beyond Per-Frame Reweighting for Proactive Streaming Video Dialogue",
-      "url": "http://arxiv.org/abs/2612.44318v1"
-     },
-     {
-      "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
-      "url": "http://arxiv.org/abs/2612.44300v1"
-     }
-    ]
-   },
-   {
-    "term": "anomaly",
     "count": 5,
-    "lift": 4.2,
+    "lift": 4.4,
     "examples": [
      {
-      "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
-      "url": "http://arxiv.org/abs/2612.44287v1"
+      "title": "Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports",
+      "url": "http://arxiv.org/abs/2612.46129v1"
      },
      {
-      "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
-      "url": "http://arxiv.org/abs/2612.43697v1"
+      "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+      "url": "http://arxiv.org/abs/2612.44916v1"
      }
     ]
    },
    {
-    "term": "synthetic",
-    "count": 4,
-    "lift": 4.2,
-    "examples": [
-     {
-      "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
-      "url": "http://arxiv.org/abs/2612.44534v1"
-     },
-     {
-      "title": "TabJEPA: Learning Whom to Match for Synthetic Tabular Generation",
-      "url": "http://arxiv.org/abs/2612.44082v1"
-     }
-    ]
-   },
-   {
-    "term": "make",
-    "count": 4,
-    "lift": 4.2,
-    "examples": [
-     {
-      "title": "A Few Advantage Signs Can Make or Break On-Policy Distillation",
-      "url": "http://arxiv.org/abs/2612.44503v1"
-     },
-     {
-      "title": "Past Success Can Make Language Agents Overlook Relevant Memories",
-      "url": "http://arxiv.org/abs/2612.44139v1"
-     }
-    ]
-   },
-   {
-    "term": "guidance",
-    "count": 4,
-    "lift": 4.2,
-    "examples": [
-     {
-      "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
-      "url": "http://arxiv.org/abs/2612.44590v1"
-     },
-     {
-      "title": "Eliminating Classifier-Free Guidance in Diffusion Transformers with One Linear Layer",
-      "url": "http://arxiv.org/abs/2612.44509v1"
-     }
-    ]
-   },
-   {
-    "term": "recurrent",
+    "term": "don",
     "count": 5,
+    "lift": 4.4,
+    "examples": [
+     {
+      "title": "Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies",
+      "url": "http://arxiv.org/abs/2612.46317v1"
+     },
+     {
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "url": "http://arxiv.org/abs/2612.45306v1"
+     }
+    ]
+   },
+   {
+    "term": "fine-tuning",
+    "count": 7,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning",
+      "url": "http://arxiv.org/abs/2612.46216v1"
+     },
+     {
+      "title": "OrbitTune: Input-Output Task-Orbit Symmetrization for Reliable Fine-Tuning of Tabular Foundation Models",
+      "url": "http://arxiv.org/abs/2612.46040v1"
+     }
+    ]
+   },
+   {
+    "term": "contrastive",
+    "count": 7,
+    "lift": 4.1,
+    "examples": [
+     {
+      "title": "Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning",
+      "url": "http://arxiv.org/abs/2612.46216v1"
+     },
+     {
+      "title": "Timbre Uniformity Visualization for Percussion Training Using Contrastive Loss",
+      "url": "http://arxiv.org/abs/2612.46181v1"
+     }
+    ]
+   },
+   {
+    "term": "change",
+    "count": 6,
     "lift": 3.5,
     "examples": [
      {
-      "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
-      "url": "http://arxiv.org/abs/2612.44595v1"
+      "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+      "url": "http://arxiv.org/abs/2612.46243v1"
      },
      {
-      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
-      "url": "http://arxiv.org/abs/2612.44397v1"
+      "title": "Gongwen's Last Exam: When Should a Chinese Administrative Draft Change?",
+      "url": "http://arxiv.org/abs/2612.46061v1"
      }
     ]
    },
    {
-    "term": "work",
+    "term": "matrix",
     "count": 4,
-    "lift": 2.8,
+    "lift": 3.5,
     "examples": [
      {
-      "title": "What Must an Agent Remember to Revise Unfinished Work? Separating Information Access from Execution Defaults",
-      "url": "http://arxiv.org/abs/2612.44239v1"
+      "title": "Binarization in low-rank approximation and non-negative matrix factorization",
+      "url": "http://arxiv.org/abs/2612.45586v1"
      },
      {
-      "title": "Reconfiguring Scientific Work with AI Agents: A Team Case Study",
-      "url": "http://arxiv.org/abs/2612.43932v1"
+      "title": "Contrastive Motif Co-membership Regularized Symmetric Nonnegative Matrix Factorization for Community Detection",
+      "url": "http://arxiv.org/abs/2612.44957v1"
+     }
+    ]
+   },
+   {
+    "term": "loss",
+    "count": 4,
+    "lift": 3.5,
+    "examples": [
+     {
+      "title": "Timbre Uniformity Visualization for Percussion Training Using Contrastive Loss",
+      "url": "http://arxiv.org/abs/2612.46181v1"
+     },
+     {
+      "title": "Classical-Quantum Hybrid Support Vector Regression Based on Quantum Regression Loss Function",
+      "url": "http://arxiv.org/abs/2612.45881v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-29T07:33:38+00:00"
+  "fetched_at": "2026-12-30T03:33:43+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
