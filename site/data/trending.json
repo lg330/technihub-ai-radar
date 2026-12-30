@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:32:42+00:00",
+ "generated_at": "2026-12-30T01:33:00+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -25,7 +25,7 @@
   {
    "outlet": "BBC News",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   {
    "outlet": "TechCrunch",
@@ -83,16 +83,21 @@
    "items": 4
   }
  ],
- "headlines_24h": 38,
+ "headlines_24h": 39,
  "headlines_7d_sample": 162,
  "baseline_note": null,
  "rising": [
   {
    "term": "code",
-   "count": 5,
+   "count": 6,
    "prev": 0,
-   "lift": 21.3,
+   "lift": 24.9,
    "examples": [
+    {
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "domain": "BBC News"
+    },
     {
      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
@@ -102,11 +107,6 @@
      "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
      "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
      "domain": "The New York Times"
-    },
-    {
-     "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-     "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-     "domain": "The Guardian"
     }
    ]
   },
@@ -114,7 +114,7 @@
    "term": "chief",
    "count": 3,
    "prev": 1,
-   "lift": 6.4,
+   "lift": 6.2,
    "examples": [
     {
      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -137,7 +137,7 @@
    "term": "backlash",
    "count": 3,
    "prev": 1,
-   "lift": 6.4,
+   "lift": 6.2,
    "examples": [
     {
      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",

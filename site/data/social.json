@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T00:33:14+00:00",
+ "generated_at": "2026-12-30T01:33:36+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1077,
+   "stories_24h": 1084,
    "stories_7d": 6534,
    "spikes": {},
    "most_mentioned": [
@@ -13,7 +13,7 @@
     ],
     [
      "OpenAI / ChatGPT",
-     10
+     12
     ],
     [
      "Nvidia",
@@ -21,7 +21,7 @@
     ],
     [
      "Google Gemini",
-     4
+     5
     ],
     [
      "DeepSeek",
@@ -32,58 +32,39 @@
      2
     ]
    ],
-   "as_of": "2026-12-30T00:33:14+00:00"
+   "as_of": "2026-12-30T01:33:36+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3815,
-   "ai_posts_per_hour": 630,
-   "spikes": {
-    "google": {
-     "now": 270,
-     "usual": 0,
-     "lift": 9.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    },
-    "google+security": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
+   "posts_sampled": 3762,
+   "ai_posts_per_hour": 270,
+   "spikes": {},
    "most_mentioned": [
     [
      "Google Gemini",
-     270
-    ],
-    [
-     "OpenAI / ChatGPT",
-     150
-    ],
-    [
-     "Nvidia",
      90
     ],
     [
-     "Anthropic / Claude",
+     "Nvidia",
      60
     ],
     [
-     "DeepSeek",
+     "OpenAI / ChatGPT",
+     60
+    ],
+    [
+     "Anthropic / Claude",
      30
     ],
     [
-     "Meta AI / Llama",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2026-12-30T00:33:14+00:00"
+   "as_of": "2026-12-30T01:33:36+00:00"
   },
   "x": {
    "ok": true,
@@ -340,46 +321,8 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "google+security",
-   "label": "Google Gemini · security problem",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": true,
-   "urgent": true,
-   "score": 6.5
-  }
- ],
- "urgent": [
-  {
-   "key": "google+security",
-   "label": "Google Gemini · security problem",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "bluesky": {
-     "now": 150,
-     "usual": 0,
-     "lift": 5.0,
-     "unit": "posts per hour (estimate)",
-     "examples": []
-    }
-   },
-   "lift": 5.0,
-   "serious": true,
-   "urgent": true,
-   "score": 6.5
-  }
- ],
+ "rising": [],
+ "urgent": [],
  "github": {
   "ok": true,
   "since": "2026-12-23",
@@ -387,28 +330,28 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 4948,
+    "stars": 4968,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2067,
+    "stars": 2071,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "zeeekh35k/deepseek-pojia",
     "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 963,
+    "stars": 964,
     "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
     "created": "2026-12-23"
    },
    {
     "name": "sherwinvishesh/bungee",
     "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 705,
+    "stars": 707,
     "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
     "created": "2026-12-23"
    },
@@ -427,18 +370,18 @@
     "created": "2026-12-23"
    },
    {
+    "name": "every-app/openhawk",
+    "url": "https://github.com/every-app/openhawk",
+    "stars": 499,
+    "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+    "created": "2026-12-28"
+   },
+   {
     "name": "danielwh2/dormer",
     "url": "https://github.com/danielwh2/dormer",
     "stars": 491,
     "about": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
     "created": "2026-12-23"
-   },
-   {
-    "name": "every-app/openhawk",
-    "url": "https://github.com/every-app/openhawk",
-    "stars": 487,
-    "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
-    "created": "2026-12-28"
    }
   ]
  },
