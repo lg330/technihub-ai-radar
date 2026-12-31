@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T23:33:18+00:00",
+ "generated_at": "2026-12-31T00:34:14+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1090,
-   "stories_7d": 6348,
+   "stories_24h": 1086,
+   "stories_7d": 6354,
    "spikes": {
     "google+security": {
      "now": 4,
@@ -33,7 +33,7 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     36
+     37
     ],
     [
      "OpenAI / ChatGPT",
@@ -53,73 +53,54 @@
     ],
     [
      "xAI / Grok",
-     4
+     3
     ]
    ],
-   "as_of": "2026-12-30T23:33:18+00:00"
+   "as_of": "2026-12-31T00:34:14+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3768,
-   "ai_posts_per_hour": 540,
+   "posts_sampled": 3561,
+   "ai_posts_per_hour": 480,
    "spikes": {},
    "most_mentioned": [
-    [
-     "Anthropic / Claude",
-     180
-    ],
     [
      "OpenAI / ChatGPT",
      150
     ],
     [
-     "xAI / Grok",
-     90
+     "Anthropic / Claude",
+     120
     ],
     [
      "Nvidia",
-     60
+     90
     ],
     [
-     "Google Gemini",
-     30
+     "Meta AI / Llama",
+     60
     ],
     [
      "DeepSeek",
      30
+    ],
+    [
+     "xAI / Grok",
+     30
     ]
    ],
-   "as_of": "2026-12-30T23:33:18+00:00"
+   "as_of": "2026-12-31T00:34:14+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {
-    "anthropic+trouble": {
-     "now": 76,
-     "usual": 18,
-     "lift": 4.0,
-     "unit": "posts in the last hour",
-     "examples": []
-    },
-    "xai+trouble": {
-     "now": 66,
-     "usual": 11,
-     "lift": 5.5,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
+   "spikes": {},
    "down_chatter": {
-    "start": "2026-12-23T21:00:00+00:00",
+    "start": "2026-12-24T01:00:00+00:00",
     "hourly": [
-     1,
-     1,
-     2,
-     1,
      18,
      5,
      0,
@@ -283,7 +264,11 @@
      4,
      2,
      3,
-     1
+     1,
+     1,
+     3,
+     3,
+     0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -291,116 +276,80 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     2338
+     1757
     ],
     [
      "Anthropic / Claude",
-     1994
+     1342
     ],
     [
      "OpenAI / ChatGPT",
-     1653
+     1144
     ],
     [
      "Nvidia",
-     946
+     607
     ],
     [
      "DeepSeek",
-     199
+     130
     ],
     [
      "Qwen (Alibaba)",
-     134
+     90
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 129175,
-   "mentions_usual_day": 111836,
+   "mentions_24h": 132243,
+   "mentions_usual_day": 111842,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 39638,
-     "usual": 33122
+     "h24": 40771,
+     "usual": 33347
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 32777,
-     "usual": 30542
+     "h24": 32749,
+     "usual": 30442
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 29778,
-     "usual": 23103
+     "h24": 31274,
+     "usual": 23076
     },
     {
      "name": "Nvidia",
-     "h24": 14387,
-     "usual": 15807
+     "h24": 14790,
+     "usual": 15623
     },
     {
      "name": "DeepSeek",
-     "h24": 4024,
-     "usual": 3660
+     "h24": 4016,
+     "usual": 3691
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 2456,
-     "usual": 1221
+     "h24": 2626,
+     "usual": 1227
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1755,
-     "usual": 1364
+     "h24": 1753,
+     "usual": 1362
     },
     {
      "name": "Meta AI / Llama",
-     "h24": 1652,
-     "usual": 860
+     "h24": 1607,
+     "usual": 887
     }
    ],
-   "as_of": "2026-12-30T20:33:28+00:00",
-   "requests_today": 150,
+   "as_of": "2026-12-31T00:34:14+00:00",
+   "requests_today": 25,
    "daily_cap": 150
   }
  },
  "rising": [
-  {
-   "key": "xai+trouble",
-   "label": "xAI / Grok · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 66,
-     "usual": 11,
-     "lift": 5.5,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 5.5,
-   "serious": true,
-   "urgent": true,
-   "score": 7.2
-  },
-  {
-   "key": "anthropic+trouble",
-   "label": "Anthropic / Claude · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 76,
-     "usual": 18,
-     "lift": 4.0,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 4.0,
-   "serious": true,
-   "urgent": false,
-   "score": 5.2
-  },
   {
    "key": "google+security",
    "label": "Google Gemini · security problem",
@@ -436,85 +385,66 @@
    "score": 4.5
   }
  ],
- "urgent": [
-  {
-   "key": "xai+trouble",
-   "label": "xAI / Grok · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 66,
-     "usual": 11,
-     "lift": 5.5,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 5.5,
-   "serious": true,
-   "urgent": true,
-   "score": 7.2
-  }
- ],
+ "urgent": [],
  "github": {
   "ok": true,
-  "since": "2026-12-23",
+  "since": "2026-12-24",
   "repos": [
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5511,
+    "stars": 5531,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2125,
+    "stars": 2124,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 1761,
+    "stars": 1877,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
    {
-    "name": "zeeekh35k/deepseek-pojia",
-    "url": "https://github.com/zeeekh35k/deepseek-pojia",
-    "stars": 969,
-    "about": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-    "created": "2026-12-23"
-   },
-   {
-    "name": "sherwinvishesh/bungee",
-    "url": "https://github.com/sherwinvishesh/bungee",
-    "stars": 855,
-    "about": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-    "created": "2026-12-23"
-   },
-   {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 735,
+    "stars": 773,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 664,
+    "stars": 665,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
     "created": "2026-12-28"
    },
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 620,
+    "stars": 622,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
+   },
+   {
+    "name": "lukaizj/prompt-gallery",
+    "url": "https://github.com/lukaizj/prompt-gallery",
+    "stars": 571,
+    "about": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI ",
+    "created": "2026-12-24"
+   },
+   {
+    "name": "alesha-pro/Tundra",
+    "url": "https://github.com/alesha-pro/Tundra",
+    "stars": 454,
+    "about": "Ampere-first LLM inference engine.",
+    "created": "2026-12-26"
    }
   ]
  },
@@ -523,9 +453,114 @@
   "papers_sampled": 1500,
   "rising": [
    {
+    "term": "frontier",
+    "count": 4,
+    "lift": 7.1,
+    "examples": [
+     {
+      "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+      "url": "http://arxiv.org/abs/2612.46850v1"
+     },
+     {
+      "title": "Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases",
+      "url": "http://arxiv.org/abs/2612.46479v1"
+     }
+    ]
+   },
+   {
+    "term": "vision-language-action",
+    "count": 5,
+    "lift": 5.9,
+    "examples": [
+     {
+      "title": "When and How to Apply Visual Instructions for Vision-Language-Action Models",
+      "url": "http://arxiv.org/abs/2612.46896v1"
+     },
+     {
+      "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+      "url": "http://arxiv.org/abs/2612.46774v1"
+     }
+    ]
+   },
+   {
+    "term": "before",
+    "count": 4,
+    "lift": 4.7,
+    "examples": [
+     {
+      "title": "Before Words: Path Signatures for Pre-Generation Error Prediction in Language Models",
+      "url": "http://arxiv.org/abs/2612.46864v1"
+     },
+     {
+      "title": "Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task",
+      "url": "http://arxiv.org/abs/2612.46838v1"
+     }
+    ]
+   },
+   {
+    "term": "tokens",
+    "count": 5,
+    "lift": 4.4,
+    "examples": [
+     {
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "url": "http://arxiv.org/abs/2612.47105v1"
+     },
+     {
+      "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
+      "url": "http://arxiv.org/abs/2612.46810v1"
+     }
+    ]
+   },
+   {
+    "term": "risk",
+    "count": 5,
+    "lift": 3.6,
+    "examples": [
+     {
+      "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+      "url": "http://arxiv.org/abs/2612.47006v1"
+     },
+     {
+      "title": "Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk",
+      "url": "http://arxiv.org/abs/2612.46775v1"
+     }
+    ]
+   },
+   {
+    "term": "streaming",
+    "count": 6,
+    "lift": 3.6,
+    "examples": [
+     {
+      "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
+      "url": "http://arxiv.org/abs/2612.47016v1"
+     },
+     {
+      "title": "DStream: Parallel Speculative Decoding with Streaming Target Features",
+      "url": "http://arxiv.org/abs/2612.46599v1"
+     }
+    ]
+   },
+   {
+    "term": "federated",
+    "count": 6,
+    "lift": 3.6,
+    "examples": [
+     {
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "url": "http://arxiv.org/abs/2612.47157v1"
+     },
+     {
+      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+      "url": "http://arxiv.org/abs/2612.47137v1"
+     }
+    ]
+   },
+   {
     "term": "operator",
-    "count": 7,
-    "lift": 12.4,
+    "count": 4,
+    "lift": 3.6,
     "examples": [
      {
       "title": "Derivative-Informed Operator Learning without Derivative Data",
@@ -536,114 +571,9 @@
       "url": "http://arxiv.org/abs/2612.45944v1"
      }
     ]
-   },
-   {
-    "term": "interventions",
-    "count": 5,
-    "lift": 4.4,
-    "examples": [
-     {
-      "title": "Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports",
-      "url": "http://arxiv.org/abs/2612.46129v1"
-     },
-     {
-      "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
-      "url": "http://arxiv.org/abs/2612.44916v1"
-     }
-    ]
-   },
-   {
-    "term": "don",
-    "count": 5,
-    "lift": 4.4,
-    "examples": [
-     {
-      "title": "Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies",
-      "url": "http://arxiv.org/abs/2612.46317v1"
-     },
-     {
-      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
-      "url": "http://arxiv.org/abs/2612.45306v1"
-     }
-    ]
-   },
-   {
-    "term": "fine-tuning",
-    "count": 7,
-    "lift": 4.1,
-    "examples": [
-     {
-      "title": "Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning",
-      "url": "http://arxiv.org/abs/2612.46216v1"
-     },
-     {
-      "title": "OrbitTune: Input-Output Task-Orbit Symmetrization for Reliable Fine-Tuning of Tabular Foundation Models",
-      "url": "http://arxiv.org/abs/2612.46040v1"
-     }
-    ]
-   },
-   {
-    "term": "contrastive",
-    "count": 7,
-    "lift": 4.1,
-    "examples": [
-     {
-      "title": "Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning",
-      "url": "http://arxiv.org/abs/2612.46216v1"
-     },
-     {
-      "title": "Timbre Uniformity Visualization for Percussion Training Using Contrastive Loss",
-      "url": "http://arxiv.org/abs/2612.46181v1"
-     }
-    ]
-   },
-   {
-    "term": "change",
-    "count": 6,
-    "lift": 3.5,
-    "examples": [
-     {
-      "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
-      "url": "http://arxiv.org/abs/2612.46243v1"
-     },
-     {
-      "title": "Gongwen's Last Exam: When Should a Chinese Administrative Draft Change?",
-      "url": "http://arxiv.org/abs/2612.46061v1"
-     }
-    ]
-   },
-   {
-    "term": "matrix",
-    "count": 4,
-    "lift": 3.5,
-    "examples": [
-     {
-      "title": "Binarization in low-rank approximation and non-negative matrix factorization",
-      "url": "http://arxiv.org/abs/2612.45586v1"
-     },
-     {
-      "title": "Contrastive Motif Co-membership Regularized Symmetric Nonnegative Matrix Factorization for Community Detection",
-      "url": "http://arxiv.org/abs/2612.44957v1"
-     }
-    ]
-   },
-   {
-    "term": "loss",
-    "count": 4,
-    "lift": 3.5,
-    "examples": [
-     {
-      "title": "Timbre Uniformity Visualization for Percussion Training Using Contrastive Loss",
-      "url": "http://arxiv.org/abs/2612.46181v1"
-     },
-     {
-      "title": "Classical-Quantum Hybrid Support Vector Regression Based on Quantum Regression Loss Function",
-      "url": "http://arxiv.org/abs/2612.45881v1"
-     }
-    ]
    }
   ],
-  "fetched_at": "2026-12-30T03:33:43+00:00"
+  "fetched_at": "2026-12-31T00:34:14+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
