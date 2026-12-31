@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-30T23:46:02+00:00",
+ "generated_at": "2026-12-31T00:01:54+00:00",
  "source": "rAIdar's own checks every 15 minutes (one US cloud data centre)",
  "method": "Every 15 minutes we send each service a small test request from one US cloud data centre. Answered: the share of those checks the service answered. Typical answer: the middle answer time, network distance included. Company reported a problem: the share of checks made while the company's own status page showed a problem of any size. Checks with no reading are left out. The ranking uses only what we measure (answered share, then speed); company-reported problems are shown but not ranked, because companies differ in how openly they report small issues. This tests whether a service is available, not how good its answers are.",
  "this_month": {
   "month": "2026-12",
   "partial": true,
   "from": "2026-12-03",
-  "to": "2026-12-30",
+  "to": "2026-12-31",
   "ranking": [
    {
     "id": "anthropic",
     "name": "Claude (Anthropic)",
     "checks": 854,
-    "days": 28,
+    "days": 29,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 1.2,
@@ -23,18 +23,18 @@
     "id": "openai",
     "name": "ChatGPT (OpenAI)",
     "checks": 854,
-    "days": 28,
+    "days": 29,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.7,
-    "median_ms": 99,
+    "median_ms": 100,
     "rank": 2
    },
    {
     "id": "google",
     "name": "Gemini (Google)",
     "checks": 854,
-    "days": 28,
+    "days": 29,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
@@ -42,24 +42,24 @@
     "rank": 3
    },
    {
-    "id": "mistral",
-    "name": "Le Chat (Mistral AI)",
+    "id": "deepseek",
+    "name": "DeepSeek",
     "checks": 853,
-    "days": 27,
+    "days": 28,
     "answered_pct": 100.0,
     "down_checks": 0,
-    "trouble_pct": 2.3,
+    "trouble_pct": 0.0,
     "median_ms": 394,
     "rank": 4
    },
    {
-    "id": "deepseek",
-    "name": "DeepSeek",
+    "id": "mistral",
+    "name": "Le Chat (Mistral AI)",
     "checks": 853,
-    "days": 27,
+    "days": 28,
     "answered_pct": 100.0,
     "down_checks": 0,
-    "trouble_pct": 0.0,
+    "trouble_pct": 2.3,
     "median_ms": 396,
     "rank": 5
    }
