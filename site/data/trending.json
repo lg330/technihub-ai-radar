@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T11:32:37+00:00",
+ "generated_at": "2026-12-31T12:32:32+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,18 +80,18 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 4
+   "items": 3
   }
  ],
  "headlines_24h": 30,
- "headlines_7d_sample": 159,
+ "headlines_7d_sample": 158,
  "baseline_note": null,
  "rising": [
   {
    "term": "humans",
-   "count": 4,
-   "prev": 3,
-   "lift": 5.3,
+   "count": 3,
+   "prev": 4,
+   "lift": 3.2,
    "examples": [
     {
      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
@@ -112,10 +112,15 @@
   },
   {
    "term": "google",
-   "count": 4,
+   "count": 5,
    "prev": 9,
-   "lift": 2.1,
+   "lift": 2.6,
    "examples": [
+    {
+     "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+     "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+     "domain": "The Guardian"
+    },
     {
      "title": "Google says the Gemini hack was material. It hasn’t said why",
      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
@@ -125,11 +130,6 @@
      "title": "7 underrated Pixel features I swear by – after a decade with Google’s phones",
      "url": "https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/",
      "domain": "ZDNET"
-    },
-    {
-     "title": "How to get the AI pop-ups in your Google Docs to go away",
-     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-     "domain": "TechCrunch"
     }
    ]
   }
