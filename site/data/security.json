@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:31:10+00:00",
+ "generated_at": "2026-12-31T15:31:06+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -407,17 +407,6 @@
    ],
    "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_transfer of the file src/sbi/impl/N1N2MessageCollectionDocumentApiImpl.cpp of the component AMF SBI Interface. This manipulation causes uncaught exception. It is p",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159363"
-  },
-  {
-   "id": "CVE-2026-157950",
-   "keyword": "model context protocol",
-   "published": "2026-12-24T15:18:06.620",
-   "severity": [
-    "HIGH",
-    8.8
-   ],
-   "summary": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can expl",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950"
   }
  ]
 }
