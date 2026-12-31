@@ -1,8 +1,63 @@
 {
- "generated_at": "2026-12-31T00:31:51+00:00",
+ "generated_at": "2026-12-31T01:29:29+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-162840",
+   "keyword": "anthropic",
+   "published": "2026-12-31T01:18:25.760",
+   "severity": [
+    "MEDIUM",
+    6.0
+   ],
+   "summary": "BaaRai ARTEX before 0.7.3 contains a credential leak vulnerability in POST /api/llm/models that allows attackers to capture stored Anthropic x-api-key values by triggering cross-origin redirects. Attackers controlling a configured LLM gateway, DNS, or MITM position can return a 3",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162840"
+  },
+  {
+   "id": "CVE-2026-162837",
+   "keyword": "llm",
+   "published": "2026-12-31T01:18:25.170",
+   "severity": [
+    "MEDIUM",
+    6.3
+   ],
+   "summary": "BaaRai ARTEX from 0.7.0 before 0.7.3 contains an incomplete denylist in intercept/alwaysallow_denylist.go that allows prompt-injected agents to run arbitrary commands without approval. After an operator always-allows a harmless call to a program such as sort, split, install, ssh-",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162837"
+  },
+  {
+   "id": "CVE-2026-162830",
+   "keyword": "ollama",
+   "published": "2026-12-31T01:18:23.767",
+   "severity": [
+    "MEDIUM",
+    5.1
+   ],
+   "summary": "BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows authenticated operators to redirect the stored API key by switching the default profile to the ollama provider with a new base URL. Because ollama skips t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162830"
+  },
+  {
+   "id": "CVE-2026-162824",
+   "keyword": "llm",
+   "published": "2026-12-31T01:18:22.120",
+   "severity": [
+    "MEDIUM",
+    6.3
+   ],
+   "summary": "BaaRai ARTEX from 0.7.0 before 0.7.3 contains an incomplete fix for an argv interception bypass, because the argv matcher does not unwrap the sg and tmux command runners. A prompt-injected agent can run restricted programs through sg -c or tmux run-shell, which escape operator de",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162824"
+  },
+  {
+   "id": "CVE-2026-162811",
+   "keyword": "ollama",
+   "published": "2026-12-31T01:18:19.420",
+   "severity": [
+    "LOW",
+    2.3
+   ],
+   "summary": "BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker to reach Docker-host services through the task network gateway. Attackers can connect directly to host services bound to 0.0.0.0, bypassing the egress proxy, neve",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162811"
+  },
   {
    "id": "CVE-2026-162457",
    "keyword": "llm",
@@ -363,17 +418,6 @@
    ],
    "summary": "A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs because transient notification connections use predictable sequential identifiers and lack proper ownership validation. An authenticated attacker can expl",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157950"
-  },
-  {
-   "id": "CVE-2026-159204",
-   "keyword": "openai",
-   "published": "2026-12-24T02:18:35.407",
-   "severity": [
-    "HIGH",
-    7.1
-   ],
-   "summary": "n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authentic",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159204"
   }
  ]
 }

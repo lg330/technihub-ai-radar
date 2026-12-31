@@ -1,47 +1,23 @@
 {
- "generated_at": "2026-12-31T00:34:14+00:00",
+ "generated_at": "2026-12-31T01:31:43+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1086,
-   "stories_7d": 6354,
-   "spikes": {
-    "google+security": {
-     "now": 4,
-     "usual": 0.1,
-     "lift": 3.5,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Google says hacker stole code of two Gemini AI models in data breach",
-       "url": "https://news.ycombinator.com/item?id=51112706",
-       "points": 4
-      },
-      {
-       "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-       "url": "https://news.ycombinator.com/item?id=51118368",
-       "points": 3
-      },
-      {
-       "title": "Google Says Hackers Stole Code from Two Gemini Model",
-       "url": "https://news.ycombinator.com/item?id=51117801",
-       "points": 2
-      }
-     ]
-    }
-   },
+   "stories_24h": 1084,
+   "stories_7d": 6358,
+   "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     37
+     40
     ],
     [
      "OpenAI / ChatGPT",
-     11
+     9
     ],
     [
      "Google Gemini",
-     6
+     5
     ],
     [
      "Meta AI / Llama",
@@ -56,43 +32,39 @@
      3
     ]
    ],
-   "as_of": "2026-12-31T00:34:14+00:00"
+   "as_of": "2026-12-31T01:31:43+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3561,
-   "ai_posts_per_hour": 480,
+   "posts_sampled": 3618,
+   "ai_posts_per_hour": 330,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
+     "Anthropic / Claude",
      150
     ],
     [
-     "Anthropic / Claude",
-     120
-    ],
-    [
-     "Nvidia",
+     "xAI / Grok",
      90
     ],
     [
-     "Meta AI / Llama",
-     60
-    ],
-    [
-     "DeepSeek",
+     "OpenAI / ChatGPT",
      30
     ],
     [
-     "xAI / Grok",
+     "Google Gemini",
+     30
+    ],
+    [
+     "Nvidia",
      30
     ]
    ],
-   "as_of": "2026-12-31T00:34:14+00:00"
+   "as_of": "2026-12-31T01:31:43+00:00"
   },
   "x": {
    "ok": true,
@@ -349,42 +321,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "google+security",
-   "label": "Google Gemini · security problem",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "hacker_news": {
-     "now": 4,
-     "usual": 0.1,
-     "lift": 3.5,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "Google says hacker stole code of two Gemini AI models in data breach",
-       "url": "https://news.ycombinator.com/item?id=51112706",
-       "points": 4
-      },
-      {
-       "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-       "url": "https://news.ycombinator.com/item?id=51118368",
-       "points": 3
-      },
-      {
-       "title": "Google Says Hackers Stole Code from Two Gemini Model",
-       "url": "https://news.ycombinator.com/item?id=51117801",
-       "points": 2
-      }
-     ]
-    }
-   },
-   "lift": 3.5,
-   "serious": true,
-   "urgent": false,
-   "score": 4.5
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -393,28 +330,28 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5531,
+    "stars": 5540,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2124,
+    "stars": 2126,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 1877,
+    "stars": 2025,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 773,
+    "stars": 815,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
@@ -428,7 +365,7 @@
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 622,
+    "stars": 626,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
@@ -440,11 +377,11 @@
     "created": "2026-12-24"
    },
    {
-    "name": "alesha-pro/Tundra",
-    "url": "https://github.com/alesha-pro/Tundra",
-    "stars": 454,
-    "about": "Ampere-first LLM inference engine.",
-    "created": "2026-12-26"
+    "name": "xraymemory/shrooms.md",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "stars": 467,
+    "about": "LOG IN, TURN ON, FREAK OUT",
+    "created": "2026-12-30"
    }
   ]
  },
