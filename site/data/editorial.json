@@ -265,6 +265,428 @@
  },
  "topics": [
   {
+   "id": "t-crypto",
+   "title": "US agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography \"should be mitigated immediately\" after discoveries by US frontier AI labs; NIST deprecates P-256 and Ed25519",
+   "updated": "2026-12-31",
+   "status": "Joint statement by ODNI, ONCD, NSA, CISA and NIST (30 Dec, primary, NIST page); NIST transition timelines (30 Dec, primary); via SiliconANGLE, Axios and The Next Web; earlier: Company announcement (Google DeepMind blog, 27 Dec) via TechCrunch and MLQ; earlier: Open letter from cryptography researchers (11 Dec, via CircleID and Business Insider); company policy change (Anthropic, 8 Dec) after company and government statements; no practical attack shown",
+   "editor": "TechniHub editor",
+   "summary": "Five US agencies, ODNI, ONCD, NSA, CISA and NIST, said in a joint statement on 30 Dec 2026 that \"mathematical discoveries by US frontier SI labs have revealed novel findings\" that pose a risk to some traditional public-key cryptography, and that DSA, deprecated Diffie-Hellman groups and elliptic-curve pairing-based cryptography \"should be mitigated immediately\". Cryptography on prime-field elliptic curves other than P-384 or P-521 should be \"quickly transitioned\", the statement says; the agencies say \"Our assessment has not changed\" since their 2 Dec statement, but migration should be treated \"with an increased sense of urgency\". The same day NIST deprecated elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, and said they will be disallowed after 31 Dec 2027 except for verifying signatures; RSA and larger curves are to be deprecated after 2028. Johns Hopkins cryptographer Matthew Green told Axios \"This is as close as the NSA gets to yelling\", and said no public attacks are known that break DSA at standard key sizes. Earlier: Google said on 27 Dec 2026 that \"some widespread cryptographic schemes are not as secure as previously thought\" and began rolling out safeguards so its newest models, Gemini Carbon and Gemini Neon, cannot be used to break widely used cryptography, MLQ and TechCrunch report. Google said AI use in cryptanalysis is \"rapidly accelerating the risk\" of breaking widely used cryptography, that it will update its Generative AI Prohibited Use Policy to ban such use explicitly, and that the change followed \"engagement with the U.S. government\". It expects the safeguards to affect \"a limited number of very specific requests\" and says they may cause some \"unnecessary refusals\". In an open letter published on 11 Dec 2026, more than 100 cryptography researchers, including Turing Award winner Martin Hellman and AES designers Vincent Rijmen and Joan Daemen, asked OpenAI and Anthropic to restore researchers' access to their most advanced models, with \"controlled access with safeguards against misuse\", CircleID reports. On 8 Dec 2026 Anthropic barred use of its Claude models to develop new or improved methods for breaking widely used cryptography, effective immediately and for all customers, citing the accelerating mathematical abilities of advanced models. On 5 Dec OpenAI and Anthropic had said their unreleased AI models found weaknesses in some widely used encryption, with no immediate threat to the public; Bitcoin fell below $41,000, about half its value a month earlier.",
+   "known": [
+    [
+     "The joint statement names four families to prioritise: DSA, deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24), elliptic-curve pairing-based cryptography, and prime-field elliptic curves other than P-384 or P-521.",
+     "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+    ],
+    [
+     "NIST says elliptic curves smaller than 384 bits, including P-256 and Ed25519, are deprecated now and disallowed after 31 Dec 2027 except for verifying signatures; quantum-vulnerable public-key algorithms are planned to be generally disallowed after 31 Dec 2032.",
+     "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+    ],
+    [
+     "NIST cites \"cryptanalytic advances recently disclosed by U.S. frontier SI labs\" and says it \"remains confident in the security of its PQC standards\".",
+     "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+    ],
+    [
+     "On 27 Dec 2026 Google said it is adding safeguards so its latest Gemini models, starting with Carbon and Neon, cannot be used to break widely used cryptographic schemes.",
+     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ],
+    [
+     "Google said it is updating its generative AI policy to explicitly prohibit using its models to reduce the security of widely used cryptography.",
+     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ],
+    [
+     "Google said the restrictions followed \"extensive discussions with defenders\" and engagement with the US government.",
+     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ],
+    [
+     "Google says porting code to post-quantum cryptography, securing software that uses cryptographic libraries and textbook study of cryptanalysis remain allowed.",
+     "https://mlq.ai/news/google-blocks-gemini-from-helping-break-widely-used-cryptography/"
+    ],
+    [
+     "Google says it has brought forward its own move to post-quantum cryptography to 2029.",
+     "https://mlq.ai/news/google-blocks-gemini-from-helping-break-widely-used-cryptography/"
+    ],
+    [
+     "The researchers ask for a formal arrangement allowing legitimate cryptographic research without removing safeguards for general users, CircleID reports; the letter is published at cryptography-letter.ai.",
+     "https://circleid.com/posts/cryptographers-urge-openai-and-anthropic-to-restore-ai-access-for-cryptographic-research"
+    ],
+    [
+     "The letter argues that hunting for flaws is how secure encryption is designed, and that restricting defenders could help attackers who can use other models, according to a report relaying Business Insider.",
+     "https://stockanalysis.com/news/cryptographers-ask-anthropic-openai-lift-limits/"
+    ],
+    [
+     "On 8 Dec 2026 Anthropic said it bars use of Claude to develop new or improved methods for breaking widely used cryptography, and expanded its cyber safeguards to enforce the ban.",
+     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
+    ],
+    [
+     "The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including those in its Cyber Verification Program.",
+     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
+    ],
+    [
+     "The ban covers attacks on standard algorithms and on their post-quantum replacements, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ],
+    [
+     "The policy took effect immediately, CBS News reports.",
+     "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
+    ],
+    [
+     "On 5 Dec 2026 OpenAI and Anthropic said in a joint statement that their researchers, using unreleased models, had independently found weaknesses in cryptography used to secure the internet and reported them to the US government.",
+     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    ],
+    [
+     "The two companies said the findings do not pose an immediate threat to the public and do not affect the US post-quantum encryption standards; they did not name the affected algorithms.",
+     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    ],
+    [
+     "They said they are restricting access to the findings, adding safeguards so their models cannot be used to attack the cryptography, and moving their own systems to post-quantum encryption in the first half of 2027.",
+     "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+    ],
+    [
+     "On 5 Dec 2026 Bitcoin traded below $41,000, roughly half its value a month earlier.",
+     "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+    ],
+    [
+     "On 2 Dec 2026 the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting the security of some cryptography in use today, and judged this not an immediate and widespread threat.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "The NSA told operators of the most sensitive government networks to speed up the move to quantum-resistant (post-quantum) encryption.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support moving to the post-quantum standards as soon as possible.",
+     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+    ],
+    [
+     "On 4 Dec 2026 Bitcoin fell below $50,000 for the first time since August 2024, down about 17% in five days, after warnings that AI and quantum computers threaten encryption.",
+     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+    ],
+    [
+     "Tokens that claim resistance to quantum attacks rose and cybersecurity shares jumped, Reuters reported.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The joint statement sets no deadlines, and officials would not say how practical an attack is, The Next Web reports.",
+     "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+    ],
+    [
+     "Google has not said when the updated policy text will be published or whether older Gemini models will get the safeguards.",
+     "https://mlq.ai/news/google-blocks-gemini-from-helping-break-widely-used-cryptography/"
+    ],
+    [
+     "Which systems are affected has not been made public, and no practical attack on Bitcoin has been demonstrated. Bitcoin's signatures use elliptic curves, not RSA.",
+     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    ],
+    [
+     "There is still no publicly disclosed practical attack on Bitcoin, a wealth adviser told Fox Business.",
+     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
+    ]
+   ],
+   "claims": [
+    [
+     "A senior administration official called it \"a fairly low-resource attack comparatively\", The Next Web reports.",
+     "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+    ],
+    [
+     "Cloudflare chief executive Matthew Prince wrote on X that it is \"not a drill\", Axios reports.",
+     "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats"
+    ],
+    [
+     "Google acknowledges the safeguards may give some unnecessary refusals and says it will keep refining them to reduce false positives.",
+     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ],
+    [
+     "Some social media commenters argued Google is following the same path as Anthropic, which was widely criticised for restricting how Claude can be used for AI research, TechCrunch reports.",
+     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ],
+    [
+     "Business Insider counted about 200 signatories by 12 Dec, including Bruce Schneier and Coinbase's head of cryptography Yehuda Lindell, all signing in a personal capacity, according to a report relaying it.",
+     "https://stockanalysis.com/news/cryptographers-ask-anthropic-openai-lift-limits/"
+    ],
+    [
+     "Anthropic co-founder Sam McCandlish wrote that the aim is to make Claude hard to misuse while putting powerful AI in defenders' hands.",
+     "https://stockanalysis.com/news/cryptographers-ask-anthropic-openai-lift-limits/"
+    ],
+    [
+     "Anthropic warned the safeguards may block \"some non-violative work\", including some maths research that overlaps with cryptography, and said it would work to reduce this.",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ],
+    [
+     "The NSA is weighing restrictions on AI-powered cryptography research, and Anthropic and OpenAI have paused some related work at its request, Reuters reported.",
+     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
+    ],
+    [
+     "Anthropic found a flaw in elliptic-curve cryptography in October and OpenAI reproduced it the following month, TechCrunch reports, citing The New York Times.",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ],
+    [
+     "The companies said their discoveries are the ones behind the NSA's warning earlier that week.",
+     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    ],
+    [
+     "Some investors warn AI could eventually break Bitcoin's cryptography; research firm K33 says no compromise has been demonstrated.",
+     "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549"
+    ],
+    [
+     "The chief executive of a quantum-security crypto project said the NSA has not specified the risk, but its relevance to blockchains is clear.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ],
+    [
+     "Crypto executives have tried to play down the immediate risk, Reuters reported.",
+     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+    ]
+   ],
+   "act": "Expect scams that use this news, such as fake urgent requests to move your coins or reset your wallet: never share recovery phrases. Organisations: plan the move to post-quantum encryption."
+  },
+  {
+   "id": "t-us-ndaa-ai-chip-curbs",
+   "title": "US AI chip export law takes effect 1 Jan without Trump's signature, barring licences for advanced AI processors to China; Trump calls it \"a very dangerous and unnecessary act\"",
+   "updated": "2026-12-31",
+   "status": "CBS News (30 Dec) and CNBC (27 Dec); earlier: Trump's social media post (27 Dec) via ABC News, Fox Business and Ynetnews; White House text to Republican lawmakers: Axios exclusive (27 Dec) via TechCrunch, LaPresse and StockAnalysis; earlier: Trump's NBC News phone interview (24 Dec) via Quartz and Reuters (The Korea Times); Chinese foreign and commerce ministry statements via Quartz and Reuters; earlier: Joint statement by Treasury Secretary Bessent and Trade Representative Greer (23 Dec) via Quartz, NPR and CNBC; Trump's text to the Wall Street Journal (23 Dec) via The Independent and CNBC; Politico interview via Forbes; Reuters exclusive (23 Dec, two unnamed sources); Trump remarks (22 Dec) via Reuters (The Standard) and CNBC; House vote (21 Dec) reported by the Associated Press and Yahoo Finance; EU and Dutch reactions via Bloomberg (22 Dec); Chinese foreign ministry briefing (21 Dec) via Asharq Al-Awsat and TNW; statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); earlier: House roll-call record (primary), The Hill, AFP, SCMP, Manufacturing Dive and NL Times reports",
+   "editor": "TechniHub editor",
+   "summary": "The Export Controls Modernization Act of 2026 takes effect on 1 Jan 2027 without President Trump's signature, CBS News reported on 30 Dec: the Commerce Department must stop issuing licences for advanced AI processors to entities in China, Belarus, Cuba, Iran, North Korea and Russia. Penalties rise to $1.2 million per violation, from about $374,000, the government gets 10 years instead of five to bring a case, and within a year data-centre chips and servers must include a way to verify they were not diverted, CBS reports; less advanced chips such as Nvidia's H200 remain eligible for sale. Trump called the bill \"a very dangerous and unnecessary act\", according to CBS. Earlier: President Trump said on 27 Dec 2026 that he will not sign the Export Controls Modernization Act of 2026, the AI chip export-control bill Congress passed unanimously, but will let it move forward, ABC News and Fox Business report. In a post on his social media platform he said he was \"not going to sign\" the bill \"because it is not necessary\" and wrote \"I will allow this misguided Legislation to move forward, but will not sign it\", calling it \"dangerous\" and saying it does \"serious damage to our relationship with China\", ABC News reports. He also wrote that the bill \"hurts the Farmers of the United States\" and said it would kill a historic Chinese agriculture order, Fox Business reports. A text message sent on Trump's behalf over Christmas warned Republican members of Congress that China would not have considered attacking Taiwan while he was president and \"now that attack is inevitable!\", Axios reported on 27 Dec, according to LaPresse; the message asked for an emergency meeting with House and Senate members, and TechCrunch also reports the warning. A White House official told Axios the bill \"largely codifies policies the President has already put in place\", StockAnalysis reports. On 24 Dec he had told NBC News he would sign it. President Trump told NBC News by phone on 24 Dec 2026 that he will sign the AI chip export-control bill Congress passed, calling it \"a bill that can cause lots of problems\" but saying \"I'm going to sign it\", Quartz and Reuters report. He added \"I'm not going to do a veto\", said he would sign it \"soon, as it gets sent to me\" and later told NBC \"I don't think it's necessary but I won't veto it\", Quartz reports; the bill, the Export Controls Modernization Act (S. 6088), was enrolled by Congress on 22 Dec. China's foreign ministry said the legislation \"is detrimental to bilateral ties\" and warned \"China will respond with resolute countermeasures\" if the US does not halt it, Quartz reports; China's commerce ministry said it \"gravely infringes upon the sovereignty of other countries\", Reuters reports. Earlier, on 23 Dec 2026, the US and China agreed to extend their trade truce by six months, to 10 Jul 2027, Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said in a joint statement, Quartz and NPR report; it had been due to expire on 10 Jan. President Trump, who was then still weighing the bill, said \"Both sides will avoid further escalation\" and that the US would keep selling chips abroad \"at a little bit lower level\", NPR reports; asked again whether he will sign the bill, he said \"We'll see\", according to Quartz. In a text message to a Wall Street Journal reporter at 2 a.m. on 23 Dec 2026, President Trump wrote \"The chip market is crashing!\" and said the AI chip export-control bill would \"likely cause a large-scale trade war, and worse\", The Independent reports, citing the Journal; CNBC also reports the warning. China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for the bill, two people familiar with the matter told Reuters on 23 Dec; Beijing is also weighing controls on foreign-made chipmaking equipment that contains Chinese rare earths. Trump told Politico the bill could trigger \"a serious trade war\" and that he was then undecided, Forbes reports. Asked on 22 Dec 2026 whether he would sign the AI chip export-control package Congress has passed, President Trump said \"We'll see\" and \"I'm looking at it now. I just got it\", Reuters reports; he told the Wall Street Journal the bill \"could drive these stocks down very substantially\". The US House of Representatives passed a package of AI chip export-control bills 331 to 0 on 21 Dec 2026, sending it to President Trump to be signed into law, the Associated Press and Yahoo Finance report. According to the AP, the 98-page bill requires exported chips to include location verification or other ways to prevent diversion, raises penalties for export-control violations, requires the administration to notify Congress when certain chips are approved for sale to China, and bans sales of Nvidia's Blackwell chips to China. On 21 Dec, before the House vote, China's foreign ministry spokesman Guo Jiakun said China will take \"resolute measures\" in response to the bills, accusing Washington of abusing export controls. The Senate passed the package, the Export Controls Modernization Act (S. 6088), by unanimous consent early on 20 Dec; it bundles the AI OVERWATCH Act, which gives Congress more say over AI chip exports to China, the Chip Security Act, and the MATCH Act, which would align US and allied controls on chipmaking equipment. The bills were split off after the 2027 defence bill (NDAA) that carried them stalled over Iran war funding; the House rejected that bill's procedural rule 224 to 197 on 10 Dec, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\". On 22 Dec European Commission President Ursula von der Leyen said \"We regret the adoption\" of the MATCH Act, Bloomberg reports; the EU says the act would bring in export controls reaching even close partners and argues it should be exempt.",
+   "known": [
+    [
+     "From 1 Jan 2027 the Commerce Department's Bureau of Industry and Security must stop licensing advanced AI processors to China and five other countries of concern, CBS News reports.",
+     "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+    ],
+    [
+     "Trump said he will let the export control bill become law without his signature, CNBC reports.",
+     "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    ],
+    [
+     "The House passed the bill 331-0 a day after the Senate approved it unanimously, ABC News reports.",
+     "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    ],
+    [
+     "Reuters reports the bill expands congressional oversight of advanced chip exports, requires companies to track their chips to prevent smuggling, and mandates tighter limits on chipmaking equipment exports to China by allies such as the Netherlands and Japan.",
+     "https://www.koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports"
+    ],
+    [
+     "ASML closed down 1.5% on 24 Dec and Marvell, Intel, Applied Materials, Arm, Micron and AMD also ended lower, while Nvidia closed higher, Quartz reports.",
+     "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+    ],
+    [
+     "Under the extension both sides keep tariff rates low and ease export restrictions, including on China's rare earth elements; China's commerce ministry confirmed it, NPR reports.",
+     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
+    ],
+    [
+     "The bill Trump is weighing is the Export Controls Modernization Act of 2026, which would limit the administration's power to approve advanced AI chip sales to China, Quartz reports.",
+     "https://qz.com/us-china-extend-trade-truce-trump-ai-chip-bill-122326"
+    ],
+    [
+     "China requires licences for seven of the 17 rare earth elements, and in 2024 produced 91% of the refined rare earths used in magnets, Reuters reports, citing the International Energy Agency.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ],
+    [
+     "Shares of Critical Metals rose 10%, USA Rare Earth 5% and MP Materials 4.4% before the US market opened on 23 Dec, Forbes reports.",
+     "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+    ],
+    [
+     "Nvidia shares fell 4.6%, AMD 5.8% and Broadcom 2.7% on 22 Dec, and the broader chip index fell 4.6%, Reuters reports.",
+     "https://www.thestandard.com.hk/finance/article/352135/Trump-says-Well-see-when-asked-if-he-will-sign-AI-chips-export-control-bill"
+    ],
+    [
+     "The House passed the bill 331 to 0 on 21 Dec, the last day of the session before a new Democratic-controlled Congress begins on 3 Jan, the AP reports.",
+     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+    ],
+    [
+     "The House used a fast-track procedure, suspension of the rules, which needs a two-thirds majority, Yahoo Finance reports.",
+     "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
+    ],
+    [
+     "The AP reports the bill also requires US agencies to work more closely with allies on chipmaking equipment and extends the time limit for prosecuting export-control violations.",
+     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+    ],
+    [
+     "Guo Jiakun said at a regular briefing on 21 Dec that China will \"firmly safeguard its sovereignty, security and development interests\", Asharq Al-Awsat reports.",
+     "https://english.aawsat.com/business/5355126-china-vows-%E2%80%98resolute-measures%E2%80%99-response-us-chip-legislation"
+    ],
+    [
+     "S. 6088 would also give the US Commerce Department 60 days after enactment to write licence rules for some remote access to chips by entities linked to countries of concern, Tech Times reports.",
+     "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
+    ],
+    [
+     "The Senate passed the AI OVERWATCH Act, the Chip Security Act and the MATCH Act early on 20 Dec 2026, Senator Warren's statement says.",
+     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    [
+     "The Chip Security Act would require security mechanisms, such as location verification, for exports of controlled chips and orders a study of further mechanisms; it has 22 co-sponsors from both parties listed by Cotton's office.",
+     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    ],
+    [
+     "The Senate passed the package by unanimous consent early on 20 Dec, with no recorded vote; it had been split off after the defence bill stalled.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "It also contains the BLADE Act, aimed at theft of American AI models, and higher civil penalties for export-control violations, TNW reports.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
+     "https://clerk.house.gov/evs/2026/roll351"
+    ],
+    [
+     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
+     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
+    ],
+    [
+     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ],
+    [
+     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
+     "https://nltimes.nl/node/93741"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The reports read give no exact date when the bill becomes law without Trump's signature.",
+     "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    ],
+    [
+     "The reports do not name who sent the text to Republican lawmakers, and they differ on whether it called Taiwan part of China.",
+     "https://stockanalysis.com/news/white-house-chip-bill-taiwan-attack-warning/"
+    ],
+    [
+     "Trump had not signed the bill when Quartz reported his remarks on 24 Dec; Quartz gives no signing date.",
+     "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+    ],
+    [
+     "Before 24 Dec, NPR reported Trump gave no indication whether he would sign the bill; no signing deadline is given in the reports.",
+     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
+    ],
+    [
+     "Before 24 Dec, the White House had not said whether President Trump would sign the bill, Bloomberg reported; Yahoo Finance said he was expected to.",
+     "https://www.byteseu.com/2604766/"
+    ],
+    [
+     "Reports at the Senate vote (20 Dec) stated no White House position on the package.",
+     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    ],
+    [
+     "Reuters could not determine whether Beijing has decided to act or which markets might be targeted.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ]
+   ],
+   "claims": [
+    [
+     "Reuters reported China is considering rare-earth export restrictions in retaliation, according to CBS News.",
+     "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+    ],
+    [
+     "Trump said existing laws already give his administration the authority it needs, ABC News reports.",
+     "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+    ],
+    [
+     "Ynetnews reports Trump wrote that the bill \"causes serious damage to our relations with China\".",
+     "https://www.ynetnews.com/article/71lw4nng2"
+    ],
+    [
+     "The text asked for an emergency meeting with House and Senate members, LaPresse reports, citing Axios.",
+     "https://uk.lapresse.it/world-en/2026/12/27/taiwan-white-house-warns-chinas-attack-is-inevitable-following-the-chip-bill/"
+    ],
+    [
+     "Trump told NBC \"We can live with it\" after saying he does not think the bill is necessary, Quartz reports.",
+     "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+    ],
+    [
+     "China's commerce ministry said the bill aims at \"forcing other countries to align with its unilateral control measures\", Reuters reports.",
+     "https://www.koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports"
+    ],
+    [
+     "Quartz reports the semiconductor industry and key US allies objected that the bill would extend US export rules to other nations.",
+     "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
+    ],
+    [
+     "Beijing has warned of possible countermeasures to the chip bill that could upset the truce, NPR reports.",
+     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
+    ],
+    [
+     "A US official told Reuters that Washington expects Beijing to see how the law is implemented before deciding on any retaliation.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ],
+    [
+     "China's semiconductor industry association urged sanctions on foreign firms that promote unilateral restrictions, then removed the statement from its website, Reuters reports.",
+     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
+    ],
+    [
+     "Semafor reports some Republicans fear Trump may veto the bill, according to Forbes.",
+     "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+    ],
+    [
+     "CNBC reports Trump left open whether he will sign the bill.",
+     "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+    ],
+    [
+     "EU trade chief Maros Sefcovic said \"we will be treated as an ally of the United States of America\", Bloomberg reports.",
+     "https://www.byteseu.com/2604766/"
+    ],
+    [
+     "The Dutch government called the legislation \"unnecessary and unwise\", Bloomberg reports.",
+     "https://www.byteseu.com/2604766/"
+    ],
+    [
+     "House Foreign Affairs chair Brian Mast called it \"the most comprehensive package of export controls in the history of Congress\".",
+     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+    ],
+    [
+     "Rep. Gregory Meeks said the administration had failed to use existing controls well, \"or worse, weakened them and corrupted them for profit\".",
+     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+    ],
+    [
+     "Foreign minister Wang Yi said on 19 Dec that countries should oppose using AI to create a \"silicon curtain\"; TNW notes his speech did not mention chips or export controls.",
+     "https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote"
+    ],
+    [
+     "Senator Elizabeth Warren said \"Republicans and Democrats agree that we have more work to do.\"",
+     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
+    ],
+    [
+     "Senator Jim Banks called it \"the strongest package of export controls of all time\".",
+     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+    ],
+    [
+     "Dutch Prime Minister Rob Jetten called the MATCH Act \"a bad, bad bill\" in talks with President Trump, TNW reports.",
+     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    ],
+    [
+     "Senator Tom Cotton said China's efforts to \"buy, smuggle, steal, and copy our cutting-edge technologies\" are a direct threat.",
+     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    ],
+    [
+     "Senator Thom Tillis warned that bills passed \"in the 11th hour\" usually need fixing.",
+     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
+    ],
+    [
+     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
+     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
+    ],
+    [
+     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
+     "https://nltimes.nl/node/93741"
+    ],
+    [
+     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
+     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
+    ],
+    [
+     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
+     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
+    ]
+   ],
+   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, prepare for the package becoming law (President Trump said on 27 Dec he will not sign it but will let it move forward): check how the final text treats licences, chip location checks, remote access and servicing, and prepare for Chinese countermeasures."
+  },
+  {
    "id": "t-fca-ai-agents-money",
    "title": "UK financial regulator FCA warns people never to share banking passwords or logins with AI agents, as its survey finds 1 in 8 would let an agent invest for them without approving each trade",
    "updated": "2026-12-31",
@@ -1653,157 +2075,6 @@
    "act": "If you let an AI agent book or shop for you, check what personal data it remembers and delete what it does not need."
   },
   {
-   "id": "t-crypto",
-   "title": "Google says some widely used cryptography is \"not as secure as previously thought\" and blocks its newest Gemini models from helping break it, following Anthropic and OpenAI",
-   "updated": "2026-12-28",
-   "status": "Company announcement (Google DeepMind blog, 27 Dec) via TechCrunch and MLQ; earlier: Open letter from cryptography researchers (11 Dec, via CircleID and Business Insider); company policy change (Anthropic, 8 Dec) after company and government statements; no practical attack shown",
-   "editor": "TechniHub editor",
-   "summary": "Google said on 27 Dec 2026 that \"some widespread cryptographic schemes are not as secure as previously thought\" and began rolling out safeguards so its newest models, Gemini Carbon and Gemini Neon, cannot be used to break widely used cryptography, MLQ and TechCrunch report. Google said AI use in cryptanalysis is \"rapidly accelerating the risk\" of breaking widely used cryptography, that it will update its Generative AI Prohibited Use Policy to ban such use explicitly, and that the change followed \"engagement with the U.S. government\". It expects the safeguards to affect \"a limited number of very specific requests\" and says they may cause some \"unnecessary refusals\". In an open letter published on 11 Dec 2026, more than 100 cryptography researchers, including Turing Award winner Martin Hellman and AES designers Vincent Rijmen and Joan Daemen, asked OpenAI and Anthropic to restore researchers' access to their most advanced models, with \"controlled access with safeguards against misuse\", CircleID reports. On 8 Dec 2026 Anthropic barred use of its Claude models to develop new or improved methods for breaking widely used cryptography, effective immediately and for all customers, citing the accelerating mathematical abilities of advanced models. On 5 Dec OpenAI and Anthropic had said their unreleased AI models found weaknesses in some widely used encryption, with no immediate threat to the public; Bitcoin fell below $41,000, about half its value a month earlier.",
-   "known": [
-    [
-     "On 27 Dec 2026 Google said it is adding safeguards so its latest Gemini models, starting with Carbon and Neon, cannot be used to break widely used cryptographic schemes.",
-     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    ],
-    [
-     "Google said it is updating its generative AI policy to explicitly prohibit using its models to reduce the security of widely used cryptography.",
-     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    ],
-    [
-     "Google said the restrictions followed \"extensive discussions with defenders\" and engagement with the US government.",
-     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    ],
-    [
-     "Google says porting code to post-quantum cryptography, securing software that uses cryptographic libraries and textbook study of cryptanalysis remain allowed.",
-     "https://mlq.ai/news/google-blocks-gemini-from-helping-break-widely-used-cryptography/"
-    ],
-    [
-     "Google says it has brought forward its own move to post-quantum cryptography to 2029.",
-     "https://mlq.ai/news/google-blocks-gemini-from-helping-break-widely-used-cryptography/"
-    ],
-    [
-     "The researchers ask for a formal arrangement allowing legitimate cryptographic research without removing safeguards for general users, CircleID reports; the letter is published at cryptography-letter.ai.",
-     "https://circleid.com/posts/cryptographers-urge-openai-and-anthropic-to-restore-ai-access-for-cryptographic-research"
-    ],
-    [
-     "The letter argues that hunting for flaws is how secure encryption is designed, and that restricting defenders could help attackers who can use other models, according to a report relaying Business Insider.",
-     "https://stockanalysis.com/news/cryptographers-ask-anthropic-openai-lift-limits/"
-    ],
-    [
-     "On 8 Dec 2026 Anthropic said it bars use of Claude to develop new or improved methods for breaking widely used cryptography, and expanded its cyber safeguards to enforce the ban.",
-     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
-    ],
-    [
-     "The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including those in its Cyber Verification Program.",
-     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
-    ],
-    [
-     "The ban covers attacks on standard algorithms and on their post-quantum replacements, TechCrunch reports.",
-     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-    ],
-    [
-     "The policy took effect immediately, CBS News reports.",
-     "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/"
-    ],
-    [
-     "On 5 Dec 2026 OpenAI and Anthropic said in a joint statement that their researchers, using unreleased models, had independently found weaknesses in cryptography used to secure the internet and reported them to the US government.",
-     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    ],
-    [
-     "The two companies said the findings do not pose an immediate threat to the public and do not affect the US post-quantum encryption standards; they did not name the affected algorithms.",
-     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    ],
-    [
-     "They said they are restricting access to the findings, adding safeguards so their models cannot be used to attack the cryptography, and moving their own systems to post-quantum encryption in the first half of 2027.",
-     "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
-    ],
-    [
-     "On 5 Dec 2026 Bitcoin traded below $41,000, roughly half its value a month earlier.",
-     "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
-    ],
-    [
-     "On 2 Dec 2026 the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting the security of some cryptography in use today, and judged this not an immediate and widespread threat.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ],
-    [
-     "The NSA told operators of the most sensitive government networks to speed up the move to quantum-resistant (post-quantum) encryption.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ],
-    [
-     "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they support moving to the post-quantum standards as soon as possible.",
-     "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-    ],
-    [
-     "On 4 Dec 2026 Bitcoin fell below $50,000 for the first time since August 2024, down about 17% in five days, after warnings that AI and quantum computers threaten encryption.",
-     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
-    ],
-    [
-     "Tokens that claim resistance to quantum attacks rose and cybersecurity shares jumped, Reuters reported.",
-     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
-    ]
-   ],
-   "not_shown": [
-    [
-     "Google has not said when the updated policy text will be published or whether older Gemini models will get the safeguards.",
-     "https://mlq.ai/news/google-blocks-gemini-from-helping-break-widely-used-cryptography/"
-    ],
-    [
-     "Which systems are affected has not been made public, and no practical attack on Bitcoin has been demonstrated. Bitcoin's signatures use elliptic curves, not RSA.",
-     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
-    ],
-    [
-     "There is still no publicly disclosed practical attack on Bitcoin, a wealth adviser told Fox Business.",
-     "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets"
-    ]
-   ],
-   "claims": [
-    [
-     "Google acknowledges the safeguards may give some unnecessary refusals and says it will keep refining them to reduce false positives.",
-     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    ],
-    [
-     "Some social media commenters argued Google is following the same path as Anthropic, which was widely criticised for restricting how Claude can be used for AI research, TechCrunch reports.",
-     "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-    ],
-    [
-     "Business Insider counted about 200 signatories by 12 Dec, including Bruce Schneier and Coinbase's head of cryptography Yehuda Lindell, all signing in a personal capacity, according to a report relaying it.",
-     "https://stockanalysis.com/news/cryptographers-ask-anthropic-openai-lift-limits/"
-    ],
-    [
-     "Anthropic co-founder Sam McCandlish wrote that the aim is to make Claude hard to misuse while putting powerful AI in defenders' hands.",
-     "https://stockanalysis.com/news/cryptographers-ask-anthropic-openai-lift-limits/"
-    ],
-    [
-     "Anthropic warned the safeguards may block \"some non-violative work\", including some maths research that overlaps with cryptography, and said it would work to reduce this.",
-     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-    ],
-    [
-     "The NSA is weighing restrictions on AI-powered cryptography research, and Anthropic and OpenAI have paused some related work at its request, Reuters reported.",
-     "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418"
-    ],
-    [
-     "Anthropic found a flaw in elliptic-curve cryptography in October and OpenAI reproduced it the following month, TechCrunch reports, citing The New York Times.",
-     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
-    ],
-    [
-     "The companies said their discoveries are the ones behind the NSA's warning earlier that week.",
-     "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    ],
-    [
-     "Some investors warn AI could eventually break Bitcoin's cryptography; research firm K33 says no compromise has been demonstrated.",
-     "https://www.theblock.co/news/ecosystems/2026-11-27-ai-math-breakthroughs-revive-bitcoin-security-fears-but-practical-threat-remains-unproven-k33-447549"
-    ],
-    [
-     "The chief executive of a quantum-security crypto project said the NSA has not specified the risk, but its relevance to blockchains is clear.",
-     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
-    ],
-    [
-     "Crypto executives have tried to play down the immediate risk, Reuters reported.",
-     "https://investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
-    ]
-   ],
-   "act": "Expect scams that use this news, such as fake urgent requests to move your coins or reset your wallet: never share recovery phrases. Organisations: plan the move to post-quantum encryption."
-  },
-  {
    "id": "t-singapore-megaspeed-inspector",
    "title": "Singapore becomes the first country to charge Megaspeed, the Nvidia customer at the centre of a chip-smuggling scandal, with two criminal-proceeds offences",
    "updated": "2026-12-28",
@@ -1861,241 +2132,6 @@
     ]
    ],
    "act": "Companies that buy or rent AI servers through Singapore resellers should check whether their suppliers are among the four companies under investigation."
-  },
-  {
-   "id": "t-us-ndaa-ai-chip-curbs",
-   "title": "Trump says he will not sign the AI chip export bill, calling it \"misguided\" and \"dangerous\", but will let it move forward; a White House text told Republicans a Chinese attack on Taiwan is now \"inevitable\", Axios reports",
-   "updated": "2026-12-28",
-   "status": "Trump's social media post (27 Dec) via ABC News, Fox Business and Ynetnews; White House text to Republican lawmakers: Axios exclusive (27 Dec) via TechCrunch, LaPresse and StockAnalysis; earlier: Trump's NBC News phone interview (24 Dec) via Quartz and Reuters (The Korea Times); Chinese foreign and commerce ministry statements via Quartz and Reuters; earlier: Joint statement by Treasury Secretary Bessent and Trade Representative Greer (23 Dec) via Quartz, NPR and CNBC; Trump's text to the Wall Street Journal (23 Dec) via The Independent and CNBC; Politico interview via Forbes; Reuters exclusive (23 Dec, two unnamed sources); Trump remarks (22 Dec) via Reuters (The Standard) and CNBC; House vote (21 Dec) reported by the Associated Press and Yahoo Finance; EU and Dutch reactions via Bloomberg (22 Dec); Chinese foreign ministry briefing (21 Dec) via Asharq Al-Awsat and TNW; statements by Senators Elizabeth Warren and Tom Cotton (primary, 20 Dec); earlier: House roll-call record (primary), The Hill, AFP, SCMP, Manufacturing Dive and NL Times reports",
-   "editor": "TechniHub editor",
-   "summary": "President Trump said on 27 Dec 2026 that he will not sign the Export Controls Modernization Act of 2026, the AI chip export-control bill Congress passed unanimously, but will let it move forward, ABC News and Fox Business report. In a post on his social media platform he said he was \"not going to sign\" the bill \"because it is not necessary\" and wrote \"I will allow this misguided Legislation to move forward, but will not sign it\", calling it \"dangerous\" and saying it does \"serious damage to our relationship with China\", ABC News reports. He also wrote that the bill \"hurts the Farmers of the United States\" and said it would kill a historic Chinese agriculture order, Fox Business reports. A text message sent on Trump's behalf over Christmas warned Republican members of Congress that China would not have considered attacking Taiwan while he was president and \"now that attack is inevitable!\", Axios reported on 27 Dec, according to LaPresse; the message asked for an emergency meeting with House and Senate members, and TechCrunch also reports the warning. A White House official told Axios the bill \"largely codifies policies the President has already put in place\", StockAnalysis reports. On 24 Dec he had told NBC News he would sign it. President Trump told NBC News by phone on 24 Dec 2026 that he will sign the AI chip export-control bill Congress passed, calling it \"a bill that can cause lots of problems\" but saying \"I'm going to sign it\", Quartz and Reuters report. He added \"I'm not going to do a veto\", said he would sign it \"soon, as it gets sent to me\" and later told NBC \"I don't think it's necessary but I won't veto it\", Quartz reports; the bill, the Export Controls Modernization Act (S. 6088), was enrolled by Congress on 22 Dec. China's foreign ministry said the legislation \"is detrimental to bilateral ties\" and warned \"China will respond with resolute countermeasures\" if the US does not halt it, Quartz reports; China's commerce ministry said it \"gravely infringes upon the sovereignty of other countries\", Reuters reports. Earlier, on 23 Dec 2026, the US and China agreed to extend their trade truce by six months, to 10 Jul 2027, Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said in a joint statement, Quartz and NPR report; it had been due to expire on 10 Jan. President Trump, who was then still weighing the bill, said \"Both sides will avoid further escalation\" and that the US would keep selling chips abroad \"at a little bit lower level\", NPR reports; asked again whether he will sign the bill, he said \"We'll see\", according to Quartz. In a text message to a Wall Street Journal reporter at 2 a.m. on 23 Dec 2026, President Trump wrote \"The chip market is crashing!\" and said the AI chip export-control bill would \"likely cause a large-scale trade war, and worse\", The Independent reports, citing the Journal; CNBC also reports the warning. China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for the bill, two people familiar with the matter told Reuters on 23 Dec; Beijing is also weighing controls on foreign-made chipmaking equipment that contains Chinese rare earths. Trump told Politico the bill could trigger \"a serious trade war\" and that he was then undecided, Forbes reports. Asked on 22 Dec 2026 whether he would sign the AI chip export-control package Congress has passed, President Trump said \"We'll see\" and \"I'm looking at it now. I just got it\", Reuters reports; he told the Wall Street Journal the bill \"could drive these stocks down very substantially\". The US House of Representatives passed a package of AI chip export-control bills 331 to 0 on 21 Dec 2026, sending it to President Trump to be signed into law, the Associated Press and Yahoo Finance report. According to the AP, the 98-page bill requires exported chips to include location verification or other ways to prevent diversion, raises penalties for export-control violations, requires the administration to notify Congress when certain chips are approved for sale to China, and bans sales of Nvidia's Blackwell chips to China. On 21 Dec, before the House vote, China's foreign ministry spokesman Guo Jiakun said China will take \"resolute measures\" in response to the bills, accusing Washington of abusing export controls. The Senate passed the package, the Export Controls Modernization Act (S. 6088), by unanimous consent early on 20 Dec; it bundles the AI OVERWATCH Act, which gives Congress more say over AI chip exports to China, the Chip Security Act, and the MATCH Act, which would align US and allied controls on chipmaking equipment. The bills were split off after the 2027 defence bill (NDAA) that carried them stalled over Iran war funding; the House rejected that bill's procedural rule 224 to 197 on 10 Dec, the House Clerk's record shows. Dutch Prime Minister Rob Jetten has called the MATCH Act \"extremely unwise and also unnecessary\". On 22 Dec European Commission President Ursula von der Leyen said \"We regret the adoption\" of the MATCH Act, Bloomberg reports; the EU says the act would bring in export controls reaching even close partners and argues it should be exempt.",
-   "known": [
-    [
-     "The House passed the bill 331-0 a day after the Senate approved it unanimously, ABC News reports.",
-     "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
-    ],
-    [
-     "Reuters reports the bill expands congressional oversight of advanced chip exports, requires companies to track their chips to prevent smuggling, and mandates tighter limits on chipmaking equipment exports to China by allies such as the Netherlands and Japan.",
-     "https://www.koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports"
-    ],
-    [
-     "ASML closed down 1.5% on 24 Dec and Marvell, Intel, Applied Materials, Arm, Micron and AMD also ended lower, while Nvidia closed higher, Quartz reports.",
-     "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
-    ],
-    [
-     "Under the extension both sides keep tariff rates low and ease export restrictions, including on China's rare earth elements; China's commerce ministry confirmed it, NPR reports.",
-     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
-    ],
-    [
-     "The bill Trump is weighing is the Export Controls Modernization Act of 2026, which would limit the administration's power to approve advanced AI chip sales to China, Quartz reports.",
-     "https://qz.com/us-china-extend-trade-truce-trump-ai-chip-bill-122326"
-    ],
-    [
-     "China requires licences for seven of the 17 rare earth elements, and in 2024 produced 91% of the refined rare earths used in magnets, Reuters reports, citing the International Energy Agency.",
-     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
-    ],
-    [
-     "Shares of Critical Metals rose 10%, USA Rare Earth 5% and MP Materials 4.4% before the US market opened on 23 Dec, Forbes reports.",
-     "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
-    ],
-    [
-     "Nvidia shares fell 4.6%, AMD 5.8% and Broadcom 2.7% on 22 Dec, and the broader chip index fell 4.6%, Reuters reports.",
-     "https://www.thestandard.com.hk/finance/article/352135/Trump-says-Well-see-when-asked-if-he-will-sign-AI-chips-export-control-bill"
-    ],
-    [
-     "The House passed the bill 331 to 0 on 21 Dec, the last day of the session before a new Democratic-controlled Congress begins on 3 Jan, the AP reports.",
-     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
-    ],
-    [
-     "The House used a fast-track procedure, suspension of the rules, which needs a two-thirds majority, Yahoo Finance reports.",
-     "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
-    ],
-    [
-     "The AP reports the bill also requires US agencies to work more closely with allies on chipmaking equipment and extends the time limit for prosecuting export-control violations.",
-     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
-    ],
-    [
-     "Guo Jiakun said at a regular briefing on 21 Dec that China will \"firmly safeguard its sovereignty, security and development interests\", Asharq Al-Awsat reports.",
-     "https://english.aawsat.com/business/5355126-china-vows-%E2%80%98resolute-measures%E2%80%99-response-us-chip-legislation"
-    ],
-    [
-     "S. 6088 would also give the US Commerce Department 60 days after enactment to write licence rules for some remote access to chips by entities linked to countries of concern, Tech Times reports.",
-     "https://www.techtimes.com/articles/332804/20261221/chip-export-controls-house-adds-senate-bill-curbing-china-cloud-rentals-monday-vote.htm"
-    ],
-    [
-     "The Senate passed the AI OVERWATCH Act, the Chip Security Act and the MATCH Act early on 20 Dec 2026, Senator Warren's statement says.",
-     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
-    ],
-    [
-     "The Chip Security Act would require security mechanisms, such as location verification, for exports of controlled chips and orders a study of further mechanisms; it has 22 co-sponsors from both parties listed by Cotton's office.",
-     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
-    ],
-    [
-     "The Senate passed the package by unanimous consent early on 20 Dec, with no recorded vote; it had been split off after the defence bill stalled.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "It also contains the BLADE Act, aimed at theft of American AI models, and higher civil penalties for export-control violations, TNW reports.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "The House rejected the rule (H. Res. 1691) on 10 Dec 2026 by 224 to 197, with 11 not voting; 14 Republicans voted no.",
-     "https://clerk.house.gov/evs/2026/roll351"
-    ],
-    [
-     "AFP reports Democrats objected to the bill's $1.15 trillion cost and its lack of limits on funding for operations against Iran; the same vote also stalled a renewal of Section 702 surveillance powers.",
-     "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"
-    ],
-    [
-     "The negotiated defence bill text, released 8 Dec US time, seeks to block top-tier Nvidia AI processors from China and presses allies to cut off chip-tool maintenance for Chinese foundries, SCMP reports.",
-     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
-    ],
-    [
-     "Manufacturing Dive reports the House and Senate versions carry identical chip export language, including licensing of AI chip exports, a one-year deadline for anti-smuggling checks on exported AI chips and controls on remote cloud access to restricted chips.",
-     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
-    ],
-    [
-     "The MATCH Act gives allies 150 days after enactment to adopt matching controls; otherwise the US Commerce Department would apply US controls to their chipmaking equipment.",
-     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
-    ],
-    [
-     "JPMorgan analysts expect the MATCH Act to cut ASML's revenue by 10% in 2028, NL Times reports.",
-     "https://nltimes.nl/node/93741"
-    ]
-   ],
-   "not_shown": [
-    [
-     "The reports read give no exact date when the bill becomes law without Trump's signature.",
-     "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
-    ],
-    [
-     "The reports do not name who sent the text to Republican lawmakers, and they differ on whether it called Taiwan part of China.",
-     "https://stockanalysis.com/news/white-house-chip-bill-taiwan-attack-warning/"
-    ],
-    [
-     "Trump had not signed the bill when Quartz reported his remarks on 24 Dec; Quartz gives no signing date.",
-     "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
-    ],
-    [
-     "Before 24 Dec, NPR reported Trump gave no indication whether he would sign the bill; no signing deadline is given in the reports.",
-     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
-    ],
-    [
-     "Before 24 Dec, the White House had not said whether President Trump would sign the bill, Bloomberg reported; Yahoo Finance said he was expected to.",
-     "https://www.byteseu.com/2604766/"
-    ],
-    [
-     "Reports at the Senate vote (20 Dec) stated no White House position on the package.",
-     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
-    ],
-    [
-     "Reuters could not determine whether Beijing has decided to act or which markets might be targeted.",
-     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
-    ]
-   ],
-   "claims": [
-    [
-     "Trump said existing laws already give his administration the authority it needs, ABC News reports.",
-     "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
-    ],
-    [
-     "Ynetnews reports Trump wrote that the bill \"causes serious damage to our relations with China\".",
-     "https://www.ynetnews.com/article/71lw4nng2"
-    ],
-    [
-     "The text asked for an emergency meeting with House and Senate members, LaPresse reports, citing Axios.",
-     "https://uk.lapresse.it/world-en/2026/12/27/taiwan-white-house-warns-chinas-attack-is-inevitable-following-the-chip-bill/"
-    ],
-    [
-     "Trump told NBC \"We can live with it\" after saying he does not think the bill is necessary, Quartz reports.",
-     "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
-    ],
-    [
-     "China's commerce ministry said the bill aims at \"forcing other countries to align with its unilateral control measures\", Reuters reports.",
-     "https://www.koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports"
-    ],
-    [
-     "Quartz reports the semiconductor industry and key US allies objected that the bill would extend US export rules to other nations.",
-     "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426"
-    ],
-    [
-     "Beijing has warned of possible countermeasures to the chip bill that could upset the truce, NPR reports.",
-     "https://www.kpcw.org/npr-news/2026-12-23/u-s-and-china-agree-to-extend-their-trade-truce-for-6-months-until-july"
-    ],
-    [
-     "A US official told Reuters that Washington expects Beijing to see how the law is implemented before deciding on any retaliation.",
-     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
-    ],
-    [
-     "China's semiconductor industry association urged sanctions on foreign firms that promote unilateral restrictions, then removed the statement from its website, Reuters reports.",
-     "https://wtaq.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/"
-    ],
-    [
-     "Semafor reports some Republicans fear Trump may veto the bill, according to Forbes.",
-     "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
-    ],
-    [
-     "CNBC reports Trump left open whether he will sign the bill.",
-     "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-    ],
-    [
-     "EU trade chief Maros Sefcovic said \"we will be treated as an ally of the United States of America\", Bloomberg reports.",
-     "https://www.byteseu.com/2604766/"
-    ],
-    [
-     "The Dutch government called the legislation \"unnecessary and unwise\", Bloomberg reports.",
-     "https://www.byteseu.com/2604766/"
-    ],
-    [
-     "House Foreign Affairs chair Brian Mast called it \"the most comprehensive package of export controls in the history of Congress\".",
-     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
-    ],
-    [
-     "Rep. Gregory Meeks said the administration had failed to use existing controls well, \"or worse, weakened them and corrupted them for profit\".",
-     "https://www.wsls.com/business/2026/12/21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
-    ],
-    [
-     "Foreign minister Wang Yi said on 19 Dec that countries should oppose using AI to create a \"silicon curtain\"; TNW notes his speech did not mention chips or export controls.",
-     "https://thenextweb.com/news/china-ai-chip-curbs-resolute-measures-silicon-curtain-house-vote"
-    ],
-    [
-     "Senator Elizabeth Warren said \"Republicans and Democrats agree that we have more work to do.\"",
-     "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/"
-    ],
-    [
-     "Senator Jim Banks called it \"the strongest package of export controls of all time\".",
-     "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
-    ],
-    [
-     "Dutch Prime Minister Rob Jetten called the MATCH Act \"a bad, bad bill\" in talks with President Trump, TNW reports.",
-     "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    ],
-    [
-     "Senator Tom Cotton said China's efforts to \"buy, smuggle, steal, and copy our cutting-edge technologies\" are a direct threat.",
-     "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
-    ],
-    [
-     "Senator Thom Tillis warned that bills passed \"in the 11th hour\" usually need fixing.",
-     "https://www.yahoo.com/news/politics/articles/senate-makes-last-ditch-effort-110000443.html"
-    ],
-    [
-     "Dutch Prime Minister Rob Jetten called the MATCH Act \"extremely unwise and also unnecessary\" given existing rules and agreements.",
-     "https://nltimes.nl/2026/12/04/dutch-pm-urges-us-congress-reject-match-act-defending-asml-shared-interest"
-    ],
-    [
-     "Dutch trade minister Sjoerd Sjoerdsma said \"The Netherlands will not have its policies dictated to it.\"",
-     "https://nltimes.nl/node/93741"
-    ],
-    [
-     "China's foreign ministry spokeswoman Mao Ning said Beijing firmly opposes the bill's \"negative China-related provisions\".",
-     "https://scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes"
-    ],
-    [
-     "An industry coalition including Nvidia, AMD, Google, Intel and OpenAI opposed the AI Overwatch Act's freeze of export controls in law and the chip-tracking requirement in a 3 Sept letter, Manufacturing Dive reports.",
-     "https://manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996"
-    ]
-   ],
-   "act": "If your company buys, sells or services AI chips or chipmaking equipment linked to China, prepare for the package becoming law (President Trump said on 27 Dec he will not sign it but will let it move forward): check how the final text treats licences, chip location checks, remote access and servicing, and prepare for Chinese countermeasures."
   },
   {
    "id": "t-paribu-ai-hot-wallet-theft",
