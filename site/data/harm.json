@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-31T18:32:40+00:00",
+ "generated_at": "2026-12-31T19:32:38+00:00",
  "window_days": 30,
  "feed_from": "2026-12-19",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 39,
-  "incidents": 69,
+  "located": 40,
+  "incidents": 72,
   "death_reported": 3,
   "confirmed": 0,
   "by_category": {
-   "Other": 13,
+   "Deepfakes, scams and fraud": 8,
+   "Security and outages": 22,
    "Privacy and surveillance": 8,
-   "Security and outages": 18,
-   "Deepfakes, scams and fraud": 7,
+   "Other": 12,
    "Jobs, copyright and economy": 1,
-   "Autonomous vehicles and robots": 6,
    "Courts and legal": 3,
+   "Autonomous vehicles and robots": 5,
    "Mental health and chatbots": 6,
    "Misinformation and errors": 5,
    "Bias and discrimination": 2
@@ -25,19 +25,74 @@
  },
  "items": [
   {
-   "id": 1923,
-   "headline": "Judgment 2408/2026 of 26 May 2026, appeal (recurso de suplicaci\u00f3n) 5472/2025",
-   "url": "https://incidentdatabase.ai/cite/1923",
-   "report_url": "https://websitedc.s3.amazonaws.com/documents/RSU_5472-25_anonimizada.pdf",
-   "reports": 5,
-   "date": "2026-12-28",
-   "category": "Other",
+   "id": 1926,
+   "headline": "Cr\u00e9dit Mutuel Ark\u00e9a annonce avoir \u00e9t\u00e9 victime d\u2019une attaque",
+   "url": "https://incidentdatabase.ai/cite/1926",
+   "report_url": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
+   "reports": 1,
+   "date": "2026-12-31",
+   "category": "Deepfakes, scams and fraud",
    "death_reported": false,
    "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
-   "where": null,
-   "headline_orig": "Sentencia 2408/2026 de 26 de mayo de 2026, recurso de suplicaci\u00f3n 5472/2025"
+   "where": null
+  },
+  {
+   "id": 1925,
+   "headline": "Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
+   "url": "https://incidentdatabase.ai/cite/1925",
+   "report_url": "https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+   "reports": 6,
+   "date": "2026-12-31",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Russia",
+    "ll": [
+     61.5,
+     105.3
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1924,
+   "headline": "La Vaudoise Assurances confront\u00e9e \u00e0 un vol de donn\u00e9es",
+   "url": "https://incidentdatabase.ai/cite/1924",
+   "report_url": "https://www.eqs-news.com/news/category/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees/d0236286-2de2-4258-a425-1cb411b5a6b7_fr",
+   "reports": 1,
+   "date": "2026-12-30",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1923,
+   "headline": "Cyberattaque chez la Vaudoise: des donn\u00e9es sensibles d\u00e9rob\u00e9es par IA",
+   "url": "https://incidentdatabase.ai/cite/1923",
+   "report_url": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233",
+   "reports": 9,
+   "date": "2026-12-28",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Switzerland",
+    "ll": [
+     46.8,
+     8.2
+    ],
+    "basis": "approximate, from report text"
+   }
   },
   {
    "id": 1922,
@@ -284,21 +339,14 @@
    "headline": "CyberSuperMan\u2019s Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
    "url": "https://incidentdatabase.ai/cite/1909",
    "report_url": "https://www.group-ib.com/blog/cybersuperman-ai-agent/",
-   "reports": 12,
+   "reports": 1,
    "date": "2026-12-19",
-   "category": "Autonomous vehicles and robots",
+   "category": "Security and outages",
    "death_reported": false,
    "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
-   "where": {
-    "name": "China",
-    "ll": [
-     35.9,
-     104.2
-    ],
-    "basis": "approximate, from report text"
-   }
+   "where": null
   },
   {
    "id": 1908,

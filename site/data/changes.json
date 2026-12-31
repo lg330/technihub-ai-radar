@@ -1,27 +1,6 @@
 {
  "events": [
   {
-   "kind": "agents",
-   "level": "info",
-   "text": "Tools for AI agents: 85,503 (+329 since last count)",
-   "link": null,
-   "t": "2026-12-08T03:06:17+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "OpenAI: up → degraded (provider statement) - got worse",
-   "link": null,
-   "t": "2026-12-08T07:01:05+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "Provider reports incident - OpenAI: Elevated errors with ChatGPT conversations",
-   "link": null,
-   "t": "2026-12-08T07:01:05+00:00"
-  },
-  {
    "kind": "health",
    "level": "info",
    "text": "OpenAI: degraded → up (our measurement (API answered; no key used))",
@@ -2799,7 +2778,28 @@
    "text": "Provider reports incident - Anthropic: Some purchases in the Claude iOS app failed or were delayed",
    "link": null,
    "t": "2026-12-31T17:45:59+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Crédit Mutuel Arkéa annonce avoir été victime d’une attaque [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1926",
+   "t": "2026-12-31T19:35:42+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1925",
+   "t": "2026-12-31T19:35:42+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: La Vaudoise Assurances confrontée à un vol de données [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1924",
+   "t": "2026-12-31T19:35:42+00:00"
   }
  ],
- "generated_at": "2026-12-31T19:15:59+00:00"
+ "generated_at": "2026-12-31T19:35:42+00:00"
 }
