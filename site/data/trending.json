@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T06:36:26+00:00",
- "source": "AI headlines from 13 news outlets (RSS feeds)",
+ "generated_at": "2026-12-31T07:32:57+00:00",
+ "source": "AI headlines from 12 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
   "BBC News",
@@ -10,7 +10,6 @@
   "MIT Technology Review",
   "Wired",
   "IEEE Spectrum",
-  "The Register",
   "ZDNET",
   "The New York Times",
   "CNBC",
@@ -59,8 +58,8 @@
   },
   {
    "outlet": "The Register",
-   "ok": true,
-   "items": 50
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "outlet": "ZDNET",
@@ -83,15 +82,15 @@
    "items": 3
   }
  ],
- "headlines_24h": 36,
- "headlines_7d_sample": 159,
+ "headlines_24h": 35,
+ "headlines_7d_sample": 157,
  "baseline_note": null,
  "rising": [
   {
    "term": "humans",
    "count": 4,
    "prev": 3,
-   "lift": 4.4,
+   "lift": 4.5,
    "examples": [
     {
      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
@@ -111,33 +110,10 @@
    ]
   },
   {
-   "term": "best",
-   "count": 3,
-   "prev": 2,
-   "lift": 4.4,
-   "examples": [
-    {
-     "title": "Best of 2026: Michael Pollan on why AI will never be conscious – podcast",
-     "url": "https://www.theguardian.com/science/audio/2026/dec/31/best-of-2026-michael-pollan-why-ai-will-never-be-conscious-podcast",
-     "domain": "The Guardian"
-    },
-    {
-     "title": "The best headphones we tested in 2026 aren’t from Sony or Bose",
-     "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
-     "domain": "ZDNET"
-    },
-    {
-     "title": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
-     "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world",
-     "domain": "The Guardian"
-    }
-   ]
-  },
-  {
    "term": "google",
    "count": 6,
    "prev": 7,
-   "lift": 3.3,
+   "lift": 3.4,
    "examples": [
     {
      "title": "Google says the Gemini hack was material. It hasn’t said why",
