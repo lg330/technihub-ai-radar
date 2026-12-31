@@ -1,27 +1,23 @@
 {
- "generated_at": "2026-12-31T17:33:13+00:00",
+ "generated_at": "2026-12-31T18:33:12+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1077,
-   "stories_7d": 6309,
+   "stories_24h": 1063,
+   "stories_7d": 6325,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     22
+     23
     ],
     [
      "OpenAI / ChatGPT",
-     7
+     9
     ],
     [
      "Nvidia",
-     5
-    ],
-    [
-     "xAI / Grok",
-     2
+     4
     ],
     [
      "Meta AI / Llama",
@@ -30,45 +26,49 @@
     [
      "DeepSeek",
      2
+    ],
+    [
+     "xAI / Grok",
+     1
     ]
    ],
-   "as_of": "2026-12-31T17:33:13+00:00"
+   "as_of": "2026-12-31T18:33:12+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 336,
+   "samples_in_baseline": 337,
    "sample_seconds": 120,
-   "posts_sampled": 4664,
-   "ai_posts_per_hour": 450,
+   "posts_sampled": 4719,
+   "ai_posts_per_hour": 570,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     150
+     240
+    ],
+    [
+     "Nvidia",
+     90
     ],
     [
      "Anthropic / Claude",
-     120
+     90
+    ],
+    [
+     "Qwen (Alibaba)",
+     60
     ],
     [
      "xAI / Grok",
      60
     ],
     [
-     "Nvidia",
-     60
-    ],
-    [
-     "Qwen (Alibaba)",
-     30
-    ],
-    [
-     "Hugging Face",
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2026-12-31T17:33:13+00:00"
+   "as_of": "2026-12-31T18:33:12+00:00"
   },
   "x": {
    "ok": true,
@@ -392,14 +392,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5812,
+    "stars": 5833,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 3529,
+    "stars": 3579,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
@@ -413,16 +413,23 @@
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 1206,
+    "stars": 1225,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 996,
+    "stars": 1013,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
+   },
+   {
+    "name": "anomalyco/bleed",
+    "url": "https://github.com/anomalyco/bleed",
+    "stars": 717,
+    "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "created": "2026-12-29"
    },
    {
     "name": "lukaizj/prompt-gallery",
@@ -434,15 +441,8 @@
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 668,
+    "stars": 667,
     "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
-    "created": "2026-12-28"
-   },
-   {
-    "name": "every-app/openhawk",
-    "url": "https://github.com/every-app/openhawk",
-    "stars": 648,
-    "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    }
   ]
