@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-31T19:33:13+00:00",
+ "generated_at": "2026-12-31T20:33:05+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1056,
-   "stories_7d": 6326,
+   "stories_24h": 1048,
+   "stories_7d": 6318,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     21
+     22
     ],
     [
      "OpenAI / ChatGPT",
@@ -24,78 +24,59 @@
      2
     ],
     [
-     "DeepSeek",
-     2
+     "xAI / Grok",
+     1
     ],
     [
-     "xAI / Grok",
+     "Google Gemini",
      1
     ]
    ],
-   "as_of": "2026-12-31T19:33:13+00:00"
+   "as_of": "2026-12-31T20:33:05+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
-   "sample_seconds": 120,
-   "posts_sampled": 4260,
-   "ai_posts_per_hour": 510,
+   "sample_seconds": 121,
+   "posts_sampled": 4793,
+   "ai_posts_per_hour": 506,
    "spikes": {},
    "most_mentioned": [
     [
-     "Anthropic / Claude",
-     120
-    ],
-    [
-     "Nvidia",
-     120
-    ],
-    [
      "OpenAI / ChatGPT",
-     90
+     238
+    ],
+    [
+     "Anthropic / Claude",
+     119
+    ],
+    [
+     "Hugging Face",
+     60
+    ],
+    [
+     "DeepSeek",
+     30
     ],
     [
      "xAI / Grok",
-     90
-    ],
-    [
-     "Meta AI / Llama",
      30
     ],
     [
-     "Perplexity",
+     "Qwen (Alibaba)",
      30
     ]
    ],
-   "as_of": "2026-12-31T19:33:13+00:00"
+   "as_of": "2026-12-31T20:33:05+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
-   "spikes": {
-    "anthropic+trouble": {
-     "now": 66,
-     "usual": 20,
-     "lift": 3.1,
-     "unit": "posts in the last hour",
-     "examples": []
-    },
-    "xai+trouble": {
-     "now": 43,
-     "usual": 13,
-     "lift": 3.1,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
+   "spikes": {},
    "down_chatter": {
-    "start": "2026-12-24T17:00:00+00:00",
+    "start": "2026-12-24T21:00:00+00:00",
     "hourly": [
-     1,
-     0,
-     0,
-     1,
      1,
      0,
      2,
@@ -259,13 +240,17 @@
      1,
      1,
      22,
-     4
+     5,
+     1,
+     2,
+     47,
+     42
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": {
-     "now": 22,
+     "now": 47,
      "usual": 1,
-     "lift": 11.0,
+     "lift": 23.5,
      "unit": "posts in the last hour",
      "examples": []
     }
@@ -273,117 +258,80 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     2268
-    ],
-    [
-     "Anthropic / Claude",
-     1517
+     2090
     ],
     [
      "OpenAI / ChatGPT",
-     1484
+     1777
+    ],
+    [
+     "Anthropic / Claude",
+     1390
     ],
     [
      "Nvidia",
-     609
+     720
     ],
     [
      "DeepSeek",
-     184
+     167
     ],
     [
      "Qwen (Alibaba)",
-     137
+     78
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 136792,
-   "mentions_usual_day": 111576,
+   "mentions_24h": 131006,
+   "mentions_usual_day": 113201,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 47607,
-     "usual": 34132
-    },
-    {
-     "name": "Anthropic / Claude",
-     "h24": 33326,
-     "usual": 23014
+     "h24": 45967,
+     "usual": 34907
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31062,
-     "usual": 29721
+     "h24": 31001,
+     "usual": 29858
+    },
+    {
+     "name": "Anthropic / Claude",
+     "h24": 30515,
+     "usual": 23750
     },
     {
      "name": "Nvidia",
-     "h24": 13062,
-     "usual": 15086
+     "h24": 12352,
+     "usual": 14899
     },
     {
      "name": "DeepSeek",
-     "h24": 3795,
-     "usual": 3712
+     "h24": 3727,
+     "usual": 3750
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 2863,
-     "usual": 1374
+     "h24": 2748,
+     "usual": 1422
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1581,
-     "usual": 1370
+     "h24": 1486,
+     "usual": 1393
     },
     {
-     "name": "Meta AI / Llama",
-     "h24": 1250,
-     "usual": 956
+     "name": "Google Gemini",
+     "h24": 1127,
+     "usual": 1238
     }
    ],
-   "as_of": "2026-12-31T16:33:18+00:00",
-   "requests_today": 125,
+   "as_of": "2026-12-31T20:33:05+00:00",
+   "requests_today": 150,
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "anthropic+trouble",
-   "label": "Anthropic / Claude · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 66,
-     "usual": 20,
-     "lift": 3.1,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 3.1,
-   "serious": true,
-   "urgent": false,
-   "score": 4.0
-  },
-  {
-   "key": "xai+trouble",
-   "label": "xAI / Grok · problem reports (outage, leak, breach or legal)",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "x": {
-     "now": 43,
-     "usual": 13,
-     "lift": 3.1,
-     "unit": "posts in the last hour",
-     "examples": []
-    }
-   },
-   "lift": 3.1,
-   "serious": true,
-   "urgent": false,
-   "score": 4.0
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -392,49 +340,49 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5845,
+    "stars": 5860,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 3637,
+    "stars": 3696,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2156,
+    "stars": 2157,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 1234,
+    "stars": 1247,
     "about": "Endless honeypot maze for AI attack agents",
+    "created": "2026-12-28"
+   },
+   {
+    "name": "farrashaykar/not-just-x",
+    "url": "https://github.com/farrashaykar/not-just-x",
+    "stars": 1167,
+    "about": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad",
     "created": "2026-12-28"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1024,
+    "stars": 1042,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
    {
-    "name": "farrashaykar/not-just-x",
-    "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 979,
-    "about": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voi",
-    "created": "2026-12-28"
-   },
-   {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 777,
+    "stars": 837,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
