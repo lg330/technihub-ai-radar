@@ -1,6 +1,6 @@
 {
  "_note": "Editorial content for the page: countdowns/milestones, risk signals, long-term risk views and per-category advice. Hand-kept and sourced; re-check weekly. Countdowns only for dates already set. Plain text only (the page escapes everything).",
- "checked": "2026-12-24",
+ "checked": "2026-12-31",
  "countdowns": [
   {
    "id": "c1",
@@ -87,11 +87,11 @@
   {
    "id": "r2",
    "label": "ENERGY · IEA",
-   "big": "485 → 950 TWh",
-   "text": "Electricity used by data centres worldwide, 2025 to 2030 (projection), about 3% of global demand by 2030. AI-focused data centres are the fastest-growing part.",
+   "big": "~1,000 TWh by 2030",
+   "text": "Electricity that data centres worldwide could use a year by 2030 in the IEA's World Energy Outlook 2026, about double today, after 17% growth in 2025. AI-optimised servers make up about three-quarters of the growth.",
    "also": "Cooling also uses water, which matters in hot, dry regions.",
-   "foot": "International Energy Agency.",
-   "src": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+   "foot": "International Energy Agency, World Energy Outlook 2026 (19 Nov 2026), via S&P Global. A projection, not a measurement.",
+   "src": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/111926-ai-boom-set-to-double-data-center-power-demand-by-2030-iea",
    "src_also": "https://unu.edu/inweh/news/environmental-cost-of-AIs-Enrgy-use-carbon-water-and-land-footprints"
   }
  ],
@@ -105,11 +105,11 @@
    "range": [
     2026,
     2044,
-    2028.11,
+    2028.09,
     2035.54,
-    2030.39
+    2030.37
    ],
-   "foot": "Metaculus community (about 1,900 forecasters), checked 24 Dec 2026: median 22 May 2030 (was 27 Jun on 17 Dec); bar shows the range the page gives, Feb 2028 to Jul 2035. Forecasts move often.",
+   "foot": "Metaculus community (about 1,900 forecasters), checked 31 Dec 2026: median 16 May 2030 (was 22 May on 24 Dec); bar shows the range the page gives, Feb 2028 to Jul 2035. Forecasts move often.",
    "src": "https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/"
   },
   {
@@ -265,6 +265,207 @@
  },
  "topics": [
   {
+   "id": "t-fca-ai-agents-money",
+   "title": "UK financial regulator FCA warns people never to share banking passwords or logins with AI agents, as its survey finds 1 in 8 would let an agent invest for them without approving each trade",
+   "updated": "2026-12-31",
+   "status": "Regulator's press release and commissioned survey (FCA, 29 Dec; Attest, 667 UK adults), also reported by City AM and IBTimes UK",
+   "editor": "TechniHub editor",
+   "summary": "The UK Financial Conduct Authority on 29 Dec 2026 urged consumers to stay in control when AI agents handle their money and never to share banking passwords or login details with an agent, after research it commissioned found that 12% of UK adults would let a personal AI agent invest a hypothetical £100 without approving every trade. The survey of 667 adults by Attest, carried out in December, found that 30% of 18 to 24-year-olds have used a personal AI agent, against 16% of all adults; 32% would not expect any protection if an agent's investment lost money, and 18% did not know what protection might apply. \"Don't become a passenger with your money,\" said Charlotte Clark, the FCA's director of cross-cutting policy.",
+   "known": [
+    [
+     "Half of those surveyed were not comfortable with an AI agent moving money between their accounts (50%) or paying bills (48%).",
+     "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+    ],
+    [
+     "The FCA says asking AI for help is different from giving it permission to act, and advises starting small, for example using AI for research first.",
+     "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The release sets no new rules; it points to the FCA's existing guidance on personal AI agents and its expectations for firms and technology providers.",
+     "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+    ]
+   ],
+   "claims": [
+    [
+     "Charlotte Clark, FCA: \"Stay in control.\"",
+     "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+    ]
+   ],
+   "act": "Before letting an AI agent act with your money: check what it can access, set clear limits, never give it your banking passwords or logins, ask your bank whether agent access is allowed, and use the FCA Firm Checker to see whether a firm is authorised."
+  },
+  {
+   "id": "t-nyt-trump-huang-spy-warning",
+   "title": "Trump was warned in autumn 2025 that the head of Nvidia customer Megaspeed was in contact with China's spy agency and did not act, The New York Times reports; Commerce officials say probes that could hurt Nvidia were held back, which the department calls false",
+   "updated": "2026-12-31",
+   "confidence": "unconfirmed",
+   "status": "One outlet's investigation (The New York Times, 29 and 30 Dec), read via The Next Web and a full republication; the Commerce Department denies holding back investigations; China denies the spying claims",
+   "editor": "TechniHub editor",
+   "summary": "US officials warned President Trump in autumn 2025 that the chief executive of Megaspeed, a major buyer of Nvidia's AI chips, was in contact with China's Ministry of State Security, and Trump took no action, The New York Times reported on 30 Dec 2026. People with direct knowledge told the Times that Trump saw a sex scandal rather than a security problem and wanted Nvidia treated as \"the golden goose\", The Next Web reports. Commerce Department officials told the Times that Commerce Secretary Howard Lutnick and his deputies held back investigations that could hurt Nvidia; a department spokeswoman called that false. According to the Times, companies sent Megaspeed more than $780 million of Nvidia Blackwell chips after Nvidia barred sales to it in 2025. The Times says its investigation draws on hundreds of internal Megaspeed documents, confidential Nvidia records, congressional testimony and dozens of interviews; its first part, on 29 Dec, reported that Megaspeed offered Alibaba servers with Nvidia chips in 2023, followed by an $820 million deal.",
+   "known": [
+    [
+     "Nvidia chief executive Jensen Huang admitted a relationship with Megaspeed's chief executive in November 2026, resigned under board pressure and was later reinstated.",
+     "https://dnyuz.com/2026/12/30/the-end-of-the-affair-a-spy-warning-trumps-silence-and-the-undoing-of-jensen-huang/"
+    ],
+    [
+     "Megaspeed faces criminal charges in Singapore over servers worth about $161.8 million; its next court date is 22 Feb 2027, The Next Web reports.",
+     "https://thenextweb.com/news/trump-nvidia-spy-warning-megaspeed-nyt"
+    ],
+    [
+     "Congress has passed a bill banning Blackwell chip sales to China; Trump says he will not sign it but will let it become law.",
+     "https://thenextweb.com/news/trump-nvidia-spy-warning-megaspeed-nyt"
+    ]
+   ],
+   "not_shown": [
+    [
+     "The US intelligence findings the Times describes have not been made public, and The Next Web says it has not independently verified the report.",
+     "https://thenextweb.com/news/trump-nvidia-spy-warning-megaspeed-nyt"
+    ],
+    [
+     "Megaspeed and its chief executive did not respond to the Times' requests for comment.",
+     "https://dnyuz.com/2026/12/30/the-end-of-the-affair-a-spy-warning-trumps-silence-and-the-undoing-of-jensen-huang/"
+    ]
+   ],
+   "claims": [
+    [
+     "A Commerce Department spokeswoman said claims that Lutnick stalled investigations are false and that staff were told to act \"strictly by the book\".",
+     "https://dnyuz.com/2026/12/30/the-end-of-the-affair-a-spy-warning-trumps-silence-and-the-undoing-of-jensen-huang/"
+    ],
+    [
+     "Trump said in November he had \"no regrets\" about not acting, and later said \"I don't know that she is a spy.\"",
+     "https://dnyuz.com/2026/12/30/the-end-of-the-affair-a-spy-warning-trumps-silence-and-the-undoing-of-jensen-huang/"
+    ],
+    [
+     "Jensen Huang testified he does not believe she is a Chinese intelligence asset and said he \"should have been more careful\".",
+     "https://dnyuz.com/2026/12/30/the-end-of-the-affair-a-spy-warning-trumps-silence-and-the-undoing-of-jensen-huang/"
+    ],
+    [
+     "China denies the espionage claims; Nvidia and Alibaba declined to comment.",
+     "https://thenextweb.com/news/trump-nvidia-spy-warning-megaspeed-nyt"
+    ]
+   ],
+   "act": ""
+  },
+  {
+   "id": "t-anthropic-blocked-christmas-attacks",
+   "title": "Anthropic says it fended off attempts to break into its systems around the time of the Gemini code theft; Amodei says resisting attacks \"can involve a lot of luck\" and urges the industry to raise security even if it slows AI development",
+   "updated": "2026-12-31",
+   "status": "Company chief executive's statement (Dario Amodei on X, 30 Dec) and Reuters report (person familiar with the matter), via Interesting Engineering, Digit and The Cyber Express",
+   "editor": "TechniHub editor",
+   "summary": "Anthropic detected and blocked attempts to break into its systems around the same time an attacker stole code from two Google Gemini models over Christmas, Reuters reported on 30 Dec 2026, and chief executive Dario Amodei said the company avoided being compromised in the week's attacks. Anthropic found no evidence that its source code, models, model weights, or customer or employee data were compromised, Interesting Engineering reports, citing Reuters. Reuters could not establish whether the same actor targeted both companies. Amodei said that who resists an attack and who falls to one \"can involve a lot of luck\", called on AI companies to sharply increase security investment even if that slows model development, and said Anthropic supports legislation tying access to AI research computing power to clear security standards.",
+   "known": [
+    [
+     "Reuters reported Anthropic's blocked break-in attempts citing a person familiar with the matter; Reuters could not establish whether the same actor was behind the Google theft.",
+     "https://interestingengineering.com/ai-robotics/anthropic-foils-hacking-attempts-google-gemini-code-theft"
+    ],
+    [
+     "Anthropic found no evidence that its source code, customer or employee data, models or model weights were compromised.",
+     "https://interestingengineering.com/ai-robotics/anthropic-foils-hacking-attempts-google-gemini-code-theft"
+    ],
+    [
+     "Amodei said Anthropic has moved some of its strongest technical staff to security in recent months and plans to increase that focus in January 2027.",
+     "https://digit.in/news/general/after-google-ai-breach-anthropic-ceo-says-company-avoided-being-compromised-in-this-weeks-cyberattacks.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Neither Anthropic nor Reuters has said who made the attempts or whether they are linked to the attacker who took Google's Gemini code.",
+     "https://interestingengineering.com/ai-robotics/anthropic-foils-hacking-attempts-google-gemini-code-theft"
+    ]
+   ],
+   "claims": [
+    [
+     "Amodei says a lead in AI development is pointless if intellectual property and models can simply be stolen, and calls for a \"Race to the Top on security\".",
+     "https://digit.in/news/general/after-google-ai-breach-anthropic-ceo-says-company-avoided-being-compromised-in-this-weeks-cyberattacks.html"
+    ],
+    [
+     "Amodei on industry security spending: \"The entire industry needs to do this in tandem.\"",
+     "https://interestingengineering.com/ai-robotics/anthropic-foils-hacking-attempts-google-gemini-code-theft"
+    ]
+   ],
+   "act": ""
+  },
+  {
+   "id": "t-google-gemini-code-stolen",
+   "title": "Google says an attacker stole copies of code from two Gemini AI models in a breach of a cloud testing environment on 24-25 Dec",
+   "updated": "2026-12-31",
+   "status": "Company disclosure (Alphabet SEC Form 8-K and Google blog post, 29 Dec), reported by BleepingComputer, Yahoo Finance, CNBC and others; Financial Times reports an FBI investigation (29 Dec), also reported by The Verge; CNBC (30 Dec) on why the filing calls the theft material",
+   "editor": "TechniHub editor",
+   "summary": "Google said on 29 Dec 2026 that an attacker stole copies of code from two of its Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, after breaching a standalone cloud testing environment on 24 and 25 Dec, according to an Alphabet filing with the US Securities and Exchange Commission and a Google blog post. Google says the attacker exploited a vulnerability involving an employee credential, and that its security teams blocked the access. Google says it sees no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, and no sign that its other models, including unreleased next-generation ones, were reached. It is working with law enforcement to identify the attacker. The Financial Times reported on 29 Dec that the FBI is investigating the theft; the FBI would neither confirm nor deny an investigation, The Next Web reports. Alphabet made the disclosure under Item 1.05 of Form 8-K, the item for cybersecurity incidents a company has determined to be material, but has not said how the theft could affect its business, CNBC reported on 30 Dec; Google declined to explain the decision.",
+   "known": [
+    [
+     "Alphabet disclosed the incident in a Form 8-K filed with the SEC on 29 Dec 2026.",
+     "http://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+    ],
+    [
+     "The attack took place on 24 and 25 Dec in a standalone cloud testing environment hosting the two models, BleepingComputer reports.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "The attacker used a vulnerability involving an employee credential; Google blocked the attacker's access to the testing environment.",
+     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
+    ],
+    [
+     "Google says its products and operations continue to operate normally.",
+     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
+    ],
+    [
+     "Google says it has seen repeated attempts to access, distill or steal AI model code from Google and other AI companies.",
+     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    ],
+    [
+     "Alphabet filed the disclosure under Item 1.05 of Form 8-K, used for cybersecurity incidents a company has determined are material; SEC rules generally give companies four business days to report once they make that determination.",
+     "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Google has not said how much model code was taken.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "Google has not disclosed the details of the vulnerability or named any attacker.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "Google has not said whether AI tools were used in the attack.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "Google's blog post and SEC filing do not say whether model weights were taken.",
+     "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+    ],
+    [
+     "Alphabet has not said what financial or operational impact makes the incident material, and Google declined to explain its decision, CNBC reports.",
+     "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+    ]
+   ],
+   "claims": [
+    [
+     "Google says there are \"no signs of model tampering, insider involvement\" or access to customer, user or training data.",
+     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    ],
+    [
+     "Google says it has no indication the attacker reached its other models, including \"unreleased, next-generation offerings\".",
+     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
+    ],
+    [
+     "Google says it is working with law enforcement to investigate and identify the attacker.",
+     "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
+    ],
+    [
+     "The FBI is investigating the theft of code from the two Gemini models, the Financial Times reports; the FBI would neither confirm nor deny it.",
+     "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+    ],
+    [
+     "Lawyer Erez Liebermann of Debevoise & Plimpton told CNBC the lack of detail leaves the incident's materiality unknown.",
+     "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+    ]
+   ],
+   "act": "Google has not asked customers or users to take any action. Teams building on Gemini 4 Hydrogen or Carbon can follow Google's security blog and Alphabet's SEC filings for updates."
+  },
+  {
    "id": "t-spacex-claude-grok-distillation",
    "title": "Elon Musk's SpaceX covertly used Anthropic's AI models to train Grok for more than a year, The New York Times reports; Musk calls the report \"half-truths and outright lies\"",
    "updated": "2026-12-30",
@@ -383,73 +584,6 @@
     ]
    ],
    "act": "Australian creators and AI developers can follow the attorney general's consultation; the copyright changes are expected to be introduced in the new year."
-  },
-  {
-   "id": "t-google-gemini-code-stolen",
-   "title": "Google says an attacker stole copies of code from two Gemini AI models in a breach of a cloud testing environment on 24-25 Dec",
-   "updated": "2026-12-30",
-   "status": "Company disclosure (Alphabet SEC Form 8-K and Google blog post, 29 Dec), reported by BleepingComputer, Yahoo Finance, CNBC and others; Financial Times reports an FBI investigation (29 Dec), also reported by The Verge",
-   "editor": "TechniHub editor",
-   "summary": "Google said on 29 Dec 2026 that an attacker stole copies of code from two of its Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, after breaching a standalone cloud testing environment on 24 and 25 Dec, according to an Alphabet filing with the US Securities and Exchange Commission and a Google blog post. Google says the attacker exploited a vulnerability involving an employee credential, and that its security teams blocked the access. Google says it sees no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data, and no sign that its other models, including unreleased next-generation ones, were reached. It is working with law enforcement to identify the attacker. The Financial Times reported on 29 Dec that the FBI is investigating the theft; the FBI would neither confirm nor deny an investigation, The Next Web reports.",
-   "known": [
-    [
-     "Alphabet disclosed the incident in a Form 8-K filed with the SEC on 29 Dec 2026.",
-     "http://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
-    ],
-    [
-     "The attack took place on 24 and 25 Dec in a standalone cloud testing environment hosting the two models, BleepingComputer reports.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "The attacker used a vulnerability involving an employee credential; Google blocked the attacker's access to the testing environment.",
-     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
-    ],
-    [
-     "Google says its products and operations continue to operate normally.",
-     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
-    ],
-    [
-     "Google says it has seen repeated attempts to access, distill or steal AI model code from Google and other AI companies.",
-     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-    ]
-   ],
-   "not_shown": [
-    [
-     "Google has not said how much model code was taken.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "Google has not disclosed the details of the vulnerability or named any attacker.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "Google has not said whether AI tools were used in the attack.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "Google's blog post and SEC filing do not say whether model weights were taken.",
-     "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
-    ]
-   ],
-   "claims": [
-    [
-     "Google says there are \"no signs of model tampering, insider involvement\" or access to customer, user or training data.",
-     "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    ],
-    [
-     "Google says it has no indication the attacker reached its other models, including \"unreleased, next-generation offerings\".",
-     "https://www.theweek.in/news/sci-tech/2026/12/29/google-gemini-ai-models-hacked.html"
-    ],
-    [
-     "Google says it is working with law enforcement to investigate and identify the attacker.",
-     "https://finance.yahoo.com/technology/article/google-says-hacker-stole-code-from-2-gemini-ai-models-144350942.html"
-    ],
-    [
-     "The FBI is investigating the theft of code from the two Gemini models, the Financial Times reports; the FBI would neither confirm nor deny it.",
-     "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
-    ]
-   ],
-   "act": "Google has not asked customers or users to take any action. Teams building on Gemini 4 Hydrogen or Carbon can follow Google's security blog and Alphabet's SEC filings for updates."
   },
   {
    "id": "t-claude-opus-protein-data-removed",
@@ -9614,9 +9748,9 @@
    "court": "US District Court for the District of Rhode Island (federal), No. 1:26-cv-00944",
    "about": "Four states say frontier AI development by US and Chinese labs is a public nuisance and an \"abnormally dangerous activity\", and ask the court to halt high-risk models until independent monitors find them reasonably safe.",
    "status": "active",
-   "latest": "Filed 16 Dec 2026 with a motion for an injunction. The states seek an order, not money: court-appointed safety monitors, incident reporting, no whistleblower gag agreements, no autonomous self-improvement and 10% of compute for safety research. Sworn statements from former OpenAI, Anthropic, Meta and Google DeepMind staff, filed the same day, allege that labs bent safety standards to stay competitive. Anthropic says AI needs strong government oversight but disagrees with the lawsuit; OpenAI did not respond to TechCrunch. No hearing date has been published.",
-   "next": "2026-12-30",
-   "next_what": "Companies' responses to the injunction motion due, according to Captain Compliance",
+   "latest": "Filed 16 Dec 2026 with a motion for an injunction. The states seek an order, not money: court-appointed safety monitors, incident reporting, no whistleblower gag agreements, no autonomous self-improvement and 10% of compute for safety research. Sworn statements from former OpenAI, Anthropic, Meta and Google DeepMind staff, filed the same day, allege that labs bent safety standards to stay competitive. Anthropic says AI needs strong government oversight but disagrees with the lawsuit; OpenAI did not respond to TechCrunch. No hearing date has been published. The companies' responses to the injunction motion were due on 30 Dec 2026, according to Captain Compliance; no filing had been reported by 31 Dec.",
+   "next": null,
+   "next_what": "Companies' responses to the injunction motion and a hearing date; none reported yet",
    "src": "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm",
    "src2": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
    "src3": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
@@ -9734,11 +9868,12 @@
    "court": "US federal court, Northern California",
    "about": "New author claims over AI training, filed after Anthropic's 2025 settlement with another group of authors.",
    "status": "active",
-   "latest": "Anthropic asked the court on 24 Sep 2026 to dismiss the consolidated cases. A hearing on that motion was scheduled before Judge P. Casey Pitts on 17 Dec 2026; no ruling has been reported.",
+   "latest": "Anthropic asked the court on 24 Sep 2026 to dismiss the consolidated cases. At the hearing on 17 Dec 2026 Judge P. Casey Pitts questioned whether the authors, who opted out of Anthropic's $1.5 billion settlement, may advance most of their claims, including direct and contributory infringement over Anthropic's use of BitTorrent, Bloomberg Law reports; no ruling has been reported.",
    "next": null,
    "next_what": "Ruling on Anthropic's motion to dismiss; no date reported",
    "src": "https://ailawsuittracker.com/copyright/",
-   "src2": "https://ailawsuittracker.com/cases/carreyrou-v-anthropic-pbc-3-25-cv-10897/"
+   "src2": "https://ailawsuittracker.com/cases/carreyrou-v-anthropic-pbc-3-25-cv-10897/",
+   "src3": "https://news.bgov.com/ip-law/judge-questions-authors-claims-in-anthropic-ai-copyright-suit"
   },
   {
    "id": "k-midjourney",
