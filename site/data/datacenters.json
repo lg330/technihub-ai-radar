@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T03:10:11+00:00",
+ "generated_at": "2026-12-31T03:08:56+00:00",
  "operating": [
   {
    "name": "Colossus 2",
-   "owner": "SpaceXAI #confident",
+   "owner": "SpaceXSI #confident",
    "country": "United States",
    "power_mw": 1246,
    "h100e": 1475492.6730672056,
-   "users": "Anthropic #confident, Cursor #confident, SpaceXAI #confident, Reflection #confident",
+   "users": "Anthropic #confident, Cursor #confident, SpaceXSI #confident, Reflection #confident",
    "ll": [
     35.03,
     -90.02
@@ -111,7 +111,7 @@
   },
   {
    "name": "Colossus 1",
-   "owner": "SpaceXAI #confident",
+   "owner": "SpaceXSI #confident",
    "country": "United States",
    "power_mw": 340,
    "h100e": 275795.85649317835,
@@ -410,6 +410,15 @@
    ]
   },
   {
+   "name": "Anthropic Barber Lake",
+   "owner": "Cipher Mining #confident",
+   "country": "United States",
+   "power_mw": 168,
+   "h100e": 234461.84941889843,
+   "users": "Anthropic #confident",
+   "ll": null
+  },
+  {
    "name": "Google Storey County",
    "owner": "Google #confident",
    "country": "United States",
@@ -426,19 +435,10 @@
    "h100e": 279434.0576048509,
    "users": "",
    "ll": null
-  },
-  {
-   "name": "Google The Dalles",
-   "owner": "Google #confident",
-   "country": "United States",
-   "power_mw": 154,
-   "h100e": 175341.0813542193,
-   "users": "",
-   "ll": null
   }
  ],
- "tracked_sites": 81,
- "tracked_mw": 16488,
+ "tracked_sites": 82,
+ "tracked_mw": 16656,
  "unplaced": [
   "Google Omaha",
   "Google Papillion",
@@ -452,9 +452,9 @@
   "Meta Jeffersonville",
   "Meta Temple",
   "Google Fort Wayne",
+  "Anthropic Barber Lake",
   "Google Storey County",
-  "Google Red Oak",
-  "Google The Dalles"
+  "Google Red Oak"
  ],
  "operating_source": "Epoch AI, AI data centers dataset (CC BY 4.0), current power estimates",
  "operating_source_url": "https://epoch.ai/data/ai-data-centers",
