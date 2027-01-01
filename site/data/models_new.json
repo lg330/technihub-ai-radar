@@ -1,14 +1,14 @@
 {
- "generated_at": "2027-01-01T14:36:53+00:00",
+ "generated_at": "2027-01-01T15:37:39+00:00",
  "source": "OpenRouter public model list",
  "source_url": "https://openrouter.ai/models",
  "unit": "US dollars per million tokens (a token is about 3/4 of a word)",
  "note": "List prices on OpenRouter, a reseller; buying direct can cost the same or differ. 'Added' is the day the model appeared on OpenRouter, usually its release day. A listing is not a quality rating.",
- "models_listed": 442,
- "new_7d": 1,
- "new_14d": 14,
+ "models_listed": 443,
+ "new_7d": 2,
+ "new_14d": 15,
  "free_models": 6,
- "open_weight_share_pct": 43,
+ "open_weight_share_pct": 44,
  "median_price_in": 0.5,
  "median_price_out": 2.0,
  "cheapest_1m_context": [
@@ -77,6 +77,25 @@
   }
  ],
  "new": [
+  {
+   "id": "river/river-1-base",
+   "name": "River-1 Base",
+   "maker": "River",
+   "org": "river",
+   "added": "2027-01-01",
+   "in": 1.0,
+   "out": 5.0,
+   "free": false,
+   "context": 1048576,
+   "open": true,
+   "inputs": [
+    "text"
+   ],
+   "outputs": [
+    "text"
+   ],
+   "url": "https://openrouter.ai/river/river-1-base"
+  },
   {
    "id": "moonshotai/kimi-k3.2-flash",
    "name": "Kimi K3.2 Flash",

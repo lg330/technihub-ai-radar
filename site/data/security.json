@@ -1,8 +1,19 @@
 {
- "generated_at": "2027-01-01T14:31:02+00:00",
+ "generated_at": "2027-01-01T15:31:00+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-163886",
+   "keyword": "hugging face",
+   "published": "2027-01-01T15:17:28.413",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "Hugging Face Datasets before 5.1.0 contains a path traversal vulnerability in the badpath() prefix check used by safemembers() in src/datasets/utils/extract.py, which accepts paths without requiring a path separator. Attackers can supply crafted archives with members like ../<out",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-163886"
+  },
   {
    "id": "CVE-2026-162840",
    "keyword": "anthropic",
