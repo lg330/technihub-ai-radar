@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:32:54+00:00",
+ "generated_at": "2027-01-01T23:32:42+00:00",
  "source": "AI headlines from 13 news outlets (RSS feeds)",
  "outlets": [
   "The Guardian",
@@ -80,12 +80,36 @@
   {
    "outlet": "Engadget",
    "ok": true,
-   "items": 4
+   "items": 5
   }
  ],
- "headlines_24h": 22,
+ "headlines_24h": 23,
  "headlines_7d_sample": 151,
  "baseline_note": null,
- "rising": [],
+ "rising": [
+  {
+   "term": "data",
+   "count": 3,
+   "prev": 4,
+   "lift": 3.9,
+   "examples": [
+    {
+     "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+     "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+     "domain": "Engadget"
+    },
+    {
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "domain": "The Verge"
+    },
+    {
+     "title": "FCC grants second approval for an orbital AI data center",
+     "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+     "domain": "Engadget"
+    }
+   ]
+  }
+ ],
  "note": "Automatic: words and phrases far more common in today's AI headlines than in the past week. Not checked by our editor; may be noisy."
 }
