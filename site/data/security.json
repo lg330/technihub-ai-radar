@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:30:59+00:00",
+ "generated_at": "2027-01-01T13:30:58+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -231,6 +231,17 @@
    ],
    "summary": "A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression comple",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160468"
+  },
+  {
+   "id": "CVE-2026-160187",
+   "keyword": "openai",
+   "published": "2026-12-27T16:19:03.510",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credential",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160187"
   },
   {
    "id": "CVE-2026-160148",
