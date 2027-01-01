@@ -1,76 +1,6 @@
 {
  "events": [
   {
-   "kind": "health",
-   "level": "watch",
-   "text": "Provider reports incident - Anthropic: Some users unable to make purchases in the Claude iOS app",
-   "link": null,
-   "t": "2026-12-09T01:31:15+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "info",
-   "text": "Anthropic: degraded → up (our measurement (API answered; no key used))",
-   "link": null,
-   "t": "2026-12-09T02:20:41+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "info",
-   "text": "Incident closed - Anthropic: Some users unable to make purchases in the Claude iOS app",
-   "link": null,
-   "t": "2026-12-09T02:20:41+00:00"
-  },
-  {
-   "kind": "agents",
-   "level": "info",
-   "text": "Tools for AI agents: 86,570 (+1,067 since last count)",
-   "link": null,
-   "t": "2026-12-09T03:07:51+00:00"
-  },
-  {
-   "kind": "breakthrough",
-   "level": "info",
-   "text": "Trending open model: CohereLabs/cohere-transcribe-2.0",
-   "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-   "t": "2026-12-09T04:20:42+00:00"
-  },
-  {
-   "kind": "breakthrough",
-   "level": "good",
-   "text": "Science: Anthropic says a University of Toronto PhD student using Claude found a dwarf planet candidate about 700–900 km across in public telescope data; an MIT team found the same object independently [company announcement]",
-   "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-   "t": "2026-12-09T08:20:43+00:00"
-  },
-  {
-   "kind": "security",
-   "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-79757 (openai)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-79757",
-   "t": "2026-12-09T19:21:39+00:00"
-  },
-  {
-   "kind": "harm",
-   "level": "watch",
-   "text": "Harm report: I wanted ChatGPT to help me. So why did it advise me how to kill myself? [Death reported]",
-   "link": "https://incidentdatabase.ai/cite/1885",
-   "t": "2026-12-09T20:20:52+00:00"
-  },
-  {
-   "kind": "harm",
-   "level": "info",
-   "text": "Harm report: Family ‘banned from more than 1,000 petrol stations’ amid fuel theft row [Reported]",
-   "link": "https://incidentdatabase.ai/cite/1884",
-   "t": "2026-12-09T20:20:52+00:00"
-  },
-  {
-   "kind": "harm",
-   "level": "info",
-   "text": "Harm report: Invoice fraud campaign adds prompt injection aimed at email AI agents [Reported]",
-   "link": "https://incidentdatabase.ai/cite/1883",
-   "t": "2026-12-09T20:20:52+00:00"
-  },
-  {
    "kind": "harm",
    "level": "info",
    "text": "Harm report: Gemini hacked three companies in first known breakout by Google's AI [Reported]",
@@ -2799,7 +2729,77 @@
    "text": "New CRITICAL AI-software vulnerability CVE-2026-160205 (gradio)",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
    "t": "2027-01-01T18:35:50+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Stanovisko k aktuální situaci [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1936",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Update on a recent security incident [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1935",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Wichtige Information zur Sicherheit deiner Kundendaten [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1934",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Frau verliert eine Million Euro wegen KI-Video von Lanz [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1933",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Teen charged after Winnipeg teacher bombarded with disturbing images [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1932",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Temporary disruption to some DWP online services [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1931",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "watch",
+   "text": "Harm report: Comunicado de la Dirección General de Tráfico (DGT) [Death reported]",
+   "link": "https://incidentdatabase.ai/cite/1930",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1929",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: Operation Snowball: Inside an Autonomous AI Intrusion Campaign [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1928",
+   "t": "2027-01-01T19:36:03+00:00"
+  },
+  {
+   "kind": "harm",
+   "level": "info",
+   "text": "Harm report: AI Agents Compromised Payment Processors: 737,793 Cards Breached [Reported]",
+   "link": "https://incidentdatabase.ai/cite/1927",
+   "t": "2027-01-01T19:36:03+00:00"
   }
  ],
- "generated_at": "2027-01-01T19:16:02+00:00"
+ "generated_at": "2027-01-01T19:36:03+00:00"
 }

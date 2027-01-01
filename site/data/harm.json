@@ -1,19 +1,19 @@
 {
- "generated_at": "2027-01-01T18:32:52+00:00",
+ "generated_at": "2027-01-01T19:32:49+00:00",
  "window_days": 30,
- "feed_from": "2026-12-19",
+ "feed_from": "2026-12-27",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 40,
-  "incidents": 72,
-  "death_reported": 3,
+  "located": 46,
+  "incidents": 82,
+  "death_reported": 4,
   "confirmed": 0,
   "by_category": {
-   "Deepfakes, scams and fraud": 8,
-   "Security and outages": 22,
-   "Privacy and surveillance": 8,
+   "Security and outages": 28,
+   "Privacy and surveillance": 9,
+   "Deepfakes, scams and fraud": 11,
    "Other": 12,
    "Jobs, copyright and economy": 1,
    "Courts and legal": 3,
@@ -25,18 +25,200 @@
  },
  "items": [
   {
-   "id": 1926,
-   "headline": "Cr\u00e9dit Mutuel Ark\u00e9a says it was the victim of an attack",
-   "url": "https://incidentdatabase.ai/cite/1926",
-   "report_url": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
-   "reports": 1,
+   "id": 1936,
+   "headline": "Stanovisko k aktu\u00e1ln\u00ed situaci",
+   "url": "https://incidentdatabase.ai/cite/1936",
+   "report_url": "https://www.facebook.com/CVUTPraha/posts/pfbid02VX7u27NiTWSNaRNoXLZE5zUoSzLa1KDcdgubcHM9pK4VUEwe5MNc95omr3a8Khxjl",
+   "reports": 6,
+   "date": "2027-01-01",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1935,
+   "headline": "Update on a recent security incident",
+   "url": "https://incidentdatabase.ai/cite/1935",
+   "report_url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf",
+   "reports": 5,
+   "date": "2027-01-01",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Australia",
+    "ll": [
+     -25.3,
+     133.8
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1934,
+   "headline": "Wichtige Information zur Sicherheit deiner Kundendaten",
+   "url": "https://incidentdatabase.ai/cite/1934",
+   "report_url": "https://www.transa.ch/de/lp/information-sicherheit-kundendaten/",
+   "reports": 3,
+   "date": "2027-01-01",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1933,
+   "headline": "Frau verliert eine Million Euro wegen KI-Video von Lanz",
+   "url": "https://incidentdatabase.ai/cite/1933",
+   "report_url": "https://www.bild.de/regional/sachsen/deepfake-gefaelschtes-video-mit-markus-lanz-bringt-frau-um-million-6a4b968fbfe786e9bb64cd43",
+   "reports": 3,
+   "date": "2027-01-01",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1932,
+   "headline": "Teen charged after Winnipeg teacher bombarded with disturbing images",
+   "url": "https://incidentdatabase.ai/cite/1932",
+   "report_url": "https://www.winnipegfreepress.com/breakingnews/2026/06/28/teen-charged-for-bombarding-city-teacher-with-disturbing-images",
+   "reports": 3,
+   "date": "2027-01-01",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1931,
+   "headline": "Temporary disruption to some DWP online services",
+   "url": "https://incidentdatabase.ai/cite/1931",
+   "report_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "reports": 12,
+   "date": "2027-01-01",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United Kingdom",
+    "ll": [
+     54.0,
+     -2.5
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1930,
+   "headline": "Comunicado de la Direcci\u00f3n General de Tr\u00e1fico (DGT)",
+   "url": "https://incidentdatabase.ai/cite/1930",
+   "report_url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./",
+   "reports": 10,
+   "date": "2026-12-31",
+   "category": "Security and outages",
+   "death_reported": true,
+   "label": "Death reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Spain",
+    "ll": [
+     40.5,
+     -3.7
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1929,
+   "headline": "Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents",
+   "url": "https://incidentdatabase.ai/cite/1929",
+   "report_url": "https://transluce.org/investigations/department-of-labor-compromise",
+   "reports": 4,
+   "date": "2026-12-31",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "United States",
+    "ll": [
+     39.5,
+     -98.35
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1928,
+   "headline": "Operation Snowball: Inside an Autonomous AI Intrusion Campaign",
+   "url": "https://incidentdatabase.ai/cite/1928",
+   "report_url": "https://malbearlabs.com/posts/operation-snowball-inside-an-autonomous-ai-intrusion-campaign",
+   "reports": 5,
+   "date": "2026-12-31",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "France",
+    "ll": [
+     46.2,
+     2.2
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1927,
+   "headline": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
+   "url": "https://incidentdatabase.ai/cite/1927",
+   "report_url": "https://socradar.io/research/ai-agents-compromised-payment-processors-737793-cards/",
+   "reports": 7,
    "date": "2026-12-31",
    "category": "Deepfakes, scams and fraud",
    "death_reported": false,
    "label": "Reported",
    "confirmed_source": null,
    "sensitive": false,
-   "where": null,
+   "where": null
+  },
+  {
+   "id": 1926,
+   "headline": "Cr\u00e9dit Mutuel Ark\u00e9a says it was the victim of an attack",
+   "url": "https://incidentdatabase.ai/cite/1926",
+   "report_url": "https://www.cm-arkea.com/arkea/banque/assurances/pa_38367/fr/credit-mutuel-arkea-annonce-avoir-ete-victime-d-une-attaque",
+   "reports": 8,
+   "date": "2026-12-31",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "France",
+    "ll": [
+     46.2,
+     2.2
+    ],
+    "basis": "approximate, from report text"
+   },
    "headline_orig": "Cr\u00e9dit Mutuel Ark\u00e9a annonce avoir \u00e9t\u00e9 victime d\u2019une attaque"
   },
   {
@@ -209,7 +391,7 @@
    "headline": "Kinatico response to cyber incident",
    "url": "https://incidentdatabase.ai/cite/1916",
    "report_url": "https://announcements.asx.com.au/asxpdf/20261127/pdf/0774zl1023pfpc.pdf",
-   "reports": 5,
+   "reports": 3,
    "date": "2026-12-27",
    "category": "Security and outages",
    "death_reported": false,
