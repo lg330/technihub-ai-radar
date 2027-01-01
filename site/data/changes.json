@@ -2,20 +2,6 @@
  "events": [
   {
    "kind": "health",
-   "level": "info",
-   "text": "OpenAI: degraded → up (our measurement (API answered; no key used))",
-   "link": null,
-   "t": "2026-12-08T07:15:58+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "info",
-   "text": "Incident closed - OpenAI: Elevated errors with ChatGPT conversations",
-   "link": null,
-   "t": "2026-12-08T07:15:58+00:00"
-  },
-  {
-   "kind": "health",
    "level": "watch",
    "text": "DeepSeek: up → degraded (our measurement, slow (> 3000 ms)) - got worse",
    "link": null,
@@ -2799,7 +2785,21 @@
    "text": "Harm report: La Vaudoise Assurances hit by data theft [Reported]",
    "link": "https://incidentdatabase.ai/cite/1924",
    "t": "2026-12-31T19:35:42+00:00"
+  },
+  {
+   "kind": "agents",
+   "level": "info",
+   "text": "Tools for AI agents: 113,597 (+845 since last count)",
+   "link": null,
+   "t": "2027-01-01T03:08:26+00:00"
+  },
+  {
+   "kind": "datacenters",
+   "level": "info",
+   "text": "New in the 10 largest AI data centres: QTS Cedar Rapids (Epoch AI)",
+   "link": null,
+   "t": "2027-01-01T03:08:26+00:00"
   }
  ],
- "generated_at": "2027-01-01T02:46:16+00:00"
+ "generated_at": "2027-01-01T03:08:26+00:00"
 }

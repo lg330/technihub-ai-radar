@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:08:56+00:00",
+ "generated_at": "2027-01-01T03:07:52+00:00",
  "operating": [
   {
    "name": "Colossus 2",
@@ -74,6 +74,15 @@
    ]
   },
   {
+   "name": "QTS Cedar Rapids",
+   "owner": "Meta #speculative",
+   "country": "United States",
+   "power_mw": 448,
+   "h100e": 510478.8246513189,
+   "users": "Meta #speculative",
+   "ll": null
+  },
+  {
    "name": "DayOne Kempas",
    "owner": "not stated",
    "country": "Malaysia",
@@ -107,6 +116,18 @@
    "ll": [
     36.3,
     -95.3
+   ]
+  },
+  {
+   "name": "Huawei Wuhu",
+   "owner": "Huawei #confident",
+   "country": "China",
+   "power_mw": 360,
+   "h100e": 119460.83880747852,
+   "users": "",
+   "ll": [
+    31.33,
+    118.38
    ]
   },
   {
@@ -290,6 +311,15 @@
    ]
   },
   {
+   "name": "QTS Eagle Mountain",
+   "owner": "Meta #speculative",
+   "country": "United States",
+   "power_mw": 203,
+   "h100e": 231311.26831733197,
+   "users": "Meta #speculative",
+   "ll": null
+  },
+  {
    "name": "Microsoft Goodyear",
    "owner": "Microsoft #confident",
    "country": "United States",
@@ -311,18 +341,6 @@
    "ll": [
     24.45,
     54.55
-   ]
-  },
-  {
-   "name": "Huawei Wuhu",
-   "owner": "Huawei #confident",
-   "country": "China",
-   "power_mw": 197,
-   "h100e": 52830.72258716523,
-   "users": "",
-   "ll": [
-    31.33,
-    118.38
    ]
   },
   {
@@ -410,40 +428,24 @@
    ]
   },
   {
-   "name": "Anthropic Barber Lake",
-   "owner": "Cipher Mining #confident",
+   "name": "Anthropic Abernathy",
+   "owner": "AI XPV Platform #confident",
    "country": "United States",
    "power_mw": 168,
    "h100e": 234461.84941889843,
-   "users": "Anthropic #confident",
-   "ll": null
-  },
-  {
-   "name": "Google Storey County",
-   "owner": "Google #confident",
-   "country": "United States",
-   "power_mw": 161,
-   "h100e": 133906.01313794847,
-   "users": "Google DeepMind #speculative",
-   "ll": null
-  },
-  {
-   "name": "Google Red Oak",
-   "owner": "Google #confident",
-   "country": "United States",
-   "power_mw": 154,
-   "h100e": 279434.0576048509,
-   "users": "",
+   "users": "Anthropic #likely",
    "ll": null
   }
  ],
- "tracked_sites": 82,
- "tracked_mw": 16656,
+ "tracked_sites": 88,
+ "tracked_mw": 18012,
  "unplaced": [
+  "QTS Cedar Rapids",
   "Google Omaha",
   "Google Papillion",
   "Amazon Ridgeland",
   "AWS New Albany",
+  "QTS Eagle Mountain",
   "Microsoft Project Osmium",
   "Google Mesa",
   "QTS Richmond 2",
@@ -452,9 +454,7 @@
   "Meta Jeffersonville",
   "Meta Temple",
   "Google Fort Wayne",
-  "Anthropic Barber Lake",
-  "Google Storey County",
-  "Google Red Oak"
+  "Anthropic Abernathy"
  ],
  "operating_source": "Epoch AI, AI data centers dataset (CC BY 4.0), current power estimates",
  "operating_source_url": "https://epoch.ai/data/ai-data-centers",
