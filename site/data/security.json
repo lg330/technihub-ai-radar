@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:31:04+00:00",
+ "generated_at": "2027-01-01T12:30:59+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -211,6 +211,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157706"
   },
   {
+   "id": "CVE-2026-161353",
+   "keyword": "langchain",
+   "published": "2026-12-29T02:25:33.770",
+   "severity": [
+    "HIGH",
+    8.4
+   ],
+   "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353"
+  },
+  {
    "id": "CVE-2026-160468",
    "keyword": "llm",
    "published": "2026-12-28T01:18:34.857",
@@ -220,17 +231,6 @@
    ],
    "summary": "A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression comple",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160468"
-  },
-  {
-   "id": "CVE-2026-160187",
-   "keyword": "openai",
-   "published": "2026-12-27T16:19:03.510",
-   "severity": [
-    "MEDIUM",
-    5.5
-   ],
-   "summary": "A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credential",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160187"
   },
   {
    "id": "CVE-2026-160148",
@@ -264,17 +264,6 @@
    ],
    "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedRespon",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128"
-  },
-  {
-   "id": "CVE-2026-159662",
-   "keyword": "openai",
-   "published": "2026-12-25T12:19:40.300",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. This issue affects the function FiveGSTmsi::encode of the file src/common-src/ngap/ngap_ies/FiveGSTmsi.cpp of the component AMF NGAP Paging Path. Executing a manipulation can lead to uncaught exception. The",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-159662"
   }
  ]
 }
