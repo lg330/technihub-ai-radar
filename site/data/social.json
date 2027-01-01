@@ -1,31 +1,31 @@
 {
- "generated_at": "2027-01-01T20:33:27+00:00",
+ "generated_at": "2027-01-01T21:33:56+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 878,
-   "stories_7d": 6371,
+   "stories_24h": 865,
+   "stories_7d": 6370,
    "spikes": {
     "xai": {
-     "now": 11,
-     "usual": 0.9,
-     "lift": 5.9,
+     "now": 9,
+     "usual": 1.1,
+     "lift": 4.2,
      "unit": "stories today",
      "examples": [
       {
-       "title": "Grok 5",
-       "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 1193
-      },
-      {
        "title": "SpaceX takes ownership of all inputs to Grok",
        "url": "https://news.ycombinator.com/item?id=51149357",
-       "points": 145
+       "points": 197
       },
       {
        "title": "Grok 5 and River-1-Base",
        "url": "https://news.ycombinator.com/item?id=51140320",
        "points": 119
+      },
+      {
+       "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+       "url": "https://news.ycombinator.com/item?id=51148096",
+       "points": 40
       }
      ]
     }
@@ -37,62 +37,50 @@
     ],
     [
      "OpenAI / ChatGPT",
-     11
+     10
     ],
     [
      "xAI / Grok",
-     11
+     9
     ],
     [
-     "Nvidia",
-     4
+     "Microsoft Copilot",
+     2
     ],
     [
      "Google Gemini",
      2
     ],
     [
-     "DeepSeek",
-     1
+     "Nvidia",
+     2
     ]
    ],
-   "as_of": "2027-01-01T20:33:27+00:00"
+   "as_of": "2027-01-01T21:33:56+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 337,
+   "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 3944,
-   "ai_posts_per_hour": 300,
+   "posts_sampled": 4042,
+   "ai_posts_per_hour": 150,
    "spikes": {},
    "most_mentioned": [
     [
      "OpenAI / ChatGPT",
-     120
-    ],
-    [
-     "Qwen (Alibaba)",
      60
     ],
     [
-     "Nvidia",
-     30
-    ],
-    [
-     "Hugging Face",
-     30
-    ],
-    [
      "Anthropic / Claude",
-     30
+     60
     ],
     [
-     "Meta AI / Llama",
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2027-01-01T20:33:27+00:00"
+   "as_of": "2027-01-01T21:33:56+00:00"
   },
   "x": {
    "ok": true,
@@ -356,33 +344,33 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 11,
-     "usual": 0.9,
-     "lift": 5.9,
+     "now": 9,
+     "usual": 1.1,
+     "lift": 4.2,
      "unit": "stories today",
      "examples": [
       {
-       "title": "Grok 5",
-       "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 1193
-      },
-      {
        "title": "SpaceX takes ownership of all inputs to Grok",
        "url": "https://news.ycombinator.com/item?id=51149357",
-       "points": 145
+       "points": 197
       },
       {
        "title": "Grok 5 and River-1-Base",
        "url": "https://news.ycombinator.com/item?id=51140320",
        "points": 119
+      },
+      {
+       "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+       "url": "https://news.ycombinator.com/item?id=51148096",
+       "points": 40
       }
      ]
     }
    },
-   "lift": 5.9,
+   "lift": 4.2,
    "serious": false,
    "urgent": false,
-   "score": 5.9
+   "score": 4.2
   }
  ],
  "urgent": [],
@@ -393,16 +381,23 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 6294,
+    "stars": 6322,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 5112,
+    "stars": 5149,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
+   },
+   {
+    "name": "colombo-77/Trapman",
+    "url": "https://github.com/colombo-77/Trapman",
+    "stars": 2224,
+    "about": "Endless honeypot maze for AI attack agents",
+    "created": "2026-12-28"
    },
    {
     "name": "andrew-babo/gflow4ai",
@@ -412,37 +407,30 @@
     "created": "2026-12-29"
    },
    {
-    "name": "colombo-77/Trapman",
-    "url": "https://github.com/colombo-77/Trapman",
-    "stars": 2153,
-    "about": "Endless honeypot maze for AI attack agents",
-    "created": "2026-12-28"
-   },
-   {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 1988,
+    "stars": 2017,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 1197,
+    "stars": 1199,
     "about": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad",
     "created": "2026-12-28"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1144,
+    "stars": 1149,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 713,
+    "stars": 716,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    }
