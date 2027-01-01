@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T01:33:01+00:00",
+ "generated_at": "2027-01-01T02:33:35+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 1005,
-   "stories_7d": 6339,
+   "stories_24h": 996,
+   "stories_7d": 6329,
    "spikes": {
     "xai": {
      "now": 6,
@@ -15,17 +15,17 @@
       {
        "title": "Grok 5",
        "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 673
+       "points": 722
       },
       {
        "title": "Grok 5 and River-1-Base",
        "url": "https://news.ycombinator.com/item?id=51140320",
-       "points": 36
+       "points": 74
       },
       {
        "title": "Grok 5 Scores 60 on Artificial Analysis",
        "url": "https://news.ycombinator.com/item?id=51139338",
-       "points": 8
+       "points": 13
       }
      ]
     }
@@ -33,7 +33,7 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     20
+     22
     ],
     [
      "OpenAI / ChatGPT",
@@ -56,31 +56,35 @@
      1
     ]
    ],
-   "as_of": "2027-01-01T01:33:01+00:00"
+   "as_of": "2027-01-01T02:33:35+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
-   "sample_seconds": 121,
-   "posts_sampled": 3781,
-   "ai_posts_per_hour": 149,
+   "sample_seconds": 120,
+   "posts_sampled": 3417,
+   "ai_posts_per_hour": 330,
    "spikes": {},
    "most_mentioned": [
     [
-     "xAI / Grok",
-     89
+     "Anthropic / Claude",
+     150
     ],
     [
      "OpenAI / ChatGPT",
-     30
+     90
     ],
     [
-     "Anthropic / Claude",
+     "Nvidia",
+     60
+    ],
+    [
+     "xAI / Grok",
      30
     ]
    ],
-   "as_of": "2027-01-01T01:33:01+00:00"
+   "as_of": "2027-01-01T02:33:35+00:00"
   },
   "x": {
    "ok": true,
@@ -352,17 +356,17 @@
       {
        "title": "Grok 5",
        "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 673
+       "points": 722
       },
       {
        "title": "Grok 5 and River-1-Base",
        "url": "https://news.ycombinator.com/item?id=51140320",
-       "points": 36
+       "points": 74
       },
       {
        "title": "Grok 5 Scores 60 on Artificial Analysis",
        "url": "https://news.ycombinator.com/item?id=51139338",
-       "points": 8
+       "points": 13
       }
      ]
     }
@@ -381,14 +385,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5931,
+    "stars": 5945,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 3909,
+    "stars": 3980,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
@@ -402,7 +406,7 @@
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 1354,
+    "stars": 1391,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
@@ -414,18 +418,18 @@
     "created": "2026-12-28"
    },
    {
-    "name": "xraymemory/shrooms.md",
-    "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1075,
-    "about": "LOG IN, TURN ON, FREAK OUT",
-    "created": "2026-12-30"
-   },
-   {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 1045,
+    "stars": 1089,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
+   },
+   {
+    "name": "xraymemory/shrooms.md",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "stars": 1082,
+    "about": "LOG IN, TURN ON, FREAK OUT",
+    "created": "2026-12-30"
    },
    {
     "name": "every-app/openhawk",
