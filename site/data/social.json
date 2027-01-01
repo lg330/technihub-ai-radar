@@ -1,31 +1,31 @@
 {
- "generated_at": "2027-01-01T16:34:44+00:00",
+ "generated_at": "2027-01-01T17:34:28+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 861,
-   "stories_7d": 6349,
+   "stories_24h": 876,
+   "stories_7d": 6338,
    "spikes": {
     "xai": {
-     "now": 9,
+     "now": 10,
      "usual": 0.9,
-     "lift": 4.8,
+     "lift": 5.4,
      "unit": "stories today",
      "examples": [
       {
        "title": "Grok 5",
        "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 1155
+       "points": 1173
       },
       {
        "title": "Grok 5 and River-1-Base",
        "url": "https://news.ycombinator.com/item?id=51140320",
-       "points": 118
+       "points": 119
       },
       {
        "title": "Grok 5 Scores 60 on Artificial Analysis",
        "url": "https://news.ycombinator.com/item?id=51139338",
-       "points": 32
+       "points": 33
       }
      ]
     }
@@ -33,15 +33,15 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     18
-    ],
-    [
-     "xAI / Grok",
-     9
+     20
     ],
     [
      "OpenAI / ChatGPT",
-     9
+     10
+    ],
+    [
+     "xAI / Grok",
+     10
     ],
     [
      "Nvidia",
@@ -56,43 +56,35 @@
      1
     ]
    ],
-   "as_of": "2027-01-01T16:34:44+00:00"
+   "as_of": "2027-01-01T17:34:28+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4019,
-   "ai_posts_per_hour": 390,
+   "posts_sampled": 4221,
+   "ai_posts_per_hour": 420,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     120
+     "Anthropic / Claude",
+     240
     ],
     [
      "xAI / Grok",
      90
     ],
     [
-     "Anthropic / Claude",
+     "OpenAI / ChatGPT",
      60
     ],
     [
      "Nvidia",
-     60
-    ],
-    [
-     "Qwen (Alibaba)",
-     30
-    ],
-    [
-     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2027-01-01T16:34:44+00:00"
+   "as_of": "2027-01-01T17:34:28+00:00"
   },
   "x": {
    "ok": true,
@@ -356,33 +348,33 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 9,
+     "now": 10,
      "usual": 0.9,
-     "lift": 4.8,
+     "lift": 5.4,
      "unit": "stories today",
      "examples": [
       {
        "title": "Grok 5",
        "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 1155
+       "points": 1173
       },
       {
        "title": "Grok 5 and River-1-Base",
        "url": "https://news.ycombinator.com/item?id=51140320",
-       "points": 118
+       "points": 119
       },
       {
        "title": "Grok 5 Scores 60 on Artificial Analysis",
        "url": "https://news.ycombinator.com/item?id=51139338",
-       "points": 32
+       "points": 33
       }
      ]
     }
    },
-   "lift": 4.8,
+   "lift": 5.4,
    "serious": false,
    "urgent": false,
-   "score": 4.8
+   "score": 5.4
   }
  ],
  "urgent": [],
@@ -393,14 +385,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 6187,
+    "stars": 6224,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 4977,
+    "stars": 5036,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
@@ -414,35 +406,35 @@
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 1944,
+    "stars": 2006,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
    {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 1800,
+    "stars": 1860,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 1201,
+    "stars": 1203,
     "about": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad",
     "created": "2026-12-28"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1135,
+    "stars": 1138,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 700,
+    "stars": 705,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    }
@@ -453,127 +445,127 @@
   "papers_sampled": 1500,
   "rising": [
    {
-    "term": "strategies",
-    "count": 4,
-    "lift": 11.5,
-    "examples": [
-     {
-      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-      "url": "http://arxiv.org/abs/2612.49047v1"
-     },
-     {
-      "title": "Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies",
-      "url": "http://arxiv.org/abs/2612.48263v1"
-     }
-    ]
-   },
-   {
-    "term": "they",
-    "count": 5,
-    "lift": 7.2,
-    "examples": [
-     {
-      "title": "They Train the Fusion. We Measure It",
-      "url": "http://arxiv.org/abs/2612.48577v1"
-     },
-     {
-      "title": "Language Models Remember What They Are Trained to Hide",
-      "url": "http://arxiv.org/abs/2612.48449v1"
-     }
-    ]
-   },
-   {
-    "term": "failures",
-    "count": 5,
-    "lift": 7.2,
-    "examples": [
-     {
-      "title": "Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil",
-      "url": "http://arxiv.org/abs/2612.48804v1"
-     },
-     {
-      "title": "Learning from Failures: Verified Edit Distillation for Diffusion Language Models",
-      "url": "http://arxiv.org/abs/2612.48324v1"
-     }
-    ]
-   },
-   {
-    "term": "training-free",
-    "count": 4,
-    "lift": 5.8,
-    "examples": [
-     {
-      "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
-      "url": "http://arxiv.org/abs/2612.49014v1"
-     },
-     {
-      "title": "PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting",
-      "url": "http://arxiv.org/abs/2612.48432v1"
-     }
-    ]
-   },
-   {
-    "term": "residual",
-    "count": 5,
-    "lift": 4.8,
-    "examples": [
-     {
-      "title": "When Prediction Errors Are Predictable: Temporal Residual Correction and Numerical Precision in Language Model Fine-Tuning",
-      "url": "http://arxiv.org/abs/2612.48549v1"
-     },
-     {
-      "title": "vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models",
-      "url": "http://arxiv.org/abs/2612.48215v1"
-     }
-    ]
-   },
-   {
-    "term": "weights",
+    "term": "help",
     "count": 6,
-    "lift": 4.3,
+    "lift": 13.6,
     "examples": [
      {
-      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
-      "url": "http://arxiv.org/abs/2612.49111v1"
+      "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+      "url": "http://arxiv.org/abs/2612.51079v1"
      },
      {
-      "title": "In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations",
-      "url": "http://arxiv.org/abs/2612.48998v1"
+      "title": "When Does Merging by Language Help? Translated Copies in Multilingual Retrieval Evaluation",
+      "url": "http://arxiv.org/abs/2612.51008v1"
      }
     ]
    },
    {
-    "term": "self-supervised",
-    "count": 4,
-    "lift": 3.8,
+    "term": "share",
+    "count": 5,
+    "lift": 5.7,
     "examples": [
      {
-      "title": "HEP-JEPA2: Dissecting Self-supervised Latent Prediction for Collider Physics",
-      "url": "http://arxiv.org/abs/2612.48890v1"
+      "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
+      "url": "http://arxiv.org/abs/2612.50862v1"
      },
      {
-      "title": "Between Randomness and Meaning - Random projections are better than Self-Supervised Pretraining more often than you think",
-      "url": "http://arxiv.org/abs/2612.48837v1"
+      "title": "Credit Assignment When Rollouts Share a Prefix",
+      "url": "http://arxiv.org/abs/2612.50673v1"
      }
     ]
    },
    {
-    "term": "cooperative",
+    "term": "score",
     "count": 4,
+    "lift": 4.5,
+    "examples": [
+     {
+      "title": "Score Centering Beyond The First Step",
+      "url": "http://arxiv.org/abs/2612.50712v1"
+     },
+     {
+      "title": "Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2612.49984v1"
+     }
+    ]
+   },
+   {
+    "term": "mamba",
+    "count": 4,
+    "lift": 4.5,
+    "examples": [
+     {
+      "title": "Predicting Answer Changes after Context Edits in Mamba and Transformer",
+      "url": "http://arxiv.org/abs/2612.50727v1"
+     },
+     {
+      "title": "State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation",
+      "url": "http://arxiv.org/abs/2612.50570v1"
+     }
+    ]
+   },
+   {
+    "term": "serving",
+    "count": 5,
     "lift": 3.8,
     "examples": [
      {
-      "title": "Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective",
-      "url": "http://arxiv.org/abs/2612.49009v1"
+      "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
+      "url": "http://arxiv.org/abs/2612.50965v1"
      },
      {
-      "title": "Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning",
-      "url": "http://arxiv.org/abs/2612.48261v1"
+      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "url": "http://arxiv.org/abs/2612.50598v1"
+     }
+    ]
+   },
+   {
+    "term": "feature",
+    "count": 5,
+    "lift": 3.8,
+    "examples": [
+     {
+      "title": "Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching",
+      "url": "http://arxiv.org/abs/2612.50547v1"
+     },
+     {
+      "title": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
+      "url": "http://arxiv.org/abs/2612.50407v1"
+     }
+    ]
+   },
+   {
+    "term": "drift",
+    "count": 5,
+    "lift": 3.8,
+    "examples": [
+     {
+      "title": "The Price of Recovery in Linear Bandits under Predictable Drift",
+      "url": "http://arxiv.org/abs/2612.50364v1"
+     },
+     {
+      "title": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
+      "url": "http://arxiv.org/abs/2612.49645v1"
+     }
+    ]
+   },
+   {
+    "term": "rules",
+    "count": 6,
+    "lift": 3.4,
+    "examples": [
+     {
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "url": "http://arxiv.org/abs/2612.51092v1"
+     },
+     {
+      "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+      "url": "http://arxiv.org/abs/2612.51079v1"
      }
     ]
    }
   ],
-  "fetched_at": "2026-12-31T21:33:12+00:00"
+  "fetched_at": "2027-01-01T17:34:28+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",

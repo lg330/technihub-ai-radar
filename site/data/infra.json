@@ -1,11 +1,17 @@
 {
- "generated_at": "2027-01-01T16:30:59+00:00",
+ "generated_at": "2027-01-01T17:31:16+00:00",
  "cloud": [
   {
    "id": "cloudflare",
    "name": "Cloudflare",
    "status": "minor",
    "incidents": [
+    {
+     "name": "Elevated R2 Latency",
+     "impact": "minor",
+     "status": "investigating",
+     "updated": "2027-01-01T17:13:14.748Z"
+    },
     {
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",
