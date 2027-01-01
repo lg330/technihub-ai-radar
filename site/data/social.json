@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T03:33:07+00:00",
+ "generated_at": "2027-01-01T04:33:39+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 996,
-   "stories_7d": 6332,
+   "stories_24h": 976,
+   "stories_7d": 6338,
    "spikes": {
     "xai": {
      "now": 6,
@@ -15,17 +15,17 @@
       {
        "title": "Grok 5",
        "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 770
+       "points": 808
       },
       {
        "title": "Grok 5 and River-1-Base",
        "url": "https://news.ycombinator.com/item?id=51140320",
-       "points": 96
+       "points": 110
       },
       {
        "title": "Grok 5 Scores 60 on Artificial Analysis",
        "url": "https://news.ycombinator.com/item?id=51139338",
-       "points": 15
+       "points": 17
       }
      ]
     }
@@ -41,7 +41,7 @@
     ],
     [
      "Nvidia",
-     8
+     7
     ],
     [
      "xAI / Grok",
@@ -56,51 +56,39 @@
      1
     ]
    ],
-   "as_of": "2027-01-01T03:33:07+00:00"
+   "as_of": "2027-01-01T04:33:39+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 337,
-   "sample_seconds": 120,
-   "posts_sampled": 3121,
-   "ai_posts_per_hour": 210,
+   "sample_seconds": 121,
+   "posts_sampled": 3053,
+   "ai_posts_per_hour": 89,
    "spikes": {},
    "most_mentioned": [
     [
-     "xAI / Grok",
-     60
+     "Google Gemini",
+     30
     ],
     [
      "Anthropic / Claude",
-     60
-    ],
-    [
-     "Nvidia",
      30
     ],
     [
      "OpenAI / ChatGPT",
      30
-    ],
-    [
-     "Google Gemini",
-     30
     ]
    ],
-   "as_of": "2027-01-01T03:33:07+00:00"
+   "as_of": "2027-01-01T04:33:39+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-25T01:00:00+00:00",
+    "start": "2026-12-25T05:00:00+00:00",
     "hourly": [
-     1,
-     1,
-     2,
-     1,
      0,
      0,
      2,
@@ -260,11 +248,15 @@
      1,
      2,
      47,
-     50,
-     11,
+     49,
+     10,
      5,
      2,
-     4
+     13,
+     1,
+     2,
+     2,
+     1
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
     "spike": null
@@ -272,76 +264,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     3336
-    ],
-    [
-     "OpenAI / ChatGPT",
-     1218
+     2273
     ],
     [
      "Anthropic / Claude",
-     923
+     1131
+    ],
+    [
+     "OpenAI / ChatGPT",
+     977
     ],
     [
      "Nvidia",
-     386
+     245
     ],
     [
      "DeepSeek",
-     133
+     117
     ],
     [
      "Qwen (Alibaba)",
-     78
+     60
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 136278,
-   "mentions_usual_day": 114456,
+   "mentions_24h": 133903,
+   "mentions_usual_day": 115627,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 53311,
-     "usual": 35356
+     "h24": 53459,
+     "usual": 36241
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 31086,
-     "usual": 29988
+     "h24": 30915,
+     "usual": 29979
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 29304,
-     "usual": 24273
+     "h24": 27949,
+     "usual": 24608
     },
     {
      "name": "Nvidia",
-     "h24": 11744,
-     "usual": 14919
+     "h24": 11331,
+     "usual": 14829
     },
     {
      "name": "DeepSeek",
-     "h24": 3687,
-     "usual": 3785
+     "h24": 3559,
+     "usual": 3787
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 2657,
-     "usual": 1461
+     "h24": 2460,
+     "usual": 1498
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1457,
+     "h24": 1365,
      "usual": 1404
     },
     {
      "name": "Meta AI / Llama",
-     "h24": 1051,
-     "usual": 1003
+     "h24": 1013,
+     "usual": 1007
     }
    ],
-   "as_of": "2027-01-01T00:33:05+00:00",
-   "requests_today": 25,
+   "as_of": "2027-01-01T04:33:39+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
@@ -360,17 +352,17 @@
       {
        "title": "Grok 5",
        "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 770
+       "points": 808
       },
       {
        "title": "Grok 5 and River-1-Base",
        "url": "https://news.ycombinator.com/item?id=51140320",
-       "points": 96
+       "points": 110
       },
       {
        "title": "Grok 5 Scores 60 on Artificial Analysis",
        "url": "https://news.ycombinator.com/item?id=51139338",
-       "points": 15
+       "points": 17
       }
      ]
     }
@@ -389,14 +381,14 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 5953,
+    "stars": 5960,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 4052,
+    "stars": 4102,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
@@ -410,35 +402,35 @@
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 1418,
+    "stars": 1443,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 1174,
+    "stars": 1178,
     "about": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad",
     "created": "2026-12-28"
    },
    {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 1129,
+    "stars": 1168,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1084,
+    "stars": 1087,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 675,
+    "stars": 677,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    }
