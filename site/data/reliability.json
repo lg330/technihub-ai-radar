@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:37:49+00:00",
+ "generated_at": "2027-01-01T17:45:57+00:00",
  "source": "rAIdar's own checks every 15 minutes (one US cloud data centre)",
  "method": "Every 15 minutes we send each service a small test request from one US cloud data centre. Answered: the share of those checks the service answered. Typical answer: the middle answer time, network distance included. Company reported a problem: the share of checks made while the company's own status page showed a problem of any size. Checks with no reading are left out. The ranking uses only what we measure (answered share, then speed); company-reported problems are shown but not ranked, because companies differ in how openly they report small issues. This tests whether a service is available, not how good its answers are.",
  "this_month": {
@@ -9,31 +9,31 @@
   "to": "2027-01-01",
   "ranking": [
    {
+    "id": "anthropic",
+    "name": "Claude (Anthropic)",
+    "checks": 75,
+    "days": 1,
+    "answered_pct": 100.0,
+    "down_checks": 0,
+    "trouble_pct": 20.0,
+    "median_ms": 93,
+    "rank": 1
+   },
+   {
     "id": "openai",
     "name": "ChatGPT (OpenAI)",
-    "checks": 74,
+    "checks": 75,
     "days": 1,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 94,
-    "rank": 1
-   },
-   {
-    "id": "anthropic",
-    "name": "Claude (Anthropic)",
-    "checks": 74,
-    "days": 1,
-    "answered_pct": 100.0,
-    "down_checks": 0,
-    "trouble_pct": 20.3,
     "median_ms": 94,
     "rank": 2
    },
    {
     "id": "google",
     "name": "Gemini (Google)",
-    "checks": 74,
+    "checks": 75,
     "days": 1,
     "answered_pct": 100.0,
     "down_checks": 0,
@@ -44,23 +44,23 @@
    {
     "id": "mistral",
     "name": "Le Chat (Mistral AI)",
-    "checks": 74,
+    "checks": 75,
     "days": 1,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 314,
+    "median_ms": 315,
     "rank": 4
    },
    {
     "id": "deepseek",
     "name": "DeepSeek",
-    "checks": 74,
+    "checks": 75,
     "days": 1,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 402,
+    "median_ms": 403,
     "rank": 5
    }
   ]
