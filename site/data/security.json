@@ -1,19 +1,8 @@
 {
- "generated_at": "2027-01-01T15:31:00+00:00",
+ "generated_at": "2027-01-01T16:30:59+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
-  {
-   "id": "CVE-2026-163886",
-   "keyword": "hugging face",
-   "published": "2027-01-01T15:17:28.413",
-   "severity": [
-    "MEDIUM",
-    5.3
-   ],
-   "summary": "Hugging Face Datasets before 5.1.0 contains a path traversal vulnerability in the badpath() prefix check used by safemembers() in src/datasets/utils/extract.py, which accepts paths without requiring a path separator. Attackers can supply crafted archives with members like ../<out",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-163886"
-  },
   {
    "id": "CVE-2026-162840",
    "keyword": "anthropic",
@@ -220,17 +209,6 @@
    "severity": null,
    "summary": "In the Linux kernel, the following vulnerability has been resolved:\n\ntcp: fall back to a copy at the folio refcount limit\n\nnvme-tcp corrupts data on disk when writing a page that has reached the\nfolio refcount limit.\n\nTCP can't take a reference on such a page, so sendmsg(MSG_SPLI",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157706"
-  },
-  {
-   "id": "CVE-2026-161353",
-   "keyword": "langchain",
-   "published": "2026-12-29T02:25:33.770",
-   "severity": [
-    "HIGH",
-    8.4
-   ],
-   "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, ",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353"
   },
   {
    "id": "CVE-2026-160468",
