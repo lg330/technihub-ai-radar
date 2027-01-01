@@ -265,6 +265,132 @@
  },
  "topics": [
   {
+   "id": "t-ny-raise-act-in-force",
+   "title": "New York's AI safety law takes effect: the largest AI developers must report critical safety incidents within 72 hours, with fines up to $3 million for repeat violations",
+   "updated": "2027-01-01",
+   "status": "State law in force from 1 Jan 2027 (New York governor's office; law firm Wiley); via trade press",
+   "editor": "TechniHub editor",
+   "summary": "New York's RAISE Act, the state's AI safety law for developers of the most powerful AI models, took effect on 1 Jan 2027 with fines of up to $3 million for repeat violators, ZDNET reports. Large frontier developers, those that trained a model with more than 10^26 operations and have annual revenue above $500 million, must publish a safety framework, publish a transparency report before releasing a new or changed frontier model, and report critical safety incidents to a new state office within 72 hours; incidents posing an imminent risk of death or serious injury must also be reported to law enforcement or a public safety agency within 24 hours, law firm Wiley says. The office, DIGIT, sits in the New York Department of Financial Services and receives quarterly summaries of catastrophic-risk assessments, the governor's office says. The state attorney general enforces the law, with civil penalties of up to $1 million for a first violation and up to $3 million for later ones; individuals cannot sue under it.",
+   "known": [
+    [
+     "Compliance with the RAISE Act's standards begins in January 2027, with regular reporting to DIGIT; disclosure statements are due at least every other year from 1 Jan 2027.",
+     "https://governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new"
+    ],
+    [
+     "Large frontier developers must report critical safety incidents to DIGIT within 72 hours and file quarterly catastrophic-risk assessments.",
+     "https://governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new"
+    ],
+    [
+     "Penalties are up to $1 million for a first violation and up to $3 million for later violations, enforced by the New York attorney general; the law creates no private right of action.",
+     "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+    ],
+    [
+     "The state said large frontier developers would be directed to register with it from November 2026.",
+     "https://governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Which companies have registered with the state, and whether any incident has been reported yet, has not been published.",
+     "https://governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new"
+    ]
+   ],
+   "claims": [
+    [
+     "New York's AI safety law takes effect on 1 Jan 2027 with fines of up to $3 million for repeat violators, ZDNET reports.",
+     "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+    ],
+    [
+     "A frontier developer is one that trained a model using more than 10^26 operations; a large frontier developer also has annual revenue above $500 million, Wiley says.",
+     "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027"
+    ]
+   ],
+   "act": "Companies that build frontier AI models used in New York should check the DIGIT registration and 72-hour incident-reporting duties; anyone can read each large developer's published safety framework on its website."
+  },
+  {
+   "id": "t-fcc-starcloud-orbital-datacentres",
+   "title": "US FCC licenses Starcloud to launch up to 88,000 satellites for AI data centres in orbit, its second such approval after SpaceX's one million",
+   "updated": "2027-01-01",
+   "status": "US regulator's licence (FCC, 31 Dec 2026), reported by AFP, Broadband Breakfast and Fox Business",
+   "editor": "TechniHub editor",
+   "summary": "The US Federal Communications Commission on 31 Dec 2026 licensed start-up Starcloud to deploy up to 88,000 satellites for computing in low Earth orbit, its second licence for orbital data centres after it cleared SpaceX's one-million-satellite Starmind system in November, AFP and Broadband Breakfast report. The approval covers a planned constellation, not an operating network. Starcloud plans to launch a second satellite in 2027 and to start launching the constellation the following year; the licence requires deployment to begin by December 2033 and finish by the end of 2040, AFP reports. Google and Blue Origin have filed similar applications. AFP says processors in orbit must withstand high radiation and extreme temperatures, problems not yet solved. Astronomers have warned that very large constellations such as SpaceX's could brighten the night sky, hide asteroids and supernovae from telescopes and add to space debris, NPR reported on 24 Dec.",
+   "known": [
+    [
+     "The FCC approved Starcloud's constellation of up to 88,000 satellites for computing in low Earth orbit on 31 Dec 2026; it authorises a planned constellation, not an operating network.",
+     "https://broadbandbreakfast.com/fcc-approves-starclouds-88000-satellite-orbital-data-center-system/"
+    ],
+    [
+     "The licence requires Starcloud to begin deployment by December 2033 and complete it by the end of 2040; Google and Blue Origin have filed similar applications.",
+     "https://www.cp24.com/news/world/2026/12/31/us-fcc-grants-second-authorization-for-space-data-centres/"
+    ],
+    [
+     "The satellites will use five sun-synchronous orbital shells and rely almost entirely on optical links between satellites for data traffic.",
+     "https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Whether the FCC set conditions on satellite brightness or debris for Starcloud is not given in the reports read.",
+     "https://broadbandbreakfast.com/fcc-approves-starclouds-88000-satellite-orbital-data-center-system/"
+    ]
+   ],
+   "claims": [
+    [
+     "Starcloud ran a GPU on a satellite in late 2025, AFP reports.",
+     "https://www.cp24.com/news/world/2026/12/31/us-fcc-grants-second-authorization-for-space-data-centres/"
+    ],
+    [
+     "A satellite in sun-synchronous orbit can collect solar energy continuously, at eight times the efficiency of a ground-based equivalent, AFP reports.",
+     "https://www.cp24.com/news/world/2026/12/31/us-fcc-grants-second-authorization-for-space-data-centres/"
+    ],
+    [
+     "Starcloud chief executive Philip Johnston called the decision a win: \"A thriving orbital economy is a huge win for America and the world!\"",
+     "https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers"
+    ],
+    [
+     "About 100,000 satellites in low Earth orbit would start to significantly degrade ground-based astronomy data, European Southern Observatory astronomer Olivier Hainaut told NPR.",
+     "https://www.kuow.org/npr-news/2026-12-24/the-night-sky-will-change-dramatically-if-spacex-launches-1-million-ai-data-centers"
+    ]
+   ],
+   "act": "The pending Google and Blue Origin applications for orbital data centres still await FCC decisions."
+  },
+  {
+   "id": "t-uk-datacentre-committee-warning",
+   "title": "MP Toby Perkins warns a bungled UK datacentre rollout could harm economic growth and climate targets, The Guardian reports",
+   "updated": "2027-01-01",
+   "status": "One outlet's interview (The Guardian, 1 Jan 2027); his committee role is confirmed by Parliament",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "Toby Perkins, the Labour MP who chairs Parliament's new committee on England's largest datacentres, warned that mishandled rules could harm both economic growth and environmental targets, saying \"the stakes are high\", The Guardian reported on 1 Jan 2027. He urged ministers not to let large datacentres be built before careful safeguards are designed, and said that done well, datacentre growth could help speed up development of the power grid. Companies have bid for nearly 80GW of new datacentre capacity, of which only a small share is likely to be built, while the government says Britain needs 6GW of computing for AI by 2030, up from about 2GW today, according to the Guardian. The committee is examining the government's draft National Policy Statement on Data Centres, whose public consultation closes on 8 Jan 2027. A government spokesperson told the paper datacentres are essential to the economy but must protect the environment and benefit local communities.",
+   "known": [
+    [
+     "Toby Perkins, chair of the Environmental Audit Committee, was nominated on 19 Nov 2026 to chair a new committee scrutinising the draft National Policy Statement on Data Centres.",
+     "https://committees.parliament.uk/committee/596/liaison-subcommittee-on-national-policy-statements/news/219109/liaison-committee-nominates-members-to-a-national-policy-statement-committee-on-data-centres/"
+    ],
+    [
+     "The draft National Policy Statement on Data Centres was laid on 28 Oct 2026; its consultation closes on 8 Jan 2027.",
+     "https://committees.parliament.uk/committee/596/liaison-subcommittee-on-national-policy-statements/news/219109/liaison-committee-nominates-members-to-a-national-policy-statement-committee-on-data-centres/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "How many of the proposed datacentres will be built, and how much electricity and water they would use in total, is not given.",
+     "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
+    ]
+   ],
+   "claims": [
+    [
+     "Perkins says badly handled datacentre rules could undermine growth, carbon budgets and the green energy transition, according to the Guardian.",
+     "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
+    ],
+    [
+     "Companies have bid for nearly 80GW of new datacentre capacity; the government says 6GW of AI computing is needed by 2030, the Guardian reports.",
+     "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins"
+    ]
+   ],
+   "act": "People in England can respond to the government's consultation on the draft National Policy Statement on Data Centres until 8 Jan 2027."
+  },
+  {
    "id": "t-crypto",
    "title": "US agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography \"should be mitigated immediately\" after discoveries by US frontier AI labs; NIST deprecates P-256 and Ed25519",
    "updated": "2026-12-31",
@@ -9647,7 +9773,7 @@
     ""
    ]
   ],
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "src": "https://artificialanalysis.ai/models/releases?sort=intelligence&weights=open",
   "note": "Open-weights models can be downloaded and run by anyone. Same index as the main list, so scores compare directly. Artificial Analysis moved to version 5.1 of the index on 18 Dec 2026, which lowered scores by about 3 points on average."
  },
