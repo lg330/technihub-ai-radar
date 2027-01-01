@@ -1,21 +1,21 @@
 {
- "generated_at": "2027-01-01T17:34:28+00:00",
+ "generated_at": "2027-01-01T18:33:24+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 876,
-   "stories_7d": 6338,
+   "stories_24h": 878,
+   "stories_7d": 6346,
    "spikes": {
     "xai": {
-     "now": 10,
+     "now": 11,
      "usual": 0.9,
-     "lift": 5.4,
+     "lift": 5.9,
      "unit": "stories today",
      "examples": [
       {
        "title": "Grok 5",
        "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 1173
+       "points": 1180
       },
       {
        "title": "Grok 5 and River-1-Base",
@@ -25,7 +25,7 @@
       {
        "title": "Grok 5 Scores 60 on Artificial Analysis",
        "url": "https://news.ycombinator.com/item?id=51139338",
-       "points": 33
+       "points": 34
       }
      ]
     }
@@ -36,55 +36,59 @@
      20
     ],
     [
-     "OpenAI / ChatGPT",
-     10
+     "xAI / Grok",
+     11
     ],
     [
-     "xAI / Grok",
-     10
+     "OpenAI / ChatGPT",
+     9
     ],
     [
      "Nvidia",
-     5
-    ],
-    [
-     "Hugging Face",
-     1
+     6
     ],
     [
      "Google Gemini",
+     2
+    ],
+    [
+     "DeepSeek",
      1
     ]
    ],
-   "as_of": "2027-01-01T17:34:28+00:00"
+   "as_of": "2027-01-01T18:33:24+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4221,
-   "ai_posts_per_hour": 420,
+   "posts_sampled": 4202,
+   "ai_posts_per_hour": 300,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     240
-    ],
-    [
-     "xAI / Grok",
-     90
+     120
     ],
     [
      "OpenAI / ChatGPT",
-     60
+     90
+    ],
+    [
+     "Google Gemini",
+     30
     ],
     [
      "Nvidia",
      30
+    ],
+    [
+     "xAI / Grok",
+     30
     ]
    ],
-   "as_of": "2027-01-01T17:34:28+00:00"
+   "as_of": "2027-01-01T18:33:24+00:00"
   },
   "x": {
    "ok": true,
@@ -348,15 +352,15 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 10,
+     "now": 11,
      "usual": 0.9,
-     "lift": 5.4,
+     "lift": 5.9,
      "unit": "stories today",
      "examples": [
       {
        "title": "Grok 5",
        "url": "https://news.ycombinator.com/item?id=51138528",
-       "points": 1173
+       "points": 1180
       },
       {
        "title": "Grok 5 and River-1-Base",
@@ -366,15 +370,15 @@
       {
        "title": "Grok 5 Scores 60 on Artificial Analysis",
        "url": "https://news.ycombinator.com/item?id=51139338",
-       "points": 33
+       "points": 34
       }
      ]
     }
    },
-   "lift": 5.4,
+   "lift": 5.9,
    "serious": false,
    "urgent": false,
-   "score": 5.4
+   "score": 5.9
   }
  ],
  "urgent": [],
@@ -385,56 +389,56 @@
    {
     "name": "context-dot-dev/blood-browser",
     "url": "https://github.com/context-dot-dev/blood-browser",
-    "stars": 6224,
+    "stars": 6249,
     "about": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "created": "2026-12-25"
    },
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 5036,
+    "stars": 5004,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2170,
+    "stars": 2171,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 2006,
+    "stars": 2061,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
    {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 1860,
+    "stars": 1905,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 1203,
+    "stars": 1195,
     "about": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad",
     "created": "2026-12-28"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1138,
+    "stars": 1139,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 705,
+    "stars": 710,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    }

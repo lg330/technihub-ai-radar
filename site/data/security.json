@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:31:16+00:00",
+ "generated_at": "2027-01-01T18:30:57+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -222,6 +222,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-157706"
   },
   {
+   "id": "CVE-2026-161353",
+   "keyword": "langchain",
+   "published": "2026-12-29T02:25:33.770",
+   "severity": [
+    "HIGH",
+    8.4
+   ],
+   "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353"
+  },
+  {
    "id": "CVE-2026-160468",
    "keyword": "llm",
    "published": "2026-12-28T01:18:34.857",
@@ -253,6 +264,17 @@
    ],
    "summary": "A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to ",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160148"
+  },
+  {
+   "id": "CVE-2026-160205",
+   "keyword": "gradio",
+   "published": "2026-12-26T13:18:02.250",
+   "severity": [
+    "CRITICAL",
+    9.3
+   ],
+   "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
   },
   {
    "id": "CVE-2026-160128",
