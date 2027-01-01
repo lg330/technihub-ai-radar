@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:15:54+00:00",
+ "generated_at": "2027-01-01T03:30:54+00:00",
  "vantage": "Cloud probe, US (GitHub Actions)",
  "stale_after_min": 45,
  "providers": [
@@ -20,7 +20,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 89,
+    "latency_ms": 81,
     "error": null,
     "keyless": true
    }
@@ -32,24 +32,17 @@
    "country": "US",
    "lat": 37.79,
    "lng": -122.4,
-   "status": "degraded",
-   "basis": "provider statement",
+   "status": "up",
+   "basis": "our measurement (API answered; no key used)",
    "status_page": {
-    "indicator": "minor",
-    "description": "Partially Degraded Service",
-    "incidents": [
-     {
-      "name": "Some purchases in the Claude iOS app failed or were delayed",
-      "impact": "minor",
-      "status": "monitoring",
-      "updated": "2026-12-31T19:32:16.830Z"
-     }
-    ]
+    "indicator": "none",
+    "description": "All Systems Operational",
+    "incidents": []
    },
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 96,
+    "latency_ms": 39,
     "error": null,
     "keyless": true
    }
@@ -71,7 +64,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 154,
+    "latency_ms": 94,
     "error": null
    }
   },
@@ -88,7 +81,7 @@
    "api": {
     "state": "ok",
     "http": 200,
-    "latency_ms": 268,
+    "latency_ms": 235,
     "error": null
    }
   },
@@ -105,7 +98,7 @@
    "api": {
     "state": "ok",
     "http": 401,
-    "latency_ms": 410,
+    "latency_ms": 402,
     "error": null,
     "keyless": true
    }

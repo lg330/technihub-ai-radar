@@ -1,20 +1,6 @@
 {
  "events": [
   {
-   "kind": "health",
-   "level": "watch",
-   "text": "DeepSeek: up → degraded (our measurement, slow (> 3000 ms)) - got worse",
-   "link": null,
-   "t": "2026-12-08T09:46:02+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "info",
-   "text": "DeepSeek: degraded → up (our measurement (API answered; no key used))",
-   "link": null,
-   "t": "2026-12-08T10:01:24+00:00"
-  },
-  {
    "kind": "breakthrough",
    "level": "info",
    "text": "Trending open model: thinkingmachines/Inkling-2-Mini",
@@ -2799,7 +2785,21 @@
    "text": "New in the 10 largest AI data centres: QTS Cedar Rapids (Epoch AI)",
    "link": null,
    "t": "2027-01-01T03:08:26+00:00"
+  },
+  {
+   "kind": "health",
+   "level": "info",
+   "text": "Anthropic: degraded → up (our measurement (API answered; no key used))",
+   "link": null,
+   "t": "2027-01-01T03:35:34+00:00"
+  },
+  {
+   "kind": "health",
+   "level": "info",
+   "text": "Incident closed - Anthropic: Some purchases in the Claude iOS app failed or were delayed",
+   "link": null,
+   "t": "2027-01-01T03:35:34+00:00"
   }
  ],
- "generated_at": "2027-01-01T03:15:59+00:00"
+ "generated_at": "2027-01-01T03:35:34+00:00"
 }
