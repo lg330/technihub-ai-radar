@@ -265,6 +265,116 @@
  },
  "topics": [
   {
+   "id": "t-anthropic-sift-data-sharing",
+   "title": "Anthropic says it \"unintentionally\" sent Claude users' chat titles, and some phone location data, to fraud vendor Sift from June 2024 to December 2026",
+   "updated": "2027-01-01",
+   "status": "Company statement, reported by Forbes and Investing.com",
+   "editor": "TechniHub editor",
+   "summary": "Anthropic said late on 31 Dec 2026 that it \"unintentionally\" sent the titles of Claude users' chats, projects and artifacts to Sift, the outside vendor it uses to detect fake accounts and fraud, from June 2024 to December 2026, according to a statement by chief technology officer Rahul Patil reported by Investing.com and Forbes. Forbes reports that the titles could include page addresses and possibly parts of prompt text, and that in limited cases Sift may also have collected the location of mobile app users who had given the app location access, in app versions released from September 2025 to July 2026. The title sharing affected Claude on the web and Claude Desktop on all plans; Anthropic did not say how many users were affected. Anthropic told customers: \"Sift doesn't need all of this data, and we shouldn't have sent it.\" Patil apologised for the incidents and for the delay in telling users.",
+   "known": [
+    [
+     "Chat, project and artifact titles were sent to Sift from June 2024 to December 2026, for Claude web and desktop users on all plans.",
+     "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634"
+    ],
+    [
+     "Forbes reports full conversations were not included, but titles could contain page addresses and possibly partial prompt text.",
+     "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+    ],
+    [
+     "In limited cases Sift may have collected the location of mobile users who had granted location access (app versions from Sep 2025 to Jul 2026).",
+     "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+    ],
+    [
+     "Forbes lists the API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal and Claude for Government as not affected.",
+     "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+    ],
+    [
+     "Anthropic says it is fixing the issue, auditing what data it collects and shares, and working to have Sift delete the data.",
+     "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+    ],
+    [
+     "Anthropic said it will publish privacy principles and audit its vendor practices in the coming days.",
+     "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Anthropic has not said how many users' data was sent to Sift.",
+     "https://www.investing.com/news/stock-market-news/anthropic-says-claude-unintentionally-sent-user-data-to-third-party-5109634"
+    ],
+    [
+     "No regulator has been reported as involved so far.",
+     "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+    ]
+   ],
+   "claims": [
+    [
+     "Forbes reports the disclosure came a day after an AI researcher posted on 30 Dec that his private chat titles had gone to Sift.",
+     "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+    ],
+    [
+     "Anthropic says Sift does not use chat titles to train its models.",
+     "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/"
+    ],
+    [
+     "Anthropic's own notice to users.",
+     "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    ]
+   ],
+   "act": "Claude web, desktop and mobile users: read Anthropic's notice, check which of your chat titles might hold sensitive details, and review the app's location permission on your phone."
+  },
+  {
+   "id": "t-plaud-breach-recordings",
+   "title": "AI voice recorder maker Plaud says an intruder accessed some customers' recordings, transcripts and AI summaries in its cloud storage",
+   "updated": "2027-01-01",
+   "status": "Company notice, reported by Engadget, The Mac Observer and ITdaily",
+   "editor": "TechniHub editor",
+   "summary": "Plaud, which makes AI voice recorders that record, transcribe and summarise meetings, said on 31 Dec 2026 that an unauthorised person accessed a subset of customer workspaces in a limited part of its AWS cloud storage, and that some recordings, transcriptions and AI summaries were affected, according to its notice reported by The Mac Observer and ITdaily. Plaud first detected \"potential unauthorized activity\" on 15 Dec and confirmed on 31 Dec which files were affected. It has not said how many customers are affected; ITdaily reports Plaud had about two million users worldwide in mid-2026. Plaud says it has \"no evidence that the affected data has been misused\".",
+   "known": [
+    [
+     "Plaud detected potential unauthorised activity on 15 Dec 2026 and on 31 Dec determined that files in a subset of workspaces were affected.",
+     "https://macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries"
+    ],
+    [
+     "Affected data includes some recordings, transcriptions and AI summaries; Plaud says what was affected varies by person.",
+     "https://macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries"
+    ],
+    [
+     "Plaud says it shut off the access, notified law enforcement, hired outside security experts and is adding security measures.",
+     "https://macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries"
+    ],
+    [
+     "Affected users are offered 90 days of free service.",
+     "https://macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries"
+    ],
+    [
+     "Plaud says it will show each affected customer which of their files were touched, inside its app, with no date given.",
+     "https://itdaily.com/blogs/security/plaud-data-breach-recordings-transcripts/"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Plaud has not said how many customers are affected or how the intruder got in.",
+     "https://macobserver.com/news/plaud-data-breach-exposes-some-recordings-transcripts-and-ai-summaries"
+    ],
+    [
+     "It is not clear whether European customers' data, which Plaud stores in Frankfurt, was reached, or whether privacy regulators were notified.",
+     "https://itdaily.com/blogs/security/plaud-data-breach-recordings-transcripts/"
+    ]
+   ],
+   "claims": [
+    [
+     "ITdaily, citing diginomica, reports Plaud had about two million users worldwide at the end of June 2026.",
+     "https://itdaily.com/blogs/security/plaud-data-breach-recordings-transcripts/"
+    ],
+    [
+     "Plaud's own incident notice.",
+     "https://security.plaud.ai/notice"
+    ]
+   ],
+   "act": "Plaud users: turn on two-step verification, watch the app for the list of affected files, and be wary of emails, calls or texts about the incident; Plaud says it never asks for passwords, codes or full payment details."
+  },
+  {
    "id": "t-china-draft-ai-law",
    "title": "China publishes its draft AI law: regulators could order an AI system shut down or destroyed in particularly serious cases, and \"loss-of-control risks\" head its list of extreme risks",
    "updated": "2027-01-01",
