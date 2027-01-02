@@ -1,48 +1,6 @@
 {
  "events": [
   {
-   "kind": "security",
-   "level": "watch",
-   "text": "New HIGH AI-software vulnerability CVE-2026-145918 (openai)",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145918",
-   "t": "2026-12-10T04:20:48+00:00"
-  },
-  {
-   "kind": "rules",
-   "level": "info",
-   "text": "AI rules update - Australia: Privacy Act: organisations covered by the Australian Privacy Principles must now say in their privacy policies when computer programs, including AI, make or help make decisions that could significantly affect people's rights or interests, and what personal information those programs use (APP 1.7-1.9)",
-   "link": null,
-   "t": "2026-12-10T07:11:24+00:00"
-  },
-  {
-   "kind": "rules",
-   "level": "info",
-   "text": "AI rules update - United Arab Emirates: Federal Decree-Law on the use of AI systems by federal entities: AI may support analysis and recommendations but may not replace a federal entity's discretionary powers; risk assessment before and during use; human review in proportion to risk; a person must be told when AI played a material role in a decision with legal effect on them. Does not apply to the private sector or free zones",
-   "link": null,
-   "t": "2026-12-10T08:16:04+00:00"
-  },
-  {
-   "kind": "rules",
-   "level": "info",
-   "text": "AI rules update - United States (federal and states): Commerce Department (BIS) rule \"Addressing Remote Access to Advanced Semiconductors\": formally rescinds the AI Diffusion Rule, adds export licence requirements for advanced AI chips to Brazil, Indonesia, Malaysia, Singapore and Thailand, and bars foreign data centres from providing large amounts of AI compute to companies headquartered in China and other D:5 countries or Macau without a licence",
-   "link": null,
-   "t": "2026-12-10T08:16:04+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "OpenAI: up → degraded (provider statement) - got worse",
-   "link": null,
-   "t": "2026-12-10T09:46:09+00:00"
-  },
-  {
-   "kind": "health",
-   "level": "watch",
-   "text": "Provider reports incident - OpenAI: Elevated errors with ChatGPT web conversations, Dots chatrooms and ChatGPT Work",
-   "link": null,
-   "t": "2026-12-10T09:46:09+00:00"
-  },
-  {
    "kind": "health",
    "level": "watch",
    "text": "Provider reports incident - OpenAI: Elevated errors across ChatGPT web",
@@ -2799,7 +2757,49 @@
    "text": "Science: OpenAI posts 39 AI-generated papers claiming proofs of the grand Riemann hypothesis and a global Langlands group; MIT's Andrew Sutherland reports its 11 Lean proofs pass his checks [company announcement]",
    "link": "https://github.com/openai/math/blob/main/lean/docs/389.md",
    "t": "2027-01-02T16:36:57+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "alert",
+   "text": "New CRITICAL AI-software vulnerability CVE-2026-157840 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+   "t": "2027-01-02T17:37:14+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-157805 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157805",
+   "t": "2027-01-02T17:37:14+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-157800 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157800",
+   "t": "2027-01-02T17:37:14+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-157799 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157799",
+   "t": "2027-01-02T17:37:14+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-157796 (llm)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157796",
+   "t": "2027-01-02T17:37:14+00:00"
+  },
+  {
+   "kind": "security",
+   "level": "watch",
+   "text": "New HIGH AI-software vulnerability CVE-2026-161353 (langchain)",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353",
+   "t": "2027-01-02T17:37:14+00:00"
   }
  ],
- "generated_at": "2027-01-02T17:16:00+00:00"
+ "generated_at": "2027-01-02T17:37:14+00:00"
 }
