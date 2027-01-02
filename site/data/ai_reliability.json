@@ -1,13 +1,9 @@
 {
- "generated_at": "2027-01-02T12:15:58+00:00",
+ "generated_at": "2027-01-02T12:37:01+00:00",
  "services_watched": 48,
  "people_down": {
-  "start": "2026-12-26T09:00:00+00:00",
+  "start": "2026-12-26T13:00:00+00:00",
   "hourly": [
-   1,
-   1,
-   3,
-   0,
    1,
    3,
    2,
@@ -147,7 +143,7 @@
    3,
    0,
    1,
-   2,
+   1,
    1,
    1,
    1,
@@ -170,7 +166,11 @@
    1,
    3,
    1,
-   1
+   1,
+   3,
+   0,
+   2,
+   0
   ],
   "usual_per_hour": 1,
   "spikes": [
@@ -205,7 +205,7 @@
  "measured_note": "Our own checks every 15 minutes from one US cloud data centre (GitHub Actions); the full set of services since 7 Dec 2026.",
  "method": "Measured: every 15 minutes we ask each service's public front door without a key; a quick answer or a polite refusal means it answered. Down by our measurement = two failed checks in a row (15 minutes each). Reported: the company's own status page or incident feed; maintenance is excluded; where a feed has no end time we use the time from first to last update (marked approximate). A public feed lists only the latest 25-50 incidents, so busy services show 'since <date>' and a monthly rate. We do not rank reported incidents: a company that reports small problems openly would look worse than one that reports less. Impact words for feeds without a company impact level are rAIdar's reading of the incident title. Impact levels are each company's own labels and are not comparable between companies (some label every incident critical, others every incident minor); 'longest' prefers major or critical incidents.",
  "highlights": [
-  "Most incidents reported: Fireworks AI, about 48.5 a month (69 since 20 Nov).",
+  "Most incidents reported: Fireworks AI, about 48.4 a month (69 since 20 Nov).",
   "Longest major incident in 90 days: Anthropic (Claude), 164 h 35 min (Claude for Microsoft 365 add-in missing for some users).",
   "Fastest typical fix (3+ incidents): Modal, 12 minutes.",
   "No incident reported in 90 days: Cohere, AI21 Labs, Together AI, SambaNova, Anyscale, Stability AI, Luma AI, Synthesia and others."
@@ -220,7 +220,7 @@
   "cloud": {
    "name": "AI model clouds (inference)",
    "services": 13,
-   "incidents_90d": 131,
+   "incidents_90d": 130,
    "major_90d": 12
   },
   "app": {
@@ -257,7 +257,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 111,
     "down_min": 0,
@@ -327,7 +327,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 100,
     "down_min": 0,
@@ -397,7 +397,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2941,
+    "checks": 2942,
     "answered_pct": 100.0,
     "median_ms": 613,
     "down_min": 0,
@@ -451,7 +451,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 99.9,
     "median_ms": 181,
     "down_min": 0,
@@ -521,7 +521,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 338,
     "down_min": 0,
@@ -579,7 +579,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 110,
     "down_min": 0,
@@ -631,7 +631,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 149,
     "down_min": 0,
@@ -697,7 +697,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 90,
     "down_min": 0,
@@ -755,7 +755,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 99.97,
     "median_ms": 356,
     "down_min": 0,
@@ -815,7 +815,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 223,
     "down_min": 0,
@@ -869,7 +869,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 930,
     "down_min": 0,
@@ -917,9 +917,9 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
-    "median_ms": 441,
+    "median_ms": 439,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -965,7 +965,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 99.97,
     "median_ms": 177,
     "down_min": 0,
@@ -1013,7 +1013,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 350,
     "down_min": 0,
@@ -1061,7 +1061,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 116,
     "down_min": 0,
@@ -1121,7 +1121,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 122,
     "down_min": 0,
@@ -1169,7 +1169,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 58,
     "down_min": 0,
@@ -1196,7 +1196,7 @@
    "reported_90d": {
     "incidents": 69,
     "major": 0,
-    "per_30d": 48.5,
+    "per_30d": 48.4,
     "since": "2026-11-20",
     "hours": 50.9,
     "median_fix_min": 15,
@@ -1235,7 +1235,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 76,
     "down_min": 0,
@@ -1283,7 +1283,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2941,
+    "checks": 2942,
     "answered_pct": 100.0,
     "median_ms": 154,
     "down_min": 0,
@@ -1343,7 +1343,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 99.93,
     "median_ms": 70,
     "down_min": 0,
@@ -1409,7 +1409,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2836,
+    "checks": 2837,
     "answered_pct": 99.96,
     "median_ms": 141,
     "down_min": 0,
@@ -1469,7 +1469,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 99.73,
     "median_ms": 225,
     "down_min": 0,
@@ -1523,9 +1523,9 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
-    "median_ms": 306,
+    "median_ms": 302,
     "down_min": 0,
     "unreported_min": 0,
     "company_trouble_pct": null
@@ -1662,11 +1662,11 @@
     "uniform_label": null
    },
    "reported_90d": {
-    "incidents": 18,
+    "incidents": 17,
     "major": 4,
-    "per_30d": 6.0,
+    "per_30d": 5.7,
     "since": null,
-    "hours": 5.6,
+    "hours": 5.4,
     "median_fix_min": 12,
     "durations": "approximate (first to last update)",
     "longest": {
@@ -1823,7 +1823,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 282,
     "down_min": 0,
@@ -1889,7 +1889,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 225,
     "down_min": 0,
@@ -1955,7 +1955,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 165,
     "down_min": 0,
@@ -2314,7 +2314,7 @@
     "median_ms": null,
     "down_min": 0,
     "unreported_min": 0,
-    "company_trouble_pct": 17.0
+    "company_trouble_pct": 16.9
    },
    "reported_30d": {
     "incidents": 6,
@@ -2449,19 +2449,19 @@
     "company_trouble_pct": 0.4
    },
    "reported_30d": {
-    "incidents": 3,
-    "major": 1,
-    "per_30d": 3.0,
+    "incidents": 2,
+    "major": 0,
+    "per_30d": 2.0,
     "since": null,
-    "hours": 3.0,
-    "median_fix_min": 54,
+    "hours": 2.7,
+    "median_fix_min": 82,
     "durations": "company times",
     "longest": {
-     "title": "The Grammarly Editor is not working as expected",
-     "minutes": 16,
-     "start": "2026-12-03T12:32:15+00:00",
-     "url": "https://stspg.io/g79pl3cgf3x3",
-     "impact": "critical"
+     "title": "Grammarly for Firefox is temporarily unavailable in the Firefox Add-on Store",
+     "minutes": 110,
+     "start": "2026-12-11T13:14:06+00:00",
+     "url": "https://stspg.io/s29fc8j4k4y2",
+     "impact": "minor"
     },
     "uniform_label": null
    },
@@ -2687,7 +2687,7 @@
    },
    "measured": {
     "days": 27,
-    "checks": 2943,
+    "checks": 2944,
     "answered_pct": 100.0,
     "median_ms": 201,
     "down_min": 0,
