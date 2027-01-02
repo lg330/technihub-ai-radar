@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T18:16:00+00:00",
+ "generated_at": "2027-01-02T18:36:48+00:00",
  "items": [
   {
    "score": 70,
@@ -10,27 +10,19 @@
    "red": true
   },
   {
-   "score": 62,
-   "kind": "security",
-   "text": "Critical flaw in llm, software used to build AI apps (CVE-2026-157840): developers should update",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
-   "t": "2026-12-29T12:19:22.647",
-   "red": true
-  },
-  {
    "score": 52,
    "kind": "security",
-   "t": "2026-12-29T12:19:18.597",
+   "t": "2026-12-29T02:25:33.770",
    "link": "https://nvd.nist.gov/vuln/search",
    "red": false,
-   "text": "5 serious flaws found in AI software this week (llm, langchain): developers should update"
+   "text": "1 serious flaw found in AI software this week (langchain): developers should update"
   },
   {
    "score": 50,
    "kind": "infra",
    "text": "Cloudflare: Incorrect geo location for some Cloudflare WARP users",
    "link": null,
-   "t": "2027-01-02T18:16:00+00:00",
+   "t": "2027-01-02T18:36:48+00:00",
    "red": false
   },
   {
@@ -38,7 +30,7 @@
    "kind": "graveyard",
    "text": "OpenAI tts-1 retires in 4 days",
    "link": null,
-   "t": "2027-01-02T18:16:00+00:00",
+   "t": "2027-01-02T18:36:48+00:00",
    "red": false
   },
   {
@@ -46,7 +38,7 @@
    "kind": "graveyard",
    "text": "OpenAI GPT-4o (gpt-4o-2024-08-06, gpt-4o-2024-11-20) retires in 12 days",
    "link": null,
-   "t": "2027-01-02T18:16:00+00:00",
+   "t": "2027-01-02T18:36:48+00:00",
    "red": false
   },
   {
@@ -54,7 +46,7 @@
    "kind": "topic",
    "text": "OpenAI admits the ChatGPT desktop app sent users' local code changes to its servers for about seven months even with analytics turned off; an executive calls it \"a pretty unfortunate mistake\" (Company acknowledgment (OpenAI's Thibault Sottiaux on X, 31 Dec) after a security firm's report; Neowin, OfficeChai, Crypto Briefing (via trade press))",
    "link": null,
-   "t": "2027-01-02T18:16:00+00:00",
+   "t": "2027-01-02T18:36:48+00:00",
    "red": false
   },
   {
@@ -62,7 +54,7 @@
    "kind": "topic",
    "text": "US health department says it is investigating all alleged misconduct in NIH-funded studies after AI audits flag about 750 papers that appear to present random numbers as real data (HHS statement to Deseret News (31 Dec); NIH director's statement reported by The Center Square (30 Dec); the AI audits are also reported by STAT)",
    "link": null,
-   "t": "2027-01-02T18:16:00+00:00",
+   "t": "2027-01-02T18:36:48+00:00",
    "red": false
   },
   {
@@ -86,16 +78,24 @@
    "kind": "countdown",
    "text": "12 days: OpenAI retires GPT-4o from its developer API",
    "link": "https://developers.openai.com/api/docs/deprecations",
-   "t": "2027-01-02T18:16:00+00:00",
+   "t": "2027-01-02T18:36:48+00:00",
    "red": false
   },
   {
    "score": 40,
    "kind": "harm",
-   "text": "AI harm reported: Stanovisko k aktuální situaci",
-   "link": "https://incidentdatabase.ai/cite/1936",
-   "t": "2027-01-01",
+   "text": "AI harm reported: NBI rescues 22 victims from alleged scam hub in Pampanga",
+   "link": "https://incidentdatabase.ai/cite/1942",
+   "t": "2027-01-02",
    "red": true
+  },
+  {
+   "score": 35,
+   "kind": "models",
+   "text": "Top score in an independent test: Claude Opus 5.6 (Anthropic), 65 on the Artificial Analysis Intelligence Index, checked 2027-01-02",
+   "link": "https://artificialanalysis.ai/leaderboards/models",
+   "t": "2027-01-02T18:36:48+00:00",
+   "red": false
   }
  ],
  "note": "Ranked by severity, then newest first. Items scoring 70 or more are alerts. Red marks alerts, harm reports and critical flaws. Every item keeps its label (our measurement, provider statement, reported, official finding, company claim)."

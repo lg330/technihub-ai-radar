@@ -1,29 +1,141 @@
 {
- "generated_at": "2027-01-02T17:34:05+00:00",
+ "generated_at": "2027-01-02T18:33:50+00:00",
  "window_days": 30,
- "feed_from": "2026-12-27",
+ "feed_from": "2026-12-31",
  "source": "AI Incident Database (third-party, public reports)",
  "source_url": "https://incidentdatabase.ai/",
  "method": "Incidents with reports added to the AI Incident Database, grouped by incident. The public feed holds only the latest 100 reports, so the radar keeps its own 30-day history; until it has 30 days, counts start at 'coverage_from'. Categories are our own keyword tags. 'Death reported' means a report mentions a death; 'Confirmed' appears only after an official finding by a court, regulator or investigator. Reported incidents only: most harms are never reported, so real numbers are higher.",
  "counts": {
-  "located": 46,
-  "incidents": 79,
+  "located": 50,
+  "incidents": 85,
   "death_reported": 4,
   "confirmed": 0,
   "by_category": {
-   "Security and outages": 28,
-   "Privacy and surveillance": 9,
-   "Deepfakes, scams and fraud": 10,
+   "Deepfakes, scams and fraud": 12,
+   "Privacy and surveillance": 10,
+   "Security and outages": 30,
+   "Autonomous vehicles and robots": 6,
    "Other": 12,
    "Jobs, copyright and economy": 1,
    "Courts and legal": 3,
-   "Autonomous vehicles and robots": 5,
    "Mental health and chatbots": 6,
    "Misinformation and errors": 3,
    "Bias and discrimination": 2
   }
  },
  "items": [
+  {
+   "id": 1942,
+   "headline": "NBI rescues 22 victims from alleged scam hub in Pampanga",
+   "url": "https://incidentdatabase.ai/cite/1942",
+   "report_url": "https://www.abs-cbn.com/news/regions/2026/12/23/nbi-rescues-22-victims-from-alleged-scam-hub-in-pampanga-1404",
+   "reports": 6,
+   "date": "2027-01-02",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Taiwan",
+    "ll": [
+     23.7,
+     121.0
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1941,
+   "headline": "Avviso ai clienti",
+   "url": "https://incidentdatabase.ai/cite/1941",
+   "report_url": "https://www.gruppoa2a.it/it/media/news/avviso-clienti-24-dicembre-2026",
+   "reports": 7,
+   "date": "2027-01-02",
+   "category": "Privacy and surveillance",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Italy",
+    "ll": [
+     41.9,
+     12.6
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1940,
+   "headline": "It was a matter of when, not if...",
+   "url": "https://incidentdatabase.ai/cite/1940",
+   "report_url": "https://csirt.divd.nl/2026/09/24/when-not-if/",
+   "reports": 10,
+   "date": "2027-01-01",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Netherlands",
+    "ll": [
+     52.1,
+     5.3
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1939,
+   "headline": "Driverless Tesla Cybercab crashes on RM 620 in Round Rock; no one hurt",
+   "url": "https://incidentdatabase.ai/cite/1939",
+   "report_url": "https://cbsaustin.com/news/local/driverless-tesla-cybercab-crashes-on-rm-620-in-round-rock-no-one-hurt",
+   "reports": 7,
+   "date": "2027-01-01",
+   "category": "Autonomous vehicles and robots",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": {
+    "name": "Texas, US",
+    "ll": [
+     31.0,
+     -99.9
+    ],
+    "basis": "approximate, from report text"
+   }
+  },
+  {
+   "id": 1938,
+   "headline": "West Kelowna\u2019s online services impacted due to cybersecurity breach",
+   "url": "https://incidentdatabase.ai/cite/1938",
+   "report_url": "https://www.westkelownacity.ca/news/posts/west-kelowna-s-online-services-impacted-due-to-cybersecurity-breach/",
+   "reports": 5,
+   "date": "2027-01-01",
+   "category": "Security and outages",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
+  {
+   "id": 1937,
+   "headline": "Fake-Blocher gibt Finanztipps \u2013 IV-Renter Marco T. (59) verliert ganzes Geld \u00abIch wollte einmal in die Ferien oder im Restaurant essen gehen\u00bb",
+   "url": "https://incidentdatabase.ai/cite/1937",
+   "report_url": "https://www.blick.ch/schweiz/ostschweiz/thurgau/betrug-mit-fake-blocher-so-verlor-marco-t-sein-erspartes/8ylhf8v",
+   "reports": 3,
+   "date": "2027-01-01",
+   "category": "Deepfakes, scams and fraud",
+   "death_reported": false,
+   "label": "Reported",
+   "confirmed_source": null,
+   "sensitive": false,
+   "where": null
+  },
   {
    "id": 1936,
    "headline": "Stanovisko k aktu\u00e1ln\u00ed situaci",
