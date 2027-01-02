@@ -1,26 +1,26 @@
 {
- "generated_at": "2027-01-02T15:34:28+00:00",
+ "generated_at": "2027-01-02T16:34:11+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 897,
-   "stories_7d": 6448,
+   "stories_24h": 908,
+   "stories_7d": 6457,
    "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     18
-    ],
-    [
-     "xAI / Grok",
-     7
-    ],
-    [
-     "Nvidia",
-     6
+     17
     ],
     [
      "OpenAI / ChatGPT",
+     7
+    ],
+    [
+     "xAI / Grok",
+     6
+    ],
+    [
+     "Nvidia",
      6
     ],
     [
@@ -32,47 +32,47 @@
      3
     ]
    ],
-   "as_of": "2027-01-02T15:34:28+00:00"
+   "as_of": "2027-01-02T16:34:11+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 4248,
-   "ai_posts_per_hour": 300,
+   "posts_sampled": 4174,
+   "ai_posts_per_hour": 390,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     120
+     "Anthropic / Claude",
+     150
     ],
     [
-     "Anthropic / Claude",
-     120
+     "OpenAI / ChatGPT",
+     90
+    ],
+    [
+     "Nvidia",
+     60
     ],
     [
      "xAI / Grok",
-     30
+     60
     ],
     [
-     "Google Gemini",
+     "DeepSeek",
      30
     ]
    ],
-   "as_of": "2027-01-02T15:34:28+00:00"
+   "as_of": "2027-01-02T16:34:11+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-26T13:00:00+00:00",
+    "start": "2026-12-26T17:00:00+00:00",
     "hourly": [
-     1,
-     3,
-     2,
-     1,
      0,
      1,
      0,
@@ -236,6 +236,10 @@
      0,
      2,
      0,
+     0,
+     0,
+     4,
+     0,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -244,76 +248,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     1973
+     3836
     ],
     [
      "OpenAI / ChatGPT",
-     1114
+     1685
     ],
     [
      "Anthropic / Claude",
-     797
+     1280
     ],
     [
      "Nvidia",
-     263
+     794
     ],
     [
      "DeepSeek",
-     153
+     184
     ],
     [
      "Qwen (Alibaba)",
-     73
+     138
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 134626,
-   "mentions_usual_day": 122492,
+   "mentions_24h": 140187,
+   "mentions_usual_day": 122690,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 65118,
-     "usual": 41696
+     "h24": 69392,
+     "usual": 42403
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 28092,
-     "usual": 30273
+     "h24": 28831,
+     "usual": 30149
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 24538,
-     "usual": 26211
+     "h24": 24187,
+     "usual": 26281
     },
     {
      "name": "Nvidia",
-     "h24": 8029,
-     "usual": 13981
+     "h24": 8721,
+     "usual": 13545
     },
     {
      "name": "DeepSeek",
-     "h24": 3416,
-     "usual": 3834
+     "h24": 3577,
+     "usual": 3818
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1783,
-     "usual": 1775
+     "h24": 1820,
+     "usual": 1798
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1182,
-     "usual": 1424
+     "h24": 1181,
+     "usual": 1416
     },
     {
      "name": "Hugging Face",
-     "h24": 857,
-     "usual": 853
+     "h24": 836,
+     "usual": 857
     }
    ],
-   "as_of": "2027-01-02T12:34:27+00:00",
-   "requests_today": 100,
+   "as_of": "2027-01-02T16:34:11+00:00",
+   "requests_today": 125,
    "daily_cap": 150
   }
  },
@@ -326,56 +330,56 @@
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 5964,
+    "stars": 6017,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 3130,
+    "stars": 3197,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
    {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 2570,
+    "stars": 2611,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2188,
+    "stars": 2189,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "adramelech-labs/not-just-x",
     "url": "https://github.com/adramelech-labs/not-just-x",
-    "stars": 1213,
+    "stars": 1215,
     "about": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad",
     "created": "2026-12-28"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1184,
+    "stars": 1186,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 746,
+    "stars": 748,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
    {
     "name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
     "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
-    "stars": 682,
+    "stars": 683,
     "about": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with dail",
     "created": "2027-01-01"
    }

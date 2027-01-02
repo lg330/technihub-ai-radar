@@ -1,6 +1,18 @@
 {
- "generated_at": "2027-01-02T15:31:19+00:00",
+ "generated_at": "2027-01-02T16:31:00+00:00",
  "window_days": 7,
  "source": "NIST NVD",
- "items": []
+ "items": [
+  {
+   "id": "CVE-2026-160187",
+   "keyword": "openai",
+   "published": "2026-12-27T16:19:03.510",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credential",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160187"
+  }
+ ]
 }

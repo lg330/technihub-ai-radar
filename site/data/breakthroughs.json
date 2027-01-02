@@ -1,7 +1,24 @@
 {
- "generated_at": "2027-01-02T15:33:52+00:00",
+ "generated_at": "2027-01-02T16:33:33+00:00",
  "checked": "2026-12-03",
  "curated": [
+  {
+   "date": "2026-12-31",
+   "area": "Science",
+   "title": "OpenAI posts 39 AI-generated papers claiming proofs of the grand Riemann hypothesis and a global Langlands group; MIT's Andrew Sutherland reports its 11 Lean proofs pass his checks",
+   "basis": "company announcement",
+   "src": "https://github.com/openai/math/blob/main/lean/docs/389.md",
+   "src2": "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+   "place": "San Francisco, USA (OpenAI HQ)",
+   "ll": [
+    37.76,
+    -122.41
+   ],
+   "where_basis": "company headquarters",
+   "why": "On 31 Dec 2026 OpenAI added \"The arithmetic tensor curve\" to its public mathematics repository: 29 numbered papers and 10 companion papers, produced by an unnamed internal OpenAI model. The series claims proofs of the grand Riemann hypothesis and the generalized Ramanujan conjecture for GL_n over number fields, and a global Langlands group with functoriality, a central open programme in number theory. OpenAI posted Lean formal proofs of 11 main results; MIT mathematician Andrew Sutherland listed a verification of them on 31 Dec, and Unite.AI reports (via trade press) that all 11 passed his independent checks on 1 Jan.",
+   "also": "None of the papers is peer reviewed and no independent mathematician had published an assessment of the arguments by 1 Jan; the Lean checks confirm the proofs of OpenAI's formal statements, not that those statements match the papers' claims, Unite.AI notes. OpenAI calls the material \"raw research data\" and leaves credit and priority to the mathematics community.",
+   "editor": "TechniHub editor"
+  },
   {
    "date": "2026-12-31",
    "area": "Models",
@@ -309,7 +326,7 @@
    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
    "task": "automatic-speech-recognition",
    "created": "2026-12-17",
-   "likes": 4479,
+   "likes": 4500,
    "downloads": 391379
   },
   {
@@ -317,7 +334,7 @@
    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
    "task": "any-to-any",
    "created": "2026-12-28",
-   "likes": 1150,
+   "likes": 1154,
    "downloads": 11573
   },
   {
@@ -325,7 +342,7 @@
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "task": "image-text-to-text",
    "created": "2026-12-03",
-   "likes": 12966,
+   "likes": 12975,
    "downloads": 687671
   },
   {
@@ -333,7 +350,7 @@
    "url": "https://huggingface.co/sand-ai/MAGI-2",
    "task": "text-to-video",
    "created": "2026-12-20",
-   "likes": 787,
+   "likes": 788,
    "downloads": 3764
   },
   {
@@ -341,7 +358,7 @@
    "url": "https://huggingface.co/neuphonic/neutts-mini-1",
    "task": "text-to-speech",
    "created": "2026-12-15",
-   "likes": 1142,
+   "likes": 1146,
    "downloads": 27243
   }
  ],
