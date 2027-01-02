@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:00:57+00:00",
+ "generated_at": "2027-01-02T02:16:00+00:00",
  "source": "rAIdar's own checks every 15 minutes (one US cloud data centre)",
  "method": "Every 15 minutes we send each service a small test request from one US cloud data centre. Answered: the share of those checks the service answered. Typical answer: the middle answer time, network distance included. Company reported a problem: the share of checks made while the company's own status page showed a problem of any size. Checks with no reading are left out. The ranking uses only what we measure (answered share, then speed); company-reported problems are shown but not ranked, because companies differ in how openly they report small issues. This tests whether a service is available, not how good its answers are.",
  "this_month": {
@@ -11,40 +11,40 @@
    {
     "id": "anthropic",
     "name": "Claude (Anthropic)",
-    "checks": 109,
+    "checks": 110,
     "days": 2,
     "answered_pct": 100.0,
     "down_checks": 0,
-    "trouble_pct": 13.8,
-    "median_ms": 98,
+    "trouble_pct": 13.6,
+    "median_ms": 96,
     "rank": 1
    },
    {
     "id": "openai",
     "name": "ChatGPT (OpenAI)",
-    "checks": 109,
+    "checks": 110,
     "days": 2,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 103,
+    "median_ms": 102,
     "rank": 2
    },
    {
     "id": "google",
     "name": "Gemini (Google)",
-    "checks": 109,
+    "checks": 110,
     "days": 2,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 123,
+    "median_ms": 124,
     "rank": 3
    },
    {
     "id": "mistral",
     "name": "Le Chat (Mistral AI)",
-    "checks": 109,
+    "checks": 110,
     "days": 2,
     "answered_pct": 100.0,
     "down_checks": 0,
@@ -55,12 +55,12 @@
    {
     "id": "deepseek",
     "name": "DeepSeek",
-    "checks": 109,
+    "checks": 110,
     "days": 2,
     "answered_pct": 100.0,
     "down_checks": 0,
     "trouble_pct": 0.0,
-    "median_ms": 414,
+    "median_ms": 419,
     "rank": 5
    }
   ]
@@ -74,7 +74,7 @@
    {
     "id": "anthropic",
     "name": "Claude (Anthropic)",
-    "checks": 715,
+    "checks": 714,
     "days": 29,
     "answered_pct": 100.0,
     "down_checks": 0,
@@ -85,7 +85,7 @@
    {
     "id": "openai",
     "name": "ChatGPT (OpenAI)",
-    "checks": 715,
+    "checks": 714,
     "days": 29,
     "answered_pct": 100.0,
     "down_checks": 0,
@@ -96,7 +96,7 @@
    {
     "id": "google",
     "name": "Gemini (Google)",
-    "checks": 715,
+    "checks": 714,
     "days": 29,
     "answered_pct": 100.0,
     "down_checks": 0,
@@ -107,7 +107,7 @@
    {
     "id": "deepseek",
     "name": "DeepSeek",
-    "checks": 714,
+    "checks": 713,
     "days": 28,
     "answered_pct": 100.0,
     "down_checks": 0,
@@ -118,11 +118,11 @@
    {
     "id": "mistral",
     "name": "Le Chat (Mistral AI)",
-    "checks": 714,
+    "checks": 713,
     "days": 28,
     "answered_pct": 100.0,
     "down_checks": 0,
-    "trouble_pct": 1.7,
+    "trouble_pct": 1.5,
     "median_ms": 419,
     "rank": 5
    }
