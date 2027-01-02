@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:31:06+00:00",
+ "generated_at": "2027-01-02T04:30:58+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
@@ -275,17 +275,6 @@
    ],
    "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec(). Attackers reaching the 0.0.0.0-bound Gradio demo can abuse the exposed Path cla",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205"
-  },
-  {
-   "id": "CVE-2026-160128",
-   "keyword": "llm",
-   "published": "2026-12-26T04:18:13.837",
-   "severity": [
-    "HIGH",
-    8.7
-   ],
-   "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedRespon",
-   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128"
   }
  ]
 }

@@ -1,31 +1,31 @@
 {
- "generated_at": "2027-01-02T03:33:21+00:00",
+ "generated_at": "2027-01-02T04:33:23+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 864,
-   "stories_7d": 6397,
+   "stories_24h": 871,
+   "stories_7d": 6393,
    "spikes": {
     "xai": {
-     "now": 7,
+     "now": 8,
      "usual": 1.7,
-     "lift": 2.6,
+     "lift": 2.9,
      "unit": "stories today",
      "examples": [
       {
        "title": "SpaceX takes ownership of all inputs to Grok",
        "url": "https://news.ycombinator.com/item?id=51149357",
-       "points": 283
+       "points": 291
       },
       {
        "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
        "url": "https://news.ycombinator.com/item?id=51148096",
-       "points": 44
+       "points": 45
       },
       {
        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
        "url": "https://news.ycombinator.com/item?id=51152617",
-       "points": 33
+       "points": 38
       }
      ]
     }
@@ -33,11 +33,11 @@
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     21
+     22
     ],
     [
      "xAI / Grok",
-     7
+     8
     ],
     [
      "OpenAI / ChatGPT",
@@ -56,47 +56,43 @@
      1
     ]
    ],
-   "as_of": "2027-01-02T03:33:21+00:00"
+   "as_of": "2027-01-02T04:33:23+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 336,
+   "samples_in_baseline": 337,
    "sample_seconds": 120,
-   "posts_sampled": 2960,
-   "ai_posts_per_hour": 240,
+   "posts_sampled": 2542,
+   "ai_posts_per_hour": 180,
    "spikes": {},
    "most_mentioned": [
     [
-     "OpenAI / ChatGPT",
-     90
-    ],
-    [
      "Anthropic / Claude",
-     90
+     60
     ],
     [
      "xAI / Grok",
+     60
+    ],
+    [
+     "Nvidia",
      30
     ],
     [
-     "Google Gemini",
+     "OpenAI / ChatGPT",
      30
     ]
    ],
-   "as_of": "2027-01-02T03:33:21+00:00"
+   "as_of": "2027-01-02T04:33:23+00:00"
   },
   "x": {
    "ok": true,
    "requests": 25,
    "spikes": {},
    "down_chatter": {
-    "start": "2026-12-26T01:00:00+00:00",
+    "start": "2026-12-26T05:00:00+00:00",
     "hourly": [
-     1,
-     1,
-     0,
-     1,
      1,
      0,
      2,
@@ -244,7 +240,7 @@
      3,
      0,
      1,
-     1,
+     2,
      1,
      1,
      1,
@@ -260,6 +256,10 @@
      3,
      1,
      1,
+     4,
+     4,
+     3,
+     2,
      0
     ],
     "query": "(\"ChatGPT down\" OR \"ChatGPT is down\" OR \"Claude down\" OR \"Claude is down\" OR \"Gemini down\" OR \"Gemini is down\" OR \"Grok down\" OR \"Grok is down\" OR \"Copilot down\" OR \"Cursor down\" OR \"Perplexity down\" OR \"DeepSeek down\")",
@@ -268,76 +268,76 @@
    "most_mentioned": [
     [
      "xAI / Grok",
-     3093
+     2592
     ],
     [
      "OpenAI / ChatGPT",
-     1069
+     917
     ],
     [
      "Anthropic / Claude",
-     969
+     811
     ],
     [
      "Nvidia",
-     305
+     268
     ],
     [
      "DeepSeek",
-     106
+     141
     ],
     [
      "Qwen (Alibaba)",
-     53
+     60
     ]
    ],
    "method": "X recent counts (numbers only, no posts read)",
-   "mentions_24h": 130003,
-   "mentions_usual_day": 120466,
+   "mentions_24h": 130065,
+   "mentions_usual_day": 121718,
    "talked_about": [
     {
      "name": "xAI / Grok",
-     "h24": 60894,
-     "usual": 39783
+     "h24": 61739,
+     "usual": 40743
     },
     {
      "name": "OpenAI / ChatGPT",
-     "h24": 27410,
-     "usual": 30298
+     "h24": 27248,
+     "usual": 30413
     },
     {
      "name": "Anthropic / Claude",
-     "h24": 25153,
-     "usual": 25831
+     "h24": 24950,
+     "usual": 26039
     },
     {
      "name": "Nvidia",
-     "h24": 8115,
-     "usual": 14213
+     "h24": 7573,
+     "usual": 14144
     },
     {
      "name": "DeepSeek",
-     "h24": 3209,
-     "usual": 3849
+     "h24": 3299,
+     "usual": 3870
     },
     {
      "name": "Qwen (Alibaba)",
-     "h24": 1754,
-     "usual": 1726
+     "h24": 1752,
+     "usual": 1747
     },
     {
      "name": "Microsoft Copilot",
-     "h24": 1136,
-     "usual": 1436
+     "h24": 1175,
+     "usual": 1429
     },
     {
      "name": "Hugging Face",
-     "h24": 828,
-     "usual": 862
+     "h24": 833,
+     "usual": 863
     }
    ],
-   "as_of": "2027-01-02T00:33:46+00:00",
-   "requests_today": 25,
+   "as_of": "2027-01-02T04:33:23+00:00",
+   "requests_today": 50,
    "daily_cap": 150
   }
  },
@@ -348,33 +348,33 @@
    "status": "Rising chatter, not confirmed",
    "platforms": {
     "hacker_news": {
-     "now": 7,
+     "now": 8,
      "usual": 1.7,
-     "lift": 2.6,
+     "lift": 2.9,
      "unit": "stories today",
      "examples": [
       {
        "title": "SpaceX takes ownership of all inputs to Grok",
        "url": "https://news.ycombinator.com/item?id=51149357",
-       "points": 283
+       "points": 291
       },
       {
        "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
        "url": "https://news.ycombinator.com/item?id=51148096",
-       "points": 44
+       "points": 45
       },
       {
        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
        "url": "https://news.ycombinator.com/item?id=51152617",
-       "points": 33
+       "points": 38
       }
      ]
     }
    },
-   "lift": 2.6,
+   "lift": 2.9,
    "serious": false,
    "urgent": false,
-   "score": 2.6
+   "score": 2.9
   }
  ],
  "urgent": [],
@@ -385,14 +385,14 @@
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 5372,
+    "stars": 5418,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 2548,
+    "stars": 2573,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
@@ -406,21 +406,21 @@
    {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 2153,
+    "stars": 2175,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
    {
     "name": "farrashaykar/not-just-x",
     "url": "https://github.com/farrashaykar/not-just-x",
-    "stars": 1207,
+    "stars": 1209,
     "about": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad",
     "created": "2026-12-28"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1160,
+    "stars": 1162,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
@@ -434,7 +434,7 @@
    {
     "name": "abedelez/assemblium",
     "url": "https://github.com/abedelez/assemblium",
-    "stars": 600,
+    "stars": 601,
     "about": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-L",
     "created": "2026-12-27"
    }
