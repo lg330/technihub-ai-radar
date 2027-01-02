@@ -1,43 +1,15 @@
 {
- "generated_at": "2027-01-02T13:34:23+00:00",
+ "generated_at": "2027-01-02T14:35:00+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 898,
-   "stories_7d": 6446,
-   "spikes": {
-    "xai": {
-     "now": 8,
-     "usual": 1.7,
-     "lift": 2.9,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "SpaceX takes ownership of all inputs to Grok",
-       "url": "https://news.ycombinator.com/item?id=51149357",
-       "points": 318
-      },
-      {
-       "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-       "url": "https://news.ycombinator.com/item?id=51152617",
-       "points": 256
-      },
-      {
-       "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
-       "url": "https://news.ycombinator.com/item?id=51148096",
-       "points": 49
-      }
-     ]
-    }
-   },
+   "stories_24h": 905,
+   "stories_7d": 6452,
+   "spikes": {},
    "most_mentioned": [
     [
      "Anthropic / Claude",
-     19
-    ],
-    [
-     "xAI / Grok",
-     8
+     17
     ],
     [
      "Nvidia",
@@ -45,6 +17,10 @@
     ],
     [
      "OpenAI / ChatGPT",
+     6
+    ],
+    [
+     "xAI / Grok",
      6
     ],
     [
@@ -56,39 +32,31 @@
      3
     ]
    ],
-   "as_of": "2027-01-02T13:34:23+00:00"
+   "as_of": "2027-01-02T14:35:00+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
-   "samples_in_baseline": 336,
-   "sample_seconds": 120,
-   "posts_sampled": 2945,
-   "ai_posts_per_hour": 300,
+   "samples_in_baseline": 337,
+   "sample_seconds": 121,
+   "posts_sampled": 3737,
+   "ai_posts_per_hour": 149,
    "spikes": {},
    "most_mentioned": [
     [
-     "Nvidia",
-     120
+     "Anthropic / Claude",
+     89
     ],
     [
-     "Google Gemini",
-     60
-    ],
-    [
-     "xAI / Grok",
-     60
-    ],
-    [
-     "Mistral AI",
+     "OpenAI / ChatGPT",
      30
     ],
     [
-     "Anthropic / Claude",
+     "Nvidia",
      30
     ]
    ],
-   "as_of": "2027-01-02T13:34:23+00:00"
+   "as_of": "2027-01-02T14:35:00+00:00"
   },
   "x": {
    "ok": true,
@@ -345,42 +313,7 @@
    "daily_cap": 150
   }
  },
- "rising": [
-  {
-   "key": "xai",
-   "label": "xAI / Grok",
-   "status": "Rising chatter, not confirmed",
-   "platforms": {
-    "hacker_news": {
-     "now": 8,
-     "usual": 1.7,
-     "lift": 2.9,
-     "unit": "stories today",
-     "examples": [
-      {
-       "title": "SpaceX takes ownership of all inputs to Grok",
-       "url": "https://news.ycombinator.com/item?id=51149357",
-       "points": 318
-      },
-      {
-       "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-       "url": "https://news.ycombinator.com/item?id=51152617",
-       "points": 256
-      },
-      {
-       "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
-       "url": "https://news.ycombinator.com/item?id=51148096",
-       "points": 49
-      }
-     ]
-    }
-   },
-   "lift": 2.9,
-   "serious": false,
-   "urgent": false,
-   "score": 2.9
-  }
- ],
+ "rising": [],
  "urgent": [],
  "github": {
   "ok": true,
@@ -389,42 +322,42 @@
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 5830,
+    "stars": 5890,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 3004,
+    "stars": 3071,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
    {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 2496,
+    "stars": 2532,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2186,
+    "stars": 2187,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
    {
     "name": "adramelech-labs/not-just-x",
     "url": "https://github.com/adramelech-labs/not-just-x",
-    "stars": 1212,
+    "stars": 1213,
     "about": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-mad",
     "created": "2026-12-28"
    },
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1183,
+    "stars": 1184,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
@@ -438,7 +371,7 @@
    {
     "name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
     "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
-    "stars": 680,
+    "stars": 681,
     "about": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with dail",
     "created": "2027-01-01"
    }
@@ -450,8 +383,8 @@
   "rising": [
    {
     "term": "help",
-    "count": 6,
-    "lift": 13.6,
+    "count": 4,
+    "lift": 16.1,
     "examples": [
      {
       "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
@@ -464,99 +397,9 @@
     ]
    },
    {
-    "term": "share",
-    "count": 5,
-    "lift": 5.7,
-    "examples": [
-     {
-      "title": "Splice: Vision-Language Models Share Perception, Not Reasoning",
-      "url": "http://arxiv.org/abs/2612.50862v1"
-     },
-     {
-      "title": "Credit Assignment When Rollouts Share a Prefix",
-      "url": "http://arxiv.org/abs/2612.50673v1"
-     }
-    ]
-   },
-   {
-    "term": "score",
-    "count": 4,
-    "lift": 4.5,
-    "examples": [
-     {
-      "title": "Score Centering Beyond The First Step",
-      "url": "http://arxiv.org/abs/2612.50712v1"
-     },
-     {
-      "title": "Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning",
-      "url": "http://arxiv.org/abs/2612.49984v1"
-     }
-    ]
-   },
-   {
-    "term": "mamba",
-    "count": 4,
-    "lift": 4.5,
-    "examples": [
-     {
-      "title": "Predicting Answer Changes after Context Edits in Mamba and Transformer",
-      "url": "http://arxiv.org/abs/2612.50727v1"
-     },
-     {
-      "title": "State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation",
-      "url": "http://arxiv.org/abs/2612.50570v1"
-     }
-    ]
-   },
-   {
-    "term": "serving",
-    "count": 5,
-    "lift": 3.8,
-    "examples": [
-     {
-      "title": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE Serving",
-      "url": "http://arxiv.org/abs/2612.50965v1"
-     },
-     {
-      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
-      "url": "http://arxiv.org/abs/2612.50598v1"
-     }
-    ]
-   },
-   {
-    "term": "feature",
-    "count": 5,
-    "lift": 3.8,
-    "examples": [
-     {
-      "title": "Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching",
-      "url": "http://arxiv.org/abs/2612.50547v1"
-     },
-     {
-      "title": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
-      "url": "http://arxiv.org/abs/2612.50407v1"
-     }
-    ]
-   },
-   {
-    "term": "drift",
-    "count": 5,
-    "lift": 3.8,
-    "examples": [
-     {
-      "title": "The Price of Recovery in Linear Bandits under Predictable Drift",
-      "url": "http://arxiv.org/abs/2612.50364v1"
-     },
-     {
-      "title": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
-      "url": "http://arxiv.org/abs/2612.49645v1"
-     }
-    ]
-   },
-   {
     "term": "rules",
-    "count": 6,
-    "lift": 3.4,
+    "count": 5,
+    "lift": 12.0,
     "examples": [
      {
       "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
@@ -567,9 +410,99 @@
       "url": "http://arxiv.org/abs/2612.51079v1"
      }
     ]
+   },
+   {
+    "term": "segmentation",
+    "count": 4,
+    "lift": 6.9,
+    "examples": [
+     {
+      "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+      "url": "http://arxiv.org/abs/2612.51029v1"
+     },
+     {
+      "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "url": "http://arxiv.org/abs/2612.51005v1"
+     }
+    ]
+   },
+   {
+    "term": "which",
+    "count": 4,
+    "lift": 5.4,
+    "examples": [
+     {
+      "title": "Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?",
+      "url": "http://arxiv.org/abs/2612.50934v1"
+     },
+     {
+      "title": "Encoding Is Not Control: Which System-Prompt Rules Do Hybrid LLMs Read from Their Recurrent State?",
+      "url": "http://arxiv.org/abs/2612.50760v1"
+     }
+    ]
+   },
+   {
+    "term": "transformer",
+    "count": 4,
+    "lift": 5.4,
+    "examples": [
+     {
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "url": "http://arxiv.org/abs/2612.51096v1"
+     },
+     {
+      "title": "Conic Programming for Transformer Certification",
+      "url": "http://arxiv.org/abs/2612.50919v1"
+     }
+    ]
+   },
+   {
+    "term": "image",
+    "count": 4,
+    "lift": 3.0,
+    "examples": [
+     {
+      "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+      "url": "http://arxiv.org/abs/2612.51029v1"
+     },
+     {
+      "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "url": "http://arxiv.org/abs/2612.51005v1"
+     }
+    ]
+   },
+   {
+    "term": "compression",
+    "count": 4,
+    "lift": 3.0,
+    "examples": [
+     {
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "url": "http://arxiv.org/abs/2612.51096v1"
+     },
+     {
+      "title": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+      "url": "http://arxiv.org/abs/2612.50987v1"
+     }
+    ]
+   },
+   {
+    "term": "design",
+    "count": 5,
+    "lift": 3.0,
+    "examples": [
+     {
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "url": "http://arxiv.org/abs/2612.51072v1"
+     },
+     {
+      "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
+      "url": "http://arxiv.org/abs/2612.50896v1"
+     }
+    ]
    }
   ],
-  "fetched_at": "2027-01-01T17:34:28+00:00"
+  "fetched_at": "2027-01-02T14:35:00+00:00"
  },
  "errors": {},
  "note": "Early signals only. Counts of mentions on Hacker News and Bluesky compared with their usual level. Not confirmed and not checked by our editor; nobody's post is republished. Becomes news on the radar only after confirmation from an official or reputable source.",
