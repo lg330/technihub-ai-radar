@@ -265,6 +265,109 @@
  },
  "topics": [
   {
+   "id": "t-hhs-ai-paper-audits-misconduct",
+   "title": "US health department says it is investigating all alleged misconduct in NIH-funded studies after AI audits flag about 750 papers that appear to present random numbers as real data",
+   "updated": "2027-01-02",
+   "status": "HHS statement to Deseret News (one outlet); the AI audits are also reported by STAT",
+   "editor": "TechniHub editor",
+   "confidence": "unconfirmed",
+   "summary": "The US Department of Health and Human Services said it is investigating all alleged misconduct in NIH-funded studies and will seek to recover money where fraud is identified, after AI audits flagged about 750 scientific papers, Deseret News reported on 31 Dec 2026. An HHS spokesperson said: \"No institution, no matter how prestigious, will be above accountability.\" The startup Blacklight reported on 10 Dec about 500 papers whose numbers match random-number-generator output rather than measured data, and the nonprofit Metascience Observatory found nearly 400, about 150 of them on both lists; both say they used AI (Anthropic's Claude) to screen about 9 million works. Many flagged papers appeared in high-profile journals such as Nature. The flagged papers are allegations; none has been established as fraud in this process.",
+   "known": [
+    [
+     "Blacklight and the Metascience Observatory use AI tools to scan published papers for problems peer review missed; together they flagged hundreds of papers that apparently used random number generators for some data.",
+     "https://statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory"
+    ],
+    [
+     "NIH director Jay Bhattacharya called it a \"replication revolution\" on Fox Business and said HHS will pursue clawbacks where fraud is identified.",
+     "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/"
+    ],
+    [
+     "At least one flagged scientist told STAT his paper was listed over an illustrative graph that used simulated data and did not affect its conclusions, and that it stayed on the list after he asked for removal.",
+     "https://statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Whether any of the roughly 750 flagged papers are fraudulent rather than honest errors.",
+     "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/"
+    ],
+    [
+     "How many papers HHS will formally investigate, what criteria it will use, and how much money it might recover.",
+     "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/"
+    ]
+   ],
+   "claims": [
+    [
+     "University of Rochester professor Paul Brookes says AI screening produces false positives, so human checking is essential before acting.",
+     "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/"
+    ],
+    [
+     "Northwestern's Mohammad Hosseini says AI floods journals with allegations but \"moves the bottleneck\" to slow investigations.",
+     "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/"
+    ],
+    [
+     "Some researchers fear AI could mistake honest errors for misconduct and be used to justify further research cuts, beyond the 41% NIH cut the administration has proposed.",
+     "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/"
+    ]
+   ],
+   "act": "If you rely on a study, check the journal's page for corrections or retractions; a listing by an AI audit alone is an allegation, not a finding."
+  },
+  {
+   "id": "t-virginia-cyber-emergency",
+   "title": "Virginia governor declares a 45-day state of emergency over cyberattacks, citing \"bad actors and AI agents working to disrupt essential services\", and activates the National Guard",
+   "updated": "2027-01-02",
+   "status": "Governor's Executive Order 27 (31 Dec), reported by FOX 5 DC and Fox News",
+   "editor": "TechniHub editor",
+   "summary": "Virginia Governor Abigail Spanberger signed Executive Order 27 on 31 Dec 2026, declaring a 45-day state of emergency over ongoing cyberattacks and escalating AI-driven cyber threats, and said the state will \"strengthen our defenses against bad actors and AI agents working to disrupt essential services\", FOX 5 DC and Fox News report. Attacks on 24 and 25 Dec hit several Department of Social Services systems, including CommonHelp and the Virginia Case Management System, and the vendor that hosts the Department of Wildlife Resources' Go Outdoors Virginia website. The order activates the Virginia National Guard for cybersecurity support and makes up to $12 million in emergency funds available. The state has not said who is behind the attacks or how many residents' information may have been exposed.",
+   "known": [
+    [
+     "Executive Order 27 took effect immediately on 31 Dec 2026 and lasts 45 days unless amended or rescinded sooner.",
+     "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks"
+    ],
+    [
+     "Up to $12 million in state emergency funds is available, including up to $2 million for the Department of Military Affairs for the National Guard.",
+     "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks"
+    ],
+    [
+     "State agencies must report all cyber incidents and threats to the Commonwealth's Cyber Center, and may buy cybersecurity resources outside normal procurement rules.",
+     "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+    ],
+    [
+     "The order also cites earlier attacks on unemployment systems and a separate attack on eight systems across four state agencies and an outside vendor.",
+     "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+    ],
+    [
+     "Maryland's governor declared a cyber emergency on 11 Dec, FOX 5 DC reports; Spanberger set up a state Cyber Center on 15 Dec. Wyoming declared an emergency on 28 Dec (see the Wyoming topic).",
+     "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks"
+    ]
+   ],
+   "not_shown": [
+    [
+     "Who is behind the attacks; the order does not name anyone.",
+     "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+    ],
+    [
+     "How many residents' personal information may have been exposed, whether any funds were stolen, and when affected services will be fully restored.",
+     "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks"
+    ],
+    [
+     "The state has not published the evidence behind its statements about AI's role in the attacks.",
+     "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+    ]
+   ],
+   "claims": [
+    [
+     "Spanberger says AI is making attacks faster, larger and more sophisticated, and that existing state response capabilities are not enough.",
+     "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+    ],
+    [
+     "Spanberger cited a 3,000% rise in incident-response calls to global providers since 1 Dec 2026, a general figure reported by Cloudflare, not one specific to Virginia.",
+     "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+    ]
+   ],
+   "act": "If you use Virginia's CommonHelp or Go Outdoors Virginia services, watch for direct notices from the state, and be wary of messages claiming to be from it that ask for passwords or payment."
+  },
+  {
    "id": "t-anthropic-sift-data-sharing",
    "title": "Anthropic says it \"unintentionally\" sent Claude users' chat titles, and some phone location data, to fraud vendor Sift from June 2024 to December 2026",
    "updated": "2027-01-01",
