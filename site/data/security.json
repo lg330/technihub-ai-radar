@@ -1,8 +1,19 @@
 {
- "generated_at": "2027-01-02T05:30:58+00:00",
+ "generated_at": "2027-01-02T06:31:09+00:00",
  "window_days": 7,
  "source": "NIST NVD",
  "items": [
+  {
+   "id": "CVE-2026-163886",
+   "keyword": "hugging face",
+   "published": "2027-01-01T15:17:28.413",
+   "severity": [
+    "MEDIUM",
+    5.3
+   ],
+   "summary": "Hugging Face Datasets before 5.1.0 contains a path traversal vulnerability in the badpath() prefix check used by safemembers() in src/datasets/utils/extract.py, which accepts paths without requiring a path separator. Attackers can supply crafted archives with members like ../<out",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-163886"
+  },
   {
    "id": "CVE-2026-162840",
    "keyword": "llm",
@@ -26,6 +37,17 @@
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162837"
   },
   {
+   "id": "CVE-2026-162830",
+   "keyword": "ollama",
+   "published": "2026-12-31T01:18:23.767",
+   "severity": [
+    "MEDIUM",
+    5.1
+   ],
+   "summary": "BaaRai ARTEX before 0.7.3 contains a credential exposure vulnerability in the setLLM handler behind POST /api/llm that allows authenticated operators to redirect the stored API key by switching the default profile to the ollama provider with a new base URL. Because ollama skips t",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162830"
+  },
+  {
    "id": "CVE-2026-162824",
    "keyword": "llm",
    "published": "2026-12-31T01:18:22.120",
@@ -35,6 +57,17 @@
    ],
    "summary": "BaaRai ARTEX from 0.7.0 before 0.7.3 contains an incomplete fix for an argv interception bypass, because the argv matcher does not unwrap the sg and tmux command runners. A prompt-injected agent can run restricted programs through sg -c or tmux run-shell, which escape operator de",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162824"
+  },
+  {
+   "id": "CVE-2026-162811",
+   "keyword": "ollama",
+   "published": "2026-12-31T01:18:19.420",
+   "severity": [
+    "LOW",
+    2.3
+   ],
+   "summary": "BaaRai ARTEX from 0.7.1 before 0.7.3 contains a sandbox network isolation flaw that allows code in a sandboxed worker to reach Docker-host services through the task network gateway. Attackers can connect directly to host services bound to 0.0.0.0, bypassing the egress proxy, neve",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-162811"
   },
   {
    "id": "CVE-2026-162457",
@@ -198,6 +231,28 @@
    ],
    "summary": "A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression comple",
    "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160468"
+  },
+  {
+   "id": "CVE-2026-160187",
+   "keyword": "openai",
+   "published": "2026-12-27T16:19:03.510",
+   "severity": [
+    "MEDIUM",
+    5.5
+   ],
+   "summary": "A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAccess of the file src/modules/llms/server/openai/openai.access.ts. Performing a manipulation of the argument oaiHost results in insufficiently protected credential",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160187"
+  },
+  {
+   "id": "CVE-2026-160148",
+   "keyword": "llama",
+   "published": "2026-12-27T05:19:28.980",
+   "severity": [
+    "LOW",
+    1.9
+   ],
+   "summary": "A vulnerability has been found in ggml-org llama.cpp up to b13235. The impacted element is the function get_arr of the file src/llama-model-loader.cpp. The manipulation leads to numeric truncation error. The attack needs to be performed locally. The exploit has been disclosed to ",
+   "src": "https://nvd.nist.gov/vuln/detail/CVE-2026-160148"
   },
   {
    "id": "CVE-2026-160205",
