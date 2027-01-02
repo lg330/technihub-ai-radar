@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02T09:35:21+00:00",
+ "generated_at": "2027-01-02T10:33:15+00:00",
  "sources": {
   "hacker_news": {
    "ok": true,
-   "stories_24h": 878,
-   "stories_7d": 6429,
+   "stories_24h": 875,
+   "stories_7d": 6446,
    "spikes": {
     "xai": {
      "now": 8,
@@ -15,12 +15,12 @@
       {
        "title": "SpaceX takes ownership of all inputs to Grok",
        "url": "https://news.ycombinator.com/item?id=51149357",
-       "points": 306
+       "points": 310
       },
       {
        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
        "url": "https://news.ycombinator.com/item?id=51152617",
-       "points": 101
+       "points": 147
       },
       {
        "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
@@ -36,16 +36,16 @@
      21
     ],
     [
-     "OpenAI / ChatGPT",
-     8
-    ],
-    [
      "xAI / Grok",
      8
     ],
     [
+     "OpenAI / ChatGPT",
+     7
+    ],
+    [
      "Nvidia",
-     3
+     4
     ],
     [
      "Google Gemini",
@@ -56,15 +56,15 @@
      2
     ]
    ],
-   "as_of": "2027-01-02T09:35:21+00:00"
+   "as_of": "2027-01-02T10:33:15+00:00"
   },
   "bluesky": {
    "ok": true,
    "baseline_ready": true,
    "samples_in_baseline": 336,
    "sample_seconds": 120,
-   "posts_sampled": 1788,
-   "ai_posts_per_hour": 150,
+   "posts_sampled": 1858,
+   "ai_posts_per_hour": 210,
    "spikes": {},
    "most_mentioned": [
     [
@@ -72,15 +72,19 @@
      60
     ],
     [
-     "Nvidia",
+     "Qwen (Alibaba)",
      60
     ],
     [
      "Anthropic / Claude",
+     60
+    ],
+    [
+     "Google Gemini",
      30
     ]
    ],
-   "as_of": "2027-01-02T09:35:21+00:00"
+   "as_of": "2027-01-02T10:33:15+00:00"
   },
   "x": {
    "ok": true,
@@ -352,12 +356,12 @@
       {
        "title": "SpaceX takes ownership of all inputs to Grok",
        "url": "https://news.ycombinator.com/item?id=51149357",
-       "points": 306
+       "points": 310
       },
       {
        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
        "url": "https://news.ycombinator.com/item?id=51152617",
-       "points": 101
+       "points": 147
       },
       {
        "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
@@ -381,28 +385,28 @@
    {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "stars": 5677,
+    "stars": 5729,
     "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather i",
     "created": "2026-12-30"
    },
    {
     "name": "colombo-77/Trapman",
     "url": "https://github.com/colombo-77/Trapman",
-    "stars": 2772,
+    "stars": 2825,
     "about": "Endless honeypot maze for AI attack agents",
     "created": "2026-12-28"
    },
    {
     "name": "anomalyco/bleed",
     "url": "https://github.com/anomalyco/bleed",
-    "stars": 2344,
+    "stars": 2378,
     "about": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
     "created": "2026-12-29"
    },
    {
     "name": "andrew-babo/gflow4ai",
     "url": "https://github.com/andrew-babo/gflow4ai",
-    "stars": 2181,
+    "stars": 2182,
     "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
     "created": "2026-12-29"
    },
@@ -416,22 +420,22 @@
    {
     "name": "xraymemory/shrooms.md",
     "url": "https://github.com/xraymemory/shrooms.md",
-    "stars": 1176,
+    "stars": 1177,
     "about": "LOG IN, TURN ON, FREAK OUT",
     "created": "2026-12-30"
    },
    {
     "name": "every-app/openhawk",
     "url": "https://github.com/every-app/openhawk",
-    "stars": 731,
+    "stars": 734,
     "about": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
     "created": "2026-12-28"
    },
    {
     "name": "abedelez/assemblium",
     "url": "https://github.com/abedelez/assemblium",
-    "stars": 607,
-    "about": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): live YouTube, PQ TLS 1.3 + HTTP/3, H.",
+    "stars": 610,
+    "about": "Experimental web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): live YouTube, PQ TLS 1.3 + HTTP/3, H.2",
     "created": "2026-12-27"
    }
   ]
